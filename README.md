@@ -956,8 +956,8 @@ The exporter:
 - checks that decimal digit runs match exactly in aligned spans and full
   sentences, including leading zeros and digits inside identifiers.
 - rejects conflicting Zamanalif targets for an identical Cyrillic sentence.
-  Identical pairs stay in the export and repeated occurrences are counted in
-  the manifest as `duplicate_pairs`.
+  After validation, the export keeps the lowest eligible sample ID for each
+  identical pair and counts omitted copies as `duplicate_pairs` in the manifest.
 - requires a word or number on both sides of each pair and at least one usable
   pair per export. `--allow-empty` permits an intentional zero-row export when
   all other checks pass.

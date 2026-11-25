@@ -28,7 +28,7 @@ from .contextual_review import (
     OccurrenceKey,
     load_contextual_reviews,
 )
-from .literal_projection import literal_source_view
+from .literal_projection import literal_source_view, reviewed_hard_sign_view
 from .spelling_validation import is_approved_spelling, spelling_matches
 from .word_export import (
     INTERNAL_DOUBLE_QUOTES,
@@ -49,18 +49,79 @@ _MOLAR_ENERGY_UNIT_RE = re.compile(r"(?<=\d)([ \t]+)кДж/моль(?!\w)")
 _TAX_ORDER_NUMBER_RE = re.compile(r"(?<=№ )ЯК-7-8/393@(?!\w)")
 DIGIT_RUN_RE = re.compile(r"\d+")
 WORD_INTERNAL_SOFT_HYPHEN_RE = re.compile(r"(?<=[^\W\d_])\u00ad(?=[^\W\d_])")
+_REVIEWED_TRANSCRIPTION_RE = re.compile(r"(?<!\w)(?:уз'ым|Хәй’йә)(?!\w)")
+_TRANSCRIPTION_APOSTROPHES = str.maketrans({"'": ZAMANALIF_APOSTROPHE, "’": ZAMANALIF_APOSTROPHE})
 CASE_SEPARATORS_RE = re.compile(r"([-\u2019'()])")
 DOTTED_CASE_SEPARATORS_RE = re.compile(r"([-.\u2019'()])")
 DOTTED_INITIAL_NAME_RE = re.compile(
     r"[^\w.]*(?:[А-ЯЁӘӨҮҖҢҺ]\.)+[А-ЯЁӘӨҮҖҢҺ][а-яёәөүҗңһ]"
 )
-REVIEWED_JOINED_SENTENCE_FORMS = frozenset({"галәмин.Уәссаләтү", "әҗмәгыйн.Бөтен"})
+REVIEWED_JOINED_SENTENCE_FORMS = frozenset({"галәмин.Уәссаләтү", "әҗмәгыйн.Бөтен", "иде.Сөекле"})
+REVIEWED_INTERNAL_MARKS = {
+    ("гүаһла[р]", "güahlar"): "güahla[r",
+    ("[та]шында", "taşında"): "ta]şında",
+    ("Тәг[ал]әнең", "tägaläneñ"): "täg[al]äneñ",
+    ("Мүхәммә[дүр-расүүлү-ллааһ]", "müxämmädür-rasüülü-llaah"): "müxämmä[dür-rasüülü-llaah",
+    ("эш[ләнеше]", "eşläneşe"): "eş[läneşe",
+    ("«җәһел»-ләре", "cähel-läre"): "cähel»-läre",
+    ("юлы...»нда", "yulında"): "yulı...»nda",
+    ("гидрит+лау", "gidritlaw"): "gidrit+law",
+    ("гидрация+ләү", "gidratsiyäläw"): "gidratsiyä+läw",
+    ("д'Артаньян", "dʼartanʼyan"): "d'artanʼyan",
+    ("д'Артаньянның", "dʼartanʼyannıñ"): "d'artanʼyannıñ",
+}
 REVIEWED_JOINED_CASE_FORMS = {
     "ГАҖнең": "ĞACneñ",
     "июнендәгеОАО": "iyünendägeOAO",
     "мөмкинГади": "mömkinĞadi",
     "МӨХӘММӘДИЕВлар": "MÖXÄMMÄDİYEVlar",
+    "ФәритЯхин": "FäritYäxin",
     "ФәритЯхинныукыйбыз": "FäritYäxinnıuqıybız",
+    "АҚШтагы": "AQŞtağı",
+    "АҚШтагыдан": "AQŞtağıdan",
+    "ТатВтор": "TatVtor",
+    "ТатРИТЭКнефть": "TatRİTEKneftʼ",
+    "ТбУУГ": "TbUUĞ",
+    "ТорАГРО": "TorAGRO",
+    "акчӘлдермеша": "aqçÄldermeşa",
+    "булмадыАвыл": "bulmadıAwıl",
+    "бурычлыКозлар": "burıçlıQozlar",
+    "итәУнынчы": "itäUnınçı",
+    "кертбрКй": "kertbrKy",
+    "комитетыҖитәкчесе": "komitetıCitäkçese",
+    "коралландыруХ": "qorallandıruX",
+    "кушымтаСанПин": "quşımtaSanPin",
+    "номерлыФедераль": "nomerlıFederalʼ",
+    "райОСО": "rayOSO",
+    "районыИске": "rayonıİske",
+    "районыКалмаш": "rayonıQalmaş",
+    "районыныңУрман": "rayonınıñUrman",
+    "сарреШа": "sarreŞa",
+    "чорынаТатарстан": "çorınaTatarstan",
+    "ҖиңүгәТатарстанның": "CiñügäTatarstannıñ",
+    "җирлегеБашкарма": "cirlegeBaşqarma",
+    "ДамирГарифуллиншигырьләре": "DamirĞarifullinşiğırläre",
+    "ТеплоЭнергоСнабжение": "TeploEnergoSnabjeniye",
+    "пгтВасильево": "pgtVasilʼyevo",
+    "буенчаТатарстан": "buyençaTatarstan",
+    "номерлыРоссия": "nomerlıRossiyä",
+    "ТатарТанае": "TatarTanayı",
+    "РеспубликасыАлексеевск": "RespublikasıAlekseyevsk",
+    "ЧЕРНЯХОвский": "ÇERNYAXOvskiy",
+    "ЩУРОВАНы": "ŞÇUROVANı",
+    "НОВО-СЕменовка": "NOVO-SEmyonovka",
+    "ДЕВИЦАны": "DEVİTSAnı",
+    "конДРАТЬЕВА": "konDRATʼYEVA",
+    "ВАСИЛЬЕВСКАЯны": "VASİLʼYEVSKAYAnı",
+    "УЛЬЯНОВның": "ULʼYANOVnıñ",
+    "ЕлАЗ": "ElAZ",
+    "ЕлАЗның": "ElAZnıñ",
+    "Бикафест": "Bikafest",
+    "кВт": "kVt",
+    "кВт-с": "kVt-s",
+    "кДж": "kDj",
+    "мкТл": "mkTl",
+    "МкВ": "MkV",
 }
 E_GLIDE_RE = re.compile(r"Y[EOI]")
 APPROVED_IDENTIFIER_CASE = {"Ц20": "Ts20"}
@@ -180,6 +241,7 @@ def export_training_dataset(
     exported_count = 0
     duplicate_pairs = 0
     targets_by_source: dict[str, dict[str, str]] = {}
+    exported_pairs: set[tuple[str, str]] = set()
     word_alignment_errors: list[str] = []
     punctuation_errors: list[str] = []
     character_errors: list[str] = []
@@ -229,10 +291,7 @@ def export_training_dataset(
                     usable_output_errors.append(converted.usable_output_error)
                 else:
                     targets = targets_by_source.setdefault(record.text, {})
-                    if converted.text in targets:
-                        duplicate_pairs += 1
-                    else:
-                        targets[converted.text] = record.sample_id
+                    targets.setdefault(converted.text, record.sample_id)
                 try:
                     _validate_resolved_sentence(record.sample_id, converted.text)
                 except TrainingExportError as exc:
@@ -247,6 +306,12 @@ def export_training_dataset(
                     or converted.usable_output_error
                 ):
                     continue
+                pair = (record.text, converted.text)
+                # Records arrive in sample ID order, so the first eligible ID wins.
+                if pair in exported_pairs:
+                    duplicate_pairs += 1
+                    continue
+                exported_pairs.add(pair)
                 handle.write(
                     json.dumps(
                         {
@@ -375,6 +440,10 @@ def _convert_sentence(
     digit_error = None
     cursor = 0
     literal_view = literal_source_view(record.text)
+    punctuation_view = _REVIEWED_TRANSCRIPTION_RE.sub(
+        lambda match: match.group().translate(_TRANSCRIPTION_APOSTROPHES),
+        reviewed_hard_sign_view(record.text),
+    )
     for token_index, token in enumerate(record.tokens):
         if not isinstance(token, dict):
             raise TrainingExportError(
@@ -413,7 +482,9 @@ def _convert_sentence(
                 f"token {token_index} {text!r} -> {conversion.text!r} "
                 f"(Cyrillic={source_count}, Zamanalif={target_count})"
             )
-        if punctuation_error is None and not _token_punctuation_matches(text, conversion, policy):
+        if punctuation_error is None and not _token_punctuation_matches(
+            punctuation_view[found:end], conversion, policy,
+        ):
             punctuation_error = (
                 f"{record.sample_id}: punctuation or whitespace mismatch at token {token_index} "
                 f"{text!r} -> {conversion.text!r}"
@@ -483,7 +554,7 @@ def _convert_sentence(
             alignment_error += ". " + "; ".join(token_count_changes)
     if punctuation_error is None:
         boundaries = zip_longest(
-            _punctuation_layout(record.text), _punctuation_layout(converted),
+            _punctuation_layout(punctuation_view), _punctuation_layout(converted),
         )
         for boundary, (source_marks, target_marks) in enumerate(boundaries):
             if source_marks != target_marks:
@@ -826,7 +897,10 @@ def _restore_internal_word_punctuation(
     target: str,
     policy: dict[str, str],
 ) -> str:
-    """Reinsert normalized structural quotes at their converted stem boundary."""
+    """Restore reviewed editorial marks and quotes at their converted boundaries."""
+    reviewed_marks = REVIEWED_INTERNAL_MARKS.get((source, target))
+    if reviewed_marks is not None:
+        return reviewed_marks
     matches = list(CYRILLIC_RE.finditer(source))
     if not matches:
         return target

@@ -69,6 +69,35 @@ class TrainingExportTests(unittest.TestCase):
                 "zamanalif": "16:16:320701:588 bulğan 6g. mäydanlı.",
             }])
 
+    def test_reviewed_units_keep_source_case_and_separators(self) -> None:
+        source = "кВт, кВт-с, кВт·с, кДж, мкТл, МкВ/сәг., pH."
+        tokens = ("кВт", "кВт-с", "кВт", "с", "кДж", "мкТл", "МкВ", "сәг", "pH")
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [{
+                "id": "units",
+                "text": source,
+                "tokens": [{"text": token, "label": "RL"} for token in tokens],
+            }])
+            for word, spelling in (
+                ("квт", "kvt"),
+                ("квт-с", "kvt-s"),
+                ("кдж", "kdj"),
+                ("мктл", "mktl"),
+                ("мкв", "mkv"),
+                ("сәг", "säg"),
+            ):
+                save_reviewed_word(database, word, spelling, "RL")
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "units",
+                "cyrillic": source,
+                "zamanalif": "kVt, kVt-s, kVt·s, kDj, mkTl, MkV/säg., pH.",
+            }])
+
     def test_reviewed_legal_references_preserve_punctuation_and_token_alignment(self) -> None:
         cases = (
             ("order", "№ ЯК-7-8/393@ боерыгы", "№ YAK-7-8/393@ boyırığı", "боерыгы"),
@@ -102,6 +131,7 @@ class TrainingExportTests(unittest.TestCase):
             ("Х.Бәди-гый", "х.бәди-гый", "x.bädi-ğıy", "X.Bädi-ğıy"),
             ("галәмин.Уәссаләтү", "галәмин.уәссаләтү", "ğalämin.uässalätü", "ğalämin.Uässalätü"),
             ("әҗмәгыйн.Бөтен", "әҗмәгыйн.бөтен", "äcmäğıyn.böten", "äcmäğıyn.Böten"),
+            ("иде.Сөекле", "иде.сөекле", "ide.söyekle", "ide.Söyekle"),
         )
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
@@ -134,6 +164,58 @@ class TrainingExportTests(unittest.TestCase):
 
             self.assertEqual(_read_jsonl(output), [{
                 "id": "paper", "cyrillic": "Қәгазь.", "zamanalif": "Käğaz.",
+            }])
+
+    def test_reviewed_qa_spellings_keep_the_source_and_word_reading(self) -> None:
+        forms = (("Қызыл", "Qızıl"), ("чықыб", "çıqıb"), ("Қантка", "Kantqa"))
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            source = ", ".join(word for word, _ in forms) + "."
+            database = _write_db(root / "db.sqlite", [{
+                "id": "qa", "text": source,
+                "tokens": [{"text": word, "label": "N"} for word, _ in forms],
+            }])
+            with sqlite3.connect(database) as conn:
+                save_word_resolution(conn, "кызыл", "contextual_homonym")
+            output = root / "training.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "qa", "cyrillic": source,
+                "zamanalif": ", ".join(target for _, target in forms) + ".",
+            }])
+
+    def test_reviewed_k_variants_in_abbreviations_keep_source_and_suffixes(self) -> None:
+        forms = (
+            ("АҚШ", "AQŞ"),
+            ("АҚШта", "AQŞta"),
+            ("АҚШтан", "AQŞtan"),
+            ("АКШтан", "AQŞtan"),
+            ("БҮБҚ", "BÜBK"),
+            ("БҮБҚның", "BÜBKnıñ"),
+            ("ҮҚ", "ÜK"),
+            ("ҮҚның", "ÜKnıñ"),
+            ("ҮҜның", "ÜKnıñ"),
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            source = ", ".join(word for word, _ in forms) + "."
+            db_path = _write_db(root / "zamanalif.sqlite", [{
+                "id": "abbreviations",
+                "text": source,
+                "tokens": [{"text": word, "label": "N"} for word, _ in forms],
+            }])
+            for word, spelling in (("акш", "aqş"), ("акшта", "aqşta"), ("акштан", "aqştan")):
+                save_reviewed_word(db_path, word, spelling, "N")
+            output = root / "training.jsonl"
+
+            export_training_dataset(db_path, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "abbreviations",
+                "cyrillic": source,
+                "zamanalif": ", ".join(target for _, target in forms) + ".",
             }])
 
     def test_reviewed_native_roots_export_with_exact_cinayat_exception(self) -> None:
@@ -343,7 +425,8 @@ class TrainingExportTests(unittest.TestCase):
                 ).fetchall()
             summary = export_training_dataset(db, root / "train.jsonl")
             rows = _read_jsonl(root / "train.jsonl")
-            self.assertEqual(summary.exported_count, 3)
+            self.assertEqual(summary.exported_count, 1)
+            self.assertEqual(json.loads(summary.manifest_path.read_text())["counts"]["duplicate_pairs"], 2)
             self.assertEqual({row["cyrillic"] for row in rows}, {text})
             self.assertEqual({row["zamanalif"] for row in rows}, {"37 °C; 140°C; 37 °C. S."})
             with sqlite3.connect(db) as conn:
@@ -416,10 +499,10 @@ class TrainingExportTests(unittest.TestCase):
             ])
             summary = export_training_dataset(db, root / "train.jsonl")
             rows = {row["id"]: row for row in _read_jsonl(root / "train.jsonl")}
-            self.assertEqual(summary.exported_count, 3)
-            for sid in ("tokens", "gaps"):
-                self.assertEqual(rows[sid]["cyrillic"], text)
-                self.assertEqual(rows[sid]["zamanalif"], "I häm İ; «II1/2»lı.")
+            self.assertEqual(summary.exported_count, 2)
+            self.assertEqual(json.loads(summary.manifest_path.read_text())["counts"]["duplicate_pairs"], 1)
+            self.assertEqual(rows["gaps"]["cyrillic"], text)
+            self.assertEqual(rows["gaps"]["zamanalif"], "I häm İ; «II1/2»lı.")
             self.assertEqual(rows["attached"]["zamanalif"], "«II1/2»lı.")
 
     def test_roman_literals_export_identically_across_annotation_boundaries(self) -> None:
@@ -444,7 +527,8 @@ class TrainingExportTests(unittest.TestCase):
                 ).fetchall()
             summary = export_training_dataset(db, root / "train.jsonl")
             rows = _read_jsonl(root / "train.jsonl")
-            self.assertEqual(summary.exported_count, 3)
+            self.assertEqual(summary.exported_count, 1)
+            self.assertEqual(json.loads(summary.manifest_path.read_text())["counts"]["duplicate_pairs"], 2)
             self.assertEqual({row["cyrillic"] for row in rows}, {text})
             self.assertEqual({row["zamanalif"] for row in rows}, {"«XIX»–XXI; II, XXIX!"})
             with sqlite3.connect(db) as conn:
@@ -620,6 +704,138 @@ class TrainingExportTests(unittest.TestCase):
             [row["zamanalif"] for row in rows],
             ["Turındağı.", "Turında”ğı.", "Turında»ğı.", "Krayova»nıñ.", "«Tasfire äfqär»dä."],
         )
+
+    def test_reviewed_editorial_marks_are_restored_at_letter_boundaries(self) -> None:
+        cases = (
+            ("bracket", "гүаһла[р]", "güahla[r]", "N"),
+            ("quote", "«җәһел»-ләре", "«cähel»-läre", "N"),
+            ("word_formation", "гидрация+ләү", "gidratsiyä+läw", "U"),
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [
+                {"id": sample_id, "text": source, "tokens": [{"text": source, "label": origin}]}
+                for sample_id, source, _, origin in cases
+            ])
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [
+                {"id": sample_id, "cyrillic": source, "zamanalif": target}
+                for sample_id, source, target, _ in cases
+            ])
+
+    def test_reviewed_apostrophes_in_loanwords_use_the_hard_sign_spelling(self) -> None:
+        source = "«об'ектларын», об'ектларны, об'ектларына, об’ектларын, об'единениесе."
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [{
+                "id": "loanwords",
+                "text": source,
+                "tokens": [
+                    {"text": token, "label": "RL"}
+                    for token in ("об'ектларын", "об'ектларны", "об'ектларына", "об’ектларын", "об'единениесе")
+                ],
+            }])
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "loanwords",
+                "cyrillic": source,
+                "zamanalif": "«obyektların», obyektlarnı, obyektlarına, obyektların, obyedineniyese.",
+            }])
+
+    def test_reviewed_name_preserves_written_apostrophe_and_soft_sign(self) -> None:
+        source = "д'Артаньян, д'Артаньянның."
+        forms = (
+            ("д'Артаньян", "dʼartanʼyan"),
+            ("д'Артаньянның", "dʼartanʼyannıñ"),
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [{
+                "id": "name",
+                "text": source,
+                "tokens": [{"text": word, "label": "RL"} for word, _ in forms],
+            }])
+            for word, dsl in forms:
+                save_reviewed_word(database, word.lower(), dsl, "RL")
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "name",
+                "cyrillic": source,
+                "zamanalif": "d'Artanʼyan, d'Artanʼyannıñ.",
+            }])
+
+    def test_reviewed_transcriptions_use_spelling_apostrophes(self) -> None:
+        source = "«уз'ым», «Хәй’йә»."
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [{
+                "id": "transcriptions",
+                "text": source,
+                "tokens": [{"text": word, "label": "N"} for word in ("уз'ым", "Хәй’йә")],
+            }])
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "transcriptions",
+                "cyrillic": source,
+                "zamanalif": "«uzʼım», «Xäyʼyä».",
+            }])
+
+    def test_reviewed_initialisms_keep_stem_case_and_suffixes(self) -> None:
+        forms = (
+            ("ЕГРИП", "EGRIP"),
+            ("ЕГРИПка", "EGRIPqa"),
+            ("ЕГРИПКА", "EGRIPQA"),
+            ("ЕГРП-да", "EGRP-da"),
+            ("ЕГРЮЛГА", "EGRULĞA"),
+            ("ЕГРЮЛдан", "EGRULdan"),
+            ("ЕПГУда", "EPGUda"),
+            ("ЕлАЗ", "ElAZ"),
+            ("ЕлАЗның", "ElAZnıñ"),
+            ("ЮНЕСКО", "UNESCO"),
+            ("ЮНЕСКОның", "UNESCOnıñ"),
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            source = ", ".join(word for word, _ in forms) + "."
+            database = _write_db(root / "db.sqlite", [{
+                "id": "initialisms",
+                "text": source,
+                "tokens": [{"text": word, "label": "RL"} for word, _ in forms],
+            }])
+            for word, spelling in (
+                ("егрип", "EGRIP"),
+                ("егрипка", "EGRIPqa"),
+                ("егрп-да", "EGRP-da"),
+                ("егрюлга", "EGRULğa"),
+                ("егрюлдан", "EGRULdan"),
+                ("епгуда", "EPGUda"),
+                ("елаз", "elaz"),
+                ("елазның", "elaznıñ"),
+                ("юнеско", "UNESCO"),
+                ("юнесконың", "UNESCOnıñ"),
+            ):
+                save_reviewed_word(database, word, spelling, "RL")
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "initialisms",
+                "cyrillic": source,
+                "zamanalif": ", ".join(rendered for _, rendered in forms) + ".",
+            }])
 
     def test_default_policy_exports_plain_jsonl_and_manifest(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -1355,11 +1571,11 @@ class TrainingExportTests(unittest.TestCase):
             self.assertFalse(output.exists())
             self.assertFalse((root / "training.jsonl.manifest.json").exists())
 
-    def test_retains_exact_duplicates_and_preserves_digit_runs(self) -> None:
+    def test_deduplicates_exact_pairs_after_validation_and_preserves_digit_runs(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             text = "вн-005507-мр (٢٣)."
-            ids = ["first", "second", "third"]
+            ids = ["third", "first", "second"]
             db_path = _write_db(root / "zamanalif.sqlite", [
                 {"id": sample_id, "text": text, "tokens": [{"text": "вн-005507-мр", "label": "N"}]}
                 for sample_id in ids
@@ -1370,18 +1586,22 @@ class TrainingExportTests(unittest.TestCase):
             summary = export_training_dataset(db_path, output)
 
             self.assertEqual(_read_jsonl(output), [
-                {"id": sample_id, "cyrillic": text, "zamanalif": "wn-005507-mr (٢٣)."}
-                for sample_id in ids
+                {"id": "first", "cyrillic": text, "zamanalif": "wn-005507-mr (٢٣)."},
             ])
             counts = json.loads(summary.manifest_path.read_text(encoding="utf-8"))["counts"]
-            self.assertEqual(counts["exported_sentences"], 3)
+            self.assertEqual(counts["exported_sentences"], 1)
             self.assertEqual(counts["duplicate_pairs"], 2)
+            self.assertEqual(summary.skipped_count, 0)
+            with sqlite3.connect(db_path) as conn:
+                self.assertEqual(conn.execute("select count(*) from samples").fetchone()[0], 3)
+                self.assertEqual(conn.execute("select count(*) from preannotation_state").fetchone()[0], 3)
 
     def test_new_gates_report_failures_together_and_preserve_existing_output(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             db_path = _write_db(root / "zamanalif.sqlite", [
                 {"id": "changed", "text": "вн-005507-мр", "tokens": [{"text": "вн-005507-мр", "label": "N"}]},
+                {"id": "earlier", "text": "ми12н шат", "tokens": [{"text": "ми12н шат", "label": "N"}]},
                 {"id": "moved", "text": "ми12н шат", "tokens": [
                     {"text": "ми12н", "label": "N"}, {"text": "шат", "label": "N"},
                 ]},
@@ -1395,6 +1615,7 @@ class TrainingExportTests(unittest.TestCase):
                 ],
             ])
             save_reviewed_word(db_path, "вн-005507-мр", "wn-005501-mr", "N")
+            save_reviewed_word(db_path, "ми12н шат", "min 12şat", "N")
             save_reviewed_word(db_path, "шат", "12şat", "N")
             with sqlite3.connect(db_path) as conn:
                 save_word_resolution(conn, "акты", "contextual_homonym")

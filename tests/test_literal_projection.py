@@ -103,6 +103,12 @@ class LiteralProjectionTests(unittest.TestCase):
         expected = "F.İ.O., ş.t.p.; ФИО, штп; сүзФ.И.О."
         self.assertEqual(literal_source_view(source), expected)
 
+    def test_and_others_preserves_written_dots_spaces_and_case(self):
+        source = "Һ.б. һ. б һ.б.лар һ.б.ш. һ.б.ш һ.б. шушы Һ.Б. һ.башка"
+        expected = "H.b. h. b h.b.лар h.b.ş. h.b.ş h.b. шушы Һ.Б. һ.башка"
+        self.assertEqual(literal_source_view(source), expected)
+        self.assertEqual(len(source), len(expected))
+
     def test_figure_panel_references_project_only_panel_letters(self):
         source = "(рәс. 103, б); (рәс. 111, а, б); (111, а, б)"
         expected = "(рәс. 103, b); (рәс. 111, a, b); (111, а, б)"
