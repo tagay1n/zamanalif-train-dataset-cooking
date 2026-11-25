@@ -37,6 +37,65 @@ class TrainingExportTests(unittest.TestCase):
         with self.assertRaisesRegex(TrainingExportError, "unresolved DSL"):
             _validate_resolved_sentence("text", "Qazan}}")
 
+    def test_molar_energy_literals_preserve_values_and_the_source_unit(self) -> None:
+        source = "(-855,0 кДж/моль $H_2$) (919,5 кДж/моль Cu)"
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [{
+                "id": "sent_003510", "text": source, "tokens": [],
+            }])
+            output = root / "train.jsonl"
+            export_training_dataset(database, output)
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "sent_003510", "cyrillic": source,
+                "zamanalif": "(-855,0 kJ/mol $H_2$) (919,5 kJ/mol Cu)",
+            }])
+
+    def test_reviewed_parcel_reference_preserves_joined_number_and_unit(self) -> None:
+        source = "16:16:320701:588 булган 6г. мәйданлы."
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [{
+                "id": "sent_028862", "text": source, "tokens": [
+                    {"text": "булган", "label": "N"},
+                    {"text": "мәйданлы", "label": "N"},
+                ],
+            }])
+            save_reviewed_word(database, "булган", "bulğan", "N")
+            output = root / "train.jsonl"
+            export_training_dataset(database, output)
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "sent_028862", "cyrillic": source,
+                "zamanalif": "16:16:320701:588 bulğan 6g. mäydanlı.",
+            }])
+
+    def test_reviewed_legal_references_preserve_punctuation_and_token_alignment(self) -> None:
+        cases = (
+            ("order", "№ ЯК-7-8/393@ боерыгы", "№ YAK-7-8/393@ boyırığı", "боерыгы"),
+            ("notary", "п.б.РФ НК 333.24", "p.b.RF NK 333.24", "НК"),
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [
+                {"id": sample_id, "text": source, "tokens": [{"text": token, "label": "RL"}]}
+                for sample_id, source, _, token in cases
+            ])
+            save_reviewed_word(database, "боерыгы", "boyırığı", "N")
+            save_reviewed_word(database, "нк", "nk", "RL")
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [
+                {"id": sample_id, "cyrillic": source, "zamanalif": target}
+                for sample_id, source, target, _ in sorted(cases)
+            ])
+
+    def test_reviewed_gayep_stem_keeps_suffix_validation(self) -> None:
+        self.assertTrue(spelling_matches("гаебе", "ğayebe", PREFERRED_POLICY))
+        self.assertTrue(spelling_matches("гаеплеләрнең", "ğayeplelärneñ", PREFERRED_POLICY))
+        self.assertFalse(spelling_matches("гаеплеләрнең", "ğayeplelär", PREFERRED_POLICY))
+
     def test_dotted_names_and_reviewed_sentences_keep_their_case(self) -> None:
         cases = (
             ("Ф.Ә.Ганиева", "ф.ә.ганиева", "f.ä.ğaniyeva", "F.Ä.Ğaniyeva"),
@@ -540,17 +599,26 @@ class TrainingExportTests(unittest.TestCase):
                         "text": "Крайова»ның.",
                         "tokens": [{"text": "Крайова»ның", "label": "RL"}],
                     },
+                    {
+                        "id": "reviewed_stem",
+                        "text": "«Тасфире әфкяр»дә.",
+                        "tokens": [
+                            {"text": "Тасфире", "label": "N"},
+                            {"text": "әфкяр»дә", "label": "U"},
+                        ],
+                    },
                 ],
             )
             save_reviewed_word(db_path, "крайованың", "krayovanıñ", "RL")
+            save_reviewed_word(db_path, "әфкярдә", "äfqärdä", "U")
 
             summary = export_training_dataset(db_path, root / "train.jsonl")
             rows = _read_jsonl(root / "train.jsonl")
 
-        self.assertEqual(summary.exported_count, 4)
+        self.assertEqual(summary.exported_count, 5)
         self.assertEqual(
             [row["zamanalif"] for row in rows],
-            ["Turındağı.", "Turında”ğı.", "Turında»ğı.", "Krayova»nıñ."],
+            ["Turındağı.", "Turında”ğı.", "Turında»ğı.", "Krayova»nıñ.", "«Tasfire äfqär»dä."],
         )
 
     def test_default_policy_exports_plain_jsonl_and_manifest(self) -> None:

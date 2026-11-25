@@ -76,6 +76,7 @@ class LiteralProjectionTests(unittest.TestCase):
             ("Коммунистлар ур., 27В йорт", "Коммунистлар ур., 27V йорт"),
             ("Дуслык ур., 25А.й. (авыл клубы бинасы)", "Дуслык ур., 25A.y. (авыл клубы бинасы)"),
             ("Нариманов ур., 47/а йорт", "Нариманов ур., 47/a йорт"),
+            ("Гафиятуллин урамы, 3А; Гафиятуллин урамы, 3а", "Гафиятуллин урамы, 3A; Гафиятуллин урамы, 3a"),
             ("27В; 25А.й.; 47/а", "27В; 25А.й.; 47/а"),
         ):
             with self.subTest(source=source):
@@ -86,6 +87,13 @@ class LiteralProjectionTests(unittest.TestCase):
     def test_table_row_number_markers_preserve_spacing_and_punctuation(self):
         source = "№ п/п\n№ № п/п\nN\tп/п\nп/п; AN п/п"
         expected = "№ p/p\n№ № p/p\nN\tp/p\nп/п; AN п/п"
+        actual = literal_source_view(source)
+        self.assertEqual(actual, expected)
+        self.assertEqual(len(actual), len(source))
+
+    def test_reviewed_numbered_forms_keep_digits_and_token_offsets(self):
+        source = "ДЧ-2015нең, 3М-4М, Д219мм ГНД-сыннан, Горький ур.: 2адан-18гә, июлендәге152-ФЗ."
+        expected = "DÇ-2015нең, 3M-4M, D219mm ГНД-сыннан, Горький ур.: 2adan-18gä, июлендәге152-FZ."
         actual = literal_source_view(source)
         self.assertEqual(actual, expected)
         self.assertEqual(len(actual), len(source))
@@ -163,6 +171,34 @@ class LiteralProjectionTests(unittest.TestCase):
     def test_reviewed_legal_and_numeric_labels_preserve_source_notation(self):
         source = '«г», «з» пунктчаларында; No п/п; “5”ле куела; “5”ле саналган'
         expected = '«g», «z» пунктчаларында; No p/p; “5”le куела; “5”ле саналган'
+        actual = literal_source_view(source)
+        self.assertEqual(actual, expected)
+        self.assertEqual(len(actual), len(source))
+
+    def test_thermocouple_sensitivities_preserve_restored_numbers(self):
+        source = "500°C; *а =* 5,3·10⁻⁵ В/град.; 6·10⁻⁶ В/град; 7·10⁻⁶ В/град"
+        expected = "500°C; *a =* 5,3·10⁻⁵ V/grad.; 6·10⁻⁶ V/grad; 7·10⁻⁶ В/град"
+        actual = literal_source_view(source)
+        self.assertEqual(actual, expected)
+        self.assertEqual(len(actual), len(source))
+
+    def test_restored_law_and_exam_labels_preserve_code_digits(self):
+        source = 'Законы 45-ЗРТ; «С1, С2, С3, С4» биремнәренә; 45-3РТ'
+        expected = 'Законы 45-ZRT; «C1, C2, C3, C4» биремнәренә; 45-3РТ'
+        actual = literal_source_view(source)
+        self.assertEqual(actual, expected)
+        self.assertEqual(len(actual), len(source))
+
+    def test_reviewed_radiation_units_keep_written_spacing_and_punctuation(self):
+        source = "0,06 мкЗв/сәг.; 0,3 мкЗв/сәг.; 200 Бк/куб. м"
+        expected = "0,06 mkZv/säğ.; 0,3 mkZv/säğ.; 200 Bk/kub. m"
+        actual = literal_source_view(source)
+        self.assertEqual(actual, expected)
+        self.assertEqual(len(actual), len(source))
+
+    def test_reviewed_formula_labels_preserve_operators_and_spacing(self):
+        source = "П(ПКОki) - критерий; $$Сд=Зф/Зп *100%$$; Сд=Зф/Зп *100%"
+        expected = "P(PKOki) - критерий; $$Sd=Zf/Zp *100%$$; Сд=Зф/Зп *100%"
         actual = literal_source_view(source)
         self.assertEqual(actual, expected)
         self.assertEqual(len(actual), len(source))

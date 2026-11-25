@@ -578,6 +578,42 @@ The source typo `жҗиңүче` in `sent_019555` is retained and rendered `jci�
 including the initial `ж -> j`. Deferred abbreviation, initial and list-marker
 groups remain pending separate decisions.
 
+The source values in `sent_004001` were restored from `5000C`, `5,3- Ю"5`,
+and `610"` to `500°C`, `5,3·10⁻⁵`, and `6·10⁻⁶` using a matching lab manual.
+In the Latin output, the two sensitivities use `V/grad`. The reviewed loan
+stem and Tatar dative in `градуска` render as `gradusqa`.
+[Physics laboratory manual](https://studfile.net/preview/2030187/)
+
+In `sent_009420`, the law number was restored to `45-ЗРТ` and uses `45-ZRT`
+in Latin. In `sent_019331`, the corrected exam series `«С1, С2, С3, С4»`
+uses the Latin task labels `«C1, C2, C3, C4»`.
+[Tatarstan Ministry of Justice](https://minjust.tatarstan.ru/rus/file/pub/pub_1399413.pdf)
+[2013 literature exam demo](https://storogovka-school.narod.ru/olderfiles/12/LI_DEMO_2013.pdf)
+
+In `sent_012621`, the damaged percentage `810/0-ты` was restored as
+`81%-ты` and converts to `81%-tı`. For parcel `16:16:320701:588` in
+`sent_028862`, the stored `6г.` renders as `6g.`, preserving the original spacing.
+
+The hourly unit in `sent_004241` was restored from `мкЗв/С` to `мкЗв/сәг.`.
+Both radiation passages use `мкЗв/сәг. → mkZv/säğ.`. The activity unit in
+`sent_013860` uses `200 Бк/куб. м → 200 Bk/kub. m`. Sentence export accepts
+the existing `proyektlağanda` and `proektlağanda` variants of `проектлаганда`
+and the existing `нормативка → normativqa` spelling.
+[Parallel planning document](https://fs01.cap.ru/gov17/orgs/govid_72/mestnie_normativi_gradostroiteljnogo_proektirovaniya.pdf)
+
+In `sent_003510`, the copper symbol was restored from `Си` to `Cu`. The
+Latin output uses `(-855,0 kJ/mol $H_2$)` and `(919,5 kJ/mol Cu)`, keeping
+the reported values, sign, and spacing. [IUPAC periodic table](https://iupac.org/what-we-do/periodic-table-of-elements/)
+
+The contest formulas in `sent_003115` and `sent_012851` restore the Latin
+index `ki` in `П(ПКОki)` and render as `P(PKOki)`. In `sent_019790`,
+`Сд=Зф/Зп *100%` renders as `Sd=Zf/Zp *100%`. The restored payroll labels
+in `sent_011911` use `FOT`, `O_d`, and `0,3 * O_d` on both sides. Export
+accepts the existing `проектка → proyektqa` and `окладка → okladqa` reviews.
+[Contest rules](https://pravo.tatarstan.ru/file/npa/2021-03/743169/npa_743170.pdf) ·
+[Payroll formula](https://pravo.tatarstan.ru/file/npa/2023-07/1232972/npa_1232973.pdf#page=4) ·
+[Program evaluation formula](https://pravo.tatarstan.ru/rus/file/npa/2019-03/345056/npa_345057.pdf)
+
 Live annotations, backups, Label Studio files and per-group audit reports remain
 in the ignored local data directories. Git records the converter changes,
 regression tests and reviewed rules; it excludes credentials and SQLite files.

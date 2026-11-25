@@ -45,6 +45,8 @@ from .word_export import (
 CYRILLIC_RE = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһ]")
 DSL_DELIMITER_RE = re.compile(r"{{|}}")
 _TEX_FRACTION_NUMERATOR_RE = re.compile(r"\\frac\{[A-Za-z][A-Za-z0-9]*_\{\d+\}\}(?=\{)")
+_MOLAR_ENERGY_UNIT_RE = re.compile(r"(?<=\d)([ \t]+)кДж/моль(?!\w)")
+_TAX_ORDER_NUMBER_RE = re.compile(r"(?<=№ )ЯК-7-8/393@(?!\w)")
 DIGIT_RUN_RE = re.compile(r"\d+")
 WORD_INTERNAL_SOFT_HYPHEN_RE = re.compile(r"(?<=[^\W\d_])\u00ad(?=[^\W\d_])")
 CASE_SEPARATORS_RE = re.compile(r"([-\u2019'()])")
@@ -458,6 +460,9 @@ def _convert_sentence(
 
     pieces.append(literal_view[cursor:])
     converted = "".join(pieces)
+    # Apply length-changing literal conversions after assembling aligned tokens.
+    converted = _MOLAR_ENERGY_UNIT_RE.sub(r"\g<1>kJ/mol", converted)
+    converted = _TAX_ORDER_NUMBER_RE.sub("YAK-7-8/393@", converted)
     if digit_error is None:
         digit_error = _digit_mismatch(f"{record.sample_id}: sentence", record.text, converted)
     source_count = _count_words(record.text)
@@ -827,7 +832,7 @@ def _restore_internal_word_punctuation(
         return target
     surface = source[matches[0].start() : matches[-1].end()]
     clean_prefix: list[str] = []
-    boundaries: list[tuple[str, str]] = []
+    boundaries: list[tuple[str, str, str]] = []
     for index, char in enumerate(surface):
         if (
             char in INTERNAL_DOUBLE_QUOTES
@@ -837,14 +842,14 @@ def _restore_internal_word_punctuation(
             and CYRILLIC_RE.fullmatch(surface[index + 1])
             and surface[index + 1 :].casefold() in TATAR_SUFFIXES_AFTER_QUOTE
         ):
-            boundaries.append(("".join(clean_prefix).casefold(), char))
+            boundaries.append(("".join(clean_prefix).casefold(), char, surface[index + 1 :].casefold()))
             continue
         clean_prefix.append(char)
     if not boundaries:
         return target
 
     insertions: list[tuple[int, str]] = []
-    for prefix, quote in boundaries:
+    for prefix, quote, suffix in boundaries:
         branches = conversion_branches(prefix)
         converted_prefixes = {
             resolve_dsl(dsl, policy)
@@ -856,6 +861,20 @@ def _restore_internal_word_punctuation(
             for converted in converted_prefixes
             if target.startswith(converted)
         }
+        if not positions:
+            # A reviewed stem may differ from both generated spellings.
+            suffix_branches = conversion_branches(suffix)
+            converted_suffixes = {
+                resolve_dsl(dsl, policy)
+                for dsl in (suffix_branches.native_dsl, suffix_branches.loanword_dsl)
+                if dsl
+            }
+            positions = {
+                len(target) - len(ending)
+                for ending in converted_suffixes
+                if ending and target.endswith(ending)
+                and spelling_matches(prefix, target[:-len(ending)], policy)
+            }
         if len(positions) != 1:
             raise TrainingExportError(
                 f"cannot preserve internal quote in token {source!r}"
