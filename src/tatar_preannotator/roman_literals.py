@@ -18,9 +18,12 @@ _ISOLATED_I_RE = re.compile(r"(?<!\w)І(?![\w.])")
 _FRACTIONAL_I_RE = re.compile(r"(?<!\w)ІІ1/2(?!\w)")
 _REVIEWED_BRIGADE_II_RE = re.compile(r"(?<!\w)ІЇ(?=, Галимов һәм Мөхәметҗанов иптәшләр)")
 _REVIEWED_V_RE = re.compile(
-    r"(?<!\w)Ѵ(?= (?:муниципальара фәнни-гамәли конференциясе|бүлеге нигезендә вәкаләтле орган))"
+    r"(?<!\w)Ѵ(?= (?:муниципальара фәнни-гамәли конференциясе|"
+    r"бүлеге нигезендә вәкаләтле орган|томында\b))"
 )
-_REVIEWED_ANNIVERSARY_XXV_RE = re.compile(r"(?<!\w)XXѴ(?= еллыгы көнендә Москва хезмәт ияләре)")
+_REVIEWED_ANNIVERSARY_XXV_RE = re.compile(
+    r"(?<!\w)XXѴ(?= еллыгы (?:көнендә Москва хезмәт ияләре|тантанасы көнендә))"
+)
 
 
 def roman_literal_view(text: str) -> str:
