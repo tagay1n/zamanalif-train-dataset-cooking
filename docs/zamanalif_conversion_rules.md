@@ -459,9 +459,10 @@ The validator accepts `дәгваларын -> däğwaların`,
 Each follows earlier reviewed spellings and preserves the written endings
 and boundaries.
 
-The exact source token `Қәгазь` renders as `Käğaz` through an offset-preserving
-projection to `Кәгазь` and its existing dictionary review. The stored source
-spelling is retained. The source and preannotation in `sent_024416` and
+The paper stem follows the reference PDF as `qäğäz`, including in inflected and
+hyphenated forms. The variants `кагаз` and `кагәз` use the same Latin stem.
+The source token `Қәгазь` renders as `Qäğäz` through an offset-preserving
+projection to `Кәгазь`. The source and preannotation in `sent_024416` and
 `sent_005485` use the corrected `Җыелышта` and `җыелышы` and their existing
 reviews `Cıyılışta` and `cıyılışı`.
 

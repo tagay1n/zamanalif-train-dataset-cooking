@@ -25,10 +25,6 @@ RULE_GUIDANCE: dict[str, tuple[str, tuple[tuple[str, tuple[str, ...]], ...]]] = 
         "Choose the attested spelling of the иҗтимагый stem.",
         (("иҗтимагый", ("ictimağıy", "ictimaği")),),
     ),
-    "KAGAZ_STEM": (
-        "Choose the attested spelling of the кәгазь/кәгазъ stem.",
-        (("кәгазъдә", ("käğazdä", "qäğäzdä")),),
-    ),
     "MASHGUL_STEM": (
         "Choose the attested spelling and harmony of the мәшгуль stem.",
         (("мәшгуль", ("mäşğul", "mäşğül")),),

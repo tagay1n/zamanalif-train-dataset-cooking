@@ -9,6 +9,21 @@ tags:
 
 This dataset pairs Tatar sentences in Cyrillic with their Zamanalif Latin transliterations.
 
+## Conversion rules
+
+Our primary conversion reference is the July 2000 orthography draft included in the same PDF as Tatarstan’s 1999 law on restoring the Latin-based Tatar alphabet (No. 2352). The section numbers below refer to that draft. [Reference PDF](<docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf>)
+
+- **Alphabet and word context.** Regular mappings include `ә → ä`, `ө → ö`, `ү → ü`, `җ → c`, `ң → ñ`, and `һ → h`. Vowel harmony and word origin guide mappings such as `күл → kül`, `кул → qul`, `вак → waq`, and `вагон → vagon` (§§19–20, 30–31).
+- **Native vowels and hamza.** We write `җырлау → cırlaw` and `баруы → baruı`. A modifier apostrophe marks reviewed hamza, as in `Коръән → Qorʼän` (§§31, 35 and the economy principle).
+- **Paper word family.** We follow the draft’s `qäğäz` stem across inflections, compounds, and reviewed source variants, such as `кәгазь → qäğäz`, `кәгазьләрдә → qäğäzlärdä`, and `Қәгазь → Qäğäz` (§20).
+
+### Departures from the reference
+
+- **Explicit glides.** We consistently write the glide in eligible vowel sequences, as in `орфография → orfografiyä` and `тиеш → tiyeş`. The draft uses `orfografiä` and `tieş` (§33 and the economy principle).
+- **Predictable loanword mappings.** We generally use `ts` for `ц` across positions, as in `цирк → tsirk` (draft `sirk`, §37). We preserve the source distinction between `ы → ı` and `ый → ıy`, as in `музыка → muzıka` (draft `muzıyka`, §33) and `сыйр → sıyr`.
+- **Preserving source vowels.** We keep source vowel patterns in examples such as `сәлам → sälam` and `сентябрь → sentyabrʼ`. This keeps the target close to the input where the draft proposes vowel-harmony restoration or different month spellings (`säläm`, `sentäbr`, §§39–40).
+- **Consistent reviewed stems.** We carry reviewed spellings across inflected forms, as in `фигыль → fiğıl` and `фигыльләр → fiğıllär`. The draft uses `fiğel` (§7).
+
 ## Source preservation
 
 By default, the Latin target preserves the punctuation, whitespace, and letter case of the reviewed Cyrillic source, including joined words and mixed case. For example, `иде.Сөекле → ide.Söyekle` preserves the period and the join. Ordinary typos remain as source noise. We made targeted source repairs where OCR artifacts or mixed-script symbols could give misleading training pairs.

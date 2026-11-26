@@ -165,7 +165,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(split.report["base_report"]["mixed_harmony_n_word_skipped_count"], 0)
 
     def test_native_mixed_policy_words_use_plain_catchall(self) -> None:
-        words = ["кәгазь", "мәшгуль", "мөстәкыйль", "шигырь"]
+        words = ["мәшгуль", "мөстәкыйль", "шигырь"]
         with tempfile.TemporaryDirectory() as tmpdir:
             db = _write_annotation_db(Path(tmpdir) / "db.sqlite", [{
                 "id": "mixed", "tatar": True,

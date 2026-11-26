@@ -113,7 +113,7 @@ IJTIMAGIY_STEM_RULE = RuleDefinition(
 KAGAZ_STEM_RULE = RuleDefinition(
     rule_id="KAGAZ_STEM",
     options=(("antat", "käğaz"), ("pdf", "qäğäz")),
-    default_option="antat",
+    default_option="pdf",
 )
 MASHGUL_STEM_RULE = RuleDefinition(
     rule_id="MASHGUL_STEM",
@@ -132,14 +132,13 @@ RULES: Mapping[str, RuleDefinition] = MappingProxyType(
         MASHGUL_STEM_RULE.rule_id: MASHGUL_STEM_RULE,
     }
 )
-# ``RULES`` is the complete parseable registry.  E_GLIDE remains here solely so
-# reviewed rows written by older exports can still be parsed and resolved.
+# ``RULES`` also supports legacy E_GLIDE and KAGAZ_STEM reviews.
 # New conversion and annotation routing use ``ACTIVE_RULES`` instead.
 ACTIVE_RULES: Mapping[str, RuleDefinition] = MappingProxyType(
     {
         rule_id: definition
         for rule_id, definition in RULES.items()
-        if rule_id != "E_GLIDE"
+        if rule_id not in {"E_GLIDE", "KAGAZ_STEM"}
     }
 )
 PREFERRED_POLICY: Mapping[str, str] = MappingProxyType(
@@ -150,7 +149,7 @@ PREFERRED_POLICY: Mapping[str, str] = MappingProxyType(
         "FIGYL_STEM": "antat",
         "SHIGYR_STEM": "antat",
         "IJTIMAGIY_STEM": "antat",
-        "KAGAZ_STEM": "antat",
+        "KAGAZ_STEM": "pdf",
         "MASHGUL_STEM": "antat",
     }
 )

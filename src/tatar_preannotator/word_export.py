@@ -28,7 +28,6 @@ from tatar_preannotator.conversion import (
     DslError,
     FIGYL_STEM_RULE,
     IJTIMAGIY_STEM_RULE,
-    KAGAZ_STEM_RULE,
     Literal,
     MASHGUL_STEM_RULE,
     MOSTAQIL_RULE,
@@ -1101,7 +1100,6 @@ def conversion_result_for_annotation(word: str, label: str) -> ConversionResult 
     result = result_with_shigyr_stem_choices(word, result)
     result = result_with_ijtimagiy_stem_choices(word, result)
     result = result_with_erzya_ya_choices(word, result)
-    result = result_with_kagaz_stem_choices(word, result)
     result = result_with_mashgul_stem_choices(word, result)
     return result_with_mostaqil_choices(word, result, label)
 
@@ -1188,27 +1186,6 @@ def result_with_erzya_ya_choices(source: str, result: ConversionResult) -> Conve
             _append_literal_segment(segments, prefix + "erz")
             segments.append(Choice(YA_RULE.rule_id, YA_RULE.options))
             _append_literal_segment(segments, suffix)
-            changed = True
-            continue
-        _append_literal_segment(segments, text)
-    return ConversionResult(tuple(segments)) if changed else result
-
-
-def result_with_kagaz_stem_choices(source: str, result: ConversionResult) -> ConversionResult:
-    """Annotate attested ``кәгаз`` stem spelling as ANTAT vs PDF policy."""
-    if not source.casefold().startswith(("кәгазъ", "кәгазь", "кәгаз")):
-        return result
-
-    segments: list[Literal | Choice] = []
-    changed = False
-    for segment in _merge_adjacent_literals(result).segments:
-        if isinstance(segment, Choice):
-            segments.append(segment)
-            continue
-        text = segment.text
-        if not changed and text.startswith("käğaz"):
-            segments.append(Choice(KAGAZ_STEM_RULE.rule_id, KAGAZ_STEM_RULE.options))
-            _append_literal_segment(segments, text[len("käğaz") :])
             changed = True
             continue
         _append_literal_segment(segments, text)
@@ -2071,6 +2048,12 @@ def _convert_known_label(word: str, label: str) -> str:
 def _convert_known_label_without_hyphen(word: str, label: str) -> str:
     converted: list[str] = []
     index = 0
+    # The paper stem follows the PDF spelling, including in attested source variants.
+    if word.startswith(("кәгаз", "кагаз", "кагәз")):
+        converted.append("qäğäz")
+        index = len("кәгаз")
+        if word[index:index + 1] in {"ь", "ъ"}:
+            index += 1
     while index < len(word):
         char = word[index]
         surname_conversion = _surname_sequence_conversion(word, index)

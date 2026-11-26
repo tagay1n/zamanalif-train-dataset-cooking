@@ -150,20 +150,20 @@ class TrainingExportTests(unittest.TestCase):
                 for i, (source, _, _, target) in enumerate(cases)
             ])
 
-    def test_reviewed_paper_spelling_exports_using_the_existing_review(self) -> None:
+    def test_paper_spelling_exports_with_reviewed_and_automatic_variants(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             db_path = _write_db(root / "zamanalif.sqlite", [{
-                "id": "paper", "text": "Қәгазь.",
-                "tokens": [{"text": "Қәгазь", "label": "N"}],
+                "id": "paper", "text": "Қәгазь, кагәздә.",
+                "tokens": [{"text": word, "label": "N"} for word in ("Қәгазь", "кагәздә")],
             }])
-            save_reviewed_word(db_path, "кәгазь", "käğaz", "N")
+            save_reviewed_word(db_path, "кәгазь", "qäğäz", "N")
             output = root / "training.jsonl"
 
             export_training_dataset(db_path, output)
 
             self.assertEqual(_read_jsonl(output), [{
-                "id": "paper", "cyrillic": "Қәгазь.", "zamanalif": "Käğaz.",
+                "id": "paper", "cyrillic": "Қәгазь, кагәздә.", "zamanalif": "Qäğäz, qäğäzdä.",
             }])
 
     def test_reviewed_qa_spellings_keep_the_source_and_word_reading(self) -> None:

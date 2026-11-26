@@ -142,7 +142,6 @@ class ConditionalConversionDslTests(unittest.TestCase):
             "җәмәгать",
             "шигырь",
             "мәшгуль",
-            "кәгазъ",
             "башка",
             "ияк",
         ]:
@@ -204,7 +203,24 @@ class ConditionalConversionDslTests(unittest.TestCase):
                 self.assertEqual(resolve_dsl(dsl), antat)
                 self.assertEqual(resolve_dsl(dsl, {"SHIGYR_STEM": "pdf"}), pdf)
 
-    def test_kagaz_and_mashgul_stems_are_policy_dsl(self) -> None:
+    def test_paper_stem_uses_the_reference_spelling(self) -> None:
+        cases = (
+            ("кәгазь", "qäğäz"),
+            ("кәгазъдә", "qäğäzdä"),
+            ("кагазләрен", "qäğäzlären"),
+            ("кагәздә", "qäğäzdä"),
+            ("кәгазь-каләм", "qäğäz-qaläm"),
+        )
+        for word, expected in cases:
+            with self.subTest(word=word):
+                self.assertEqual(conversion_branches(word).state, "origin_independent")
+                self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
+
+        legacy = "{{KAGAZ_STEM|antat=käğaz|pdf=qäğäz}}dä"
+        self.assertEqual(resolve_dsl(legacy), "qäğäzdä")
+        self.assertEqual(resolve_dsl(legacy, {"KAGAZ_STEM": "antat"}), "käğazdä")
+
+    def test_ijtimagiy_ya_and_mashgul_remain_policy_dsl(self) -> None:
         cases = [
             (
                 "иҗтимагый",
@@ -220,7 +236,6 @@ class ConditionalConversionDslTests(unittest.TestCase):
                 "mordva-erzya",
                 "mordva-erzä",
             ),
-            ("кәгазъдә", "N", "{{KAGAZ_STEM|antat=käğaz|pdf=qäğäz}}dä", "käğazdä", "qäğäzdä"),
             ("мәшгуль", "N", "{{MASHGUL_STEM|antat=mäşğul|pdf=mäşğül}}", "mäşğul", "mäşğül"),
         ]
 
@@ -235,7 +250,6 @@ class ConditionalConversionDslTests(unittest.TestCase):
                         {
                             "IJTIMAGIY_STEM": "pdf",
                             "YA": "ae",
-                            "KAGAZ_STEM": "pdf",
                             "MASHGUL_STEM": "pdf",
                         },
                     ),

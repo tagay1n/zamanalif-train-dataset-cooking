@@ -54,6 +54,8 @@ is not an active annotation rule and no new conversion or export emits it.
 - `IYA`: removed as DSL. The dataset intentionally keeps the former preferred
   explicit-glide standard despite the reference PDF's compact spelling:
   `ия -> iyä`, `орфография -> orfografiyä`, and `әдәбият -> ädäbiyat`.
+- `KAGAZ_STEM`: new conversions use the reference PDF stem `qäğäz` in the
+  paper-word family. The DSL rule remains readable for legacy reviews.
 - `ARABIC_INITIAL_GA`: removed as DSL. The `гади` family now follows the
   preferred plain initial `га` convention (`ğadi`, `ğadiläşterergä`); ANTAT
   front variants are preserved in fixture comments.
