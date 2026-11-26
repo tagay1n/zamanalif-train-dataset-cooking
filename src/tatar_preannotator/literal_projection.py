@@ -239,6 +239,7 @@ _REVIEWED_CYRILLIC_TOKENS = {
     "ҙәһәбә": "zähäbä",
     "әрмәған": "ärmäğan",
     "әҗмәғыйн": "äcmäğıyn",
+    "модернизациялəү": "модернизацияләү",
 }
 _REVIEWED_CYRILLIC_TOKEN_RE = re.compile(
     r"(?<!\w)(?:" + "|".join(map(re.escape, _REVIEWED_CYRILLIC_TOKENS)) + r")(?!\w)"

@@ -1408,6 +1408,7 @@ class TrainingExportTests(unittest.TestCase):
             ("Ерзя", "RL", "erz{{YA|ya=ya|ya_front=yä|a=a|ae=ä}}", "Erzä"),
             ("Игълан", "N", "iğlan", "İğlan"),
             ("Герцог", "RL", "gersog", "Gersog"),
+            ("Гафиятовка", "RL", "ğafiätovqa", "Ğafiätovqa"),
             ("Эльмира", "RL", "elmira", "Elmira"),
             ("Актер", "RL", "aktyor", "Aktyor"),
             ("ВН-5507-МР", "RL", "vn-5507-mr", "VN-5507-MR"),
@@ -1451,6 +1452,31 @@ class TrainingExportTests(unittest.TestCase):
                 self.assertFalse(spelling_matches(source, target, PREFERRED_POLICY))
         self.assertFalse(spelling_matches("проект", "proekt", PREFERRED_POLICY))
         self.assertTrue(spelling_matches("проект", "proekt", PREFERRED_POLICY, legacy_e_glides=1))
+
+    def test_reviewed_russian_final_iya_is_specific_to_the_reviewed_occurrence(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [
+                {"id": key, "text": source, "tokens": [{"text": "ПОМЕЩЕНИЯ", "label": "RL"}]}
+                for key, source in (("reviewed", "«ПОМЕЩЕНИЯ» 1"), ("automatic", "«ПОМЕЩЕНИЯ» 2"))
+            ])
+            with sqlite3.connect(database) as conn:
+                ensure_contextual_review_schema(conn)
+                conn.execute(
+                    "insert into contextual_reviews values (?, ?, ?, ?, ?, ?)",
+                    ("reviewed", 0, "помещения", "pomeşçeniya", "RL", "2026-11-26"),
+                )
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual({row["id"]: row["zamanalif"] for row in _read_jsonl(output)}, {
+                "reviewed": "«POMEŞÇENİYA» 1", "automatic": "«POMEŞÇENİÄ» 2",
+            })
+            self.assertFalse(spelling_matches("помещения", "pomeşçeniya", PREFERRED_POLICY))
+            self.assertFalse(spelling_matches(
+                "помещения", "pomeççeniya", PREFERRED_POLICY, reviewed_russian_final=True,
+            ))
 
     def test_character_gate_blocks_unlisted_spelling_and_keeps_other_gates(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:

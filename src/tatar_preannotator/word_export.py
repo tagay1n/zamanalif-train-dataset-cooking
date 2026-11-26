@@ -2038,8 +2038,10 @@ def _apply_loanword_lexical_conventions(word: str, converted: str) -> str:
         return "bowling" + converted[len("bouling") :]
     if folded.endswith("лау") and converted.endswith("lau"):
         return converted[:-3] + "law"
-    if folded.endswith("ләү") and converted.endswith("läü"):
-        return converted[:-3] + "läw"
+    if (folded.endswith("ләү") and converted.endswith("läü")) or (
+        folded == "инвентаризацияәү" and converted.endswith("äü")
+    ):
+        return converted[:-1] + "w"
     return converted
 
 
@@ -2403,7 +2405,13 @@ def _ts_conversion() -> str:
 def _ya_conversion(word: str, index: int, label: str) -> str:
     previous = word[index - 1] if index > 0 else ""
     if previous == "и":
-        if word.casefold().startswith(("әдәбия", "әүлия", "риялы")):
+        # The retained typo ассоцияция uses ya in its first ия.
+        if word[:index] == "ассоци" and word.startswith("яция", index):
+            return "ya"
+        if word.casefold().startswith((
+            "әдәбия", "әүлия", "риялы",
+            "андриян", "киприян", "киясов", "руссиянов", "свияжск",
+        )):
             return "ya"
         return "yä"
     if previous in {"ь", "ъ"}:

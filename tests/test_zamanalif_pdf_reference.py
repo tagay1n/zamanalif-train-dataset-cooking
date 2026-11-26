@@ -2506,6 +2506,15 @@ class ZamanalifPdfReferenceTests(unittest.TestCase):
             ("ия", "N", "iä"),
             ("орфография", "RL", "orfografiä"),
             ("позиция", "RL", "pozitsiä"),
+            ("азиядәме", "RL", "aziädäme"),
+            ("венгрияден", "RL", "vengriäden"),
+            ("италияд", "RL", "italiäd"),
+            ("россияһәм", "U", "rossiähäm"),
+            ("инвентаризацияәү", "RL", "inventarizatsiääw"),
+            ("категориянеә", "RL", "kategoriäneä"),
+            ("революцияенә", "RL", "revolyutsiäenä"),
+            ("функцияес", "RL", "funktsiäes"),
+            ("энергиянәтиҗәлелеген", "U", "energiänäticälelegen"),
             ("әдәбият", "N", "ädäbiyat"),
         ]
 
@@ -2514,6 +2523,44 @@ class ZamanalifPdfReferenceTests(unittest.TestCase):
                 dsl = convert_for_annotation_dsl(source, label)
                 self.assertEqual(dsl, expected)
                 self.assertNotIn("{{", dsl)
+
+    def test_reviewed_internal_iya_spellings(self) -> None:
+        self.assert_conversions([
+            ("предприятие", "RL", "predpriätiye"),
+            ("предприятиесе", "RL", "predpriätiyese"),
+            ("предприятия", "RL", "predpriätiä"),
+            ("микропредприятиеләр", "RL", "mikropredpriätiyelär"),
+            ("предпиятие", "RL", "predpiätiye"),
+            ("мероприятие", "RL", "meropriätiye"),
+            ("мероприятиеләр", "RL", "meropriätiyelär"),
+            ("крәстиян", "RL", "krästiän"),
+            ("крәстияннәргә", "RL", "krästiännärgä"),
+            ("крәстияне", "RL", "krästiäne"),
+            ("эшче-крәстиян", "U", "eşçe-krästiän"),
+            ("макияж", "RL", "makiaj"),
+            ("макияжның", "RL", "makiajnıñ"),
+            ("макияж-предприятие", "RL", "makiaj-predpriätiye"),
+            ("мияу-мияу", "N", "miaw-miaw"),
+            ("гафият", "N", "ğafiät"),
+            ("даниял", "N", "daniyäl"),
+            ("андриян", "RL", "andriyan"),
+            ("киприян", "RL", "kipriyan"),
+            ("киясов", "RL", "kiyasov"),
+            ("руссиянов", "RL", "russiyanov"),
+            ("руссияновның", "RL", "russiyanovnıñ"),
+            ("ахиярова", "RL", "axiärova"),
+            ("әхиярова", "RL", "äxiärova"),
+            ("дияров", "RL", "diärov"),
+            ("диярова", "RL", "diärova"),
+            ("диярова-әхмәтова", "RL", "diärova-äxmätova"),
+            ("хәсиянов", "RL", "xäsiänov"),
+            ("свияжски", "RL", "sviyajski"),
+            ("зөя-свияжски", "RL", "zöyä-sviyajski"),
+            ("ассоциация", "RL", "assotsiatsiä"),
+            ("ассоцияцияле", "RL", "assotsiyatsiäle"),
+            ("ассоцияцияләрнең", "RL", "assotsiyatsiälärneñ"),
+            ("ассоцияциясе", "RL", "assotsiyatsiäse"),
+        ])
 
     def test_outputs_use_clean_zamanalif_unicode(self) -> None:
         cases = [

@@ -493,6 +493,7 @@ def _convert_sentence(
             record.sample_id, token_index, text, conversion.text,
         ):
             dotted = record.text.startswith(".", end)
+            is_reviewed = conversion.source in {"dictionary", "contextual"}
             expected_counts = _expected_character_counts(
                 projected_text, conversion, policy, dotted=dotted,
             )
@@ -506,10 +507,8 @@ def _convert_sentence(
             elif not spelling_matches(
                 projected_text, conversion.text, policy,
                 legacy_e_glides=conversion.legacy_e_glides,
-                reviewed_initial=(
-                    conversion.source in {"dictionary", "contextual"}
-                    and text.isupper() and (dotted or text.endswith("."))
-                ),
+                reviewed_initial=is_reviewed and text.isupper() and (dotted or text.endswith(".")),
+                reviewed_russian_final=is_reviewed and conversion.origin == "RL",
             ):
                 character_error = (
                     f"{record.sample_id}: letter correspondence mismatch at token {token_index} "
@@ -731,6 +730,8 @@ def _expected_character_counts(
         if reviewed:
             target = conversion.text
             assert target is not None
+            if conversion.origin == "RL" and word.endswith("ия"):
+                longer += 1
             # Preserve documented compact е forms and reviewed ц → s spellings.
             compact_ie = min(word.count("ие"), reference.count("iye"))
             legacy_e = min(conversion.legacy_e_glides, e_count, reference.count("ye"))

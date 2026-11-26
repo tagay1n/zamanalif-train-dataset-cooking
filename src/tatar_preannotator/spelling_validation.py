@@ -27,6 +27,19 @@ WORD_SPELLING_EXCEPTIONS = {
     "актер": {"aktyor"},
     "зачет": {"zaçyot"},
     "зачет-ларга": {"zaçyot-larğa"},
+    # Russian plural case endings retained in quotations and mixed text.
+    "взаимодействиям": {"vzaimodeystviyam"},
+    "изречениям": {"izreçeniyam"},
+    "коммуникациям": {"kommunikatsiyam"},
+    "насаждениям": {"nasajdeniyam"},
+    "преданиям": {"predaniyam"},
+    "проявлениям": {"proyavleniyam"},
+    "отличиях": {"otliçiyax"},
+    "подразделениях": {"podrazdeleniyax"},
+    "приложениями": {"prilojeniyami"},
+    "приложениях": {"prilojeniyax"},
+    "сочетаниях": {"soçetaniyax"},
+    "страданиях-нужде": {"stradaniyax-nujde"},
     "казый-судья": {"qazıy-sudʼya"},
     "түрә-чиновникларның": {"türä-çinovniklarnıñ"},
     "социаль-икътисади": {"sotsialʼ-iqtisadi"},
@@ -35,6 +48,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "галимовалардан": {"ğalimovalardan"},
     "галимовка": {"ğalimovqa"},
     "галимҗанованың": {"ğalimcanovanıñ"},
+    "гафиятовка": {"ğafiätovqa"},
     "мордовия": {"mordoviä"},
     "егоров": {"yegorov"},
     # Reviewed initialisms retain their Latin stems in inflected forms.
@@ -568,6 +582,8 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_015488", 1, "ГАҖ"): {"ğac"},
     ("sent_021248", 31, "енең"): {"eneñ"},
     ("sent_024208", 13, "Коршуновка"): {"korşunovqa"},
+    # Continuation of энциклопе- across a printed word break.
+    ("sent_028023", 21, "дияләргә"): {"diälärgä"},
     # References to the poet in Tatar prose use the reviewed Tuqay stem.
     ("sent_001343", 16, "Тукаев"): {"tuqayev"},
     ("sent_002768", 14, "Тукаев"): {"tuqayev"},
@@ -680,7 +696,7 @@ def _has_embedded_literal(word: str) -> bool:
 def _mechanical_path(word: str, label: str) -> Path:
     pieces = []
     index = 0
-    compact_positions = {index for index, eligible in stem_iya_slots(word) if eligible} if "ия" in word else set()
+    compact_vowels = dict(stem_iya_slots(word)) if "ия" in word else {}
     while index < len(word):
         char = word[index]
         surname = _surname_sequence_conversion(word, index)
@@ -696,8 +712,9 @@ def _mechanical_path(word: str, label: str) -> Path:
             options = [(form, 0) for form in UNRESOLVED_VARIANTS.get(char, ())]
         elif char == "я" and fragment in {"ya", "yä"}:
             options.append((fragment[1:], 0))
-            if index in compact_positions and fragment == "ya":
-                options.append(("ä", 0))
+            compact_vowel = compact_vowels.get(index)
+            if compact_vowel and compact_vowel != fragment[1:]:
+                options.append((compact_vowel, 0))
         elif char == "е" and fragment == "ye":
             options.append(("e", 0 if index and word[index - 1] == "и" else 1))
         pieces.append(tuple((_spelling(form), cost) for form, cost in options))
@@ -725,6 +742,7 @@ def _component_paths(word: str, label: str, policy: Mapping[str, str]) -> tuple[
 def spelling_matches(
     source: str, target: str, policy: Mapping[str, str], *,
     legacy_e_glides: int = 0, reviewed_initial: bool = False,
+    reviewed_russian_final: bool = False,
 ) -> bool:
     """Match the rendered spelling to a complete native or loanword conversion."""
     word = normalize_word(source.translate(_TURKIC_LOWER))
@@ -738,6 +756,9 @@ def spelling_matches(
     if len(spelling) < len(prefix) + len(suffix) or not spelling.startswith(prefix) or not spelling.endswith(suffix):
         return False
     core = spelling[len(prefix):len(spelling) - len(suffix)]
+    if reviewed_russian_final and word.endswith("ия") and core.endswith("iya"):
+        # The context review supplies the ending. Check the rest against the regular spelling.
+        core = core[:-3] + "iä"
 
     branches = conversion_branches(word)
     embedded_literal = _has_embedded_literal(word)
