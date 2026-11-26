@@ -2480,7 +2480,7 @@ class ZamanalifPdfReferenceTests(unittest.TestCase):
             ("борщ", "RL", "borşç"),
             ("цинк", "RL", "tsink"),
             ("кварц", "RL", "kvarts"),
-            ("позиция", "RL", "pozitsiyä"),
+            ("позиция", "RL", "pozitsiä"),
         ]
 
         self.assert_conversions(cases)
@@ -2494,18 +2494,18 @@ class ZamanalifPdfReferenceTests(unittest.TestCase):
 
         self.assert_conversions(cases)
 
-    def test_i_before_ya_uses_selected_explicit_standard(self) -> None:
+    def test_i_before_stem_final_ya_is_compact(self) -> None:
         cases = [
-            ("ия", "N", "iyä"),
+            ("ия", "N", "iä"),
         ]
 
         self.assert_conversions(cases)
 
-    def test_iya_is_deterministic_despite_compact_pdf_spelling(self) -> None:
+    def test_stem_final_iya_matches_compact_pdf_spelling(self) -> None:
         cases = [
-            ("ия", "N", "iyä"),
-            ("орфография", "RL", "orfografiyä"),
-            ("позиция", "RL", "pozitsiyä"),
+            ("ия", "N", "iä"),
+            ("орфография", "RL", "orfografiä"),
+            ("позиция", "RL", "pozitsiä"),
             ("әдәбият", "N", "ädäbiyat"),
         ]
 
@@ -2574,7 +2574,7 @@ class ZamanalifPdfReferenceTests(unittest.TestCase):
                 ("интермеццо", "RL", "intermetso"),
                 ("папарацци", "RL", "paparatsi"),
                 ("лаццарони", "RL", "latsaroni"),
-                ("пиццерия", "RL", "pitseriyä"),
+                ("пиццерия", "RL", "pitseriä"),
             ]
         )
 

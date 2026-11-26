@@ -66,7 +66,7 @@ REVIEWED_INTERNAL_MARKS = {
     ("«җәһел»-ләре", "cähel-läre"): "cähel»-läre",
     ("юлы...»нда", "yulında"): "yulı...»nda",
     ("гидрит+лау", "gidritlaw"): "gidrit+law",
-    ("гидрация+ләү", "gidratsiyäläw"): "gidratsiyä+läw",
+    ("гидрация+ләү", "gidratsiäläw"): "gidratsiä+läw",
     ("д'Артаньян", "dʼartanʼyan"): "d'artanʼyan",
     ("д'Артаньянның", "dʼartanʼyannıñ"): "d'artanʼyannıñ",
 }
@@ -104,7 +104,7 @@ REVIEWED_JOINED_CASE_FORMS = {
     "ТеплоЭнергоСнабжение": "TeploEnergoSnabjeniye",
     "пгтВасильево": "pgtVasilʼyevo",
     "буенчаТатарстан": "buyençaTatarstan",
-    "номерлыРоссия": "nomerlıRossiyä",
+    "номерлыРоссия": "nomerlıRossiä",
     "ТатарТанае": "TatarTanayı",
     "РеспубликасыАлексеевск": "RespublikasıAlekseyevsk",
     "ЧЕРНЯХОвский": "ÇERNYAXOvskiy",

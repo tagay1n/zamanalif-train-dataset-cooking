@@ -51,9 +51,10 @@ is not an active annotation rule and no new conversion or export emits it.
   following vowel: `baruı`, `kilüe`, `bua`, `buın`, `tuu`, and `cilquar`.
   Genuine `w`, including verbal-noun forms after stems ending in `a/ä`, remains
   deterministic: `cırlaw`, `aşaw`, `söyläw`, `däwalaw`.
-- `IYA`: removed as DSL. The dataset intentionally keeps the former preferred
-  explicit-glide standard despite the reference PDF's compact spelling:
-  `ия -> iyä`, `орфография -> orfografiyä`, and `әдәбият -> ädäbiyat`.
+- `IYA`: stem-final `ия` deterministically follows the reference PDF as `iä`,
+  including before Tatar endings and in country names. Examples include
+  `орфография -> orfografiä`, `академиясе -> akademiäse`, and `Россия -> Rossiä`.
+  Internal sequences such as `әдәбият -> ädäbiyat` use their lexical spelling.
 - `KAGAZ_STEM`: new conversions use the reference PDF stem `qäğäz` in the
   paper-word family. The DSL rule remains readable for legacy reviews.
 - `FIGYL_STEM`: new conversions use the reference PDF stem `fiğel`, reflecting

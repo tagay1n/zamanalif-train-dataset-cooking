@@ -710,7 +710,7 @@ class TrainingExportTests(unittest.TestCase):
         cases = (
             ("bracket", "гүаһла[р]", "güahla[r]", "N"),
             ("quote", "«җәһел»-ләре", "«cähel»-läre", "N"),
-            ("word_formation", "гидрация+ләү", "gidratsiyä+läw", "U"),
+            ("word_formation", "гидрация+ләү", "gidratsiä+läw", "U"),
         )
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)

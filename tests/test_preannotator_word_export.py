@@ -448,7 +448,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("ю", "N"), "yü")
         self.assertEqual(
             convert_for_annotation_dsl("фамилия", "N"),
-            "familiyä",
+            "familiä",
         )
 
     def test_homonym_word_is_deferred_even_if_another_occurrence_is_unmarked(self) -> None:
@@ -570,8 +570,8 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_ya_conversion_context_rules(self) -> None:
         self.assertEqual(convert_for_annotation("әдәбият", "N"), "ädäbiyat")
-        self.assertEqual(convert_for_annotation("позиция", "RL"), "pozitsiyä")
-        self.assertEqual(convert_for_annotation("фамилия", "N"), "familiyä")
+        self.assertEqual(convert_for_annotation("позиция", "RL"), "pozitsiä")
+        self.assertEqual(convert_for_annotation("фамилия", "N"), "familiä")
         self.assertEqual(convert_for_annotation("як", "N"), "yaq")
         self.assertEqual(convert_for_annotation("ял", "N"), "yal")
         self.assertEqual(convert_for_annotation("ян", "N"), "yan")
@@ -612,7 +612,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("еш", "N"), "yış")
         self.assertEqual(convert_for_annotation("европа", "RL"), "yevropa")
         self.assertEqual(convert_for_annotation("европалы", "RL"), "yevropalı")
-        self.assertEqual(convert_for_annotation("евразияле", "N"), "yewraziyäle")
+        self.assertEqual(convert_for_annotation("евразияле", "N"), "yewraziäle")
         self.assertEqual(convert_for_annotation("епископ", "RL"), "yepiskop")
         self.assertEqual(convert_for_annotation_dsl("епископаль", "RL"), "yepiskopalʼ")
         self.assertEqual(convert_for_annotation("ефәксыман", "N"), "yefäksıman")
@@ -637,14 +637,14 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 self.assertEqual(dsl, expected)
                 self.assertNotIn("E_GLIDE", dsl)
 
-    def test_iya_stems_use_deterministic_explicit_glide(self) -> None:
+    def test_iya_stems_use_deterministic_compact_spelling(self) -> None:
         cases = [
             ("әдәбият", "ädäbiyat"),
-            ("әүлия", "äwliya"),
-            ("әүлиялек", "äwliyalek"),
-            ("риялы", "riyalı"),
-            ("риясыз", "riyäsız"),
-            ("риялану", "riyälanu"),
+            ("әүлия", "äwliä"),
+            ("әүлиялек", "äwliälek"),
+            ("риялы", "riälı"),
+            ("риясыз", "riäsız"),
+            ("риялану", "riälanu"),
         ]
 
         for word, expected in cases:
@@ -1295,12 +1295,12 @@ class PreannotatorWordExportTests(unittest.TestCase):
     def test_russian_jotated_softening_composes_with_iya_deterministically(self) -> None:
         dsl = convert_for_annotation_dsl("бюрократия", "RL")
 
-        self.assertEqual(dsl, "byurokratiyä")
+        self.assertEqual(dsl, "byurokratiä")
 
     def test_russian_jotated_softening_composes_with_suffixes_deterministically(self) -> None:
         dsl = convert_for_annotation_dsl("изоляцияләү", "RL")
 
-        self.assertEqual(dsl, "izolyatsiyäläw")
+        self.assertEqual(dsl, "izolyatsiäläw")
 
     def test_russian_bu_front_is_deterministic(self) -> None:
         dsl = convert_for_annotation_dsl("вестибюль", "RL")
@@ -1345,20 +1345,20 @@ class PreannotatorWordExportTests(unittest.TestCase):
         )
         self.assertEqual(
             convert_for_annotation_dsl("тәрбияви", "N"),
-            "tärbiyäwi",
+            "tärbiäwi",
         )
 
     def test_reviewed_yu_conversions(self) -> None:
-        self.assertEqual(convert_for_annotation("революция", "RL"), "revolyutsiyä")
-        self.assertEqual(convert_for_annotation("революциясе", "RL"), "revolyutsiyäse")
+        self.assertEqual(convert_for_annotation("революция", "RL"), "revolyutsiä")
+        self.assertEqual(convert_for_annotation("революциясе", "RL"), "revolyutsiäse")
         self.assertEqual(convert_for_annotation("тию", "N"), "tiyü")
 
     def test_loanword_stems_with_native_lau_suffix_use_w(self) -> None:
         cases = [
-            ("аннотацияләү", "annotatsiyäläw"),
-            ("реабилитацияләү", "reabilitatsiyäläw"),
-            ("регистрацияләү", "registratsiyäläw"),
-            ("колонизацияләү", "kolonizatsiyäläw"),
+            ("аннотацияләү", "annotatsiäläw"),
+            ("реабилитацияләү", "reabilitatsiäläw"),
+            ("регистрацияләү", "registratsiäläw"),
+            ("колонизацияләү", "kolonizatsiäläw"),
         ]
 
         for word, expected_dsl in cases:
@@ -1812,13 +1812,13 @@ class PreannotatorWordExportTests(unittest.TestCase):
     def test_c_conversion_defaults_at_every_position_and_preserves_case(self) -> None:
         cases = [
             ("цирк", "tsirk"),
-            ("позиция", "pozitsiyä"),
-            ("редакция", "redaktsiyä"),
-            ("конференция", "konferentsiyä"),
-            ("продукция", "produktsiyä"),
+            ("позиция", "pozitsiä"),
+            ("редакция", "redaktsiä"),
+            ("конференция", "konferentsiä"),
+            ("продукция", "produktsiä"),
             ("аукцион", "auktsion"),
             ("процент", "protsent"),
-            ("функция", "funktsiyä"),
+            ("функция", "funktsiä"),
             ("пицца", "pitsa"),
         ]
         for word, expected in cases:
@@ -1897,7 +1897,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(len(catchall), 2)
         by_word = {task["data"]["cyrl_word"]: task for task in catchall}
         self.assertEqual(set(by_word), {"вакыт", "орфография"})
-        self.assertEqual(by_word["орфография"]["data"]["auto_zamanalif"], "orfografiyä")
+        self.assertEqual(by_word["орфография"]["data"]["auto_zamanalif"], "orfografiä")
         for task in catchall:
             self.assertEqual(
                 task["meta"],

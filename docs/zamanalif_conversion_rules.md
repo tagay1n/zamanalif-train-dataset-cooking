@@ -22,9 +22,11 @@ The pipeline distinguishes four cases:
 
 Converter uncertainty is not an accepted variant. It must remain a review item.
 
-The dataset intentionally writes an explicit `y` in Cyrillic `ия`, despite the
-reference PDF's compact convention: `ия -> iyä`, `орфография -> orfografiyä`,
-and `әдәбият -> ädäbiyat`. This is deterministic and is not represented by DSL.
+Stem-final Cyrillic `ия` follows the reference PDF as `iä`, as in
+`орфография -> orfografiä`, `Россия -> Rossiä`, and `академиясе -> akademiäse`.
+Written endings are preserved. Internal sequences such as `әдәбият -> ädäbiyat`
+use their lexical spelling. Russian `я` after a consonant follows the separate
+rule illustrated by `Таня -> Tanya`.
 
 For new conversions, eligible Cyrillic `ие` is likewise deterministic: it is
 written `iye`, including `проект -> proyekt`, `тиеш -> tiyeş`, and
@@ -362,8 +364,9 @@ The reviewed `iğtibar` stem also appears with a soft sign or with neither
 sign in `игьтибар -> iğtibar`, `игьтибарны -> iğtibarnı`, and
 `игтибарлыкларын -> iğtibarlıqların`. The validator accepts those exact pairs.
 
-The reviewed `зачет-ларга -> zaçyot-larğa` reflects Russian `зачёт` in an
-academic context. The validator accepts this exact pair with the written hyphen.
+The reviewed `зачет -> zaçyot` reflects Russian `зачёт` in academic and
+accounting contexts. The validator also accepts `зачет-ларга -> zaçyot-larğa`
+with the written hyphen.
 
 The reviewed written forms `диккатъ` and `диккать` both use `diqqat`,
 matching the earlier `дикъкать -> diqqat` review. The validator accepts both
@@ -688,7 +691,7 @@ Words containing these letters deserve converter analysis:
   review.
 - `ц`: defaults to `ts`, at every position and in every origin branch; a
   consecutive `цц` pair collapses to one `ts` (for example, `цирк -> tsirk`,
-  `позиция -> pozitsiyä`, and `пицца -> pitsa`). Annotators may
+  `позиция -> pozitsiä`, and `пицца -> pitsa`). Annotators may
   edit a catch-all suggestion to `s` only for a verified lexical exception.
 - In Russian-origin words, ordinary `ь/ъ` becomes `ʼ`, consonant + `я/ю/ё`
   uses explicit `y`, `ье` becomes `ʼye`, `ъе` becomes `ye`, and `ьо` becomes

@@ -14,6 +14,7 @@ import sqlite3
 from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, Any, Iterable
 
+from tatar_preannotator.iya import compact_stem_iya
 from tatar_preannotator.labelstudio_instructions import render_project_instructions
 from tatar_preannotator.morphology import (
     APERTIUM_TAT_REVISION,
@@ -1080,6 +1081,7 @@ def convert_for_annotation(word: str, label: str) -> str:
         converted = _best_effort_unknown(word)
     else:
         converted = _convert_known_label(word, label)
+    converted = compact_stem_iya(word, converted)
     if source_is_upper:
         converted = converted.upper()
     elif source_is_title and converted:

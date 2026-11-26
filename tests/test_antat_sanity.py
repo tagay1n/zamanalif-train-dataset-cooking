@@ -91,7 +91,7 @@ class AntatSanityTests(unittest.TestCase):
                 """,
                 zamanalif_html="""
                 <html><body><p><b>sample</b> <i>n</i>
-                waqıt, proyekt, mäğnäle, familiyä</p></body></html>
+                waqıt, proyekt, mäğnäle, familiä</p></body></html>
                 """,
             )
             pairs = extract_antat_word_pairs(db_path)

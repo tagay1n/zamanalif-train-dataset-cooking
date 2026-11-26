@@ -13,6 +13,7 @@ from tatar_preannotator.conversion import (
     parse_dsl,
     resolve_dsl,
 )
+from tatar_preannotator.iya import compact_stem_iya
 from tatar_preannotator.word_export import convert_for_annotation_dsl
 
 
@@ -119,6 +120,7 @@ class AntatGoldReferenceTests(unittest.TestCase):
         failures: list[str] = []
         for cyrillic, expected, headword, align_id in cases:
             expected = MIXED_VOWEL_POLICY_CASES.get((cyrillic, expected), expected)
+            expected = compact_stem_iya(cyrillic, expected)
             # The dataset's ц -> ts policy intentionally overrides Antat's
             # positional s spellings; those cases are covered by policy tests.
             if "ц" in cyrillic.casefold():
@@ -156,7 +158,7 @@ class AntatGoldReferenceTests(unittest.TestCase):
     def test_antat_iya_variant_is_deterministic(self) -> None:
         dsl = convert_for_annotation_dsl("академия", "RL")
 
-        self.assertEqual(dsl, "akademiyä")
+        self.assertEqual(dsl, "akademiä")
         self.assertNotIn("{{", dsl)
 
     def test_antat_rejected_hard_sign_e_is_excluded_narrowly(self) -> None:

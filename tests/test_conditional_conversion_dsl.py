@@ -27,9 +27,20 @@ class ConditionalConversionDslTests(unittest.TestCase):
         self.assertEqual(branches.native_dsl, native)
         self.assertEqual(branches.loanword_dsl, loanword)
 
-    def test_iya_is_deterministic_explicit_glide(self) -> None:
-        self.assertEqual(convert_for_annotation_dsl("орфография", "RL"), "orfografiyä")
-        self.assertEqual(convert_for_annotation_dsl("әдәбият", "N"), "ädäbiyat")
+    def test_stem_final_iya_is_compact(self) -> None:
+        cases = (
+            ("орфография", "RL", "orfografiä"),
+            ("Россия", "RL", "Rossiä"),
+            ("англияга", "RL", "angliäğa"),
+            ("партия-организациясе", "RL", "partiä-organizatsiäse"),
+            ("Таня", "RL", "Tanya"),
+            ("әдәбият", "N", "ädäbiyat"),
+            ("кия", "N", "kiyä"),
+            ("бияләй", "N", "biyäläy"),
+        )
+        for source, label, expected in cases:
+            with self.subTest(source=source):
+                self.assertEqual(convert_for_annotation_dsl(source, label), expected)
 
     def test_origin_branch_difference_is_not_inline_dsl(self) -> None:
         branches = conversion_branches("авыл")
@@ -44,7 +55,7 @@ class ConditionalConversionDslTests(unittest.TestCase):
         cases = [
             ("вакыт", "N", "waqıt"),
             ("проект", "RL", "proyekt"),
-            ("позиция", "RL", "pozitsiyä"),
+            ("позиция", "RL", "pozitsiä"),
             ("яңа", "N", "yaña"),
             ("ел", "N", "yıl"),
             ("юл", "N", "yul"),
@@ -60,7 +71,7 @@ class ConditionalConversionDslTests(unittest.TestCase):
 
     def test_every_c_defaults_to_ts_without_inline_dsl(self) -> None:
         for word, expected in [
-            ("ретроспекция", "retrospektsiyä"),
+            ("ретроспекция", "retrospektsiä"),
             ("немецләрне", "nemetslärne"),
             ("принцип", "printsip"),
             ("пицца", "pitsa"),

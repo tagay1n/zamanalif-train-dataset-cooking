@@ -10,6 +10,7 @@ from .conversion import (
     ZAMANALIF_APOSTROPHE,
     parse_dsl,
 )
+from .iya import compact_stem_iya, stem_iya_slots
 from .word_export import (
     CYRILLIC_RE,
     _char_conversion,
@@ -24,6 +25,7 @@ from .word_export import (
 WORD_SPELLING_EXCEPTIONS = {
     "герцог": {"gersog"},
     "актер": {"aktyor"},
+    "зачет": {"zaçyot"},
     "зачет-ларга": {"zaçyot-larğa"},
     "казый-судья": {"qazıy-sudʼya"},
     "түрә-чиновникларның": {"türä-çinovniklarnıñ"},
@@ -33,7 +35,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "галимовалардан": {"ğalimovalardan"},
     "галимовка": {"ğalimovqa"},
     "галимҗанованың": {"ğalimcanovanıñ"},
-    "мордовия": {"mordoviya"},
+    "мордовия": {"mordoviä"},
     "егоров": {"yegorov"},
     # Reviewed initialisms retain their Latin stems in inflected forms.
     "егиссо": {"EGISSO"},
@@ -519,7 +521,7 @@ WORD_SPELLING_EXCEPTIONS = {
     # Reviewed -lıq/-lek forms that retain their loanword stems.
     "авторлыгында": {"avtorlığında"},
     "адвокатлыкта": {"advokatlıqta"},
-    "акгвардиячелек": {"aqgvardiyäçelek"},
+    "акгвардиячелек": {"aqgvardiäçelek"},
     "активлыгына": {"aktivlığına"},
     "активлыгыннан": {"aktivlığınnan"},
     "активлыгының": {"aktivlığınıñ"},
@@ -678,6 +680,7 @@ def _has_embedded_literal(word: str) -> bool:
 def _mechanical_path(word: str, label: str) -> Path:
     pieces = []
     index = 0
+    compact_positions = {index for index, eligible in stem_iya_slots(word) if eligible} if "ия" in word else set()
     while index < len(word):
         char = word[index]
         surname = _surname_sequence_conversion(word, index)
@@ -693,6 +696,8 @@ def _mechanical_path(word: str, label: str) -> Path:
             options = [(form, 0) for form in UNRESOLVED_VARIANTS.get(char, ())]
         elif char == "я" and fragment in {"ya", "yä"}:
             options.append((fragment[1:], 0))
+            if index in compact_positions and fragment == "ya":
+                options.append(("ä", 0))
         elif char == "е" and fragment == "ye":
             options.append(("e", 0 if index and word[index - 1] == "и" else 1))
         pieces.append(tuple((_spelling(form), cost) for form, cost in options))
@@ -710,7 +715,7 @@ def _component_paths(word: str, label: str, policy: Mapping[str, str]) -> tuple[
         return (mechanical,)
     baseline = "".join(alternatives[0][0] for alternatives in mechanical if alternatives)
     if ("{{" in dsl and any(rule != "YA" for rule in parse_dsl(dsl).rule_ids)) or (
-        baseline != _spelling(convert_for_annotation(word, label))
+        _spelling(convert_for_annotation(word, label)) not in {baseline, compact_stem_iya(word, baseline)}
     ):
         # A lexical rewrite or policy controls this component's spelling.
         return (canonical,)
