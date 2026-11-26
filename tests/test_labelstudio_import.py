@@ -743,20 +743,20 @@ class LabelStudioImportTests(unittest.TestCase):
         self.assertEqual(set(next_export.projects["catchall"].exported_words), {"вакыт", "гамәл"})
 
     def test_plain_mixed_catchall_policy_review_becomes_transferable_lexical_override(self) -> None:
-        words = ["шигырь", "шигырьләре"]
-        analyzer = FakeMorphologyAnalyzer({w: ("шигырь", "n") for w in words})
+        words = ["иҗтимагый", "иҗтимагыйлык"]
+        analyzer = FakeMorphologyAnalyzer({w: ("иҗтимагый", "adj") for w in words})
         with TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             db = _database(root / "db.sqlite")
             _add_words(db, words, origin="N")
             summary = import_labelstudio_annotations(
-                db, _backup(root / "poetry.json", [_task("шигырь", "şiğır", "N")]),
+                db, _backup(root / "stem.json", [_task("иҗтимагый", "ictimağıy", "N")]),
                 morphology_analyzer=analyzer,
             )
             reviewed = load_reviewed_words(db)
         self.assertEqual(summary.inherited_items, 1)
-        self.assertEqual(reviewed["шигырьләре"].zamanalif_dsl, "şiğırläre")
-        self.assertEqual(len(reviewed["шигырьләре"].variants), 1)
+        self.assertEqual(reviewed["иҗтимагыйлык"].zamanalif_dsl, "ictimağıylıq")
+        self.assertEqual(len(reviewed["иҗтимагыйлык"].variants), 1)
 
     def test_edited_representative_does_not_propagate(self) -> None:
         analyzer = FakeMorphologyAnalyzer(

@@ -100,7 +100,7 @@ REVIEWED_JOINED_CASE_FORMS = {
     "чорынаТатарстан": "çorınaTatarstan",
     "ҖиңүгәТатарстанның": "CiñügäTatarstannıñ",
     "җирлегеБашкарма": "cirlegeBaşqarma",
-    "ДамирГарифуллиншигырьләре": "DamirĞarifullinşiğırläre",
+    "ДамирГарифуллиншигырьләре": "DamirĞarifullinşiğerläre",
     "ТеплоЭнергоСнабжение": "TeploEnergoSnabjeniye",
     "пгтВасильево": "pgtVasilʼyevo",
     "буенчаТатарстан": "buyençaTatarstan",

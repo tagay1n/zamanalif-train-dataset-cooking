@@ -13,21 +13,9 @@ RULE_GUIDANCE: dict[str, tuple[str, tuple[tuple[str, tuple[str, ...]], ...]]] = 
         "Choose the attested spelling of the мөстәкыйль stem.",
         (("мөстәкыйль", ("möstäqil", "möstäqıyl")),),
     ),
-    "FIGYL_STEM": (
-        "Choose the attested spelling of the фигыль stem.",
-        (("фигыль", ("fiğıl", "fiğel")),),
-    ),
-    "SHIGYR_STEM": (
-        "Choose the attested spelling of the шигырь stem.",
-        (("шигырь", ("şiğır", "şiğer")),),
-    ),
     "IJTIMAGIY_STEM": (
         "Choose the attested spelling of the иҗтимагый stem.",
         (("иҗтимагый", ("ictimağıy", "ictimaği")),),
-    ),
-    "MASHGUL_STEM": (
-        "Choose the attested spelling and harmony of the мәшгуль stem.",
-        (("мәшгуль", ("mäşğul", "mäşğül")),),
     ),
 }
 

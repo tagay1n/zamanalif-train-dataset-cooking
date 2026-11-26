@@ -466,6 +466,17 @@ projection to `Кәгазь`. The source and preannotation in `sent_024416` and
 `sent_005485` use the corrected `Җыелышта` and `җыелышы` and their existing
 reviews `Cıyılışta` and `cıyılışı`.
 
+The stem `фигыль` follows the reference PDF as `fiğel`, reflecting the
+pronounced second-syllable `e`. This also applies to `фигыле → fiğele`,
+`фигыльләр → fiğellär`, and `холык-фигыль → xolıq-fiğel`.
+
+The stem `шигырь` likewise uses `şiğer` in `шигыре → şiğere`,
+`шигырьләр → şiğerlär`, and `шигырь-поэма → şiğer-poema`.
+
+The stem `мәшгуль` follows the reference PDF as `mäşğül`, including
+`мәшгульлек → mäşğüllek`, `үзмәшгуль → üzmäşğül`, and the repeated source form
+`үзмәшгулмәшгульләр → üzmäşğülmäşğüllär`.
+
 The source and preannotation in `sent_018782` and `sent_024206` use
 `күрсәтелә -> kürsätelä` and `меңьеллыкка -> meñyıllıqqa`, respectively.
 The latter follows the reviewed stem `меңьеллык -> meñyıllıq`.

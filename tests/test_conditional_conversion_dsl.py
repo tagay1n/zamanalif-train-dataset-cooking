@@ -140,8 +140,6 @@ class ConditionalConversionDslTests(unittest.TestCase):
         for word in [
             "мәгънә",
             "җәмәгать",
-            "шигырь",
-            "мәшгуль",
             "башка",
             "ияк",
         ]:
@@ -172,36 +170,42 @@ class ConditionalConversionDslTests(unittest.TestCase):
             "catchall",
         )
 
-    def test_figyl_stem_is_policy_dsl(self) -> None:
+    def test_figyl_stem_uses_the_reference_spelling(self) -> None:
         cases = [
-            ("фигыль", "{{FIGYL_STEM|antat=fiğıl|pdf=fiğel}}", "fiğıl", "fiğel"),
-            ("фигыльләрдә", "{{FIGYL_STEM|antat=fiğıl|pdf=fiğel}}lärdä", "fiğıllärdä", "fiğellärdä"),
+            ("фигыль", "fiğel"),
+            ("фигыльләрдә", "fiğellärdä"),
+            ("фигыле", "fiğele"),
+            ("фигылъ", "fiğel"),
+            ("билфигыль", "bilfiğel"),
+            ("шөгыль-фигыль", "şöğıl-fiğel"),
         ]
 
-        for word, expected_dsl, antat, pdf in cases:
+        for word, expected in cases:
             with self.subTest(word=word):
-                dsl = convert_for_annotation_dsl(word, "N")
-                self.assertEqual(dsl, expected_dsl)
-                self.assertEqual(resolve_dsl(dsl), antat)
-                self.assertEqual(resolve_dsl(dsl, {"FIGYL_STEM": "pdf"}), pdf)
+                self.assertEqual(conversion_branches(word).state, "origin_independent")
+                self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
 
-    def test_shigyr_stem_is_policy_dsl(self) -> None:
+        legacy = "{{FIGYL_STEM|antat=fiğıl|pdf=fiğel}}lärdä"
+        self.assertEqual(resolve_dsl(legacy), "fiğellärdä")
+        self.assertEqual(resolve_dsl(legacy, {"FIGYL_STEM": "antat"}), "fiğıllärdä")
+
+    def test_shigyr_stem_uses_the_reference_spelling(self) -> None:
         cases = [
-            ("шигырь", "{{SHIGYR_STEM|antat=şiğır|pdf=şiğer}}", "şiğır", "şiğer"),
-            (
-                "шигырь-шигри",
-                "{{SHIGYR_STEM|antat=şiğır|pdf=şiğer}}-şiğri",
-                "şiğır-şiğri",
-                "şiğer-şiğri",
-            ),
+            ("шигырь", "şiğer"),
+            ("шигыре", "şiğere"),
+            ("шигырънең", "şiğerneñ"),
+            ("шигырҗләренең", "şiğercläreneñ"),
+            ("шигырь-шигри", "şiğer-şiğri"),
         ]
 
-        for word, expected_dsl, antat, pdf in cases:
+        for word, expected in cases:
             with self.subTest(word=word):
-                dsl = convert_for_annotation_dsl(word, "N")
-                self.assertEqual(dsl, expected_dsl)
-                self.assertEqual(resolve_dsl(dsl), antat)
-                self.assertEqual(resolve_dsl(dsl, {"SHIGYR_STEM": "pdf"}), pdf)
+                self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
+        self.assertEqual(conversion_branches("шигырь").state, "origin_independent")
+
+        legacy = "{{SHIGYR_STEM|antat=şiğır|pdf=şiğer}}lärdä"
+        self.assertEqual(resolve_dsl(legacy), "şiğerlärdä")
+        self.assertEqual(resolve_dsl(legacy, {"SHIGYR_STEM": "antat"}), "şiğırlärdä")
 
     def test_paper_stem_uses_the_reference_spelling(self) -> None:
         cases = (
@@ -220,7 +224,24 @@ class ConditionalConversionDslTests(unittest.TestCase):
         self.assertEqual(resolve_dsl(legacy), "qäğäzdä")
         self.assertEqual(resolve_dsl(legacy, {"KAGAZ_STEM": "antat"}), "käğazdä")
 
-    def test_ijtimagiy_ya_and_mashgul_remain_policy_dsl(self) -> None:
+    def test_mashgul_stem_uses_the_reference_spelling(self) -> None:
+        cases = (
+            ("мәшгуль", "mäşğül"),
+            ("мәшгүл", "mäşğül"),
+            ("мәшгульлек", "mäşğüllek"),
+            ("үзмәшгуль", "üzmäşğül"),
+            ("үзмәшгулмәшгульләр", "üzmäşğülmäşğüllär"),
+        )
+        for word, expected in cases:
+            with self.subTest(word=word):
+                self.assertEqual(conversion_branches(word).state, "origin_independent")
+                self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
+
+        legacy = "{{MASHGUL_STEM|antat=mäşğul|pdf=mäşğül}}lek"
+        self.assertEqual(resolve_dsl(legacy), "mäşğüllek")
+        self.assertEqual(resolve_dsl(legacy, {"MASHGUL_STEM": "antat"}), "mäşğullek")
+
+    def test_ijtimagiy_and_ya_remain_policy_dsl(self) -> None:
         cases = [
             (
                 "иҗтимагый",
@@ -236,7 +257,6 @@ class ConditionalConversionDslTests(unittest.TestCase):
                 "mordva-erzya",
                 "mordva-erzä",
             ),
-            ("мәшгуль", "N", "{{MASHGUL_STEM|antat=mäşğul|pdf=mäşğül}}", "mäşğul", "mäşğül"),
         ]
 
         for word, label, expected_dsl, antat, pdf in cases:
@@ -250,14 +270,13 @@ class ConditionalConversionDslTests(unittest.TestCase):
                         {
                             "IJTIMAGIY_STEM": "pdf",
                             "YA": "ae",
-                            "MASHGUL_STEM": "pdf",
                         },
                     ),
                     pdf,
                 )
 
     def test_excluded_disharmony_policy_is_not_registered_as_dsl(self) -> None:
-        for word in ["мәшгуль"]:
+        for word in ["мөстәкыйль"]:
             with self.subTest(word=word):
                 for label in ("N", "RL"):
                     dsl = convert_for_annotation_dsl(word, label)

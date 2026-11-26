@@ -98,12 +98,12 @@ MOSTAQIL_RULE = RuleDefinition(
 FIGYL_STEM_RULE = RuleDefinition(
     rule_id="FIGYL_STEM",
     options=(("antat", "fiğıl"), ("pdf", "fiğel")),
-    default_option="antat",
+    default_option="pdf",
 )
 SHIGYR_STEM_RULE = RuleDefinition(
     rule_id="SHIGYR_STEM",
     options=(("antat", "şiğır"), ("pdf", "şiğer")),
-    default_option="antat",
+    default_option="pdf",
 )
 IJTIMAGIY_STEM_RULE = RuleDefinition(
     rule_id="IJTIMAGIY_STEM",
@@ -118,7 +118,7 @@ KAGAZ_STEM_RULE = RuleDefinition(
 MASHGUL_STEM_RULE = RuleDefinition(
     rule_id="MASHGUL_STEM",
     options=(("antat", "mäşğul"), ("pdf", "mäşğül")),
-    default_option="antat",
+    default_option="pdf",
 )
 RULES: Mapping[str, RuleDefinition] = MappingProxyType(
     {
@@ -132,13 +132,12 @@ RULES: Mapping[str, RuleDefinition] = MappingProxyType(
         MASHGUL_STEM_RULE.rule_id: MASHGUL_STEM_RULE,
     }
 )
-# ``RULES`` also supports legacy E_GLIDE and KAGAZ_STEM reviews.
-# New conversion and annotation routing use ``ACTIVE_RULES`` instead.
+# Keep legacy choices parseable while using only active choices for new annotation.
 ACTIVE_RULES: Mapping[str, RuleDefinition] = MappingProxyType(
     {
         rule_id: definition
         for rule_id, definition in RULES.items()
-        if rule_id not in {"E_GLIDE", "KAGAZ_STEM"}
+        if rule_id not in {"E_GLIDE", "FIGYL_STEM", "SHIGYR_STEM", "KAGAZ_STEM", "MASHGUL_STEM"}
     }
 )
 PREFERRED_POLICY: Mapping[str, str] = MappingProxyType(
@@ -146,11 +145,11 @@ PREFERRED_POLICY: Mapping[str, str] = MappingProxyType(
         "YA": "ya",
         "E_GLIDE": "glide",
         "MOSTAQIL": "antat",
-        "FIGYL_STEM": "antat",
-        "SHIGYR_STEM": "antat",
+        "FIGYL_STEM": "pdf",
+        "SHIGYR_STEM": "pdf",
         "IJTIMAGIY_STEM": "antat",
         "KAGAZ_STEM": "pdf",
-        "MASHGUL_STEM": "antat",
+        "MASHGUL_STEM": "pdf",
     }
 )
 PDF_COMPACT_POLICY: Mapping[str, str] = MappingProxyType(

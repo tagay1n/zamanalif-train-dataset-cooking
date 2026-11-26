@@ -132,6 +132,7 @@ class TrainingExportTests(unittest.TestCase):
             ("галәмин.Уәссаләтү", "галәмин.уәссаләтү", "ğalämin.uässalätü", "ğalämin.Uässalätü"),
             ("әҗмәгыйн.Бөтен", "әҗмәгыйн.бөтен", "äcmäğıyn.böten", "äcmäğıyn.Böten"),
             ("иде.Сөекле", "иде.сөекле", "ide.söyekle", "ide.Söyekle"),
+            ("ДамирГарифуллиншигырьләре", "дамиргарифуллиншигырьләре", "damirğarifullinşiğerläre", "DamirĞarifullinşiğerläre"),
         )
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)

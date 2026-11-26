@@ -16,13 +16,15 @@ Our primary conversion reference is the July 2000 orthography draft included in 
 - **Alphabet and word context.** Regular mappings include `ә → ä`, `ө → ö`, `ү → ü`, `җ → c`, `ң → ñ`, and `һ → h`. Vowel harmony and word origin guide mappings such as `күл → kül`, `кул → qul`, `вак → waq`, and `вагон → vagon` (§§19–20, 30–31).
 - **Native vowels and hamza.** We write `җырлау → cırlaw` and `баруы → baruı`. A modifier apostrophe marks reviewed hamza, as in `Коръән → Qorʼän` (§§31, 35 and the economy principle).
 - **Paper word family.** We follow the draft’s `qäğäz` stem across inflections, compounds, and reviewed source variants, such as `кәгазь → qäğäz`, `кәгазьләрдә → qäğäzlärdä`, and `Қәгазь → Qäğäz` (§20).
+- **The `фигыль` stem.** We use the draft’s `fiğel` to reflect the pronounced `e` in the second syllable, including `фигыле → fiğele` and `холык-фигыль → xolıq-fiğel` (§7).
+- **The `шигырь` stem.** We use the draft’s `şiğer` to reflect the pronounced `e` in the second syllable, including `шигыре → şiğere` and `шигырьләр → şiğerlär` (§§8, 39).
+- **The `мәшгуль` stem.** We follow the draft’s `mäşğül`, including `мәшгульлек → mäşğüllek` and `үзмәшгуль → üzmäşğül` (§16).
 
 ### Departures from the reference
 
 - **Explicit glides.** We consistently write the glide in eligible vowel sequences, as in `орфография → orfografiyä` and `тиеш → tiyeş`. The draft uses `orfografiä` and `tieş` (§33 and the economy principle).
 - **Predictable loanword mappings.** We generally use `ts` for `ц` across positions, as in `цирк → tsirk` (draft `sirk`, §37). We preserve the source distinction between `ы → ı` and `ый → ıy`, as in `музыка → muzıka` (draft `muzıyka`, §33) and `сыйр → sıyr`.
 - **Preserving source vowels.** We keep source vowel patterns in examples such as `сәлам → sälam` and `сентябрь → sentyabrʼ`. This keeps the target close to the input where the draft proposes vowel-harmony restoration or different month spellings (`säläm`, `sentäbr`, §§39–40).
-- **Consistent reviewed stems.** We carry reviewed spellings across inflected forms, as in `фигыль → fiğıl` and `фигыльләр → fiğıllär`. The draft uses `fiğel` (§7).
 
 ## Source preservation
 
