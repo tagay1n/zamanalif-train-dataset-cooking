@@ -1341,7 +1341,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
     def test_miyaw_stem_rule_does_not_rewrite_other_iya_u_words(self) -> None:
         self.assertEqual(
             convert_for_annotation_dsl("кияү", "N"),
-            "kiyäw",
+            "kiäw",
         )
         self.assertEqual(
             convert_for_annotation_dsl("тәрбияви", "N"),

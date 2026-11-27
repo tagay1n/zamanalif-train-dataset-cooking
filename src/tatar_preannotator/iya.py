@@ -20,13 +20,52 @@ _PRODUCTIVE_ENDING = re.compile(r"(?:л[аәыеию]|без|с[еы](?:$|н(?:$
 _AMBIGUOUS_BASES = frozenset({"дия", "кия", "сия", "тия"})
 _REVIEWED_HYPHENATED_BASES = frozenset({"профес-сия", "гаран-тия"})
 _REVIEWED_STEM_ENDINGS = frozenset({
-    ("азия", "дәме"), ("венгрия", "ден"), ("гафия", "т"), ("гафия", "товка"),
-    ("инвентаризация", "әү"),
-    ("италия", "д"), ("категория", "неә"), ("раушания", "м"),
+    ("азия", "дәме"), ("бирмия", "чәкләр"), ("венгрия", "ден"),
+    ("гарәбия", "е"), ("гафия", "т"), ("гафия", "тов"), ("гафия", "товка"),
+    ("гатия", "т"), ("гатия", "тов"), ("гатия", "тулла"), ("гатия", "туллина"),
+    ("гафия", "туллин"), ("гафия", "туллина"), ("гафия", "туллинга"), ("гафия", "туллиннан"),
+    ("гомумия", "мез"),
+    ("гыйния", "т"), ("гыйния", "тов"), ("гыйния", "това"), ("гыйния", "товның"),
+    ("гыйния", "тулла"), ("гыйния", "туллин"), ("гыйния", "туллина"),
+    ("дия", ""), ("дия", "нәт"), ("дия", "р"), ("дия", "рбез"), ("дия", "ргә"), ("дия", "ргәме"),
+    ("дия", "рлек"), ("дия", "рләр"), ("дия", "рмен"), ("дия", "рсез"), ("дия", "рсен"),
+    ("дия", "рсең"), ("дия", "рәк"), ("дия", "се"), ("дия", "сез"), ("дия", "чәк"),
+    ("инвентаризация", "әү"), ("ингамия", "нә"),
+    ("ия", "к"), ("ия", "кле"), ("ия", "кләре"),
+    ("ия", "ге"), ("ия", "ген"), ("ия", "генә"), ("ия", "гендә"), ("ия", "генең"),
+    ("ия", "мез"), ("ия", "седер"),
+    ("италия", "д"), ("кария", "сына"), ("категория", "неә"), ("раушания", "м"),
+    ("кия", ""), ("кия", "м"), ("кия", "сең"), ("кия", "ләр"), ("кия", "ргә"),
+    ("кәйфия", "ти"),
+    ("коръәния", "и"), ("малия", "и"),
     ("революция", "енә"), ("россия", "һәм"), ("функция", "ес"),
+    ("тия", ""), ("тия", "р"), ("тия", "ргә"), ("тия", "рләр"), ("тия", "сен"), ("тия", "чәген"),
+    ("тәрбия", "бирүче"), ("тәрбия", "и"), ("тәрбия", "лэп"), ("тәрбия", "лүәдә"),
+    ("тәрбия", "тел"), ("тәрбия", "ханә"),
+    ("сәмәвия", "мыза"), ("төзия", "чәк"), ("җәгърәфия", "и"),
     ("энергия", "нәтиҗәлелеген"),
 })
-_REVIEWED_SURNAME_TAILS = {"ахия": "ров", "әхия": "ров", "дия": "ров", "хәсия": "нов"}
+_REVIEWED_STEM_TAILS = {
+    "ахия": "р", "әхия": "ров", "бахтия": "р", "бәхтия": "р", "бия": "баш",
+    "галия": ("бану", "кбер"), "гиния": "т",
+    "дия": "ров", "зия": ("рат", "рәт", "рэт", "тдин"), "идия": "т", "ихтия": ("җ", "ж", "р", "т"),
+    "ия": "баш", "камия": "р", "кәүҗия": "к", "кәүжия": "к", "миндия": "р",
+    "мия": "кә", "мөхия": "р", "нурия": ("кәй", "кәем"),
+    "рия": ("зат", "зият", "сәт"), "риязия": "т",
+    "суфия": "бикә", "сәхтия": "н",
+    "фәния": "р", "хасия": "тулла", "хәсия": "нов", "хәрфия": "н", "хөсния": "р",
+    "һидия": "т", "әдия": "тулл",
+}
+_COMPACT_IYAT_BASES = frozenset({
+    "васия", "гамәлия", "гарәбия", "голүвия", "гомумия", "гомуминсания",
+    "диния", "зарурия", "заһирия", "зиһния", "илаһия", "иләһия",
+    "инсания", "исламия", "иҗадия", "кабилия", "камилия", "каумия", "кодсия", "коллия",
+    "кәфия", "маһия", "миллия", "мохтария", "мохтәрия", "мәдиния", "мәсгудия",
+    "мәсьүлия", "мәҗбүрия", "мээмүрия", "мөфтия", "мөхтәрия", "нәзария", "рухания",
+    "төркия", "фагыйлия", "фәгалия", "хасия", "хиссия", "хосусия", "хәкимия",
+    "хәмия", "хөрия", "хөррия", "шәхсия", "җаһилия", "әбәдия", "әксәрия",
+    "әһмия", "өһәмия",
+})
 
 
 def stem_iya_slots(source: str) -> tuple[tuple[int, str | None], ...]:
@@ -40,9 +79,8 @@ def stem_iya_slots(source: str) -> tuple[tuple[int, str | None], ...]:
             tail = word[match.end():].replace("\xad", "")
             joined_base = source[:component.start()] + base
             recognized = base not in _AMBIGUOUS_BASES or joined_base in _REVIEWED_HYPHENATED_BASES
-            eligible = recognized and (
-                not tail or tail in _INFLECTIONS or bool(_PRODUCTIVE_ENDING.match(tail))
-                or (base, tail) in _REVIEWED_STEM_ENDINGS
+            eligible = (base, tail) in _REVIEWED_STEM_ENDINGS or (
+                recognized and (not tail or tail in _INFLECTIONS or bool(_PRODUCTIVE_ENDING.match(tail)))
             )
             # Follow the draft's predpriätie pattern in the reviewed loan
             # families, including prefixed forms and the observed typo.
@@ -50,14 +88,47 @@ def stem_iya_slots(source: str) -> tuple[tuple[int, str | None], ...]:
                 eligible = True
             if base == "крәстия" and tail.startswith("н"):
                 eligible = True
-            surname_tail = _REVIEWED_SURNAME_TAILS.get(base)
-            if surname_tail and tail.startswith(surname_tail):
+            # The recorded ниятә appears where the text calls for «ниһаять».
+            if base == "ния" and tail.startswith("т") and tail != "тә":
                 eligible = True
-            # Preserve the ambiguous form ияме and the inside of бияләй (mitten).
-            if (base, tail) == ("ия", "ме") or (base == "бия" and tail.startswith("ләй")):
+            if base == "ия" and tail.startswith("р"):
+                eligible = True
+            if base == "кия" and tail.startswith(("ү", "в")):
+                eligible = True
+            # Name stems with -тулл- are reviewed in _REVIEWED_STEM_TAILS.
+            if tail.startswith("т") and (
+                (base in _COMPACT_IYAT_BASES and not tail.startswith("тулл")) or joined_base == "мил-лия"
+                or base.endswith(
+                    ("иминия", "көллия", "мәдәния", "нәшрия", "рухия", "хакимия", "шигърия",
+                     "җөмһүрия", "җөмһурия", "жөмһүрия", "әкия", "әһәмия")
+                )
+            ):
+                eligible = True
+            reviewed_tail = _REVIEWED_STEM_TAILS.get(base)
+            if reviewed_tail and tail.startswith(reviewed_tail):
+                eligible = True
+            # Preserve the ambiguous form ияме.
+            if (base, tail) == ("ия", "ме"):
                 eligible = False
             vowel = "ä" if eligible else None
-            if (base == "макия" and tail.startswith("ж")) or source == "мияу-мияу":
+            if (
+                (base == "макия" and tail.startswith("ж"))
+                or (base == "аллаһия" and tail.startswith("р"))
+                or (base == "бадия" and tail.startswith("н"))
+                or (base == "имтия" and tail.startswith("з"))
+                or (base == "ишния" and tail.startswith("з"))
+                or (base in {"миргазия", "мирхазия"} and tail.startswith("н"))
+                or (base == "намазния" and tail == "зга")
+                or (base == "ния" and tail in {"з", "зов", "зый"})
+                or (base == "рия" and tail in {"з", "зус"})
+                or (base == "суфия" and tail.startswith("н"))
+                or (base == "сыйбия" and tail == "н")
+                or (base in {"валия", "вәлия", "мадия"} and tail.startswith("ров"))
+                or (base == "ширия" and tail.startswith("здан"))
+                or (base == "ширния" and tail.startswith("з"))
+                or (base == "һәфтия" and tail.startswith("к"))
+                or source == "мияу-мияу"
+            ):
                 vowel = "a"
             slots.append((component.start() + match.end() - 1, vowel))
     return tuple(slots)

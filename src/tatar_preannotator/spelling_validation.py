@@ -313,7 +313,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "гомәркәевнең": {"ğomärkäyevneñ"},
     "гыйльмиевнең": {"ğıylmiyevneñ"},
     "гыймазетдиновлар": {"ğıymazetdinovlar"},
-    "гыйниятовның": {"ğıyniyätovnıñ"},
+    "гыйниятовның": {"ğıyniätovnıñ"},
     "зәкуановның": {"zäquanovnıñ"},
     "ильясовларның": {"ilyasovlarnıñ"},
     "исмәгыйлеваның": {"ismäğıylevanıñ"},
@@ -567,6 +567,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "эффективлыгына": {"effektivlığına"},
 }
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # The Arabic prayer has a consonantal y in بِيَدِكَ (biyadika).
+    ("sent_000565", 8, "биядик"): {"biyadik"},
     ("sent_000381", 27, "е"): {"e"},
     ("sent_001132", 28, "плюcлы"): {"plyuslı"},
     # Company abbreviations for гавами акционерлык җәмгыяте.
@@ -578,12 +580,17 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_006165", 7, "б-г"): {"b-ğ"},
     ("sent_006932", 21, "Шићапова"): {"şihapova"},
     ("sent_010393", 23, "Мәһдиев"): {"mähdiyev"},
+    # The quoted Russian title keeps the internal iya spelling.
+    ("sent_010667", 14, "влиянии"): {"vliyanii"},
     ("sent_015386", 4, "ГАҖ"): {"ğac"},
     ("sent_015488", 1, "ГАҖ"): {"ğac"},
     ("sent_021248", 31, "енең"): {"eneñ"},
     ("sent_024208", 13, "Коршуновка"): {"korşunovqa"},
     # Continuation of энциклопе- across a printed word break.
     ("sent_028023", 21, "дияләргә"): {"diälärgä"},
+    # Preserve the printed break in хаки- мият and the reviewed ädäbiyat stem.
+    ("sent_001397", 27, "мият"): {"miät"},
+    ("sent_010843", 32, "әдә-бияттыр"): {"ädä-biyattır"},
     # References to the poet in Tatar prose use the reviewed Tuqay stem.
     ("sent_001343", 16, "Тукаев"): {"tuqayev"},
     ("sent_002768", 14, "Тукаев"): {"tuqayev"},

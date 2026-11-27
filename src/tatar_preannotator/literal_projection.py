@@ -12,6 +12,7 @@ _CELSIUS_RE = re.compile(r"°\s*С(?!\w|\.\s*[Шш]\b)")
 _METRE_RE = re.compile(r"(?<=\d)[ \t]+м(?![\w.])")
 _REVIEWED_CONJUNCTION_RE = re.compile(r"(?<!\w)ћәм(?!\w)")
 _REVIEWED_CYRILLIC_TOKENS = {
+    "əhəмияте": "әһәмияте",
     "Қазан": "Казан",
     "Қазаннанмы": "Казаннанмы",
     "Қазанның": "Казанның",

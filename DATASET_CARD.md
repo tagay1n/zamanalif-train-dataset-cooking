@@ -24,9 +24,9 @@ The corpus contains many loanwords from Russian, Arabic, and Persian. These made
 - **The `шигырь` stem.** We use the draft’s `şiğer` to reflect the pronounced `e` in the second syllable, including `шигыре → şiğere` and `шигырьләр → şiğerlär` (§§8, 39).
 - **The `мәшгуль` stem.** We follow the draft’s `mäşğül`, including `мәшгульлек → mäşğüllek` and `үзмәшгуль → üzmäşğül` (§16).
 
-### Final `-ия` in Tatar and Russian text
+### Cyrillic `ия` in Tatar and Russian text
 
-Use **`-iä` by default**. This follows §33 and the draft’s economy principle, which omit the written glide between `i` and `ä`. Apply it to Tatar words, including loans and names, and keep it before Tatar endings. Examples include `орфография → orfografiä`, `Россия → Rossiä`, `академиясе → akademiäse`, and `модернизацияләү → modernizatsiäläw`.
+Use **`-iä` by default at the end of a Tatar stem**. This corpus convention draws on §33 and the draft’s economy principle, which omit the written glide between `i` and `ä`. Apply it to Tatar words, including loans and names, and keep it before Tatar endings. Examples include `орфография → orfografiä`, `Россия → Rossiä`, `академиясе → akademiäse`, and `модернизацияләү → modernizatsiäläw`.
 
 Use **`-iya` only when the local context is clearly Russian**, such as a Russian passage, phrase, title, or explicit gloss. This dataset convention preserves the Russian reading of material embedded in Tatar sentences. Judge the language from the surrounding words or from the function of the text as a Russian gloss. In mixed or unclear context, use the Tatar default even when the isolated word looks like a Russian inflection.
 
@@ -37,12 +37,44 @@ Use **`-iya` only when the local context is clearly Russian**, such as a Russian
 | `Поселения буенча` | `Poseleniä buyınça` | An isolated Russian-looking form in a Tatar phrase |
 | `мөлкәте Поселения (гарант) милкендә` | `mölkäte Poseleniä (garant) milkendä` | Mixed legal text with a Tatar phrase around the word |
 
+We also keep internal `iya` in the reviewed Russian title fragment `…и его влиянии…`, giving `влиянии → vliyanii`.
+
 We keep `Полония → Poloniä` in a Tatar passage referring to the Polish newspaper *Polonia*. The Cyrillic title in that passage follows the Tatar `-iä` rule. [Archived issue of 25 April 1935](https://sbc.org.pl/Content/61145/PDF/61145.pdf)
+
+§33 broadly says to write `ä` when `я` follows `и` and includes the internal example `ияк → iäk`. §39 explicitly gives `әдәбият → ädäbiyat` among loans that keep mixed vowel harmony. This tension made internal `ия` difficult to annotate consistently, especially in loanwords and names. During review we used explicit spellings in the draft and earlier corpus decisions to settle each stem, then carried the chosen spelling through its forms. For `әдәбият` we followed §39, including `тел-әдәбият → tel-ädäbiyat` and `әдәбияты → ädäbiyatı`.
 
 - **Longer Russian case endings.** In reviewed Russian plural forms with `-иям`, `-иях`, and `-иями`, we retain `ya` in the identifiable Russian ending, including when the form is embedded in Tatar text. Examples include `преданиям → predaniyam`, `отличиях → otliçiyax`, and `приложениями → prilojeniyami`. Tatar `иям → iäm` and `ияме → iäme` keep the Tatar stem `iä`.
 - **Stem boundaries.** The `-iä` rule follows the stem across clear source breaks, as in `энциклопе- дияләргә → entsiklope- diälärgä`. It applies when `-ия` closes the stem. The name `Даниял → Daniyäl` keeps its internal `iyä`. In `Таня → Tanya`, `я` follows a consonant and is written `ya` (§33).
 - **Internal `ия` in `предприятие` and `мероприятие`.** The draft writes `predpriätie` and `predpriätiese`. We keep its internal `iä` and apply our explicit glide in `ие`, giving `предприятие → predpriätiye`, `предприятиесе → predpriätiyese`, and `мероприятие → meropriätiye`. Inflected forms keep the same stem, as in `мероприятиеләр → meropriätiyelär`.
 - **Internal `ия` in `крәстиян`.** The adapted Tatar stem uses compact `iä`, as in `крәстиян → krästiän`, `крәстияннәргә → krästiännärgä`, and `эшче-крәстиян → eşçe-krästiän`. [TATARICA usage](https://tatarica.org/tat/razdely/istoriya/novoe-vremya/krestyanstvo)
+- **Internal `ия` in `нәшрият`.** We follow the draft’s `Näşriät` example in §77 and use `näşriät` across the stem’s forms, as in `нәшрияты → näşriätı` and `редакция-нәшрият → redaktsiä-näşriät`.
+- **Internal `ия` in `ияк`.** We follow §33’s `ияк → iäk` and keep compact `iä` in inflected forms such as `иягенә → iägenä` and `иякләре → iäkläre`.
+- **Internal `ия` in `иярчен`.** We extend the draft’s §33 pattern to `иярчен → iärçen` across its senses, as in `ясалма иярчен → yasalma iärçen`, `иярчен кисәк → iärçen kisäk`, and `иярченнәре → iärçennäre`.
+- **Internal `ия` in `ияр` and related verbs.** We apply the draft’s §33 pattern to the noun `ияр → iär` (“saddle”) and to verbs such as `иярү → iärü` (“to follow”), `ияртү → iärtü`, and `иярләү → iärläw`. Both `iär` and `iärü` appear in the Tatar–Turkish dictionary. [Tatar–Turkish dictionary](https://www.scribd.com/document/957880173/1603-Tatarca-Turkce-Sozluk-238s)
+- **Internal `ия` in `рухият`.** We follow §39’s `ruxiät` in the common word, its inflections such as `рухиятенә → ruxiätenä`, and the capitalized name `Рухият → Ruxiät`.
+- **Internal `ия` in `мәдәният`.** We follow the draft’s `mädäniät` (§§76, 84), including inflected and joined forms such as `мәдәнияте → mädäniäte`, `мәдәниятара → mädäniätara`, and `социаль-мәдәният → sotsialʼ-mädäniät`.
+- **Internal `ия` in `әһәмият`.** The Tatar loanword dictionary records `ähämiät`. We keep this compact stem across its forms, including `әһәмиятле → ähämiätle` and `әһәмияткә → ähämiätkä`. [Tatar loanword dictionary](https://www.academia.edu/32822368/%D0%A1%D0%BB_%D0%98%D0%9E%D0%A1%D0%A2%D0%AF)
+- **Internal `ия` in `хакимият`.** We use `xakimiät`, attested in Azatlıq’s Latin-script reporting, across inflections and compounds such as `хакимиятнең → xakimiätneñ` and `бизнес-хакимият → biznes-xakimiät`. [Azatlıq example](https://www.azatliq.org/a/741838.html)
+- **Internal `ия` in `иминият`.** We use the compact insurance stem `iminiät` attested in Azatlıq, including in `пенсия иминияте → pensiä iminiäte` and `иминиятләштерү → iminiätläşterü`. [Azatlıq example](https://www.azatliq.org/a/810481.html)
+- **Internal `ия` in `шигърият`.** We use `şiğriät` as in the Institute of the Estonian Language’s Tatar conversion table and Azatlıq’s Latin-script reporting. Its inflections keep the same stem, as in `шигърияте → şiğriäte` and `шигъриятькә → şiğriätkä`. [Conversion table](https://eki.ee/teatmik/tatari-vastavustabel/) · [Azatlıq example](https://www.azatliq.org/a/746172.html)
+- **Internal `ия` in `әкият`.** We follow §79’s `äkiät` and keep the same stem in forms such as `әкиятләрдә → äkiätlärdä` and `әкияти-мифологик → äkiäti-mifologik`.
+- **Internal `ия` in `диярлек`.** We use the draft’s `diärlek` (§38), as in `бер үк вакытта диярлек → ber ük waqıtta diärlek`.
+- **Forms of `дию` (“to say”).** We follow the draft’s §33 pattern in the reviewed verb forms `дия → diä`, `дияргә → diärgä`, `диярсең → diärseñ`, and `дия-дия → diä-diä`. This agrees with the draft’s spelling of `диярлек`.
+- **Internal `ия` in `ияртем`.** We follow §55’s `iärtemnäre` and keep the same stem in forms such as `ияртемнәрен → iärtemnären`.
+- **The `кияргә` verb.** We follow §60’s `kiärgä` and extend compact `iä` to the reviewed forms `кия → kiä`, `киям → kiäm`, `киясең → kiäseñ`, and `кияләр → kiälär`.
+- **Internal `ия` in `кияү`.** We follow the Institute of the Estonian Language’s `кияү → kiäw` and carry that stem through forms written with `ү` or `в`, including `кияүгә → kiäwgä`, `кияве → kiäwe`, and the historical `киявемез → kiäwemez`. [Conversion table](https://eki.ee/teatmik/tatari-vastavustabel/)
+- **Internal `ия` in `ният`.** We use `niät` for the noun meaning “intention” and its derivatives, as in `нияте → niäte` and `ниятләнгән → niätlängän`. [Turkology proceedings, p. 234](https://turkicstudies.ru/wp-content/uploads/2016/09/Turkolog_2016.pdf)
+- **Internal `ия` in `көллият`.** We use `kölliät` for the Tatar word for a college, including in institution names such as `Казан педагогика көллияте → Qazan pedagogika kölliäte` and inflections such as `көллиятеннән → kölliätennän`. [Kazan Federal University study](https://dspace.kpfu.ru/xmlui/bitstream/handle/net/105901/ISLAM.pdf?sequence=1)
+- **Internal `ия` in `җөмһүрият`.** We use the dictionary’s compact `cömhüriät` across inflections such as `Җөмһүриятебез → Cömhüriätebez` and `Җөмһүриятында → Cömhüriätında`. The written stem variants convert as `җөмһурият → cömhuriät` and `Жөмһүриятебез → Jömhüriätebez`. [Tatar–Turkish dictionary](https://www.scribd.com/document/957880173/1603-Tatarca-Turkce-Sozluk-238s)
+- **Historical `Коръәнияи`.** We keep `Коръәнияи → Qorʼäniäi`, using the same compact stem as `коръәниядән → qorʼäniädän` and preserving the final written `и`.
+- **Other historical forms.** We carry compact `iä` through the written endings, as in `Җәгърәфияи → Cäğräfiäi`, `малияи → maliäi`, and `гомумиямез → ğomumiämez`. The same treatment applies to historical vocabulary such as `маһияте → mahiäte`, `голүвияте → ğolüwiäte`, and `васиятләрен → wasiätlären`.
+- **Other reviewed common words in `-ият` and `-иять`.** We apply §33’s compact `iä` across the reviewed families and keep their written vowels and inflections. Examples include `мохтарият → moxtariät`, `мөхтәрияте → möxtäriäte`, `хосусиятле → xosusiätle`, `фәгалиятькә → fäğaliätkä`, and `мил-лият → mil-liät`. Azatlıq attests compact spellings such as `moxtariät`. [Azatlıq example](https://www.azatliq.org/a/747242.html)
+- **Other reviewed inflections and variants.** We use compact `iä` in forms such as `тияр-тимәс → tiär-timäs`, `иямез → iämez`, and `тәрбияханә → tärbiäxanä`, following §§33 and 39. We keep source spellings in forms such as `бирмиячәкләр → birmiäçäklär`, `хәкимият → xäkimiät`, and `әһмияткә → ähmiätkä`.
+- **Other reviewed loanword stems.** We use the compact spelling in `ихтияҗ → ixtiäc` and `ихтияр → ixtiär`, as recorded in the Tatar–Turkish dictionary. The same treatment gives `зиярат → ziärat`, `зиярәт → ziärät`, `риязат → riäzat`, and `хәрфиян → xärfiän`. In `риязият → riäziät`, both written sequences use `iä`. [Tatar–Turkish dictionary](https://www.scribd.com/document/957880173/1603-Tatarca-Turkce-Sozluk-238s)
+- **Historical `имтияз`.** We follow the historical dictionary’s compact `ia` and back vowel in `имтиязлы → imtiazlı` and `имтиязларыннан → imtiazlarınnan`. [Historical Tatar dictionary](https://wikisource.org/wiki/Керәшеннәргә_татар-гарәп_сүзләрен_аңлатыр_өчен_сүзлек)
+- **Back `a` in `бадиян` and `Һәфтияк`.** We use compact `ia` in `бадиян → badian` and `Һәфтияк → Häftiak`, reflecting the back vowel in Persian `bādiyān` and `haft-yak`. [Study of Tatar weaving terms](https://journals.rcsi.science/2619-1636/article/view/455578) · [Study of Tatar Qur’an translations](https://books.openbookpublishers.com/10.11647/obp.0444.pdf)
+- **`биядик → biyadik` in a quoted Arabic prayer.** We keep the consonantal `y` and back `a` from Arabic `بِيَدِكَ` (*biyadika*, “in Your hand”). The Latin form preserves the token’s written ending. [Arabic prayer source](https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=154728)
+- **Internal `ия` in `приямкалар`.** In the façade term `приямкалар → priyamkalar`, we keep `ya` and `k` in the Russian stem `приямк-` and preserve the Tatar plural `-лар`. [Russian fire-service usage](https://digital.mchs.gov.ru/fgpn/declaration/05-08-2025-018847/pdf)
 - **Compact `ia` with a back vowel.** We write `макияж → makiaj` and the repeated sound imitation `мияу-мияу → miaw-miaw`. In these reviewed forms, we omit the written glide and keep `a` as the second vowel. In `miaw-miaw`, each repetition keeps its final `w` and the source hyphen separates them.
 
 ### Departures from the reference
@@ -58,6 +90,8 @@ By default, the Latin target preserves the punctuation, whitespace, and letter c
 In reviewed country names, the stem keeps `-iä` with the ending or join as written. For example, `Венгрияден → Vengriäden` preserves `-ден`, `Италияд → İtaliäd` preserves the truncated ending, and `Россияһәм → Rossiähäm` preserves the join.
 
 In the retained typo `ассоцияциясе → assotsiyatsiäse`, the first written `ия` becomes `iya` and the second closes the stem and becomes `iä`.
+
+Reviewed stems keep their spelling across printed breaks, as in `хаки- мият → xaki- miät` and `әдә-бияттыр → ädä-biyattır`. We apply the draft’s `ädäbiyat` pattern to `одабияты → odabiyatı`, preserving the source vowels elsewhere. The mixed-script source `əhəмияте` is retained and read as `ähämiäte` in the Latin export.
 
 ## Deliberate conversion decisions
 
@@ -96,9 +130,27 @@ We use the organization’s official Latin acronym in `ЮНЕСКО → UNESCO` 
 
 - We choose the spelling using the name’s linguistic origin and context. Examples include `Мәрьям → Märyäm`, `Кави → Qawi`, `Галәветдинов → Ğaläwetdinov`, and `Егоров → Yegorov`.
 - For internal `ия`, we use `iya` when the published spelling identifies that name stem. Examples include `Андриян → Andriyan` and `КИЯСОВ → KİYASOV`, with the source case preserved. We use `Руссиянов → Russiyanov` to match the already reviewed `Руссияновның → Russiyanovnıñ`. [National Library of the Chuvash Republic](https://www.nbchr.ru/eng/index.php/chuvash-studies/) · [Kazan Federal University](https://eng.kpfu.ru/leadership/andrey-kiyasov/)
-- We transliterate `Киприян → Kipriyan` with `iya` in the Russian form of the surname. The 1957 bibliography confirms the credited Cyrillic name `К. М. Киприян`. [1957 bibliography](https://uzbekbibliography.library.illinois.edu/Content/PDFs/7-9.1957.pdf.ocr_knizhnaialetopis.pdf)
+- We keep `iya` in the reviewed Russian name forms `Киприян → Kipriyan`, `Куприян → Kupriyan`, and `Куприянов → Kupriyanov`. The 1957 bibliography confirms the credited Cyrillic name `К. М. Киприян`. [1957 bibliography](https://uzbekbibliography.library.illinois.edu/Content/PDFs/7-9.1957.pdf.ocr_knizhnaialetopis.pdf)
+- We keep the reviewed surname stem `Kiyayev` in `Кияевны → Kiyayevnı` and write the Tatar accusative ending as `-nı`. The museum biography confirms the Cyrillic surname `Кияев`. [Museum biography](https://tatfrontu.ru/person/kiyaev-ivan-lukoyanovich-1905-gr-data-smerti-neizvestna-orden-krasnogo-znameni-1944-g)
+- We keep `Дияткова → Diyatkova` with internal `iya` and the feminine ending `-ova`, following the reviewed spelling of the surname in the report.
+- The surname in `Алияровның → Aliyarovnıñ` keeps internal `iya` as a reviewed exception. Azerbaijani records attest `Əliyarov` with an explicit `y`. The corpus rendering keeps the initial `А` and the Tatar genitive `-nıñ`. [Azerbaijani Ministry of Defence](https://mod.gov.az/az/pre/56644.html)
+- We use compact `iä` in both `Бахтияр → Baxtiär` and `Бәхтияр → Bäxtiär`, following §33 while preserving the written initial vowel. Each stem keeps `iä` in related forms such as `Бахтияров → Baxtiärov`, `Бахтиярованы → Baxtiärovanı`, `Бәхтиярга → Bäxtiärğa`, and `Бәхтиярнамә → Bäxtiärnamä`.
+- We apply the same compact `iä` to the reviewed `ияр` names `Камияр → Qamiär`, `Хөснияр → Xösniär`, `Ахияр → Axiär`, `Миндияр → Mindiär`, `Мөхияр → Möxiär`, and `Фәнияр → Fäniär`.
+- **`Данияр` exception.** We keep the glide and back vowel in `Данияр → Daniyar`, following the published spelling of Данияр Мөштәри. The uppercase form is `ДАНИЯР → DANİYAR`. [Kazan Federal University proceedings](https://kpfu.ru/staff_files/F_778481143/MAT_EDU_.2023.pdf)
+- We write `Аллаһияр → Allahiar` with compact `ia`, following the spelling for the Central Asian poet in the Mardzhani Institute paper. The same stem appears in `Аллаһиярның → Allahiarnıñ` and `Аллаһиярда → Allahiarda`. [Mardzhani Institute paper](https://xn--80aimpg.xn--80aagie6cnnb.xn--p1ai/uploads/libraries/original/473e069a0f6837666d7610b1080efe7a7b9e29d6.pdf?1452510975=)
 - We use compact `iä` in `Ахиярова → Axiärova` and `Әхиярова → Äxiärova`, preserving the written initial vowel. The `Diärov` stem also uses compact `iä` across `Дияров → Diärov`, `Диярова → Diärova`, and `Диярова-Әхмәтова → Diärova-Äxmätova`.
-- We write the given name `Гафият → Ğafiät` and the dative surname form `Гафиятовка → Ğafiätovqa` with the same compact `iä`. The dative form retains the surname ending `-ov` and the reviewed Tatar suffix `-qa`.
+- We use the same compact `iä` in the given name `Гафият → Ğafiät` and in the surnames `Гафиятов → Ğafiätov` and `Гафиятуллин → Ğafiätullin`. Feminine and inflected forms keep the same stem, as in `Гафиятуллина → Ğafiätullina` and `Гафиятуллинга → Ğafiätullinğa`. The dative `Гафиятовка → Ğafiätovqa` keeps `-ov` and adds the reviewed Tatar suffix `-qa`.
+- We use compact `iä` throughout the `Гатият` name group, including `Гатият → Ğatiät`, `Гатиятов → Ğatiätov`, `Гатиятулла → Ğatiätulla`, and `Гатиятуллина → Ğatiätullina`. Initials keep their original punctuation, as in `Х.Х.Гатиятов → X.X.Ğatiätov`.
+- We also use compact `iä` throughout the `Гыйният` name group, as in `Гыйният → Ğıyniät`, `Гыйниятова → Ğıyniätova`, `Гыйниятовның → Ğıyniätovnıñ`, and `Гыйниятуллин → Ğıyniätullin`.
+- We use compact `iä` in the reviewed name stems `Һидият`, `Идият`, `Әдият`, `Гиният`, and `Хасиятулла`, keeping their written initials and endings. Examples include `Һидиятуллин → Hidiätullin`, `Идиятуллина → İdiätullina`, `Әдиятуллина → Ädiätullina`, `Гиниятуллинга → Giniätullinğa`, and `Хасиятулла → Xasiätulla`. The common-word form also uses compact `iä` in `тәүфыйк-һидият → täüfıyq-hidiät`. [TATARICA on the surname Һидиятуллин](https://tatarica.org/tat/razdely/kultura/literatura/shheslr/galiev-shkt)
+- Compound and affectionate names keep compact `iä` at the end of the first name stem, as in `Галиябану → Ğaliäbanu`, `Галиякберов → Ğaliäqberov`, `Нуриякәй → Nuriäkäy`, `Нуриякәем → Nuriäkäyem`, and `Суфиябикә → Sufiäbikä`. The play title `Галиябану` uses the same rendering as the personal name.
+- We use compact `ia` in `Ишнияз → İşniaz` to reflect the back `a` identified during pronunciation review. The related forms keep the same stem and their reviewed endings, as in `Ишниязовка → İşniazovqa` and `Ишниязовның → İşniazovnıñ`.
+- We use the same compact `ia` in the reviewed name forms `Нияз → Niaz`, `Ниязов → Niazov`, and `Ниязый → Niazıy`.
+- We write `Рияз → Riaz` and `РИЯЗ → RİAZ`. Pronunciation review identified the same back `a` as in `Нияз → Niaz`, so we use compact `ia`.
+- We use compact `ia` in `Миргазиян → Mirğazian` and `Мирхазиян → Mirxazian`. The Tatar names dictionary relates these names to compounds with Persian `jān` and lists `Яздан` as a variant of `Ширияздан`, for which we use `Şiriazdan` and `Şiriazdanovlar`. In `Ширниязның → Şirniaznıñ`, we use the same `niaz` stem as in `Ишнияз → İşniaz`. [Tatar names dictionary](https://www.tatar.kz/tatar_imena.pdf)
+- We retain `Niyaz-` in the historical forms `Ниязкол → Niyazqol`, `Ниязколый → Niyazqolıy`, and `Ниязкулидан → Niyazqulidan`. The biographical study of Kursavi’s Turkmen teacher uses `Niyazkuli` with the written glide. [Biographical study](https://dergipark.org.tr/en/pub/ayt/article/1195243)
+- The two corpus spellings `Валияров → Valiarov` and `Вәлияров → Wäliarov` use compact `ia` to preserve the back `a` in both annotations. Each spelling keeps its reviewed initial consonant and the written distinction between `а` and `ә`.
+- In the passage thanking Әдип Бари улы Мадияров, we write `Мадияровка → Madiarovqa`. Compact `ia` keeps the back `a` from the reviewed spelling, and `-qa` represents the Tatar dative ending.
 - We write `ХӘСИЯНОВ → XÄSİÄNOV` with compact `iä` in the Tatar surname and preserve the uppercase of the source. [Kazan Federal University profile](https://kpfu.ru/pec_print?p_id=10079&p_lang=2)
 - We keep the reviewed vowel sequence in each surname. Both `-iev` and `-iyev` occur, as in `Нуриев → Nuriev` and `Кавиев → Qawiyev`.
 - We carry the reviewed surname stem into feminine, inflected, and compound forms where we have established the relationship. For example, `Галиев → Ğaliyev`, `Галиева → Ğaliyeva`, `Галиевләр → Ğaliyevlär`, and `Идрисов-Галиев → İdrisov-Ğaliyev` retain the same `Ğaliyev` stem, including `v` before the Tatar ending.
@@ -106,6 +158,12 @@ We use the organization’s official Latin acronym in `ЮНЕСКО → UNESCO` 
 ### Place names
 
 In `Зөя-Свияжски → Zöyä-Sviyajski`, we preserve both names for the place and the printed hyphen. The second part uses the same `iya` as the reviewed standalone form `Свияжски → Sviyajski`. [Published source](https://tuganzhir.org/wp-content/uploads/2022/03/tuganzhir-N-1-2022.pdf)
+
+We write `Кәүҗияк → Käwciäk` with compact `iä` and final `k` for the village in Sarman District. TATARICA uses the front-vowel ending `-нең` for the river of the same name. [TATARICA entry](https://tatarica.org/tat/razdely/priroda/gidrograficheskaya-set/reki/kiyak)
+
+The written variant `Кәүжияк → Käwjiäk` keeps `j` for `ж` and the same final `k`. We also use compact `iä` in `Миякә → Miäkä`, `Кыргыз-Миякәдә → Qırğız-Miäkädä`, `Иябаш → İäbaş`, and `Биябашы → Biäbaşı`. [ANTAT on Кыргыз-Миякә](https://toponym.antat.ru/toponym/9406) · [ANTAT on Яңа Иябаш](https://toponym.antat.ru/toponym/1475)
+
+We retain `Кемиярви → Kemiyarvi` with `iya` as the reviewed rendering of the Cyrillic place name in the corpus. The city's Finnish spelling is `Kemijärvi`. [City of Kemijärvi](https://kemijarvi.fi/en/city-and-administration/information-about-kemijarvi/)
 
 ### Brand and event casing
 

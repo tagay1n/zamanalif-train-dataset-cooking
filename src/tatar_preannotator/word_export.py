@@ -2063,7 +2063,7 @@ LOANWORD_MIXED_SUFFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
 # Verified loanword stems observed with an attached Tatar dative suffix.  Other
 # final -ка forms default to Russian stem k and remain editable in catchall.
 LOANWORD_FINAL_KA_SUFFIX_STEMS = frozenset(
-    {"алфавит", "архив", "вирус", "каталог", "конус"}
+    {"алфавит", "архив", "вирус", "ишниязов", "каталог", "конус", "мадияров"}
 )
 
 
@@ -2255,6 +2255,9 @@ def _next_char(word: str, index: int) -> str:
 
 
 def _surname_sequence_conversion(word: str, index: int) -> tuple[str, int] | None:
+    # Keep the reviewed surname stem before Tatar suffixes.
+    if index == 0 and word.startswith("кияев"):
+        return "kiyayev", len("кияев")
     # Exact surname endings are established lexical exceptions.  Do not apply
     # them to longer derived forms such as Дмитриевка.
     if index and word[index:] not in {"иева", "әева", "иев", "әев"}:
@@ -2352,6 +2355,8 @@ def _native_conditional_char(char: str, word: str, index: int) -> str:
             return "ğ"
         return "g" if harmony == "front_only" else "ğ" if harmony == "back_only" else ""
     if char == "к":
+        if word[:index] in {"ия", "кәүҗия", "кәүжия", "һәфтия"}:
+            return "k"
         suffix = word[index:]
         if suffix.startswith("кыч"):
             return "q"
@@ -2403,14 +2408,18 @@ def _ts_conversion() -> str:
 
 
 def _ya_conversion(word: str, index: int, label: str) -> str:
+    # Keep the draft's ädäbiyat pattern in the reviewed spelling variants.
+    if word[:index].replace("\xad", "") in {"әдәби", "одаби"}:
+        return "ya"
     previous = word[index - 1] if index > 0 else ""
     if previous == "и":
         # The retained typo ассоцияция uses ya in its first ия.
         if word[:index] == "ассоци" and word.startswith("яция", index):
             return "ya"
         if word.casefold().startswith((
-            "әдәбия", "әүлия", "риялы",
-            "андриян", "киприян", "киясов", "руссиянов", "свияжск",
+            "әүлия", "приямк", "приямок", "риялы",
+            "алияров", "андриян", "данияр", "диятков", "кемиярви", "киприян",
+            "киясов", "куприян", "руссиянов", "свияжск",
         )):
             return "ya"
         return "yä"

@@ -35,8 +35,9 @@ class ConditionalConversionDslTests(unittest.TestCase):
             ("партия-организациясе", "RL", "partiä-organizatsiäse"),
             ("Таня", "RL", "Tanya"),
             ("әдәбият", "N", "ädäbiyat"),
-            ("кия", "N", "kiyä"),
-            ("бияләй", "N", "biyäläy"),
+            ("кия", "N", "kiä"),
+            ("бияләй", "N", "biäläy"),
+            ("бияләй-пирчәткәләре", "N", "biäläy-pirçätkäläre"),
         )
         for source, label, expected in cases:
             with self.subTest(source=source):
@@ -118,6 +119,7 @@ class ConditionalConversionDslTests(unittest.TestCase):
         for word, expected in [
             ("казыят", "qazıyät"),
             ("казыятләр", "qazıyätlär"),
+            ("ияк", "iäk"),
             ("шәһәр", "şähär"),
             ("әни", "äni"),
             ("зәңгәр", "zäñgär"),
@@ -152,7 +154,6 @@ class ConditionalConversionDslTests(unittest.TestCase):
             "мәгънә",
             "җәмәгать",
             "башка",
-            "ияк",
         ]:
             with self.subTest(word=word):
                 self.assertNotEqual(conversion_branches(word).state, "origin_independent")
