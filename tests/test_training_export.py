@@ -1443,10 +1443,14 @@ class TrainingExportTests(unittest.TestCase):
             ("пицца", "pitsa"), ("Нуриев", "Nuriev"), ("Игълан", "İğlan"),
             ("мәсьәлә", "mäsʼälä"), ("металл", "metal"), ("37°C", "37°C"),
             ("аяк-яшь", "ayaq-äş"),
+            ("реставрацияләүгә", "restavratsiäläwgä"),
+            ("аккредитацияләве", "akkreditatsiäläwe"),
         )
         rejected = (
             ("вакыт", "wakıt"), ("Китап", "Kipat"), ("Китап", "Kıtap"),
             ("яшь", "yäşa"), ("пицца", "pitstsa"), ("металл", "metall"),
+            ("реставрацияләүгә", "restavratsiäläügä"),
+            ("аккредитацияләве", "akkreditatsiäläve"),
         )
         for source, target in accepted:
             with self.subTest(source=source, target=target):
@@ -1481,6 +1485,31 @@ class TrainingExportTests(unittest.TestCase):
             self.assertFalse(spelling_matches(
                 "помещения", "pomeççeniya", PREFERRED_POLICY, reviewed_russian_final=True,
             ))
+
+    def test_reviewed_russian_adjective_endings_preserve_the_whole_stem(self) -> None:
+        cases = {
+            "Царское": ("tsarskoye", "Tsarskoye"),
+            "Национальные": ("natsionalʼnıye", "Natsionalʼnıye"),
+        }
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            db = _write_db(root / "db.sqlite", [
+                {"id": source, "text": source, "tokens": [{"text": source, "label": "RL"}]}
+                for source in cases
+            ])
+            for source, (spelling, _) in cases.items():
+                save_reviewed_word(db, source.lower(), spelling, "RL")
+            output = root / "training.jsonl"
+            export_training_dataset(db, output)
+
+            self.assertEqual(
+                {row["id"]: row["zamanalif"] for row in _read_jsonl(output)},
+                {source: expected for source, (_, expected) in cases.items()},
+            )
+        self.assertFalse(spelling_matches("Царское", "Tsarskoye", PREFERRED_POLICY))
+        self.assertFalse(spelling_matches(
+            "Царское", "Sarskoye", PREFERRED_POLICY, reviewed_russian_final=True,
+        ))
 
     def test_reviewed_russian_principles_title_retains_ts(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:

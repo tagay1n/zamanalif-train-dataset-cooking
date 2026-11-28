@@ -431,6 +431,17 @@ WORD_SPELLING_EXCEPTIONS = {
     "коммунистка": {"kommunistqa"},
     "комплекска": {"kompleksqa"},
     "комсомолецка": {"komsomolesqa"},
+    # Reviewed back-vowel Tatar endings on borrowed stems.
+    "пфальцка": {"pfalʼtsqa"},
+    "полководецка": {"polkovodesqa"},
+    "активист-комсомолецка": {"aktivist-komsomolesqa"},
+    "больницасыныкы": {"bolʼnitsasınıqı"},
+    "инициатвалыкның": {"initsiatvalıqnıñ"},
+    "инициативалырак": {"initsiativalıraq"},
+    "рациональрак": {"ratsionalʼraq"},
+    "реакционлыкны": {"reaksionlıqnı"},
+    "революционлыкның": {"revolyutsionlıqnıñ"},
+    "социалист-революционерларныкы": {"sotsialist-revolyutsionerlarnıqı"},
     "конвертка": {"konvertqa"},
     "конгресска": {"kongressqa"},
     "конкурентлыкка": {"konkurentlıqqa"},
@@ -575,14 +586,46 @@ WORD_SPELLING_EXCEPTIONS = {
     "эффективлыгына": {"effektivlığına"},
 }
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # In these verified German names, Cyrillic тц represents one /ts/ sound.
+    ("sent_000113", 15, "Кратц"): {"krats"},
+    ("sent_000342", 3, "Плётцензее"): {"plyotsenzeye"},
+    ("sent_000838", 28, "ПОППЕЛЬВИТЦ"): {"poppelʼvits"},
+    ("sent_001621", 7, "ПУТЦИГЕР-НЕРУНГ"): {"putsiger-nerung"},
+    ("sent_002395", 4, "Плетцензее"): {"pletsenzeye"},
+    ("sent_003706", 3, "Гольвитцер"): {"golʼvitser"},
+    # The historical quotation joins borrowed stems with native алпавытлар.
+    ("sent_000596", 9, "Полицейскийләр-алпавытлар-капиталистлар"):
+        {"politseyskiylär-alpawıtlar-kapitalistlar"},
+    # In these contexts ка is a Tatar dative ending on a personal name.
+    ("sent_002195", 38, "Бурцевка"): {"burtsevqa"},
+    ("sent_005357", 3, "Козинцевка"): {"kozintsevqa"},
+    ("sent_005670", 16, "Арцимовичка"): {"artsimoviçqa"},
+    ("sent_005802", 6, "Северцевка"): {"severtsevqa"},
+    ("sent_007169", 11, "Коштоянцка"): {"koştoyantsqa"},
+    ("sent_017972", 17, "Колокольцевка"): {"kolokolʼtsevqa"},
+    ("sent_026649", 17, "Колокольцевка"): {"kolokolʼtsevqa"},
+    # The village name retains its reviewed yo spelling and has a lexical -ka.
+    ("sent_022664", 6, "Бирючевка"): {"biryuçyovka"},
     # The Arabic prayer has a consonantal y in بِيَدِكَ (biyadika).
     ("sent_000565", 8, "биядик"): {"biyadik"},
+    # The Tatar passages use фриц as a common noun for German soldiers.
+    ("sent_000624", 31, "фрицларны"): {"frislarnı"},
+    ("sent_008716", 36, "фриц"): {"fris"},
     ("sent_000381", 27, "е"): {"e"},
+    # The inventory uses ц as the abbreviation for sentner.
+    ("sent_000871", 23, "ц"): {"s"},
+    ("sent_000871", 27, "ц"): {"s"},
+    ("sent_000871", 28, "ц"): {"s"},
+    ("sent_000871", 39, "ц"): {"s"},
+    ("sent_000871", 40, "ц"): {"s"},
     ("sent_001132", 28, "плюcлы"): {"plyuslı"},
     # Company abbreviations for гавами акционерлык җәмгыяте.
     ("sent_001575", 9, "ГАҖ"): {"ğac"},
     ("sent_001575", 23, "ГАҖ"): {"ğac"},
     ("sent_001897", 8, "ен"): {"en"},
+    # The road table shortens цементобетон to ц/б.
+    ("sent_001965", 33, "ц/б"): {"s/b"},
+    ("sent_001965", 38, "ц/б"): {"s/b"},
     # Repairing the genitive ending preserves the Russian stem Moskva.
     ("sent_002310", 9, "туры-Москваның"): {"turı-Moskvanıñ"},
     # The Russian book title and the legal principal term retain ts.
@@ -598,6 +641,8 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_010466", 23, "энциклопедия"): {"entsiklopediä"},
     # The quotation «15-18 центнеров с гектара» retains Russian ts.
     ("sent_002554", 14, "центнеров"): {"tsentnerov"},
+    # The split реак -цияләр keeps the ц reading of реакцияләр.
+    ("sent_002497", 12, "цияләр"): {"siälär"},
     # Russian engineering titles retain ts in конструкции.
     ("sent_001121", 25, "конструкции"): {"konstruktsii"},
     ("sent_001121", 29, "конструкции"): {"konstruktsii"},
@@ -856,6 +901,13 @@ def spelling_matches(
             if not offsets:
                 break
         if any(offset == len(core) for offset, _ in offsets):
+            return True
+    if reviewed_russian_final and (word[-2:], core[-3:]) in {("ое", "oye"), ("ые", "ıye")}:
+        reference_target = prefix + core[:-1] + "ı" + suffix
+        if spelling_matches(
+            source, reference_target, policy,
+            legacy_e_glides=legacy_e_glides, reviewed_initial=reviewed_initial,
+        ):
             return True
     # Compare the complete word against the regular paths after substituting
     # the reference spelling for a reviewed source stem.

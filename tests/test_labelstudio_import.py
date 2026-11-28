@@ -190,7 +190,7 @@ class LabelStudioImportTests(unittest.TestCase):
         with TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             db_path = _database(root / "db.sqlite")
-            word = "герцог"
+            word = "гонец"
             _add_words(db_path, [word], origin="RL")
             exported = export_labelstudio_project_tasks_from_db(
                 db_path,
@@ -201,7 +201,7 @@ class LabelStudioImportTests(unittest.TestCase):
                 for item in exported.projects["catchall"].tasks
                 if item["data"]["cyrl_word"] == word
             )
-            self.assertEqual(task["data"]["auto_zamanalif"], "gertsog")
+            self.assertEqual(task["data"]["auto_zamanalif"], "gonets")
             task["annotations"] = [
                 {
                     "was_cancelled": False,
@@ -209,7 +209,7 @@ class LabelStudioImportTests(unittest.TestCase):
                         {
                             "from_name": "corrected_zamanalif",
                             "type": "textarea",
-                            "value": {"text": ["gersog"]},
+                            "value": {"text": ["gones"]},
                         }
                     ],
                 }
@@ -221,7 +221,7 @@ class LabelStudioImportTests(unittest.TestCase):
 
         self.assertEqual(summary.project_key, "catchall")
         self.assertEqual(summary.imported_items, 1)
-        self.assertEqual(reviewed[word].zamanalif_dsl, "gersog")
+        self.assertEqual(reviewed[word].zamanalif_dsl, "gones")
 
     def test_imports_legacy_rus_sign_focused_batch(self) -> None:
         self._assert_retired_project_is_rejected("rus_sign")
