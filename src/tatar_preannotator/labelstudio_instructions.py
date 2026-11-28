@@ -55,8 +55,8 @@ CATCHALL_GUIDANCE = (
     ),
     (
         "ц",
-        "defaults to ts; edit the plain suggestion only for a verified lexical exception",
-        ("цирк → tsirk", "позиция → pozitsiyä"),
+        "defaults to ts and uses s in reviewed families",
+        ("цирк → sirk", "станция → stansiä", "позиция → pozitsiä"),
     ),
     (
         "г",

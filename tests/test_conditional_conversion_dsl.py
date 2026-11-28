@@ -70,11 +70,11 @@ class ConditionalConversionDslTests(unittest.TestCase):
             with self.subTest(word=word, label=label):
                 self.assertEqual(convert_for_annotation(word, label), expected)
 
-    def test_every_c_defaults_to_ts_without_inline_dsl(self) -> None:
+    def test_c_uses_plain_spellings_without_inline_dsl(self) -> None:
         for word, expected in [
             ("ретроспекция", "retrospektsiä"),
-            ("немецләрне", "nemetslärne"),
-            ("принцип", "printsip"),
+            ("немецләрне", "nemeslärne"),
+            ("принцип", "prinsip"),
             ("пицца", "pitsa"),
         ]:
             with self.subTest(word=word):
@@ -92,7 +92,7 @@ class ConditionalConversionDslTests(unittest.TestCase):
     def test_loanword_stems_use_tatar_g_k_suffix_conversion(self) -> None:
         cases = [
             ("законга", "zakonğa"),
-            ("принципларга", "printsiplarğa"),
+            ("принципларга", "prinsiplarğa"),
             ("аббревиатурадагы", "abbreviaturadağı"),
             ("архивка", "arxivqa"),
             ("алфавитка", "alfavitqa"),

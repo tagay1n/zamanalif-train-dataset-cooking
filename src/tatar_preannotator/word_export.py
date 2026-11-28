@@ -86,6 +86,44 @@ MANAGED_BATCH_RE = re.compile(
 )
 MANAGED_INSTRUCTIONS_RE = re.compile(r"^project_[a-z0-9_]+_instructions\.html$")
 CYRILLIC_RE = re.compile(r"[А-Яа-яЁёӘәӨөҮүҖҗҢңҺһ]")
+REVIEWED_C_AS_S = re.compile(
+    r"(?:авто|гидроэлектро|электро|гидро|гомумпод|под|радио|санэпидем|техник)?станц"
+    r"|франц(?=ия|ии|уз)|ц(?=ифр(?!ов)|ирк(?!ул)|инк)"
+    r"|принц(?=ип(?!ал)|иб)|конц(?=ерт|есси|ент)|дистанц"
+    r"|энц(?=икло(?:пе|депик))|ц(?=икл|итат|истерн|енз[оу]|околь|иффрлы)"
+    r"|ц(?=ех|емент|ентнер|ивили(?:з|аз))"
+    r"|(?:ммч)?редакц|продукц|(?:архи)?реакц|инструкц|секц|(?:ре|де)?конструкц"
+    r"|(?:промо)?акц|аукц|санкц|коллекц|(?:күп|моно|поли|кул)?функц|(?:авто)?инспекц|(?:радио)?лекц|(?:һәм)?фракц"
+    r"|(?:(?:де)?дез)?инфекц|дезинсекц|коррекц|дирекц|проекц|селекц|индукц|вакц|(?:фото)?репродукц"
+    r"|юрисдикц|редукц|транзакц|абстракц|аттракц|дикц|резекц|экстракц|рефлекц|фикц|рефакц|протекц|дедукц"
+    r"|фукц|дукц"
+    r"|(?:видео|парт|матбугат)?конференц|ференц(?=иясенең)|квитанц|компетенц|потенц|(?:ин|пи)теллигенц"
+    r"|субвенц|тенденц|конкуренц|провинц|конвенц"
+    r"|(?:лингво)?конц(?=еп(?P<concept_second>ц)?)"
+    r"|диф+еренц|(?:рейхс)?канц(?=ел|ер|лер)|конф[ие]денц|корреспонденц|инц(?=идент)"
+    r"|инстанц|субстанц|интервенц|преференц|экзистенц|резиденц|юриспруденц"
+    r"|(?:корр|коор)упц|транскрипц|рецепц"
+    r"|коммерц|(?:дис)?пропорц|инерц|порц|эспарц|парц(?=елл)|коэрц|торц(?=а)|карц(?=ер)"
+    r"|(?:само)?дисц(?=ипли(?:н|$))"
+    r"|немец|абзац"
+    r"|швейц(?=ар)|швец(?=ария)|акгвардейц$"
+    r"|принц(?=$|ы$|ны$|есс)|сланец|червонец|ранец$|дворец(?=ы)"
+    r"|(?:броне|мино|ави[ао])носец|эсминец"
+    r"|конц(?=лагерь)|кальц(?=ий)|энц(?=ефалит)|(?:мега)?герц(?=$|лар|ның)"
+    r"|плац(?=дарм)"
+    r"|ц(?=унами|енник|еналар|ельгә)|канц(?=товар)"
+    r"|ц(?=еф(?:тазидим|атаксим|азолин)|ипрофлоксацин|ианид|итоплазм)"
+    r"|бромбензилц(?=ианид)|пинц(?=ет)|дивергенц|(?:иммуно|гемо)сорбц|эссенц(?=иаль)|марганец"
+    r"|комсомолец|(?:кызыл)?армеец|(?:ак)?гвардеец|полководец|купец|парти(?:ян)?ец"
+    r"|инородец|индеец|народоволец|ариец|разночинец|доброволец"
+    r"|молотобоец|половец|(?:рабоче)?делец|крылец"
+    r"|туземец|перерожденец|республиканец|черногорец|бельгиец|голландец"
+    r"|ц(?=аризм|ентр(?!альн|ализованн|осоюз)|илиндр|иркул|ит(?:рус|олог)|енз|елл(?:юлоз|офан)|инга)"
+    r"|ц(?=арицын|иммервальд|еткин|юрих|вейг)"
+    r"|люминесц|муковисц|мизансц|эксц(?=ен|есс)|трансц(?=ендент)|расц(?=енк)"
+    r"|абсц(?=исс)|осц(?=илл)|инсц(?=ениров)|сц(?=еп)"
+    r"|таткультресурсц(?=ентр$)"
+)
 INTERNAL_DOUBLE_QUOTES = frozenset('"“”„‟«»〝〞〟＂')
 TATAR_SUFFIXES_AFTER_QUOTE = frozenset(
     {
@@ -1943,8 +1981,19 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
         return char
     if char in APOSTROPHE_VARIANTS:
         return ZAMANALIF_APOSTROPHE
-    if char == "ц" and index > 0 and word[index - 1] == "ц":
-        return ""
+    if char == "ц":
+        if index > 0 and word[index - 1] == "ц":
+            return ""
+        if word.startswith(("сценар", "киносценар", "сценограф")) and index == word.index("ц"):
+            return ""  # The preceding с supplies the single s in these stems.
+        reviewed = REVIEWED_C_AS_S.match(word)
+        if (
+            reviewed
+            and index in (reviewed.end() - 1, reviewed.start("concept_second"))
+            and word[index + 1 : index + 2] != "ц"
+        ):
+            return "s"
+        return "ts"
     if char in {"к", "я"}:
         stem_start = index if char == "к" else index - 4
         if (stem_start >= 0 and word.startswith("казыят", stem_start)
@@ -1968,12 +2017,21 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
 def _convert_known_label(word: str, label: str) -> str:
     if "-" in word:
         parts = word.split("-")
-        part_labels = [_guess_hyphen_part_label(part, label) for part in parts]
-        # Harmony and lexical context must not leak across component boundaries.
-        return "-".join(
-            _convert_known_label_without_hyphen(part, part_label) if part else ""
-            for part, part_label in zip(parts, part_labels, strict=True)
-        )
+        joined = "".join(parts)
+        offset = 0
+        converted = []
+        for part in parts:
+            part_label = _guess_hyphen_part_label(part, label)
+            value = _convert_known_label_without_hyphen(part, part_label) if part else ""
+            # A printed hyphen can split a reviewed stem just before ц.
+            if (
+                part.startswith("ц") and value.startswith("ts")
+                and _char_conversion("ц", joined, offset, part_label) == "s"
+            ):
+                value = "s" + value[2:]
+            converted.append(value)
+            offset += len(part)
+        return "-".join(converted)
     return _convert_known_label_without_hyphen(word, label)
 
 
@@ -2063,7 +2121,7 @@ LOANWORD_MIXED_SUFFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
 # Verified loanword stems observed with an attached Tatar dative suffix.  Other
 # final -ка forms default to Russian stem k and remain editable in catchall.
 LOANWORD_FINAL_KA_SUFFIX_STEMS = frozenset(
-    {"алфавит", "архив", "вирус", "ишниязов", "каталог", "конус", "мадияров"}
+    {"алфавит", "архив", "вирус", "ишниязов", "каталог", "конус", "концерт", "мадияров", "цех"}
 )
 
 
@@ -2297,7 +2355,6 @@ def _loanword_conditional_char(char: str, word: str, index: int) -> str:
         "ю": "yu",
         "у": "u",
         "ү": "ü",
-        "ц": _ts_conversion(),
     }.get(char, "")
 
 
@@ -2398,13 +2455,7 @@ def _native_conditional_char(char: str, word: str, index: int) -> str:
         return "yü" if harmony == "front_only" else "yu" if harmony == "back_only" else ""
     if char == "е":
         return _e_conversion(word, index, "N")
-    if char == "ц":
-        return _ts_conversion()
     return ""
-
-
-def _ts_conversion() -> str:
-    return "ts"
 
 
 def _ya_conversion(word: str, index: int, label: str) -> str:

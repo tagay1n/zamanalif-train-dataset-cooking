@@ -333,9 +333,9 @@ DSL-rule project or to `catchall`.
 Unresolved `U` words use the ordinary `catchall` queue and retain their stored
 origin. The catchall suggestion uses the preferred deterministic conversion.
 An unavailable suggestion is blank and requires a complete human spelling.
-Words containing `ц` need no special project routing. Cyrillic `ц` now defaults
-to `ts` in plain Zamanalif suggestions, while consecutive `цц` collapses to one
-`ts`; `ц` does not control project routing.
+Words containing `ц` use the standard project routing. In plain Zamanalif
+suggestions, `ц` defaults to `ts` and uses `s` in the reviewed word families
+listed in the [dataset card](DATASET_CARD.md). Consecutive `цц` collapses to one `ts`.
 
 Verified hamza families now preserve `ʼ` deterministically, including suffix
 forms and each hyphenated component: for example, `мәсьәлә -> mäsʼälä`,

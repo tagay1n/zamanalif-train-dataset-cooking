@@ -383,7 +383,7 @@ class TrainingExportTests(unittest.TestCase):
             export_training_dataset(db, root / "train.jsonl")
             self.assertEqual(_read_jsonl(root / "train.jsonl"), [{
                 "id": "models", "cyrillic": text,
-                "zamanalif": "Ts20, «Ts20»; (Ts20), TS201 — TS-20; ts20, TSİRK.",
+                "zamanalif": "Ts20, «Ts20»; (Ts20), TS201 — TS-20; ts20, SİRK.",
             }])
             with sqlite3.connect(db) as conn:
                 self.assertEqual(conn.execute("select text from samples").fetchone()[0], text)
@@ -1345,7 +1345,7 @@ class TrainingExportTests(unittest.TestCase):
 
             self.assertEqual(_read_jsonl(output), [{
                 "id": "exact", "cyrillic": text,
-                "zamanalif": "\t«Tsirk»,\xa0  mäsʼälä!\r\n37°C — e\u0301  ",
+                "zamanalif": "\t«Sirk»,\xa0  mäsʼälä!\r\n37°C — e\u0301  ",
             }])
 
     def test_punctuation_gate_accepts_omitted_soft_hyphens_inside_words(self) -> None:
@@ -1402,7 +1402,7 @@ class TrainingExportTests(unittest.TestCase):
 
     def test_character_count_accepts_both_ya_lengths_and_known_exceptions(self) -> None:
         cases = [
-            ("Цирк", "N", None, "Tsirk"),
+            ("Цирк", "N", None, "Sirk"),
             ("Як", "N", "yaq", "Yaq"),
             ("Ял", "N", "al", "Al"),
             ("Ерзя", "RL", "erz{{YA|ya=ya|ya_front=yä|a=a|ae=ä}}", "Erzä"),
@@ -1482,6 +1482,58 @@ class TrainingExportTests(unittest.TestCase):
                 "помещения", "pomeççeniya", PREFERRED_POLICY, reviewed_russian_final=True,
             ))
 
+    def test_reviewed_russian_principles_title_retains_ts(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            db = _write_db(root / "db.sqlite", [
+                {"id": sample_id, "text": source, "tokens": [{"text": "Принципы", "label": "RL"}]}
+                for sample_id, source in (("title", "«Принципы» 1"), ("ordinary", "«Принципы» 2"))
+            ])
+            with sqlite3.connect(db) as conn:
+                ensure_contextual_review_schema(conn)
+                conn.execute(
+                    "insert into contextual_reviews values (?, ?, ?, ?, ?, ?)",
+                    ("title", 0, "принципы", "printsipı", "RL", "2026-11-27"),
+                )
+            output = root / "training.jsonl"
+            occurrence = ("sent_005164", 21, "Принципы")
+            with patch.dict(OCCURRENCE_SPELLING_EXCEPTIONS, {
+                ("title", 0, "Принципы"): OCCURRENCE_SPELLING_EXCEPTIONS[occurrence],
+            }):
+                export_training_dataset(db, output)
+
+            self.assertEqual({row["id"]: row["zamanalif"] for row in _read_jsonl(output)}, {
+                "title": "«Printsipı» 1", "ordinary": "«Prinsipı» 2",
+            })
+
+    def test_character_gate_accepts_reviewed_dictionary_spellings_across_occurrences(self) -> None:
+        forms = (
+            ("ниһаять", "nihayät", "N"),
+            ("Ниһаять", "Nihayät", "N"),
+            ("Берьюлы", "Beryulı", "N"),
+            ("Камага", "Kamağa", "N"),
+            ("Камадагы", "Kamadağı", "N"),
+            ("Сәгыйровның", "Säğıyrovnıñ", "N"),
+            ("культура-агарту", "kulʼtura-ağartu", "U"),
+            ("проекцион", "proeksion", "RL"),
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            db = _write_db(root / "zamanalif.sqlite", [
+                {"id": str(index), "text": source + ".", "tokens": [{"text": source, "label": origin}]}
+                for index, (source, _, origin) in enumerate(forms)
+            ])
+            for source, target, origin in forms:
+                save_reviewed_word(db, source.lower(), target.lower(), origin)
+
+            output = root / "training.jsonl"
+            export_training_dataset(db, output)
+
+            self.assertEqual(_read_jsonl(output), [
+                {"id": str(index), "cyrillic": source + ".", "zamanalif": target + "."}
+                for index, (source, target, _) in enumerate(forms)
+            ])
+
     def test_character_gate_blocks_unlisted_spelling_and_keeps_other_gates(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
@@ -1543,13 +1595,13 @@ class TrainingExportTests(unittest.TestCase):
 
     def test_capitalization_gate_accepts_title_all_caps_and_mixed_case(self) -> None:
         cases = [
-            ("Цирк", None, "Tsirk"),
-            ("ЦИРК", None, "TSİRK"),
+            ("Цирк", None, "Sirk"),
+            ("ЦИРК", None, "SİRK"),
             ("таЦа", "taTsa", "taTsa"),
             ("цяМ", "tsyaM", "tsyaM"),
             ("аЯта", "aAta", "aAta"),
             ("аЦФта", "aTSFta", "aTSFta"),
-            ("Ил-ЦИРК", "il-tsirk", "İl-TSİRK"),
+            ("Ил-ЦИРК", "il-sirk", "İl-SİRK"),
         ]
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
@@ -1574,7 +1626,7 @@ class TrainingExportTests(unittest.TestCase):
             "lost_middle": ("таЦа", None, "tatsa"),
             "shifted_middle": ("саЦа", "sAtsa", "sAtsa"),
             "overcapitalized_middle": ("баЦа", "baTSa", "baTSa"),
-            "overcapitalized_title": ("Цирк", "tSirk", "TSirk"),
+            "overcapitalized_title": ("Царь", "tSarʼ", "TSarʼ"),
             "extra_capital": ("тарихи", "Tarixi", "Tarixi"),
         }
         with tempfile.TemporaryDirectory() as tmpdir:

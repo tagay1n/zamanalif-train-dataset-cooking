@@ -27,6 +27,14 @@ WORD_SPELLING_EXCEPTIONS = {
     "актер": {"aktyor"},
     "зачет": {"zaçyot"},
     "зачет-ларга": {"zaçyot-larğa"},
+    "ниһаять": {"nihayät"},
+    "берьюлы": {"beryulı"},
+    "камага": {"kamağa"},
+    "камадагы": {"kamadağı"},
+    "сәгыйровның": {"säğıyrovnıñ"},
+    "культура-агарту": {"kulʼtura-ağartu"},
+    "проекцион": {"proeksion"},
+    "реконструкцияләүгә": {"rekonstruksiäläwgä"},
     # Russian plural case endings retained in quotations and mixed text.
     "взаимодействиям": {"vzaimodeystviyam"},
     "изречениям": {"izreçeniyam"},
@@ -422,7 +430,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "комитетка": {"komitetqa"},
     "коммунистка": {"kommunistqa"},
     "комплекска": {"kompleksqa"},
-    "комсомолецка": {"komsomoletsqa"},
+    "комсомолецка": {"komsomolesqa"},
     "конвертка": {"konvertqa"},
     "конгресска": {"kongressqa"},
     "конкурентлыкка": {"konkurentlıqqa"},
@@ -555,7 +563,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "ликвидаторлыкның": {"likvidatorlıqnıñ"},
     "объективлыгына": {"obyektivlığına"},
     "примитивлыктан": {"primitivlıqtan"},
-    "реакционлыгына": {"reaktsionlığına"},
+    "реакционлыгына": {"reaksionlığına"},
     "редакторлыгында": {"redaktorlığında"},
     "рельефлыгының": {"relʼyeflığınıñ"},
     "семьялыгына": {"semʼyalığına"},
@@ -575,6 +583,64 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_001575", 9, "ГАҖ"): {"ğac"},
     ("sent_001575", 23, "ГАҖ"): {"ğac"},
     ("sent_001897", 8, "ен"): {"en"},
+    # Repairing the genitive ending preserves the Russian stem Moskva.
+    ("sent_002310", 9, "туры-Москваның"): {"turı-Moskvanıñ"},
+    # The Russian book title and the legal principal term retain ts.
+    ("sent_005164", 21, "Принципы"): {"printsipı"},
+    ("sent_021092", 2, "принципиал"): {"printsipial"},
+    # Russian book titles retain ts in the encyclopedia family.
+    ("sent_002801", 3, "Энциклопедия"): {"entsiklopediä"},
+    ("sent_002801", 8, "энциклопедический"): {"entsiklopediçeskiy"},
+    ("sent_002801", 18, "энциклопедия"): {"entsiklopediä"},
+    ("sent_008639", 29, "энциклопедия"): {"entsiklopediä"},
+    ("sent_010466", 3, "Энциклопедия"): {"entsiklopediä"},
+    ("sent_010466", 10, "энциклопедический"): {"entsiklopediçeskiy"},
+    ("sent_010466", 23, "энциклопедия"): {"entsiklopediä"},
+    # The quotation «15-18 центнеров с гектара» retains Russian ts.
+    ("sent_002554", 14, "центнеров"): {"tsentnerov"},
+    # Russian engineering titles retain ts in конструкции.
+    ("sent_001121", 25, "конструкции"): {"konstruktsii"},
+    ("sent_001121", 29, "конструкции"): {"konstruktsii"},
+    # Three Russian passages retain ts in these otherwise reviewed families.
+    ("sent_005129", 7, "фракция"): {"fraktsiä"},
+    ("sent_006745", 35, "ИНСПЕКЦИЯ"): {"inspektsiä"},
+    ("sent_029959", 29, "функций"): {"funktsiy"},
+    # The Russian medical reference and railway organization retain ts.
+    ("sent_003376", 34, "инфекций"): {"infektsiy"},
+    ("sent_008358", 12, "дирекция"): {"direktsiä"},
+    # The Russian gloss for гарзый фасәд retains ts.
+    ("sent_001593", 39, "тенденциозный"): {"tendentsioznıy"},
+    # Russian and German forms retain their reviewed ts readings.
+    ("sent_000649", 17, "Концепция"): {"kontseptsiä"},
+    ("sent_005914", 2, "корреспонденц"): {"korrespondents"},
+    ("sent_007499", 18, "конфиденциального"): {"konfidentsialʼnogo"},
+    ("sent_017725", 25, "конфиденциального"): {"konfidentsialʼnogo"},
+    # The Russian inflections in these passages retain ts.
+    ("sent_017309", 2, "абзацом"): {"abzatsom"},
+    ("sent_017725", 7, "абзаце"): {"abzatse"},
+    ("sent_017725", 10, "абзаце"): {"abzatse"},
+    ("sent_022555", 2, "абзацом"): {"abzatsom"},
+    # Russian names and the quoted historical term retain ts.
+    ("sent_004706", 13, "Доброволец"): {"dobrovolets"},
+    ("sent_008401", 38, "доброволец"): {"dobrovolets"},
+    ("sent_010709", 18, "Комсомолец"): {"komsomolets"},
+    ("sent_012512", 11, "Доброволец"): {"dobrovolets"},
+    ("sent_013582", 5, "Комсомолец"): {"komsomolets"},
+    ("sent_015837", 27, "Комсомолец"): {"komsomolets"},
+    ("sent_016141", 19, "Комсомолец"): {"komsomolets"},
+    ("sent_020834", 20, "инородец"): {"inorodets"},
+    ("sent_023830", 35, "комсомолец"): {"komsomolets"},
+    ("sent_028989", 0, "Комсомолец"): {"komsomolets"},
+    # The place and ship names keep their reviewed ts readings.
+    ("sent_002465", 13, "СЛАНЕЦ"): {"slanets"},
+    ("sent_002591", 13, "Принц"): {"prints"},
+    # Russian names, quotations, and address text retain their reviewed ts.
+    ("sent_000172", 18, "Центр"): {"tsentr"},
+    ("sent_000646", 31, "Центр"): {"tsentr"},
+    ("sent_003688", 14, "СИТИ-центр-2"): {"siti-tsentr-2"},
+    ("sent_011011", 30, "центров"): {"tsentrov"},
+    ("sent_016254", 21, "центр"): {"tsentr"},
+    ("sent_027943", 27, "централизм"): {"tsentralizm"},
     # The alternation labels follow китап — китабы and ак — агы.
     ("sent_006165", 5, "п-к"): {"p-q"},
     ("sent_006165", 7, "б-г"): {"b-ğ"},

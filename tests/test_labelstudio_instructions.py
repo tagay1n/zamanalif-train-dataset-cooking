@@ -23,7 +23,7 @@ class LabelStudioInstructionTests(unittest.TestCase):
         self.assertIn("ие</b> is deterministically <b>iye", html)
         self.assertIn("саклау → saqlaw", html)
         self.assertIn("defaults to ts", html)
-        self.assertIn("цирк → tsirk", html)
+        self.assertIn("цирк → sirk", html)
         self.assertIn("федераль → federalʼ", html)
         self.assertIn("ье converts to ʼye and ъе to ye", html)
 

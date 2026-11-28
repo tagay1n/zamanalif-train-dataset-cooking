@@ -23,9 +23,12 @@ explicitly requests it.
 Project 1 is for unique word-form review. Annotators review a normalized word
 once, and the approved result is stored in `reviewed_words`.
 
-Cyrillic `ц` now defaults to `ts` at every position, with consecutive `цц`
-collapsing to one `ts`. It does not control project routing. A
-catch-all annotator may edit `ts` to `s` for a verified lexical exception.
+Cyrillic `ц` defaults to `ts` and uses `s` in reviewed families, such as
+`цирк → sirk`. Consecutive `цц` collapses to one `ts`. For a compound with
+`ц` in a shortened part, show the dataset maintainer the expanded form and
+proposed conversion. Get approval for each new compound even when another
+compound with the same shortened part has already been reviewed. Other words
+with `ц` follow the standard project routing.
 
 Verified hamza families preserve `ʼ` deterministically in both origin
 branches, including suffixes and individual hyphenated components. They have

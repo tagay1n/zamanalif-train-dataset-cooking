@@ -689,10 +689,15 @@ Words containing these letters deserve converter analysis:
 - `е`: initial native back-vowel `yı`, initial native front-vowel `ye`,
   internal native after consonant `e`, after eligible `и` `ye` (so `ие -> iye`). Loanword behavior needs
   review.
-- `ц`: defaults to `ts`, at every position and in every origin branch; a
-  consecutive `цц` pair collapses to one `ts` (for example, `цирк -> tsirk`,
-  `позиция -> pozitsiä`, and `пицца -> pitsa`). Annotators may
-  edit a catch-all suggestion to `s` only for a verified lexical exception.
+- `ц` defaults to `ts` and uses `s` in reviewed families, as in `цирк → sirk`
+  and `станция → stansiä`. Both origin branches use these spellings. Consecutive
+  `цц` collapses to one `ts`, as in `пицца → pitsa`. For a compound with
+  `ц` in a shortened part, use the §37 spelling of that `ц` in the full word.
+  For example, `спецвагон → spetsvagon` follows `специальный`, and
+  `концлагерь → konslagerʼ` follows the first `ц` of `концентрационный`.
+  When the two parts give adjacent `ts` and `s`, keep both as `tss`, as in
+  `Спецстрой → Spetsstroy`.
+  Each new compound of this kind requires maintainer approval.
 - In Russian-origin words, ordinary `ь/ъ` becomes `ʼ`, consonant + `я/ю/ё`
   uses explicit `y`, `ье` becomes `ʼye`, `ъе` becomes `ye`, and `ьо` becomes
   `ʼo`. Russian-sign conversions are deterministic: `ʼyo` and omission are

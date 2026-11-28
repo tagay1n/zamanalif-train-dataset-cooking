@@ -44,10 +44,10 @@ We keep `Полония → Poloniä` in a Tatar passage referring to the Polish
 §33 broadly says to write `ä` when `я` follows `и` and includes the internal example `ияк → iäk`. §39 explicitly gives `әдәбият → ädäbiyat` among loans that keep mixed vowel harmony. This tension made internal `ия` difficult to annotate consistently, especially in loanwords and names. During review we used explicit spellings in the draft and earlier corpus decisions to settle each stem, then carried the chosen spelling through its forms. For `әдәбият` we followed §39, including `тел-әдәбият → tel-ädäbiyat` and `әдәбияты → ädäbiyatı`.
 
 - **Longer Russian case endings.** In reviewed Russian plural forms with `-иям`, `-иях`, and `-иями`, we retain `ya` in the identifiable Russian ending, including when the form is embedded in Tatar text. Examples include `преданиям → predaniyam`, `отличиях → otliçiyax`, and `приложениями → prilojeniyami`. Tatar `иям → iäm` and `ияме → iäme` keep the Tatar stem `iä`.
-- **Stem boundaries.** The `-iä` rule follows the stem across clear source breaks, as in `энциклопе- дияләргә → entsiklope- diälärgä`. It applies when `-ия` closes the stem. The name `Даниял → Daniyäl` keeps its internal `iyä`. In `Таня → Tanya`, `я` follows a consonant and is written `ya` (§33).
+- **Stem boundaries.** The `-iä` rule follows the stem across clear source breaks, as in `энциклопе- дияләргә → ensiklope- diälärgä`. It applies when `-ия` closes the stem. The name `Даниял → Daniyäl` keeps its internal `iyä`. In `Таня → Tanya`, `я` follows a consonant and is written `ya` (§33).
 - **Internal `ия` in `предприятие` and `мероприятие`.** The draft writes `predpriätie` and `predpriätiese`. We keep its internal `iä` and apply our explicit glide in `ие`, giving `предприятие → predpriätiye`, `предприятиесе → predpriätiyese`, and `мероприятие → meropriätiye`. Inflected forms keep the same stem, as in `мероприятиеләр → meropriätiyelär`.
 - **Internal `ия` in `крәстиян`.** The adapted Tatar stem uses compact `iä`, as in `крәстиян → krästiän`, `крәстияннәргә → krästiännärgä`, and `эшче-крәстиян → eşçe-krästiän`. [TATARICA usage](https://tatarica.org/tat/razdely/istoriya/novoe-vremya/krestyanstvo)
-- **Internal `ия` in `нәшрият`.** We follow the draft’s `Näşriät` example in §77 and use `näşriät` across the stem’s forms, as in `нәшрияты → näşriätı` and `редакция-нәшрият → redaktsiä-näşriät`.
+- **Internal `ия` in `нәшрият`.** We follow the draft’s `Näşriät` example in §77 and use `näşriät` across the stem’s forms, as in `нәшрияты → näşriätı` and `редакция-нәшрият → redaksiä-näşriät`.
 - **Internal `ия` in `ияк`.** We follow §33’s `ияк → iäk` and keep compact `iä` in inflected forms such as `иягенә → iägenä` and `иякләре → iäkläre`.
 - **Internal `ия` in `иярчен`.** We extend the draft’s §33 pattern to `иярчен → iärçen` across its senses, as in `ясалма иярчен → yasalma iärçen`, `иярчен кисәк → iärçen kisäk`, and `иярченнәре → iärçennäre`.
 - **Internal `ия` in `ияр` and related verbs.** We apply the draft’s §33 pattern to the noun `ияр → iär` (“saddle”) and to verbs such as `иярү → iärü` (“to follow”), `ияртү → iärtü`, and `иярләү → iärläw`. Both `iär` and `iärü` appear in the Tatar–Turkish dictionary. [Tatar–Turkish dictionary](https://www.scribd.com/document/957880173/1603-Tatarca-Turkce-Sozluk-238s)
@@ -74,14 +74,18 @@ We keep `Полония → Poloniä` in a Tatar passage referring to the Polish
 - **Historical `имтияз`.** We follow the historical dictionary’s compact `ia` and back vowel in `имтиязлы → imtiazlı` and `имтиязларыннан → imtiazlarınnan`. [Historical Tatar dictionary](https://wikisource.org/wiki/Керәшеннәргә_татар-гарәп_сүзләрен_аңлатыр_өчен_сүзлек)
 - **Back `a` in `бадиян` and `Һәфтияк`.** We use compact `ia` in `бадиян → badian` and `Һәфтияк → Häftiak`, reflecting the back vowel in Persian `bādiyān` and `haft-yak`. [Study of Tatar weaving terms](https://journals.rcsi.science/2619-1636/article/view/455578) · [Study of Tatar Qur’an translations](https://books.openbookpublishers.com/10.11647/obp.0444.pdf)
 - **`биядик → biyadik` in a quoted Arabic prayer.** We keep the consonantal `y` and back `a` from Arabic `بِيَدِكَ` (*biyadika*, “in Your hand”). The Latin form preserves the token’s written ending. [Arabic prayer source](https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=154728)
+- **Written variant `хиянәт`.** We keep the source’s `и` and use compact `iä`, as in `хиянәт → xiänät` and `хиянәтчел → xiänätçel`. The variant is attested in writing closer to everyday speech. [Tatar orthography article](https://magarif.tatar/news/headlines/vasyyat-vasiyat-elle-vesiyatme)
+- **Rare written forms.** We use compact `iä` in `рәүҗият → räwciät`, `әл-Һияни → äl-Hiäni`, `сәляхиятләре → säläxiätläre`, and `Гыйкиятуллин → Ğıykiätullin`, following the spelling in each source.
 - **Internal `ия` in `приямкалар`.** In the façade term `приямкалар → priyamkalar`, we keep `ya` and `k` in the Russian stem `приямк-` and preserve the Tatar plural `-лар`. [Russian fire-service usage](https://digital.mchs.gov.ru/fgpn/declaration/05-08-2025-018847/pdf)
 - **Compact `ia` with a back vowel.** We write `макияж → makiaj` and the repeated sound imitation `мияу-мияу → miaw-miaw`. In these reviewed forms, we omit the written glide and keep `a` as the second vowel. In `miaw-miaw`, each repetition keeps its final `w` and the source hyphen separates them.
 
 ### Departures from the reference
 
 - **Explicit `y` in `ие`.** We consistently write the glide in eligible sequences, as in `тиеш → tiyeş`. The draft uses `tieş` (§33 and the economy principle).
-- **Predictable loanword mappings.** We generally use `ts` for `ц` across positions, as in `цирк → tsirk` (draft `sirk`, §37). We preserve the source distinction between `ы → ı` and `ый → ıy`, as in `музыка → muzıka` (draft `muzıyka`, §33) and `сыйр → sıyr`.
+- **Preserving `ы` and `ый`.** We preserve the source distinction between `ы → ı` and `ый → ıy`, as in `музыка → muzıka` (draft `muzıyka`, §33) and `сыйр → sıyr`.
 - **Preserving source vowels.** We keep source vowel patterns in examples such as `сәлам → sälam` and `сентябрь → sentyabrʼ`. This keeps the target close to the input where the draft proposes vowel-harmony restoration or different month spellings (`säläm`, `sentäbr`, §§39–40).
+- **`ниһаять → nihayät`.** We keep the mixed vowels `a` and `ä` in the dictionary spelling. [Tatar explanatory dictionary](https://speak.tatar/ru/dict/tat-tat/nihayat-i/)
+- **`берьюлы → beryulı`.** We keep `yu` in the second part of the compound, as in `юлы → yulı`. [Dictionary example](https://speak.tatar/en/dict/word/tat/saygak-iii/examples/literature/)
 
 ## Source preservation
 
@@ -104,15 +108,67 @@ Reviewed stems keep their spelling across printed breaks, as in `хаки- ми�
 
 Covered abbreviations are `ЕГИССО → EGISSO`, `ЕГИСТ → EGIST`, `ЕГРИП → EGRIP`, `ЕГРН → EGRN`, `ЕГРП → EGRP`, `ЕГРЮЛ → EGRUL`, and `ЕПГУ → EPGU`.
 
+### Cyrillic `ц` in loanwords
+
+We use §37 of the orthography draft as the basis for reviewed Tatar loans. It gives `s` at the beginning and end of a word and after a consonant, and `ts` between vowels. We chose spellings by stem so compounds and Tatar inflections reuse the same reading. The converter defaults to `ts` for unreviewed stems.
+
+| Pattern | Examples |
+|---|---|
+| `s` at the start of a stem | `цирк → sirk`, `цифрлы → sifrlı`, `центр → sentr`, `цех → sex` |
+| `s` after a consonant | `станция → stansiä`, `Франция → Fransiä`, `француз → fransuz`, `редакция → redaksiä`, `коррупция → korrupsiä`, `коммерция → kommersiä` |
+| `ts` between vowels in the stem | `позиция → pozitsiä`, `революция → revolyutsiä`, `муниципаль → munitsipalʼ` |
+| Each `ц` evaluated in its own position | `концепция → konsepsiä`, `концентрация → konsentratsiä`, `цивилизация → sivilizatsiä`, `рецепциясе → retsepsiäse` |
+| A reviewed stem-final `s` kept before Tatar endings | `немецләрне → nemeslärne`, `абзацын → abzasın`, `комсомолецлар → komsomoleslar`, `полководецы → polkovodesı` |
+
+**Initial `ц` in reviewed names.** We apply the same §37 rule to `Царицын → Saritsın`, `Циммервальд → Simmervalʼd`, `Цеткин → Setkin`, `Цюрих → Syurix`, and `Цвейг → Sveyg`. In `Saritsın`, the second `ц` is between vowels and gives `ts`. Tatar suffixes and derivatives keep the reviewed stem, as in `Царицынга → Saritsınğa` and `циммервальдчыларга → simmervalʼdçılarğa`.
+
+The same positions apply to scientific and medical loanwords. For example, `цефазолин → sefazolin`, `пинцетлар → pinsetlar`, and `марганец → marganes` use `s`. In `ципрофлоксацин → siprofloksatsin`, the second `ц` sits between vowels and takes `ts`.
+
+**When sources differ.** We follow the draft for `немец → nemes` and `абзац → abzas`. The draft gives `nemeslärne` in §57, and ANTAT records `nemets` and `abzats`. Carrying `s` through Tatar inflections gives each family one stem spelling, including before a vowel. [ANTAT on немец](https://suzlek.antat.ru/text.php?id=292423&sourname=30&kind=1) · [ANTAT on абзац](https://suzlek.antat.ru/text.php?id=294693&sourname=30&kind=1)
+
+The same stem spelling gives `принц → prins`, `принцессалар → prinsessalar`, `ранец → ranes`, and `броненосецында → bronenosesında`. ANTAT also gives `prins` and records `ranets` and `bronenosets`. The ship name `Принц Евгений` and the place names `СЛАНЕЦ` and `Дворец` keep `ts` in their corpus occurrences. [ANTAT on принц](https://suzlek.antat.ru/text.php?id=295204&sourname=30&kind=1) · [ANTAT on ранец](https://suzlek.antat.ru/text.php?id=293681&sourname=30&kind=1) · [ANTAT on броненосец](https://suzlek.antat.ru/text.php?id=289108&sourname=30&kind=1)
+
+We use the same stem-final `s` for the naval terms `авионосецын → avionosesın`, `эсминецларын → esminesların`, and `миноносецлар → minonoseslar`. The first example preserves the corpus spelling `авио-`. ANTAT records `avianosets` for `авианосец`. [ANTAT on aircraft carrier](https://suzlek.antat.ru/text.php?id=290034&sourname=30&kind=1)
+
+**The `сц` cluster.** Under §37, `ц` after a consonant gives `s`, so `сц` gives `ss` in reviewed words such as `сцеплар → sseplar`, `дисциплина → dissiplina`, `мизансценасында → mizanssenasında`, `абсциссасы → abssissası`, and `люминесцентлы → lyuminessentlı`. ANTAT gives a single `s` in `senariy`. We also use that onset in `сценография → senografiä` and carry it through compounds such as `киносценарийлар → kinosenariylar`. The mixed phrase `дисциплинарный ротага → dissiplinarnıy rotağa` uses the reviewed discipline stem. [ANTAT on дисциплина](https://suzlek.antat.ru/text.php?id=291222&sourname=30&kind=1) · [ANTAT on сценарий](https://suzlek.antat.ru/text.php?id=296090&sourname=30&kind=1) · [ANTAT on абсцисса](https://suzlek.antat.ru/text.php?id=288635&sourname=30&kind=1)
+
+At the join in `Таткультресурсцентр → Tatkulʼtresurssentr`, both `resurs` and `sentr` keep their `s`. We also repaired an OCR error in the source from `Немсц-фашист` to `Немец-фашист`, giving the established `Nemes-faşist`.
+
+**Source form.** We preserve written endings, joins, hyphens, and typos, as in `ММЧредакциясенең → MMÇredaksiäseneñ`, `про-дукция → pro-duksiä`, `кон-центрация → kon-sentratsiä`, and `коорупциягә → koorupsiägä`. Other reviewed letter choices carry through, including the two `е` readings in `проекция → proeksiä` and `проекциясе → proyeksiäse`.
+
+Reviewed `s` spellings carry through when a source stem is split (`Фран-ция → Fran-siä`), joined (`партконференция → partkonferensiä`), or recognizable in OCR (`циффрлы → siffrlı`).
+
+The `s` spelling carries across `Швейцария → Şveysariä` and `Швецарияның → Şvesariänıñ`. The latter preserves the source spelling without `й`.
+
+We use the same `gers` stem for the surname and the frequency unit in `Герц → Gers`, `Герцның → Gersnıñ`, `Герцлар → Gerslar`, and `мегагерц → megagers`. This keeps the written forms consistent across references and preserves the link between the physicist and the unit named after him. [PTB’s history of the hertz](https://oar.ptb.de/files/download/681c518053218de84f08e6c8)
+
+§37 leaves `ц` after a vowel and before a consonant open. We chose `плацдарм → plasdarm` and kept that stem in forms such as `плацдармыннан → plasdarmınnan`. Both the early Russian spelling `пласдарм` and the modern Azerbaijani `plasdarm` support this choice. [Vasmer’s etymological dictionary](https://lexicography.online/etymology/п/плацдарм) · [Azerbaijani orthographic dictionary](https://azerbaycandili.az/Vocabularies/Download/6022/Orfoqrafiya_15.03.2021.pdf)
+
+**Compounds with a shortened part.** Apply §37 to the retained `ц` in the full word, then shorten it. The `ц` in `специальный` and `социалистический` is between vowels, giving `спецвагон → spetsvagon`, `спецклиникага → spetsklinikağa`, and `соцреализм → sotsrealizm`. The first `ц` of `концентрационный` and the `ц` of `канцелярский` follow `н`, giving `концлагерь → konslagerʼ` and `канцтоварлар → kanstovarlar`. Each new compound of this kind requires the dataset maintainer’s approval of its full form and proposed Zamanalif spelling. [Russian Academy of Sciences on shortened compounds](https://vja.ruslang.ru/sites/default/files/articles/2007/4/2007-4_98-128.pdf)
+
+When `ц` gives `ts` and the following `с` gives `s`, we write `tss`. This preserves the spelling of each part in `Спецстрой → Spetsstroy` and `Монолитспецсервис → Monolitspetsservis`.
+
+**Stem-final `ts` in `блиц-`.** We keep the audible `ts` in the borrowed stem `blits-` as an exception to §37’s stem-final `s`. Both corpus examples use it, with their source spelling and hyphens preserved, in `блиц-нтервью → blits-ntervʼyu` and `блиц-сорауларга → blits-sorawlarğa`.
+
+**Contextual `ts`.** We retain `ts` in selected Russian quotations, names, and inflections to preserve their reading in context. Examples include the following.
+
+- Russian inflections and glosses such as `цифровой`, `цифровых`, `центнеров`, `абзацом`, `абзаце`, `функций`, `инфекций`, `тенденциозный`, and `конфиденциального`.
+- Titles and phrases such as `Принципы составления…`, `Большая Советская Энциклопедия`, `Строительные конструкции`, `Концепция федеральных государственных стандартов общего образования`, `земская фракция`, `Царь голод`, and `Комсомолец Татарии`.
+- Names such as the street name `Центральная`, `Центросоюз`, `Горьковская дирекция тяги`, `ГОСУДАРСТВЕННАЯ ЖИЛИЩНАЯ ИНСПЕКЦИЯ`, and `Красный доброволец`. The quoted German publication name ending in `корреспонденц` also keeps its reviewed `ts`.
+
+The legal term `принципал` and its source variant `принципиал` in that sense retain `ts`. The ordinary `принцип` family uses `prinsip` and `prinsibı`.
+
 ### Cyrillic `ц` in abbreviations
 
-We write `TS` for `Ц` in an uppercase abbreviation stem and preserve that casing when a lowercase suffix follows, as in `МФЦга → MFTSğa` and `ЦКлары → TSKları`. This keeps the stem consistent across forms and follows the convention of capitalizing both letters of a digraph in an all-uppercase word. [Tatar romanization table](https://geonames.nga.mil/geonames/GNSSearch/GNSDocs/romanization/TABLE_OF_CORRESPONDENCES_FOR_TATAR.pdf) · [GOST §5.3.4](https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/16/gost_r_7_0_34-2014_natsionalnyy_standart_rossiyskoy.html)
+We write both letters of `TS` in uppercase abbreviation stems, including before lowercase Tatar endings. This keeps the identifier recognizable across forms, as in `МФЦга → MFTSğa` and `ЦКлары → TSKları`. The model identifier `Ц20 → Ts20` keeps its reviewed spelling. [Tatar romanization table](https://geonames.nga.mil/geonames/GNSSearch/GNSDocs/romanization/TABLE_OF_CORRESPONDENCES_FOR_TATAR.pdf) · [GOST §5.3.4](https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/16/gost_r_7_0_34-2014_natsionalnyy_standart_rossiyskoy.html)
 
 Covered abbreviations are `МФЦ → MFTS`, `ТЭЦ → TETS`, `ЦК → TSK`, `ЦКС → TSKS`, `ЦВР → TSVR`, and the abbreviation stems in `ЦНИИгеолнеруд → TSNİİgeolnerud` and `ТатЦИК → TatTSİK`.
 
+In reviewed initialisms, `ЦС` gives `TSS` because `Ц` contributes uppercase `TS` and `С` contributes its own `S`. This follows the same capitalization convention as `Я → YA`. The reviewed forms are `ВЦСПС → VTSSPS`, `ВЦСПСның → VTSSPSnıñ`, `ЦСУ → TSSU`, `КЦСР → KTSSR`, and `ЦСКА → TSSKA`. [Unicode CLDR’s Russian romanization rules](https://github.com/unicode-org/cldr/blob/main/common/transforms/Russian-Latin-BGN.xml)
+
 ### Doubled Cyrillic `ц`
 
-We keep both letters of a consecutive `цц` in the source and transliterate the pair as a single `ts`. Examples include `пицца → pitsa`, `Гоцци → Gotsi`, `Ниццада → Nitsada`, and the retained typo `инвестицция → investitsiä`.
+We keep both Cyrillic letters in consecutive `цц` and write one Latin `ts`. The same convention covers common words, names, and retained typos, as in `пицца → pitsa`, `Гоцци → Gotsi`, `Ниццада → Nitsada`, and `инвестицция → investitsiä`.
 
 ### Cyrillic `я` and `ю` in abbreviations
 
@@ -139,6 +195,8 @@ We use the organization’s official Latin acronym in `ЮНЕСКО → UNESCO` 
 - **`Данияр` exception.** We keep the glide and back vowel in `Данияр → Daniyar`, following the published spelling of Данияр Мөштәри. The uppercase form is `ДАНИЯР → DANİYAR`. [Kazan Federal University proceedings](https://kpfu.ru/staff_files/F_778481143/MAT_EDU_.2023.pdf)
 - We write `Аллаһияр → Allahiar` with compact `ia`, following the spelling for the Central Asian poet in the Mardzhani Institute paper. The same stem appears in `Аллаһиярның → Allahiarnıñ` and `Аллаһиярда → Allahiarda`. [Mardzhani Institute paper](https://xn--80aimpg.xn--80aagie6cnnb.xn--p1ai/uploads/libraries/original/473e069a0f6837666d7610b1080efe7a7b9e29d6.pdf?1452510975=)
 - We use compact `iä` in `Ахиярова → Axiärova` and `Әхиярова → Äxiärova`, preserving the written initial vowel. The `Diärov` stem also uses compact `iä` across `Дияров → Diärov`, `Диярова → Diärova`, and `Диярова-Әхмәтова → Diärova-Äxmätova`.
+- Other reviewed personal names with compact `iä` include `Диянов → Diänov`, `Мөхәммәдияров → Möxämmädiärov`, `Махиянова → Maxiänova`, and `Кияметдин → Kiämetdin`.
+- In `Мияссәр → Miässär` and the street name `Мияссаров → Miässarov`, we use compact `iä` and preserve the written vowels in `-ссәр` and `-ссаров`. [Municipal document on the street in Урыссу](https://pravo.tatarstan.ru/tat/file/npa/2025-10/1693540/npa_ta_1693544.pdf)
 - We use the same compact `iä` in the given name `Гафият → Ğafiät` and in the surnames `Гафиятов → Ğafiätov` and `Гафиятуллин → Ğafiätullin`. Feminine and inflected forms keep the same stem, as in `Гафиятуллина → Ğafiätullina` and `Гафиятуллинга → Ğafiätullinğa`. The dative `Гафиятовка → Ğafiätovqa` keeps `-ov` and adds the reviewed Tatar suffix `-qa`.
 - We use compact `iä` throughout the `Гатият` name group, including `Гатият → Ğatiät`, `Гатиятов → Ğatiätov`, `Гатиятулла → Ğatiätulla`, and `Гатиятуллина → Ğatiätullina`. Initials keep their original punctuation, as in `Х.Х.Гатиятов → X.X.Ğatiätov`.
 - We also use compact `iä` throughout the `Гыйният` name group, as in `Гыйният → Ğıyniät`, `Гыйниятова → Ğıyniätova`, `Гыйниятовның → Ğıyniätovnıñ`, and `Гыйниятуллин → Ğıyniätullin`.
@@ -156,6 +214,8 @@ We use the organization’s official Latin acronym in `ЮНЕСКО → UNESCO` 
 - We carry the reviewed surname stem into feminine, inflected, and compound forms where we have established the relationship. For example, `Галиев → Ğaliyev`, `Галиева → Ğaliyeva`, `Галиевләр → Ğaliyevlär`, and `Идрисов-Галиев → İdrisov-Ğaliyev` retain the same `Ğaliyev` stem, including `v` before the Tatar ending.
 
 ### Place names
+
+We keep `Kama` across reviewed forms of the river name and the city name `Түбән Кама`, as in `Камага → Kamağa`, `Каманың → Kamanıñ`, and `Түбән Камадагы → Tübän Kamadağı`.
 
 In `Зөя-Свияжски → Zöyä-Sviyajski`, we preserve both names for the place and the printed hyphen. The second part uses the same `iya` as the reviewed standalone form `Свияжски → Sviyajski`. [Published source](https://tuganzhir.org/wp-content/uploads/2022/03/tuganzhir-N-1-2022.pdf)
 
