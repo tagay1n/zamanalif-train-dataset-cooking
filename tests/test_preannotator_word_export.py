@@ -1848,7 +1848,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("швейцарга", "şveysarğa"),
             ("швецарияның", "şvesariänıñ"),
             ("принциплары", "prinsipları"),
-            ("принципал", "printsipal"),
+            ("принципал", "prinsipal"),
             ("концерт", "konsert"),
             ("концертка", "konsertqa"),
             ("концерннарны", "konsernnarnı"),

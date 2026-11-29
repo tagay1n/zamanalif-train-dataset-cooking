@@ -124,9 +124,13 @@ We use §37 of the orthography draft as the basis for reviewed Tatar loans. It g
 
 Inside a name, `ts` also follows a consonant, as in `Машковцев → Maşkovtsev`, `Варенцов → Varentsov`, `Нагайцова → Nagaytsova`, and `Герцеговинада → Gertsegovinada`. The same stem appears in `Казанцев → Kazantsev` and `Казанцева → Kazantseva`.
 
-**German `tz` written as `тц`.** We write one `ts` in verified German names where the Cyrillic `тц` represents the single /ts/ sound of German `tz`. Examples are `Кратц → Krats`, `Гольвитцер → Golʼvitser`, `ПОППЕЛЬВИТЦ → POPPELʼVİTS`, and `ПУТЦИГЕР-НЕРУНГ → PUTSİGER-NERUNG`. The two Cyrillic spellings of Plötzensee give `Плётцензее → Plyotsenzeye` and `Плетцензее → Pletsenzeye`. [German orthography rules](https://grammis.ids-mannheim.de/rechtschreibung/6173) · [Kratz](https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++384af158-724c-4bfa-9d2d-2d85c8a64762) · [Plötzensee](https://www.gedenkstaette-ploetzensee.de/en/) · [Gollwitzer](https://iiif.deutsche-digitale-bibliothek.de/binary/d197f364-3333-430a-98d3-7aad17b37967.pdf) · [Poppelwitz](https://www.jordanowslaski.pl/miejscowosci-w-gminie/122) · [Putziger Nehrung](https://kpbc.umk.pl/Content/217065/PDF/Gromadzenie_POPC_007_33_HD_011.pdf)
+**`tz` written as `тц` in names.** We write one `ts` where Cyrillic `тц` represents the single /ts/ sound of `tz`. German examples are `Кратц → Krats`, `Гольвитцер → Golʼvitser`, `ПОППЕЛЬВИТЦ → POPPELʼVİTS`, and `ПУТЦИГЕР-НЕРУНГ → PUTSİGER-NERUNG`. [German orthography rules](https://grammis.ids-mannheim.de/rechtschreibung/6173) · [Kratz](https://www.gda.bayern.de/gvl/archive.xhtml?id=Vz++++++384af158-724c-4bfa-9d2d-2d85c8a64762) · [Gollwitzer](https://iiif.deutsche-digitale-bibliothek.de/binary/d197f364-3333-430a-98d3-7aad17b37967.pdf) · [Poppelwitz](https://www.jordanowslaski.pl/miejscowosci-w-gminie/122) · [Putziger Nehrung](https://kpbc.umk.pl/Content/217065/PDF/Gromadzenie_POPC_007_33_HD_011.pdf)
 
-Established Tatar name forms keep their reviewed spelling, as in `Франция → Fransiä`. When the source gives two names, we preserve both, as in `Сарытын (Царицын) → Sarıtın (Tsaritsın)`.
+For Plötzensee, we retain the Cyrillic spelling variants `Плётцензее → Plyotsenzeye` and `Плетцензее → Pletsenzeye`. The variant `Плецензее → Plyotsenzeye` shares the reviewed `yo` reading of `Плётцензее`. [Plötzensee Memorial](https://www.gedenkstaette-ploetzensee.de/en/)
+
+We also apply this reading to the French surname Huntziger, written `Хюнтцигер → Xyuntsiger`. [Bibliothèque nationale de France](https://catalogue.bnf.fr/ark:/12148/cb12472389g) · [Pronunciation guide](https://fr.howtopronounce.com/french/charles-huntziger)
+
+Established Tatar name forms keep their reviewed spelling, as in `Франция → Fransiä`. The source variant `Францийәгә → Fransiyägä` keeps the same `s` and preserves the written `й` as `y`. When the source gives two names, we preserve both, as in `Сарытын (Царицын) → Sarıtın (Tsaritsın)`.
 
 **`ка` in names.** Use `ka` when `ка` belongs to the place name, as in `Цыбулевка → Tsıbulyovka`, `Мястковка → Myastkovka`, and `Демидовка → Demidovka`. Write the attached Tatar dative `-ка` as `-qa`, as in `Козинцевка → Kozintsevqa`, `Арцимовичка → Artsimoviçqa`, `Колокольцевка → Kolokolʼtsevqa`, and `Пфальцка → Pfalʼtsqa`.
 
@@ -142,6 +146,8 @@ Context distinguishes the personal name `Фриц → Frits` from the wartime co
 
 The same positions apply to scientific and medical loanwords. For example, `цефазолин → sefazolin`, `пинцетлар → pinsetlar`, and `марганец → marganes` use `s`. In `ципрофлоксацин → siprofloksatsin`, the second `ц` sits between vowels and takes `ts`.
 
+We keep the `s` of §37’s `цинк → sink` in `оцинкланган → osinklanğan` (“zinc-coated”). The prefix `о-` puts `ц` between vowels in the written form, and the derived word keeps the spelling of the `sink` stem.
+
 **When sources differ.** We follow the draft for `немец → nemes` and `абзац → abzas`. The draft gives `nemeslärne` in §57, and ANTAT records `nemets` and `abzats`. Carrying `s` through Tatar inflections gives each family one stem spelling, including before a vowel. [ANTAT on немец](https://suzlek.antat.ru/text.php?id=292423&sourname=30&kind=1) · [ANTAT on абзац](https://suzlek.antat.ru/text.php?id=294693&sourname=30&kind=1)
 
 The same stem spelling gives `принц → prins`, `принцессалар → prinsessalar`, `ранец → ranes`, and `броненосецында → bronenosesında`. ANTAT also gives `prins` and records `ranets` and `bronenosets`. The ship name `Принц Евгений` and the place names `СЛАНЕЦ` and `Дворец` keep `ts` in their corpus occurrences. [ANTAT on принц](https://suzlek.antat.ru/text.php?id=295204&sourname=30&kind=1) · [ANTAT on ранец](https://suzlek.antat.ru/text.php?id=293681&sourname=30&kind=1) · [ANTAT on броненосец](https://suzlek.antat.ru/text.php?id=289108&sourname=30&kind=1)
@@ -152,9 +158,15 @@ We use the same stem-final `s` for the naval terms `авионосецын → a
 
 At the join in `Таткультресурсцентр → Tatkulʼtresurssentr`, both `resurs` and `sentr` keep their `s`. We also repaired an OCR error in the source from `Немсц-фашист` to `Немец-фашист`, giving the established `Nemes-faşist`.
 
+Derived terms keep `центр → sentr` after a prefix or another stem. Examples are `европоцентризм → yevroposentrizm`, `педоцентристик → pedosentristik`, and `децентрализация → desentralizatsiä`. The second `ц` in `децентрализация` keeps its intervocalic `ts` in `-izatsiä`.
+
+Organization names in Tatar prose also keep `sentr`, as in `Центросоюз → Sentrosoyuz`, `Татнефть-АЗС Центр → Tatneftʼ-AZS Sentr`, and `СИТИ-центр-2 → SİTİ-sentr-2`.
+
 **Source form.** We preserve written endings, joins, hyphens, and typos, as in `ММЧредакциясенең → MMÇredaksiäseneñ`, `про-дукция → pro-duksiä`, `кон-центрация → kon-sentratsiä`, and `коорупциягә → koorupsiägä`. Other reviewed letter choices carry through, including the two `е` readings in `проекция → proeksiä` and `проекциясе → proyeksiäse`.
 
 Reviewed `s` spellings carry through when a source stem is split (`Фран-ция → Fran-siä`), joined (`партконференция → partkonferensiä`), or recognizable in OCR (`циффрлы → siffrlı`).
+
+In `инциативасы → intsiativası` and `инциаторлары → intsiatorları`, we preserve the omission of `и` and keep the `ts` of the standard stems `инициатива` and `инициатор`, where `ц` is between vowels.
 
 The `s` spelling carries across `Швейцария → Şveysariä` and `Швецарияның → Şvesariänıñ`. The latter preserves the source spelling without `й`.
 
@@ -172,12 +184,18 @@ When `ц` gives `ts` and the following `с` gives `s`, we write `tss`. This pres
 
 **Contextual `ts`.** We retain `ts` in selected Russian quotations, names, and inflections to preserve their reading in context. Examples include the following.
 
-- Russian inflections and glosses such as `цифровой`, `цифровых`, `центнеров`, `абзацом`, `абзаце`, `функций`, `инфекций`, `тенденциозный`, and `конфиденциального`.
+- Russian inflections in quotations and titles, such as `цифровой`, `цифровых`, `центнеров`, and `инфекций`.
 - Titles and phrases such as `Принципы составления…`, `Большая Советская Энциклопедия`, `Строительные конструкции`, `Концепция федеральных государственных стандартов общего образования`, `земская фракция`, `Царь голод`, and `Комсомолец Татарии`.
-- Names such as the street name `Центральная`, `Центросоюз`, `Горьковская дирекция тяги`, `ГОСУДАРСТВЕННАЯ ЖИЛИЩНАЯ ИНСПЕКЦИЯ`, and `Красный доброволец`.
+- Names such as the street name `Центральная`, `Горьковская дирекция тяги`, `ГОСУДАРСТВЕННАЯ ЖИЛИЩНАЯ ИНСПЕКЦИЯ`, and `Красный доброволец`.
 - German newspaper titles retain `ts` in `Цейтунг → Tseytung`, `Националь-цейтунг → Natsionalʼ-tseytung`, and the title ending in `корреспонденц → korrespondents`.
 
-The legal term `принципал` and its source variant `принципиал` in that sense retain `ts`. The ordinary `принцип` family uses `prinsip` and `prinsibı`.
+**Short glosses in Tatar prose.** A Russian gloss explaining a Tatar word or phrase follows the same positional rules as a loanword. Examples include `бәя (цена) → bäyä (sena)` and `сарыкчылык фермасы (овцеводческая ферма) → sarıqçılıq ferması (ovsevodçeskaya ferma)`. Other reviewed forms include `жрец → jres`, `щипцы → şçipsı`, and `функций → funksiy`.
+
+**Russian endings in mixed Tatar phrases.** We keep the written endings and use initial `s` in `цельной каннан тыш → selʼnoy qannan tış`, `целевом укытуда → selevom uqıtuda`, and `ценностных → sennostnıx`. The `ц` after `н` also gives `s` in `конфиденциального → konfidensialʼnogo`. In `оценками → osenkami`, we carry the `s` of `цен-` through the prefix `о-`.
+
+The stem `абзац → abzas` keeps its `s` before Russian endings in Tatar clauses, as in `абзацом → abzasom` and `абзаце → abzase`.
+
+The legal term `принципал → prinsipal` follows §37’s `s` after `н`. The same spelling carries into `принципалга → prinsipalğa` and the source variant `принципиал → prinsipial`. The ordinary `принцип` family uses `prinsip` and `prinsibı`.
 
 ### Cyrillic `ц` in abbreviations
 
@@ -185,11 +203,17 @@ We write both letters of `TS` in uppercase abbreviation stems, including before 
 
 Covered abbreviations are `МФЦ → MFTS`, `ТЭЦ → TETS`, `ЦК → TSK`, `ЦКС → TSKS`, `ЦВР → TSVR`, `ВЦИК → VTSİK`, and the abbreviation stems in `ЦНИИгеолнеруд → TSNİİgeolnerud` and `ТатЦИК → TatTSİK`.
 
+We restored `Цодны` to `ЦОДны` (“data centre” with a Tatar accusative ending) using the capitalization in the parallel Tatar specification. The Latin form `TSODnı` keeps the initialism uppercase and the suffix lowercase. [Tatar specification](https://vysokaya-gora.tatarstan.ru/file/pub/pub_ta_2013657.pdf) · [Russian specification](https://pestreci.tatarstan.ru/file/pub/pub_ta_1990913.pdf)
+
 In reviewed initialisms, `ЦС` gives `TSS` because `Ц` contributes uppercase `TS` and `С` contributes its own `S`. This follows the same capitalization convention as `Я → YA`. The reviewed forms are `ВЦСПС → VTSSPS`, `ВЦСПСның → VTSSPSnıñ`, `ЦСУ → TSSU`, `КЦСР → KTSSR`, and `ЦСКА → TSSKA`. [Unicode CLDR’s Russian romanization rules](https://github.com/unicode-org/cldr/blob/main/common/transforms/Russian-Latin-BGN.xml)
 
 We write `центнер → sentner` in Tatar. Where an inventory uses `ц` for that unit, its short form follows the same initial `s`, as in `150 ц → 150 s`. The quantity and spacing are preserved. The inventory context identifies the unit.
 
+The frequency abbreviation follows `герц → gers`. We write `50 Гц → 50 Gs`, preserving the quantity, spacing, and case.
+
 The reviewed road table uses `ц/б` for cement concrete. We write `s/b`, carrying over the initial `s` of `цемент → sement` and preserving the slash.
+
+In price formulas, `ц` stands for `цена` and takes the same `s` as in `ценалары → senaları`. We write `Сбц → Sbs` for base vegetation prices and `РЦ → RS` for the estimated market price per square metre of housing, preserving the case of each label. [Vegetation compensation formula](https://pravo.tatarstan.ru/file/npa/2021-09/835604/npa_835605.pdf) · [Housing price formula](https://almetyevsk.tatarstan.ru/file/almetyevsk/File/%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D0%B0%20%281%29%286%29.pdf)
 
 ### Doubled Cyrillic `ц`
 

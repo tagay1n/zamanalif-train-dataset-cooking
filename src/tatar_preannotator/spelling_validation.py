@@ -24,6 +24,42 @@ from .word_export import (
 
 WORD_SPELLING_EXCEPTIONS = {
     "герцог": {"gersog"},
+    "дворецкий": {"dvoreskiy"},
+    "турецки": {"tureski"},
+    "долгунец": {"dolgunes"},
+    "чернорезец": {"çernorezes"},
+    "жрец": {"jres"},
+    "чудотворец": {"çudotvores"},
+    "щипцы": {"şçipsı"},
+    "закольцовка": {"zakolʼsovka"},
+    "цена": {"sena"},
+    "францийәгә": {"fransiyägä"},
+    "овцеводческая": {"ovsevodçeskaya"},
+    "оцинкланган": {"osinklanğan"},
+    "доксициклин": {"doksisiklin"},
+    "европоцентризм": {"yevroposentrizm"},
+    "педоцентристик": {"pedosentristik"},
+    "децентрализация": {"desentralizatsiä"},
+    "академцентр": {"akademsentr"},
+    "камгэсстройцентр": {"kamgesstroysentr"},
+    "камгэс-стройцентр": {"kamges-stroysentr"},
+    "геоцентр": {"geosentr"},
+    "энергоцентр": {"energosentr"},
+    "цельной": {"selʼnoy"},
+    "целевом": {"selevom"},
+    "оценками": {"osenkami"},
+    "автомобиль-мотоциклет": {"avtomobilʼ-motosiklet"},
+    "мотоцикл": {"motosikl"},
+    "мотоциклда": {"motosiklda"},
+    "мотоциклет": {"motosiklet"},
+    "мотоциклистлар": {"motosiklistlar"},
+    "мотоциклистларының": {"motosiklistlarınıñ"},
+    "мотоцикллар": {"motosikllar"},
+    "мотоциклны": {"motosiklnı"},
+    "мотоциклчылар": {"motosiklçılar"},
+    "мотоциклчыларның": {"motosiklçılarnıñ"},
+    "мотоциклы": {"motosiklı"},
+    "мотоциклын": {"motosiklın"},
     "актер": {"aktyor"},
     "зачет": {"zaçyot"},
     "зачет-ларга": {"zaçyot-larğa"},
@@ -586,13 +622,16 @@ WORD_SPELLING_EXCEPTIONS = {
     "эффективлыгына": {"effektivlığına"},
 }
 OCCURRENCE_SPELLING_EXCEPTIONS = {
-    # In these verified German names, Cyrillic тц represents one /ts/ sound.
+    # In these verified names, Cyrillic тц represents one /ts/ sound.
     ("sent_000113", 15, "Кратц"): {"krats"},
     ("sent_000342", 3, "Плётцензее"): {"plyotsenzeye"},
     ("sent_000838", 28, "ПОППЕЛЬВИТЦ"): {"poppelʼvits"},
     ("sent_001621", 7, "ПУТЦИГЕР-НЕРУНГ"): {"putsiger-nerung"},
     ("sent_002395", 4, "Плетцензее"): {"pletsenzeye"},
     ("sent_003706", 3, "Гольвитцер"): {"golʼvitser"},
+    ("sent_020976", 22, "Хюнтцигер"): {"xyuntsiger"},
+    # This source variant keeps the reviewed yo reading of Plötzensee.
+    ("sent_005757", 4, "Плецензее"): {"plyotsenzeye"},
     # The historical quotation joins borrowed stems with native алпавытлар.
     ("sent_000596", 9, "Полицейскийләр-алпавытлар-капиталистлар"):
         {"politseyskiylär-alpawıtlar-kapitalistlar"},
@@ -612,12 +651,17 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_000624", 31, "фрицларны"): {"frislarnı"},
     ("sent_008716", 36, "фриц"): {"fris"},
     ("sent_000381", 27, "е"): {"e"},
+    # The temperature scale follows the Swedish initial s in Celsius.
+    ("sent_000855", 28, "Цельсий"): {"selʼsiy"},
     # The inventory uses ц as the abbreviation for sentner.
     ("sent_000871", 23, "ц"): {"s"},
     ("sent_000871", 27, "ц"): {"s"},
     ("sent_000871", 28, "ц"): {"s"},
     ("sent_000871", 39, "ц"): {"s"},
     ("sent_000871", 40, "ц"): {"s"},
+    # The hertz symbol carries over the reviewed s in герц → gers.
+    ("sent_001123", 11, "Гц"): {"gs"},
+    ("sent_001123", 21, "Гц"): {"gs"},
     ("sent_001132", 28, "плюcлы"): {"plyuslı"},
     # Company abbreviations for гавами акционерлык җәмгыяте.
     ("sent_001575", 9, "ГАҖ"): {"ğac"},
@@ -626,11 +670,16 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     # The road table shortens цементобетон to ц/б.
     ("sent_001965", 33, "ц/б"): {"s/b"},
     ("sent_001965", 38, "ц/б"): {"s/b"},
+    # These price labels carry over the initial s of цена in Tatar.
+    ("sent_009906", 24, "Сбц"): {"sbs"},
+    ("sent_021134", 0, "РЦ"): {"rs"},
+    ("sent_025317", 0, "РЦ"): {"rs"},
+    # This Russian-form modifier is embedded in a Tatar phrase.
+    ("sent_013040", 22, "ценностных"): {"sennostnıx"},
     # Repairing the genitive ending preserves the Russian stem Moskva.
     ("sent_002310", 9, "туры-Москваның"): {"turı-Moskvanıñ"},
-    # The Russian book title and the legal principal term retain ts.
+    # The Russian book title retains ts.
     ("sent_005164", 21, "Принципы"): {"printsipı"},
-    ("sent_021092", 2, "принципиал"): {"printsipial"},
     # Russian book titles retain ts in the encyclopedia family.
     ("sent_002801", 3, "Энциклопедия"): {"entsiklopediä"},
     ("sent_002801", 8, "энциклопедический"): {"entsiklopediçeskiy"},
@@ -646,46 +695,27 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     # Russian engineering titles retain ts in конструкции.
     ("sent_001121", 25, "конструкции"): {"konstruktsii"},
     ("sent_001121", 29, "конструкции"): {"konstruktsii"},
-    # Three Russian passages retain ts in these otherwise reviewed families.
+    # Russian passages retain ts in these otherwise reviewed families.
     ("sent_005129", 7, "фракция"): {"fraktsiä"},
     ("sent_006745", 35, "ИНСПЕКЦИЯ"): {"inspektsiä"},
-    ("sent_029959", 29, "функций"): {"funktsiy"},
     # The Russian medical reference and railway organization retain ts.
     ("sent_003376", 34, "инфекций"): {"infektsiy"},
     ("sent_008358", 12, "дирекция"): {"direktsiä"},
-    # The Russian gloss for гарзый фасәд retains ts.
-    ("sent_001593", 39, "тенденциозный"): {"tendentsioznıy"},
     # Russian and German forms retain their reviewed ts readings.
     ("sent_000649", 17, "Концепция"): {"kontseptsiä"},
     ("sent_005914", 2, "корреспонденц"): {"korrespondents"},
-    ("sent_007499", 18, "конфиденциального"): {"konfidentsialʼnogo"},
-    ("sent_017725", 25, "конфиденциального"): {"konfidentsialʼnogo"},
-    # The Russian inflections in these passages retain ts.
-    ("sent_017309", 2, "абзацом"): {"abzatsom"},
-    ("sent_017725", 7, "абзаце"): {"abzatse"},
-    ("sent_017725", 10, "абзаце"): {"abzatse"},
-    ("sent_022555", 2, "абзацом"): {"abzatsom"},
-    # Russian names and the quoted historical term retain ts.
-    ("sent_004706", 13, "Доброволец"): {"dobrovolets"},
+    # Russian names in these passages retain ts.
     ("sent_008401", 38, "доброволец"): {"dobrovolets"},
-    ("sent_010709", 18, "Комсомолец"): {"komsomolets"},
-    ("sent_012512", 11, "Доброволец"): {"dobrovolets"},
     ("sent_013582", 5, "Комсомолец"): {"komsomolets"},
     ("sent_015837", 27, "Комсомолец"): {"komsomolets"},
     ("sent_016141", 19, "Комсомолец"): {"komsomolets"},
-    ("sent_020834", 20, "инородец"): {"inorodets"},
     ("sent_023830", 35, "комсомолец"): {"komsomolets"},
     ("sent_028989", 0, "Комсомолец"): {"komsomolets"},
     # The place and ship names keep their reviewed ts readings.
     ("sent_002465", 13, "СЛАНЕЦ"): {"slanets"},
     ("sent_002591", 13, "Принц"): {"prints"},
     # Russian names, quotations, and address text retain their reviewed ts.
-    ("sent_000172", 18, "Центр"): {"tsentr"},
-    ("sent_000646", 31, "Центр"): {"tsentr"},
-    ("sent_003688", 14, "СИТИ-центр-2"): {"siti-tsentr-2"},
     ("sent_011011", 30, "центров"): {"tsentrov"},
-    ("sent_016254", 21, "центр"): {"tsentr"},
-    ("sent_027943", 27, "централизм"): {"tsentralizm"},
     # The alternation labels follow китап — китабы and ак — агы.
     ("sent_006165", 5, "п-к"): {"p-q"},
     ("sent_006165", 7, "б-г"): {"b-ğ"},
