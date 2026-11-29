@@ -306,11 +306,10 @@ pro{{E_GLIDE|plain=e|glide=ye}}kt
 ```
 
 `E_GLIDE` remains readable for those legacy stored reviews (`plain` and
-`glide` resolve normally), but is not active for new conversions. Eligible
-Cyrillic `ие` deterministically becomes `iye`: the `проект` family uses
-`proyekt`, and `тиеш` uses `tiyeş`. Exact surname endings `-иев`, `-иева`,
-`-әев`, and `-әева` retain their established spelling; longer derived forms do
-not (`Дмитриевка -> Dmitriyevka`).
+`glide` resolve normally), but is not active for new conversions. Write
+Cyrillic `ие` as `ie`, as in `тиеш -> tieş`, `Нуриев -> Nuriev`, and
+`Дмитриевка -> Dmitrievka`. The `ое` in `проект -> proyekt` follows its
+separate convention.
 
 The command writes 500-task batch files such as
 `project_catchall_batch_001_of_004.json`,

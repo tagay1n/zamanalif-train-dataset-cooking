@@ -2319,10 +2319,23 @@ def _next_char(word: str, index: int) -> str:
 
 def _surname_sequence_conversion(word: str, index: int) -> tuple[str, int] | None:
     # Keep the reviewed surname stem before Tatar suffixes.
-    if index == 0 and word.startswith("кияев"):
-        return "kiyayev", len("кияев")
-    # Exact surname endings are established lexical exceptions.  Do not apply
-    # them to longer derived forms such as Дмитриевка.
+    if index == 0:
+        for source, target in (
+            ("кияев", "kiyayev"),
+            ("вәлиев", "wäliev"),
+            ("габделвәлиев", "ğabdelwäliev"),
+            ("шәвәлиев", "şäwäliev"),
+            ("корбангалиев", "qorbanğaliev"),
+            ("гыймадиев", "ğıymadiev"),
+            ("гыйльмиев", "ğıylmiev"),
+            ("мингалиев", "minğaliev"),
+            ("миңнегалиев", "miñneğaliev"),
+            ("дәүләтгильдиев", "däwlätğildiev"),
+            ("дәүлэтгильдиев", "däwletğildiev"),
+        ):
+            if word.startswith(source):
+                return target, len(source)
+    # Exact surname endings preserve v. Longer forms use their own stem rules.
     if index and word[index:] not in {"иева", "әева", "иев", "әев"}:
         return None
     for cyrillic, latin in (
@@ -2510,9 +2523,7 @@ def _ya_conversion(word: str, index: int, label: str) -> str:
 def _e_conversion(word: str, index: int, label: str) -> str:
     previous = word[index - 1] if index > 0 else ""
     if previous == "и":
-        # New conversions render eligible Cyrillic ие explicitly as iye.
-        # Exact surname endings were consumed before reaching this branch.
-        return "ye"
+        return "e"
     if previous == "ү":
         return "e"
     if previous in {"ь", "ъ"}:

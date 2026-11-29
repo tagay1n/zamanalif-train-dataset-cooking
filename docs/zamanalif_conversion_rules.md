@@ -28,12 +28,9 @@ Written endings are preserved. Internal sequences such as `әдәбият -> äd
 use their lexical spelling. Russian `я` after a consonant follows the separate
 rule illustrated by `Таня -> Tanya`.
 
-For new conversions, eligible Cyrillic `ие` is likewise deterministic: it is
-written `iye`, including `проект -> proyekt`, `тиеш -> tiyeş`, and
-`Дмитриевка -> Dmitriyevka`. The exact surname endings `-иев`, `-иева`,
-`-әев`, and `-әева` keep their established spelling (for example,
-`Нуриев -> Nuriev`); the exception does not extend to longer derived forms.
-This deliberately differs from ANTAT's `proekt` and the PDF's `tieş`.
+Following §33 of the reference PDF, write Cyrillic `ие` as `ie`, as in
+`тиеш -> tieş`, `Нуриев -> Nuriev`, and `Дмитриевка -> Dmitrievka`.
+The separate sequence `ое` in `проект -> proyekt` keeps its reviewed glide.
 `E_GLIDE` is only retained to read and resolve legacy stored reviews; it is not
 an active DSL choice or Label Studio project for new annotation tasks.
 
@@ -267,7 +264,7 @@ Training export's punctuation check accepts their omission in Zamanalif, as in
 `дөнья\u00ADдан -> dönyadan`, while preserving the exact Cyrillic source.
 
 Dotted initials joined to a name retain source capitalization and periods in
-training export. Examples include `Ф.Ә.Ганиева -> F.Ä.Ğaniyeva`,
+training export. Examples include `Ф.Ә.Ганиева -> F.Ä.Ğanieva`,
 `К.Газим -> Q.Ğazim`, and `Х.Халиковның -> X.Xalikovnıñ`.
 
 The reviewed `Ф.Г.Галимуллин -> F.Ğ.Ğalimullin` follows the existing
@@ -312,10 +309,8 @@ components, for example `икееллыгы -> ikeyıllığı`,
 validator accepts the eight exact reviews, including `жедееллыкта -> jedeyıllıqta`
 with its written initial consonant.
 
-Sixteen Project 59 surname reviews explicitly use `iye` in `-иев` or `-иева`,
-for example `шагалиев -> şağaliyev` and `гарәфиева -> ğaräfiyeva`. The spelling
-validator accepts the exact reviewed pairs. The default surname convention
-still supplies the initial annotation suggestions.
+The compact `ie` rule applies to reviewed surnames, including the Project 59
+forms `шагалиев -> şağaliev` and `гарәфиева -> ğaräfieva`.
 
 The spelling validator also accepts the reviewed `eye` in
 `галеев -> ğaleyev`, `камбеева -> qambeyeva`, `кыдыкеева -> qıdıkeyeva`, and
@@ -323,9 +318,9 @@ The spelling validator also accepts the reviewed `eye` in
 
 Project 59 reviews retain surname-final `v` before the Tatar dative
 `-ка -> -qa`, as in `искәндәровка -> iskändärovqa` and
-`шәймиевка -> şäymiyevqa`. The spelling validator accepts the exact
+`шәймиевка -> şäymievqa`. The spelling validator accepts the exact
 reviewed pairs. It also accepts reviewed `v` before other Tatar endings,
-as in `галиевне -> ğaliyevne` and `гариповларга -> ğaripovlarğa`.
+as in `галиевне -> ğalievne` and `гариповларга -> ğaripovlarğa`.
 
 The spelling validator accepts the 17 exact Project 59 reviews with
 `-ayev` or `-ıyev`, including `Гыймаев -> Ğıymayev`,
@@ -490,7 +485,7 @@ The validator accepts both exact pairs.
 
 The joined place name `Кошкиавыл -> Koşkiawıl` retains the reviewed component
 spellings `Koşki` and `awıl` and the written boundary. In `sent_022606`,
-the repaired `Корбангалиев` uses the existing `Korbanğaliev` review, and
+the repaired `Корбангалиев` uses the reviewed family spelling `Qorbanğaliev`, and
 the repaired `Курмаев` uses the occurrence spelling `Kurmayev`.
 
 The full invocation `Әгууҙү -> Äğuuzü` in `sent_016121` keeps its written
@@ -687,8 +682,8 @@ Words containing these letters deserve converter analysis:
 - `ю`: native back-vowel `yu`, native front-vowel `yü`, after `и` is `iü`,
   loanword usually `yu`.
 - `е`: initial native back-vowel `yı`, initial native front-vowel `ye`,
-  internal native after consonant `e`, after eligible `и` `ye` (so `ие -> iye`). Loanword behavior needs
-  review.
+  internal native after a consonant `e`, and after `и` plain `e` in both
+  branches (`ие -> ie`). Review other loanword cases in context.
 - `ц` defaults to `ts` and uses `s` in reviewed families, as in `цирк → sirk`
   and `станция → stansiä`. Both origin branches use these spellings. Consecutive
   `цц` collapses to one `ts`, as in `пицца → pitsa`. For a compound with

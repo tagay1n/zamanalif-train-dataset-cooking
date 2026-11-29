@@ -43,13 +43,9 @@ letters follow ordinary routing; hamza alone does not require review.
   `reviewed_words`, do not export it again.
 - **Contextual homonyms.** Effective homonyms are excluded from every dictionary
   project, including catchall.
-- **Eligible `ие`.** New conversions deterministically write `ие` as `iye`,
-  including `проект -> proyekt` and `тиеш -> tiyeş`; former candidates follow
-  ordinary routing, normally `catchall`. Exact surname endings `-иев`,
-  `-иева`, `-әев`, and `-әева` retain their established spellings, but not
-  longer derived forms such as `Дмитриевка -> Dmitriyevka`. `E_GLIDE` remains
-  readable only in existing stored reviews and is never generated for a new
-  task or focused project.
+- **`ие`.** Write `ie` in words, surnames, and their derived forms, as in
+  `тиеш -> tieş` and `Дмитриевка -> Dmitrievka`. Review tasks follow ordinary
+  routing. `E_GLIDE` remains readable in legacy stored reviews.
 - **Origin-independent words.** If native and Russian-loanword conversion
   branches produce the same Zamanalif result, skip the word because origin
   annotation cannot change the target text.

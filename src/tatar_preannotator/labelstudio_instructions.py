@@ -65,8 +65,8 @@ CATCHALL_GUIDANCE = (
     ),
     (
         "е",
-        "may be ye, yı, or e depending on position and word type; eligible ие is deterministically iye",
-        ("егет → yeget", "ел → yıl", "проект → proyekt", "тиеш → tiyeş"),
+        "may be ye, yı, or e depending on position and word type; ие is written ie",
+        ("егет → yeget", "ел → yıl", "проект → proyekt", "тиеш → tieş"),
     ),
     (
         "я",
@@ -155,9 +155,9 @@ def _focus(project_key: str, rule_ids: Iterable[str]) -> str:
             "  <p>Russian soft sign + о is deterministic: <b>ьо → ʼo</b>. "
             "Neither ʼyo nor omission is an active alternative; words with other "
             "conditional letters still follow ordinary catch-all review.</p>\n"
-            "  <p>Eligible Cyrillic <b>ие</b> is deterministically <b>iye</b> "
-            "in new conversions, including the проект family. Exact surname endings "
-            "-иев, -иева, -әев, and -әева retain their established spellings.</p>\n"
+            "  <p>Write Cyrillic <b>ие</b> as <b>ie</b> in words and surnames, "
+            "including derived forms, as in тиеш → tieş and Дмитриевка → Dmitrievka. "
+            "The separate <b>ое</b> sequence in проект → proyekt keeps y.</p>\n"
             "</section>"
         )
 

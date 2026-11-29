@@ -620,15 +620,17 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("килүе", "N"), "kilüe")
         self.assertEqual(convert_for_annotation("пьеса", "N"), "pyesa")
 
-    def test_ie_glide_is_deterministic_for_new_conversion(self) -> None:
+    def test_ie_is_compact_in_new_conversion(self) -> None:
         cases = [
-            ("тиеш", "N", "tiyeş"), ("тиен", "N", "tiyen"),
-            ("мие", "N", "miye"), ("задание", "RL", "zadaniye"),
-            ("имение", "RL", "imeniye"), ("приемник", "RL", "priyemnik"),
-            ("ориенталистика", "RL", "oriyentalistika"),
-            ("Дмитриевка", "RL", "Dmitriyevka"),
-            ("ПРОЕКТ", "RL", "PROYEKT"), ("Тиеш", "N", "Tiyeş"),
-            ("иение", "RL", "iyeniye"),
+            ("тиеш", "N", "tieş"), ("тиен", "N", "tien"),
+            ("мие", "N", "mie"), ("задание", "RL", "zadanie"),
+            ("имение", "RL", "imenie"), ("приемник", "RL", "priemnik"),
+            ("ориенталистика", "RL", "orientalistika"),
+            ("Дмитриевка", "RL", "Dmitrievka"),
+            ("ПРОЕКТ", "RL", "PROYEKT"), ("Тиеш", "N", "Tieş"),
+            ("иение", "RL", "ienie"), ("бийе", "N", "biye"),
+            ("Вәлиев", "RL", "Wäliev"), ("Вәлиевнең", "N", "Wälievneñ"),
+            ("Галиевләр", "RL", "Galievlär"),
         ]
 
         for word, label, expected in cases:
@@ -752,10 +754,22 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("төен-төйнә", "N"), "töyen-töynä")
 
     def test_surname_v_endings_are_converted_as_v(self) -> None:
+        self.assertEqual(convert_for_annotation("гыймадиева", "RL"), "ğıymadieva")
+        self.assertEqual(convert_for_annotation("гыймадиевна", "RL"), "ğıymadievna")
+        self.assertEqual(convert_for_annotation("Гыйльмиев", "RL"), "Ğıylmiev")
+        self.assertEqual(convert_for_annotation("гыйльмиевнең", "N"), "ğıylmievneñ")
+        self.assertEqual(convert_for_annotation("Дәүләтгильдиевләр", "RL"), "Däwlätğildievlär")
+        self.assertEqual(convert_for_annotation("Дәүлэтгильдиевләр", "RL"), "Däwletğildievlär")
+        self.assertEqual(convert_for_annotation("Мингалиев", "RL"), "Minğaliev")
+        self.assertEqual(convert_for_annotation("Габделвәлиев", "RL"), "Ğabdelwäliev")
+        self.assertEqual(convert_for_annotation("Шәвәлиев", "RL"), "Şäwäliev")
+        self.assertEqual(convert_for_annotation("миңнегалиевага", "N"), "miñneğalievağa")
+        self.assertEqual(convert_for_annotation("Корбангалиев", "RL"), "Qorbanğaliev")
+        self.assertEqual(convert_for_annotation("корбангалиевне", "N"), "qorbanğalievne")
         self.assertEqual(convert_for_annotation("мәһдиев", "N"), "mähdiev")
         self.assertEqual(convert_for_annotation("әлмиев", "N"), "älmiev")
         self.assertEqual(convert_for_annotation("Нуриев", "RL"), "Nuriev")
-        self.assertEqual(convert_for_annotation("әлмиевкә", "N"), "älmiyewkä")
+        self.assertEqual(convert_for_annotation("әлмиевкә", "N"), "älmiewkä")
         self.assertEqual(convert_for_annotation("сәлимев", "N"), "sälimev")
         self.assertEqual(convert_for_annotation("юлдашев", "N"), "yuldaşev")
         self.assertEqual(convert_for_annotation("юлдашева", "N"), "yuldaşeva")
@@ -1968,7 +1982,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("перерожденецларга", "pererojdeneslarğa"),
             ("Республиканецлар", "Respublikaneslar"),
             ("черногорецларның", "çernogoreslarnıñ"),
-            ("бельгиецлар", "belʼgiyeslar"),
+            ("бельгиецлар", "belʼgieslar"),
             ("голландецлар", "gollandeslar"),
             ("крылец", "krıles"),
             ("доброволецлар", "dobrovoleslar"),

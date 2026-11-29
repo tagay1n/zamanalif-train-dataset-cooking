@@ -127,7 +127,7 @@ class TrainingExportTests(unittest.TestCase):
 
     def test_dotted_names_and_reviewed_sentences_keep_their_case(self) -> None:
         cases = (
-            ("Ф.Ә.Ганиева", "ф.ә.ганиева", "f.ä.ğaniyeva", "F.Ä.Ğaniyeva"),
+            ("Ф.Ә.Ганиева", "ф.ә.ганиева", "f.ä.ğanieva", "F.Ä.Ğanieva"),
             ("Х.Бәди-гый", "х.бәди-гый", "x.bädi-ğıy", "X.Bädi-ğıy"),
             ("галәмин.Уәссаләтү", "галәмин.уәссаләтү", "ğalämin.uässalätü", "ğalämin.Uässalätü"),
             ("әҗмәгыйн.Бөтен", "әҗмәгыйн.бөтен", "äcmäğıyn.böten", "äcmäğıyn.Böten"),
@@ -746,7 +746,7 @@ class TrainingExportTests(unittest.TestCase):
             self.assertEqual(_read_jsonl(output), [{
                 "id": "loanwords",
                 "cyrillic": source,
-                "zamanalif": "«obyektların», obyektlarnı, obyektlarına, obyektların, obyedineniyese.",
+                "zamanalif": "«obyektların», obyektlarnı, obyektlarına, obyektların, obyedineniese.",
             }])
 
     def test_reviewed_name_preserves_written_apostrophe_and_soft_sign(self) -> None:

@@ -56,22 +56,6 @@ def _uses_excluded_antat_native_uw_policy(cyrillic: str, expected: str) -> bool:
     return False
 
 
-def _uses_deterministic_ie_policy(cyrillic: str, expected: str) -> bool:
-    """Return whether ANTAT's compact ie/proekt conflicts with dataset policy."""
-    folded = cyrillic.casefold()
-    # This is deliberately limited to the new explicit-glide policy, not a
-    # general waiver for ANTAT mismatches. Exact surname endings remain outside
-    # the policy because they preserve their established compact spelling.
-    return (
-        (folded.startswith("проект") and expected.casefold().startswith("proekt"))
-        or (
-            "ие" in folded
-            and not folded.endswith(("иев", "иева", "әев", "әева"))
-            and "ie" in expected.casefold()
-        )
-    )
-
-
 def _uses_retired_russian_dsl_policy(cyrillic: str, expected: str) -> bool:
     """Return whether Antat uses an alternative now made deterministic."""
     folded = cyrillic.casefold()
@@ -121,6 +105,9 @@ class AntatGoldReferenceTests(unittest.TestCase):
         for cyrillic, expected, headword, align_id in cases:
             expected = MIXED_VOWEL_POLICY_CASES.get((cyrillic, expected), expected)
             expected = compact_stem_iya(cyrillic, expected)
+            folded = cyrillic.casefold()
+            if "ийе" not in folded and folded.count("ие") == expected.count("iye"):
+                expected = expected.replace("iye", "ie")
             # The dataset's ц -> ts policy intentionally overrides Antat's
             # positional s spellings; those cases are covered by policy tests.
             if "ц" in cyrillic.casefold():
@@ -130,7 +117,7 @@ class AntatGoldReferenceTests(unittest.TestCase):
                 or _uses_excluded_antat_native_uw_policy(cyrillic, expected)
                 or _uses_retired_russian_dsl_policy(cyrillic, expected)
                 or _uses_deterministic_russian_soft_sign_o_policy(cyrillic, expected)
-                or _uses_deterministic_ie_policy(cyrillic, expected)
+                or (folded.startswith("проект") and expected.casefold().startswith("proekt"))
             ):
                 continue
             possible: set[str] = set()

@@ -29,12 +29,10 @@ is not an active annotation rule and no new conversion or export emits it.
 - Russian `ьо` always renders as `ʼo`; neither `ʼyo` nor omission is active.
   Former `ьо` words use ordinary routing and may still require catchall review
   because of other conditional letters.
-- Eligible Cyrillic `ие` always renders as `iye` in new conversions. This
-  includes the `проект` family (`проект -> proyekt`) and native forms such as
-  `тиеш -> tiyeş`. Exact surname endings `-иев`, `-иева`, `-әев`, and `-әева`
-  retain their established spellings; this exception does not cover longer
-  derived forms such as `Дмитриевка -> Dmitriyevka`. ANTAT `proekt` and the PDF
-  `tieş` are deliberately excluded by this narrow dataset policy.
+- Cyrillic `ие` renders as `ie` in new conversions, following §33 of the
+  reference PDF. Examples include `тиеш -> tieş`, `Нуриев -> Nuriev`, and
+  `Дмитриевка -> Dmitrievka`. The separate `ое` in `проект -> proyekt` keeps
+  its glide. `E_GLIDE` remains readable for legacy reviews.
 - `TS`, `RUS_SIGN`, `RUS_JOTATION`, and `RUS_SIGN_E` are retired: they are not
   registered DSL rules and old projects using them are unsupported.
 - `RL_Y`: removed as DSL. Cyrillic `ы` is always `ı`; an explicit following
