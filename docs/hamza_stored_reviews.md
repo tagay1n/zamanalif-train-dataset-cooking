@@ -8,7 +8,7 @@ Migration completed on 2026-10-07 at `10:21:32.966948 UTC`: all 114 database rev
 
 The converter was subsequently updated on 2026-10-07 to preserve hamza deterministically in all nine verified lexical spellings, including suffix forms and individual hyphenated components in both origin branches. Existing approved reviews remain authoritative and were not rewritten by this converter change.
 
-One separately approved review outside the 114 migrated rows still omits hamza: `иэтиляф` is stored as `itiläf`, while the updated native converter produces `iʼtiläf`. Training export continues to use that existing review.
+The later review of `иэтиляф`, outside the 114 migrated rows below, stores `iʼtiläf`. The historical Tatar spelling and the attested Ottoman reading support hamza in this stem.
 
 The stored DSL column retains the original values from before migration. A restorable backup of the original rows, including their timestamps, is in `data/hamza_reviews_before_preserve_20261007T102132966948Z.json` (local, ignored by Git).
 

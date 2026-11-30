@@ -2003,6 +2003,10 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("үзмәшгулмәшгул",), "üzmäşğülmäşğül"),
         (("үзмәшгул", "үзмәшгүл"), "üzmäşğül"),
         (("мәшгул", "мәшгүл"), "mäşğül"),
+        (("әүвәл",), "äüwäl"),
+        (("рабигыльәүвәл",), "rabiğıläüwäl"),
+        (("әфкяр",), "äfqär"),
+        (("көрьән",), "qörʼän"),
         (("кызылармеец",), "qızılarmeyes"),
         (("акгвардеец",), "aqgvardeyes"),
         (("акгвардейц",), "aqgvardeys"),
@@ -2078,12 +2082,12 @@ LOANWORD_MIXED_SUFFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
 # Verified loanword stems observed with an attached Tatar dative suffix.  Other
 # final -ка forms default to Russian stem k and remain editable in catchall.
 LOANWORD_FINAL_KA_SUFFIX_STEMS = frozenset(
-    {"алфавит", "архив", "вирус", "ишниязов", "каталог", "конус", "концерт", "мадияров", "цех"}
+    {"алфавит", "архив", "вирус", "ишниязов", "каталог", "конус", "концерт", "мадияров", "ризванов", "цех"}
 )
 
 
 # Only these verified lexical prefixes identify hamza. Ordinary э/ь/ъ do not.
-# The loanword branch already preserves ь/ъ in the last three families.
+# The loanword branch already preserves ь/ъ in the last four families.
 NATIVE_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
     ("иэтиляф", "ietilyäf", "iʼtiläf"),
     ("маэмай", "maemay", "maʼmay"),
@@ -2092,6 +2096,7 @@ NATIVE_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
     ("тәэсир", "täesir", "täʼsir"),
     ("мөэмин", "möemin", "möʼmin"),
     ("мәсьәлә", "mäsälä", "mäsʼälä"),
+    ("мәсьүл", "mäsül", "mäsʼül"),
     ("җөрьәт", "cörät", "cörʼät"),
     ("коръән", "qorän", "qorʼän"),
 )
@@ -2275,6 +2280,9 @@ def _surname_sequence_conversion(word: str, index: int) -> tuple[str, int] | Non
             ("вәлиев", "wäliev"),
             ("габделвәлиев", "ğabdelwäliev"),
             ("шәвәлиев", "şäwäliev"),
+            ("ризванов", "rizwanov"),
+            ("яушев", "yawşev"),
+            ("гилязов", "gilyazov"),
             ("корбангалиев", "qorbanğaliev"),
             ("гыймадиев", "ğıymadiev"),
             ("гыйльмиев", "ğıylmiev"),

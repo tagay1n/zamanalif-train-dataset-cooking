@@ -15,7 +15,7 @@ Each JSONL record has an `id`, the source sentence in `cyrillic`, and its plain-
 
 Our main reference is the July 2000 orthography draft in the PDF containing Tatarstan’s 1999 law on restoring the Latin-based Tatar alphabet (No. 2352). Section numbers in this card refer to the draft. The dataset follows its alphabet and core spelling rules. Where the draft leaves a case open or its spelling would obscure the written source or a name, the dataset uses the conventions below. The card may be updated as inconsistencies are corrected. [Reference PDF](<docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf>)
 
-Regular mappings include `ә → ä`, `ө → ö`, `ү → ü`, `җ → c`, `ң → ñ`, and `һ → h`. Sound, vowel harmony, and word origin also matter, as in `күл → kül`, `кул → qul`, `вак → waq`, and `вагон → vagon` (§§19–20, 30–31). The corpus contains many Russian, Arabic, and Persian loans. These are among the hardest words to convert because the spelling can depend on pronunciation and local context. Established stems carry through their inflections in `кәгазьләрдә → qäğäzlärdä`, `фигыле → fiğele`, `шигырьләр → şiğerlär`, and `мәшгульлек → mäşğüllek`. The same spelling applies to identifiable variants such as `Қәгазь → Qäğäz`.
+Regular mappings include `ә → ä`, `ө → ö`, `ү → ü`, `җ → c`, `ң → ñ`, and `һ → h`. Sound, vowel harmony, and word origin also matter, as in `күл → kül`, `кул → qul`, `вак → waq`, and `вагон → vagon` (§§19–20, 30–31). The many loanwords from Russian, Persian, and Arabic made annotation challenging. Choosing a Zamanalif spelling often required checking the Tatar pronunciation, vowel harmony, and how the word was used in context. Established stems carry through their inflections in `кәгазьләрдә → qäğäzlärdä`, `фигыле → fiğele`, `шигырьләр → şiğerlär`, and `мәшгульлек → mäşğüllek`. The same spelling applies to identifiable variants such as `Қәгазь → Qäğäz`.
 
 ## What the dataset preserves
 
@@ -26,8 +26,16 @@ Targets generally keep the source’s punctuation, whitespace, digits, and case,
 | Separators and doubled letters | Keep the written boundaries in `2нче → 2nçe`, `2-нче → 2-nçe`, `2 нче → 2 nçe`, and `съездда → syezdda` (§§58, 65, 69). Preserve the double consonant in `металл → metall` and `металллы → metalllı`. Doubled `ц` follows the separate rule below. |
 | Written `ы` and `ый` | Use `ı` and `ıy` to keep source `й` visible, including in `музыка → muzıka` (draft `muzıyka`, §33). Keep `шағыyr`, `ictimağıy`, and `möstäqıyl` across their word families, including `мөстәкыйльлек → möstäqıyllek` (draft `şağir`, `ictimaği`, and `möstäqil`, §§39, 75). |
 | Mixed vowel harmony | Keep written `а` and `ә` distinct, as in `үзидарә → üzidarä` and `үзидәрә → üzidärä`. The same principle gives `сәламәт → sälamät` and `гамәлгә → ğamälgä` (draft `sälämät` and `ğämälgä`, §39 and closing note). |
-| Soft sign and hamza | Use the modifier letter `ʼ` for hamza (`Коръән → Qorʼän`) and generally for `ь` in Russian loans and names (`автомобиль → avtomobilʼ`, `Нью-Йорк → Nʼyu-York`). The draft uses the apostrophe more selectively (§35). Some established Tatar stems omit the written soft sign, as in `Гыйльмиев → Ğıylmiev` and `мөстәкыйль → möstäqıyl`. |
+| Soft sign | Use the modifier letter `ʼ` for `ь` in most Russian loans and names (`автомобиль → avtomobilʼ`, `Нью-Йорк → Nʼyu-York`). The draft uses the apostrophe more selectively (§35). Some established Tatar stems omit the written soft sign, as in `Гыйльмиев → Ğıylmiev` and `мөстәкыйль → möstäqıyl`. |
 | Months and city endings | Apply the ordinary rules to the written forms. This gives `гыйнвар → ğıynwar`, `июнь → iyunʼ`, and `сентябрь → sentyabrʼ` (draft `ğinwar`, `iyün`, `sentäbr`, §40). Preserve `-ск` and `-ски` as written, as in `Томск → Tomsk` and `Томскида → Tomskida` (§62). |
+
+In the `әүвәл` family, we keep the written `ү` visible as `ü`, as in `әүвәл → äüwäl` and `әүвәлгеләрнең → äüwälgelärneñ`. The source variant `әввәлге → äwwälge` keeps its written double `в`.
+
+### Hamza
+
+Hamza is a glottal stop that can be hard to hear in everyday speech. Cyrillic can represent it with `э`, `ь`, or `ъ`, which also have other uses. We check the draft (§35) and pronunciation or historical spelling evidence for each stem, then carry `ʼ` through its inflections. The annotated stems include `иэтиляф → iʼtiläf`, `җөрьәт → cörʼät`, `Коръән → Qorʼän`, `мәсьәлә → mäsʼälä`, `мәсьүл → mäsʼül`, `мөэмин → möʼmin`, `тәэмин → täʼmin`, and `тәэсир → täʼsir`.
+
+In the Quran variants `Көрьән` and `Көрән`, we use `Qörʼän` to preserve the written `ө` and retain the name’s `q` and hamza. Context identifies the signless form. The color word `көрән` is `körän`.
 
 ## е, ё, and vowel sequences
 
@@ -54,6 +62,10 @@ Use `e`, `ye`, or `yı` according to the word, as in `белем → belem`, `е
 - **Back `a` with compact spelling** gives `макияж → makiaj`, `мияу-мияу → miaw-miaw`, `бадиян → badian`, and `Һәфтияк → Häftiak`. The last two retain the back vowel of the Persian forms.
 - **An explicit `y` in the stem** can reflect the pronunciation of quoted material or an established loan. In an Arabic prayer, `биядик → biyadik` keeps the consonantal `y` of *biyadika*. The Russian stem in `приямкалар → priyamkalar` keeps `ya` before the Tatar plural. The separate §33 rule for `я` after a consonant gives `Таня → Tanya`.
 
+### я in Arabic and Persian loans
+
+Use `ä` when the Tatar reading has a front vowel without a glide, as in `кяфер → qäfer`, `инкяр → inqär`, and `әфкярыны → äfqärını`. Keep `y` where it is pronounced, as in `сәяхәт → säyäxät`. The draft leaves these loanword readings to its general pronunciation principles (§§2, 20, 33, 39). We decide by word family because loan origin alone cannot establish whether a glide is present. Latin `q` can directly precede `ä`, so forms such as `qäfer` represent both sounds without adding a glide.
+
 ## When ц becomes s or ts
 
 For adapted Tatar loans, §37 gives `s` at the beginning or end of a word and after a consonant, and `ts` between vowels. The dataset applies those positions within each reviewed stem, then carries its spelling through affixes. The automatic converter uses `ts` for unreviewed stems.
@@ -69,6 +81,10 @@ For adapted Tatar loans, §37 gives `s` at the beginning or end of a word and af
 ## Names and places
 
 Keep a recognizable stem across feminine forms, Tatar endings, and compounds. Use the name’s origin and context to choose its spelling, as in `Кави → Qawi`, `Егоров → Yegorov`, and `Галиев → Ğaliev` with `Галиева → Ğalieva` and `Галиевләр → Ğalievlär`.
+
+**Russified surnames.** Preserve the written surname form so readers can recognize it and distinguish it from the corresponding Tatar spelling. Following §33, use `ya` after a consonant in Russified forms such as `Гилязев → Gilyazev` and `Гилязова → Gilyazova`. A form written with the Tatar stem follows its own spelling, as in `Гыйләҗевнең → Ğıyläcevneñ`. An attached Tatar suffix follows Tatar rules, as in `Гилязовага → Gilyazovağa`.
+
+We follow the attested Tatar spelling `Яушевлар → Yawşevlar`. Here `w` represents the vowel-like glide in the name stem and `v` belongs to `-ev`. Both written suffix variants carry the same stem, as in `Яушевларның → Yawşevlarnıñ` and `Яушевләрнең → Yawşevlärneñ`. [Yaushev family history](https://yaushevfamily.wordpress.com/%D0%BE-%D1%8F%D1%83%D1%88%D0%B5%D0%B2%D1%8B%D1%85-about-the-yaushev-family/)
 
 - **`ия` in names.** Compact `iä` gives `Гафият → Ğafiät` and preserves the source vowels in `Бахтияр → Baxtiär` and `Бәхтияр → Bäxtiär`. Compact `ia` reflects back `a` in `Нияз → Niaz` and `Рияз → Riaz`. The established `Даниял → Daniyäl` uses `iyä`, while the published spelling of `Данияр → Daniyar` supports `iya`. The Cyrillic place name `Кемиярви → Kemiyarvi` also keeps `iya`. The city’s Finnish spelling is *Kemijärvi*. [Kazan Federal University proceedings](https://kpfu.ru/staff_files/F_778481143/MAT_EDU_.2023.pdf#page=142) · [City of Kemijärvi](https://kemijarvi.fi/en/city-and-administration/information-about-kemijarvi/)
 - **`ц` in names.** Borrowed names generally keep `ts`, including after a consonant, so readers can identify the name and distinguish `ц` from `с`. Examples include `Цветаев → Tsvetayev`, `Казанцев → Kazantsev`, and `Ямал-Ненец → Yamal-Nenets` (draft `Nenes`, §80). In `Кратц → Krats`, Cyrillic `тц` represents a single `ts` sound. Established forms such as `Франция → Fransiä` retain their `s`. We use `Gers` for the surname `Герц` and `gers` for the unit, keeping their shared stem.

@@ -175,6 +175,10 @@ WORD_SPELLING_EXCEPTIONS = {
     "тукаевага": {"tuqayevağa"},
     "тукаевка": {"tuqayevqa"},
     "тукаевларның": {"tuqayevlarnıñ"},
+    # The reviewed surname uses the local stem Киндәш.
+    "киндяшева": {"kindäşeva"},
+    # Keep ğ in the name stem and v in the patronymic ending.
+    "минегазизович": {"mineğazizoviç"},
     "градуска": {"gradusqa"},
     "проектируемых": {"proektiruyemıx"},
     "проектлаганда": {"proektlağanda"},
@@ -184,9 +188,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "документка": {"dokumentqa"},
     "хәкыйкәт": {"xäqıyqät"},
     "хәкыйкәтнең": {"xäqıyqätneñ"},
-    "әүвәл": {"äüwäl"},
-    "рабигыль-әүвәл": {"rabiğıl-äüwäl"},
-    "рабигыльәүвәл": {"rabiğıläüwäl"},
     "фәүкылгадә": {"fäüqılğadä"},
     "фәүкыльгадә": {"fäüqılğadä"},
     "тәсаувыр": {"täsauwır"},
@@ -655,6 +656,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "эффективлыгына": {"effektivlığına"},
 }
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # This signless form names the Quran in the passage.
+    ("sent_004569", 32, "Көрән"): {"qörʼän"},
     # The dative -ка is attached to the place name Киев in this sentence.
     ("sent_001489", 2, "Киевка"): {"kievqa"},
     # These occurrences read written е as ё in the receiver stem.

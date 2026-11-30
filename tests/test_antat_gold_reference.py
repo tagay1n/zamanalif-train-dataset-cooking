@@ -41,6 +41,7 @@ DELIBERATELY_EXCLUDED_ANTAT_POLICIES = frozenset(
         ("металлга", 3141),
         ("мөстәкыйльлеге", 6954),  # The reviewed stem takes suffixes without an apostrophe.
         ("мөстәкыйльлек", 4675),
+        ("әүвәл", 840),  # Preserve the written ү as ü.
     }
 )
 NATIVE_UW_FOLLOWING_VOWELS = frozenset("аәоуөыэеиү")

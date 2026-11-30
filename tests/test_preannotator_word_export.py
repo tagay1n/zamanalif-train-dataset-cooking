@@ -745,6 +745,13 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("бөек", "N"), "böyek")
         self.assertEqual(convert_for_annotation("төен-төйнә", "N"), "töyen-töynä")
 
+    def test_awwal_family_preserves_written_ue(self) -> None:
+        for origin in ("N", "RL"):
+            self.assertEqual(convert_for_annotation("Әүвәлгеләрнең", origin), "Äüwälgelärneñ")
+        self.assertEqual(convert_for_annotation("әввәлге", "N"), "äwwälge")
+        self.assertEqual(convert_for_annotation("рабигыльәүвәл", "N"), "rabiğıläüwäl")
+        self.assertEqual(convert_for_annotation("рабигыль-әүвәл", "N"), "rabiğıl-äüwäl")
+
     def test_surname_v_endings_are_converted_as_v(self) -> None:
         self.assertEqual(convert_for_annotation("гыймадиева", "RL"), "ğıymadieva")
         self.assertEqual(convert_for_annotation("гыймадиевна", "RL"), "ğıymadievna")
@@ -755,6 +762,13 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("Мингалиев", "RL"), "Minğaliev")
         self.assertEqual(convert_for_annotation("Габделвәлиев", "RL"), "Ğabdelwäliev")
         self.assertEqual(convert_for_annotation("Шәвәлиев", "RL"), "Şäwäliev")
+        self.assertEqual(convert_for_annotation("Ризванов", "RL"), "Rizwanov")
+        self.assertEqual(convert_for_annotation("Ризванованың", "N"), "Rizwanovanıñ")
+        self.assertEqual(convert_for_annotation("Ризвановка", "RL"), "Rizwanovqa")
+        self.assertEqual(convert_for_annotation("Яушевларның", "N"), "Yawşevlarnıñ")
+        self.assertEqual(convert_for_annotation("Яушевләрнең", "RL"), "Yawşevlärneñ")
+        self.assertEqual(convert_for_annotation("Гилязов", "N"), "Gilyazov")
+        self.assertEqual(convert_for_annotation("Гилязовага", "N"), "Gilyazovağa")
         self.assertEqual(convert_for_annotation("миңнегалиевага", "N"), "miñneğalievağa")
         self.assertEqual(convert_for_annotation("Корбангалиев", "RL"), "Qorbanğaliev")
         self.assertEqual(convert_for_annotation("корбангалиевне", "N"), "qorbanğalievne")
@@ -1168,6 +1182,8 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("фәкыйрь", "fäqıyr"),
             ("фәкыйрьлеккә", "fäqıyrlekkä"),
             ("фәкыйрьләнү", "fäqıyrlänü"),
+            ("әфкяре", "äfqäre"),
+            ("әл-әфкяр", "äl-äfqär"),
             ("шәфкать", "şäfqat"),
             ("шәфкатьле", "şäfqatle"),
             ("шәфкатьлелек", "şäfqatlelek"),

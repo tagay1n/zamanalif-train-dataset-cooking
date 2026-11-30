@@ -1543,6 +1543,7 @@ class TrainingExportTests(unittest.TestCase):
             ("Камага", "Kamağa", "N"),
             ("Камадагы", "Kamadağı", "N"),
             ("Сәгыйровның", "Säğıyrovnıñ", "N"),
+            ("Минегазизович", "Mineğazizoviç", "RL"),
             ("культура-агарту", "kulʼtura-ağartu", "U"),
             ("проекцион", "proeksion", "RL"),
             ("проектируемых", "proektiruyemıx", "RL"),

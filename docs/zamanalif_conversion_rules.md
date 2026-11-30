@@ -336,10 +336,11 @@ submissions retain `tuqayevağa`, `tuqayevqa`, and `tuqayevlarnıñ`.
 The reviewed stem `казыят -> qazıyät` is used in both the singular and forms
 with endings, including `казыятләр -> qazıyätlär`.
 
-The reviewed `әүвәл -> äüwäl` spelling also appears in both forms of the
-same month, `рабигыль-әүвәл -> rabiğıl-äüwäl` and
-`рабигыльәүвәл -> rabiğıläüwäl`. The spelling validator accepts all three
-exact pairs, with each compound retaining its written separator layout.
+Keep the written `ү` in the `әүвәл → äüwäl` family, including
+`әүвәлгеләрнең → äüwälgelärneñ`. The same stem appears in the month name
+`рабигыль-әүвәл → rabiğıl-äüwäl` and its joined form
+`рабигыльәүвәл → rabiğıläüwäl`. The variant `әввәлге → äwwälge` keeps its
+written double `в`.
 
 The reviewed `тәүфикъ` and `тәүфыйк` stems use `täüf-`, as in `täüfiq`,
 `täüfıyq`, `täüfiqqa`, and `täüfıyqsızlıqta`. Each form keeps the written
@@ -709,9 +710,9 @@ or `U`.
 
 The converter preserves verified hamza positions as `ʼ` (U+02BC) in the
 lexical families `иэтиляф`, `маэмай`, `таэмин`/`тәэмин`, `тәэсир`, `мөэмин`,
-`мәсьәлә`, `җөрьәт`, and `коръән`, including suffix forms and individual
+`мәсьәлә`, `мәсьүл`, `җөрьәт`, and `коръән`, including suffix forms and individual
 hyphenated components. Native examples are `iʼtiläf`, `maʼmay`, `täʼmin`,
-`täʼsirendä`, `möʼmin`, `mäsʼälä`, `cörʼät`, and `qorʼän`.
+`täʼsirendä`, `möʼmin`, `mäsʼälä`, `mäsʼüliätne`, `cörʼät`, and `qorʼän`.
 
 Both origin branches preserve hamza, although other letters can still depend
 on origin (`коръән`: native `qorʼän`, loanword `korʼän`). Unknown-origin
@@ -724,6 +725,10 @@ continue to take precedence over automatic conversion in training export.
 The reviewed source variant `корьән` also retains the hamza in `qorʼän`,
 `корьәнгә -> qorʼängä`, and `корьәндә -> qorʼändä`. The spelling validator
 accepts these three exact pairs.
+
+The variant `Көрьән → Qörʼän` preserves written `ө` and retains the Quran
+name's initial `q` and hamza. In `sent_004569`, the signless `Көрән` also
+names the Quran and uses `Qörʼän` through a contextual review.
 
 ## Russian-Loan Review Cases
 
