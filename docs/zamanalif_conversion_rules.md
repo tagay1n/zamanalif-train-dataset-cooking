@@ -378,9 +378,6 @@ The five reviewed `Жаек` and `Җаек` family forms retain `q` in the stem.
 follow the earlier reviews `Җаек -> Cayıq` and `Жаекта -> Jayıqta`.
 The dative forms are `Жаекка -> Jayıqqa` and `Җаекка -> Cayıqqa`.
 
-The Project 59 submission `фидакярлекләр -> fidaqärleklär` uses `fidaqär-`.
-The validator accepts this exact pair.
-
 The `шагыйрь` family uses `şağıyr` throughout to preserve written `ый`.
 This gives `шагыйре -> şağıyre`, `шагыйрь-шагыйрәләр -> şağıyr-şağıyrälär`,
 and `Шагыйрьҗан -> Şağıyrcan`.
@@ -392,10 +389,14 @@ The reviewed forms `жөнгыятьне -> jönğıyätne`,
 `муаффәкыятьсез -> muaffäqıyätsez`, and `табигыят -> tabiğıyät` also
 use `-ıyät-`. The validator accepts those exact pairs.
 
-The Project 59 submissions `кярханәләрен -> qärxanälären` and
-`сәнгатькяр -> sänğatqär` retain `qär`. The earlier review of
-`сәнгатькярләребез` uses `sänğatkärlärebez`, following stored forms with
-`сәнгатькәр-`. The validator accepts these three exact pairs.
+The reviewed form `кярханәләрен -> qärxanälären` retains `qär`.
+Both `сәнгатькәр` and `сәнгатькяр` use the stem `sänğatkär`, as in
+`сәнгатькярләребез -> sänğatkärlärebez` and
+`сәнгатькәрләреннән -> sänğatkärlärennän`.
+The `фидакяр`, `фидакәр`, and `фидакарь` variants share `fidakär`, including
+`фидакярлекләр -> fidakärleklär`. The `ядкяр`, `ядкәр`, `йәдкәр`, and
+`ядкарь` variants share `yädkär`. The reviewed historical word
+`пәрһизкяр` uses `pärhizkär`.
 
 The reviewed names `Гаптерәүф -> Ğapteräüf` and `Гауни -> Ğauni` retain
 `äü` and `au`, respectively. The validator accepts those exact pairs.
@@ -426,7 +427,7 @@ retain the final `k` of the village names and the written join before `awıl`.
 The validator accepts both exact pairs.
 
 The exact compound reviews `кирәкяраклары -> kiräkyaraqları` and
-`истәлек-ядкаремне -> istälek-yädqaremne` follow the written word boundaries.
+`истәлек-ядкаремне -> istälek-yädkäremne` follow the written word boundaries.
 
 The reviewed forms `Сергачка -> Sergaçqa` and `хокуки -> xoquqi` preserve
 the stems `Sergaç` and `xoquq` and their written endings. The validator

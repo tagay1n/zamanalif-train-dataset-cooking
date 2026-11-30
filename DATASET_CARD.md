@@ -80,6 +80,8 @@ Use `e`, `ye`, or `yı` according to the word, as in `белем → belem`, `е
 
 Use `ä` when the Tatar reading has a front vowel without a glide, as in `кяфер → qäfer`, `инкяр → inqär`, and `әфкярыны → äfqärını`. Keep `y` where it is pronounced, as in `сәяхәт → säyäxät`. The draft leaves these loanword readings to its general pronunciation principles (§§2, 20, 33, 39). We decide by word family because loan origin alone cannot establish whether a glide is present. Latin `q` can directly precede `ä`, so forms such as `qäfer` represent both sounds without adding a glide.
 
+Use `-kär` consistently across these word families, including the written variants with `-кяр` and `-карь`. Both `сәнгатькәр` and `сәнгатькяр` give `sänğatkär`. The forms `фидакяр`, `фидакәр`, and `фидакарь` give `fidakär`, including variants such as `фидакаръ` and `фидәкарь`. The forms `ядкяр`, `ядкәр`, `йәдкәр`, and `ядкарь` give `yädkär`. The same ending appears in `пәрһизкяр → pärhizkär`. Keep the written inflections and compound boundaries, as in `фидакарьлеге → fidakärlege` and `истәлек-ядкаремне → istälek-yädkäremne`. [Rakhimova’s study of Tatar word formation](https://kpfu.ru/portal/docs/F_1249440182/156_5_gum_7.pdf)
+
 ## When ц becomes s or ts
 
 For adapted Tatar loans, §37 gives `s` at the beginning or end of a word and after a consonant, and `ts` between vowels. The dataset applies those positions within each reviewed stem, then carries its spelling through affixes. The automatic converter uses `ts` for unreviewed stems.

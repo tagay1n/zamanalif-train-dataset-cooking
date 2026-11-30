@@ -1195,6 +1195,27 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 self.assertEqual(convert_for_annotation(word, "N"), expected)
                 self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
 
+    def test_reviewed_kar_variants_share_their_family_stems(self) -> None:
+        cases = [
+            ("сәнгатькяр", "sänğatkär"),
+            ("сәнгатькярләребез", "sänğatkärlärebez"),
+            ("Сәнгатькәрләреннән", "Sänğatkärlärennän"),
+            ("фидакярлекләр", "fidakärleklär"),
+            ("фидакарьлегебезне", "fidakärlegebezne"),
+            ("Фидакаръ", "Fidakär"),
+            ("фидәкарь", "fidakär"),
+            ("ядкярән", "yädkärän"),
+            ("йәдкәрләрне", "yädkärlärne"),
+            ("истәлек-ядкаремне", "istälek-yädkäremne"),
+            ("пәрһизкяр", "pärhizkär"),
+        ]
+        for word, expected in cases:
+            for origin in ("N", "RL"):
+                with self.subTest(word=word, origin=origin):
+                    self.assertEqual(convert_for_annotation_dsl(word, origin), expected)
+            with self.subTest(word=word, origin="U"):
+                self.assertEqual(annotation_suggestion(word, "U"), expected)
+
     def test_ya_stems_preserve_mixed_word_vowels(self) -> None:
         cases = [
             ("киная", 'kinaya'),
