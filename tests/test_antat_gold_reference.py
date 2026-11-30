@@ -39,6 +39,8 @@ DELIBERATELY_EXCLUDED_ANTAT_POLICIES = frozenset(
         ("кәгазе", 1001),  # The paper-word family follows the PDF stem qäğäz.
         ("металл", 1765),  # Preserve the written лл, following the PDF stem metall.
         ("металлга", 3141),
+        ("мөстәкыйльлеге", 6954),  # The reviewed stem takes suffixes without an apostrophe.
+        ("мөстәкыйльлек", 4675),
     }
 )
 NATIVE_UW_FOLLOWING_VOWELS = frozenset("аәоуөыэеиү")
@@ -119,7 +121,6 @@ class AntatGoldReferenceTests(unittest.TestCase):
                 or _uses_excluded_antat_native_uw_policy(cyrillic, expected)
                 or _uses_retired_russian_dsl_policy(cyrillic, expected)
                 or _uses_deterministic_russian_soft_sign_o_policy(cyrillic, expected)
-                or (folded.startswith("проект") and expected.casefold().startswith("proekt"))
             ):
                 continue
             possible: set[str] = set()

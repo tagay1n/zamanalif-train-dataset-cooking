@@ -9,14 +9,6 @@ RULE_GUIDANCE: dict[str, tuple[str, tuple[tuple[str, tuple[str, ...]], ...]]] = 
         "Choose the contextual Zamanalif form of я: ya, yä, a, or ä.",
         (("мордва-ерзя", ("mordva-erzya", "mordva-erzä")),),
     ),
-    "MOSTAQIL": (
-        "Choose the attested spelling of the мөстәкыйль stem.",
-        (("мөстәкыйль", ("möstäqil", "möstäqıyl")),),
-    ),
-    "IJTIMAGIY_STEM": (
-        "Choose the attested spelling of the иҗтимагый stem.",
-        (("иҗтимагый", ("ictimağıy", "ictimaği")),),
-    ),
 }
 
 UNKNOWN_GUIDANCE = {
@@ -66,7 +58,7 @@ CATCHALL_GUIDANCE = (
     (
         "е",
         "may be ye, yı, or e depending on position and word type; ие is written ie",
-        ("егет → yeget", "ел → yıl", "проект → proyekt", "тиеш → tieş"),
+        ("егет → yeget", "ел → yıl", "проект → proekt", "тиеш → tieş"),
     ),
     (
         "я",
@@ -157,7 +149,7 @@ def _focus(project_key: str, rule_ids: Iterable[str]) -> str:
             "conditional letters still follow ordinary catch-all review.</p>\n"
             "  <p>Write Cyrillic <b>ие</b> as <b>ie</b> in words and surnames, "
             "including derived forms, as in тиеш → tieş and Дмитриевка → Dmitrievka. "
-            "The separate <b>ое</b> sequence in проект → proyekt keeps y.</p>\n"
+            "Write <b>ое</b> without a glide in проект → proekt and its related forms.</p>\n"
             "</section>"
         )
 

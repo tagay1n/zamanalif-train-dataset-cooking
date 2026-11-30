@@ -873,7 +873,7 @@ class TrainingExportTests(unittest.TestCase):
                 {
                     "id": "sent_000001",
                     "cyrillic": "Проект һәм ШӘҺӘР.",
-                    "zamanalif": "Proyekt häm ŞÄHÄR.",
+                    "zamanalif": "Proekt häm ŞÄHÄR.",
                 }
             ],
         )
@@ -1006,8 +1006,8 @@ class TrainingExportTests(unittest.TestCase):
             preferred = _read_jsonl(root / "preferred.jsonl")
             plain = _read_jsonl(root / "plain.jsonl")
 
-        self.assertEqual(preferred[0]["zamanalif"], "Proyekt.")
-        self.assertEqual(plain[0]["zamanalif"], "Proyekt.")
+        self.assertEqual(preferred[0]["zamanalif"], "Proekt.")
+        self.assertEqual(plain[0]["zamanalif"], "Proekt.")
 
     def test_skips_unreviewed_homonym_and_mixed_harmony_sentences(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -1458,8 +1458,8 @@ class TrainingExportTests(unittest.TestCase):
         for source, target in rejected:
             with self.subTest(source=source, target=target):
                 self.assertFalse(spelling_matches(source, target, PREFERRED_POLICY))
-        self.assertFalse(spelling_matches("проект", "proekt", PREFERRED_POLICY))
-        self.assertTrue(spelling_matches("проект", "proekt", PREFERRED_POLICY, legacy_e_glides=1))
+        self.assertTrue(spelling_matches("проект", "proekt", PREFERRED_POLICY))
+        self.assertFalse(spelling_matches("проект", "proyekt", PREFERRED_POLICY, legacy_e_glides=1))
 
     def test_reviewed_russian_final_iya_is_specific_to_the_reviewed_occurrence(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -1545,6 +1545,7 @@ class TrainingExportTests(unittest.TestCase):
             ("Сәгыйровның", "Säğıyrovnıñ", "N"),
             ("культура-агарту", "kulʼtura-ağartu", "U"),
             ("проекцион", "proeksion", "RL"),
+            ("проектируемых", "proektiruyemıx", "RL"),
         )
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
@@ -1562,6 +1563,29 @@ class TrainingExportTests(unittest.TestCase):
                 {"id": str(index), "cyrillic": source + ".", "zamanalif": target + "."}
                 for index, (source, target, _) in enumerate(forms)
             ])
+
+    def test_legacy_stem_choices_export_with_reviewed_spellings_under_both_policies(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            source = "Иҗтимагый мөстәкыйльлек."
+            db = _write_db(root / "db.sqlite", [{
+                "id": "s1",
+                "text": source,
+                "tokens": [
+                    {"text": "Иҗтимагый", "label": "N"},
+                    {"text": "мөстәкыйльлек", "label": "N"},
+                ],
+            }])
+            save_reviewed_word(db, "иҗтимагый", "{{IJTIMAGIY_STEM|antat=ictimağıy|pdf=ictimaği}}", "N")
+            save_reviewed_word(db, "мөстәкыйльлек", "möstä{{MOSTAQIL|pdf=qil|antat=qıylʼ}}lek", "N")
+
+            output = root / "training.jsonl"
+            for choices in ([], ["IJTIMAGIY_STEM=pdf", "MOSTAQIL=pdf"]):
+                with self.subTest(choices=choices):
+                    export_training_dataset(db, output, choice_overrides=choices)
+                    self.assertEqual(_read_jsonl(output), [{
+                        "id": "s1", "cyrillic": source, "zamanalif": "İctimağıy möstäqıyllek.",
+                    }])
 
     def test_character_gate_blocks_unlisted_spelling_and_keeps_other_gates(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:

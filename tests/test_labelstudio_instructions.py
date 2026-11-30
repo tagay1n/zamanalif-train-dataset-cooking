@@ -18,7 +18,7 @@ class LabelStudioInstructionTests(unittest.TestCase):
 
         self.assertIn("<b>Homonym</b>", html)
         self.assertIn("вакыт → waqıt", html)
-        self.assertIn("проект → proyekt", html)
+        self.assertIn("проект → proekt", html)
         self.assertIn("тиеш → tieş", html)
         self.assertIn("ие</b> as <b>ie</b>", html)
         self.assertIn("саклау → saqlaw", html)

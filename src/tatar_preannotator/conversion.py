@@ -137,7 +137,10 @@ ACTIVE_RULES: Mapping[str, RuleDefinition] = MappingProxyType(
     {
         rule_id: definition
         for rule_id, definition in RULES.items()
-        if rule_id not in {"E_GLIDE", "FIGYL_STEM", "SHIGYR_STEM", "KAGAZ_STEM", "MASHGUL_STEM"}
+        if rule_id not in {
+            "E_GLIDE", "FIGYL_STEM", "SHIGYR_STEM", "KAGAZ_STEM", "MASHGUL_STEM",
+            "IJTIMAGIY_STEM", "MOSTAQIL",
+        }
     }
 )
 PREFERRED_POLICY: Mapping[str, str] = MappingProxyType(

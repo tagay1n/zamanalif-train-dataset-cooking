@@ -55,7 +55,7 @@ class ConditionalConversionDslTests(unittest.TestCase):
     def test_general_conditional_rules_still_produce_plain_suggestions(self) -> None:
         cases = [
             ("вакыт", "N", "waqıt"),
-            ("проект", "RL", "proyekt"),
+            ("проект", "RL", "proekt"),
             ("позиция", "RL", "pozitsiä"),
             ("яңа", "N", "yaña"),
             ("ел", "N", "yıl"),
@@ -133,7 +133,7 @@ class ConditionalConversionDslTests(unittest.TestCase):
             ("авыл", "awıl", "avıl"),
             ("актив", "aqtiw", "aktiv"),
             ("вакыт", "waqıt", "vakıt"),
-            ("проект", "proyıkt", "proyekt"),
+            ("поезд", "poyızd", "poyezd"),
         ]
 
         for word, native, loanword in cases:
@@ -253,39 +253,20 @@ class ConditionalConversionDslTests(unittest.TestCase):
         self.assertEqual(resolve_dsl(legacy), "mäşğüllek")
         self.assertEqual(resolve_dsl(legacy, {"MASHGUL_STEM": "antat"}), "mäşğullek")
 
-    def test_ijtimagiy_and_ya_remain_policy_dsl(self) -> None:
-        cases = [
-            (
-                "иҗтимагый",
-                "N",
-                "{{IJTIMAGIY_STEM|antat=ictimağıy|pdf=ictimaği}}",
-                "ictimağıy",
-                "ictimaği",
-            ),
-            (
-                "мордва-ерзя",
-                "RL",
-                "mordva-erz{{YA|ya=ya|ya_front=yä|a=a|ae=ä}}",
-                "mordva-erzya",
-                "mordva-erzä",
-            ),
-        ]
-
-        for word, label, expected_dsl, antat, pdf in cases:
+    def test_ijtimagiy_keeps_ıy_while_erzya_retains_ya_policy(self) -> None:
+        for word, expected in (
+            ("иҗтимагый", "ictimağıy"),
+            ("иҗтимагый-сәяси", "ictimağıy-säyäsi"),
+        ):
             with self.subTest(word=word):
-                dsl = convert_for_annotation_dsl(word, label)
-                self.assertEqual(dsl, expected_dsl)
-                self.assertEqual(resolve_dsl(dsl), antat)
-                self.assertEqual(
-                    resolve_dsl(
-                        dsl,
-                        {
-                            "IJTIMAGIY_STEM": "pdf",
-                            "YA": "ae",
-                        },
-                    ),
-                    pdf,
-                )
+                dsl = convert_for_annotation_dsl(word, "N")
+                self.assertEqual(dsl, expected)
+                self.assertEqual(resolve_dsl(dsl, {"IJTIMAGIY_STEM": "pdf"}), expected)
+
+        erzya = convert_for_annotation_dsl("мордва-ерзя", "RL")
+        self.assertEqual(erzya, "mordva-erz{{YA|ya=ya|ya_front=yä|a=a|ae=ä}}")
+        self.assertEqual(resolve_dsl(erzya), "mordva-erzya")
+        self.assertEqual(resolve_dsl(erzya, {"YA": "ae"}), "mordva-erzä")
 
     def test_excluded_disharmony_policy_is_not_registered_as_dsl(self) -> None:
         for word in ["мөстәкыйль"]:

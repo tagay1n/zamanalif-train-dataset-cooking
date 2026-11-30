@@ -184,7 +184,7 @@ class ContextualReviewExportTests(unittest.TestCase):
         self.assertEqual(exit_code, 0)
         self.assertEqual(contextual_words, {"акты", "кама"})
         self.assertTrue({"акты", "кама", "сер"}.isdisjoint(dictionary_words))
-        self.assertIn("проект", dictionary_words)
+        self.assertIn("поезд", dictionary_words)
         self.assertIn("contextual=3", stdout.getvalue())
 
     def test_repeated_export_returns_same_unreviewed_occurrence(self) -> None:
@@ -541,11 +541,11 @@ def _database(path: Path) -> Path:
         rows = [
             (
                 "sent_1",
-                "Акты һәм проект.",
+                "Акты һәм поезд.",
                 [
                     {"text": "Акты", "label": "RL", "homonym": True},
                     {"text": "һәм", "label": "N"},
-                    {"text": "проект", "label": "RL"},
+                    {"text": "поезд", "label": "RL"},
                 ],
             ),
             (

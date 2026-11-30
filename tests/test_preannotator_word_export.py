@@ -164,7 +164,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(set(split.projects), {"catchall"})
         self.assertEqual(split.report["base_report"]["mixed_harmony_n_word_skipped_count"], 0)
 
-    def test_native_mixed_policy_words_use_plain_catchall(self) -> None:
+    def test_approved_stems_convert_without_dictionary_review(self) -> None:
         words = ["иҗтимагый", "мөстәкыйль"]
         with tempfile.TemporaryDirectory() as tmpdir:
             db = _write_annotation_db(Path(tmpdir) / "db.sqlite", [{
@@ -175,10 +175,9 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 db, morphology_analyzer=FakeMorphologyAnalyzer(),
             )
             validate_split_export_result(result)
-        self.assertEqual(set(result.projects), {"catchall"})
-        self.assertEqual(set(result.exported_words), set(words))
-        self.assertTrue(all("{{" not in t["data"]["auto_zamanalif"]
-                            for t in result.projects["catchall"].tasks))
+        self.assertEqual(result.projects, {})
+        self.assertEqual(result.exported_words, [])
+        self.assertEqual(result.report["base_report"]["origin_independent_word_count"], len(words))
 
     def test_unresolved_conditional_letter_exports_blank_instead_of_truncated_word(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -216,7 +215,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
                             {"text": "вакытында", "label": "N"},
                             {"text": "Вакытында", "label": "N"},
                             {"text": "яңа", "label": "N"},
-                            {"text": "проект", "label": "RL"},
+                            {"text": "поезд", "label": "RL"},
                             {"text": "турында", "label": "N"},
                             {"text": "әйттем", "label": "N"},
                         ],
@@ -252,12 +251,12 @@ class PreannotatorWordExportTests(unittest.TestCase):
         words = [task["data"]["cyrl_word"] for task in result.tasks]
         self.assertEqual(
             words,
-            ["вакытында", "гадел", "проект", "торак"],
+            ["вакытында", "гадел", "поезд", "торак"],
         )
         self.assertEqual(result.tasks[0]["data"]["auto_zamanalif"], "waqıtında")
         self.assertEqual(
             result.tasks[2]["data"]["auto_zamanalif"],
-            "proyekt",
+            "poyezd",
         )
         self.assertEqual(result.tasks[3]["data"]["auto_zamanalif"], "torak")
         self.assertEqual(result.tasks[2]["data"]["gemini_origin"], "RL")
@@ -351,7 +350,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
                         "id": "sent_1",
                         "tatar": True,
                         "tokens": [
-                            {"text": "проект", "label": "RL"},
+                            {"text": "поезд", "label": "RL"},
                             {"text": "банк", "label": "RL"},
                             {"text": "спорт", "label": "RL"},
                         ],
@@ -361,10 +360,10 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
             result = export_labelstudio_tasks_from_db(db_path, sort_by="word")
 
-        self.assertEqual([task["data"]["cyrl_word"] for task in result.tasks], ["банк", "проект"])
+        self.assertEqual([task["data"]["cyrl_word"] for task in result.tasks], ["банк", "поезд"])
         self.assertEqual(
             result.tasks[1]["data"]["auto_zamanalif"],
-            "proyekt",
+            "poyezd",
         )
 
     def test_russian_loanword_review_letters_are_exported_for_rl_only(self) -> None:
@@ -439,7 +438,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_converter_integration_and_clean_zamanalif_letters(self) -> None:
         self.assertEqual(convert_for_annotation("шәһәр", "N"), "şähär")
-        self.assertEqual(convert_for_annotation("проект", "RL"), "proyekt")
+        self.assertEqual(convert_for_annotation("проект", "RL"), "proekt")
         self.assertEqual(convert_for_annotation("яңа", "N"), "yaña")
         self.assertEqual(convert_for_annotation("канат", " RL"), "kanat")
         self.assertEqual(convert_for_annotation("саескан", "N"), "sayısqan")
@@ -597,7 +596,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("телефон", "RL"), "telefon")
         self.assertEqual(convert_for_annotation("билет", "RL"), "bilet")
         self.assertEqual(convert_for_annotation("поездан", "RL"), "poyezdan")
-        self.assertEqual(convert_for_annotation("проекты", "RL"), "proyektı")
+        self.assertEqual(convert_for_annotation("проекты", "RL"), "proektı")
         self.assertEqual(convert_for_annotation("крае", "RL"), "krayı")
         self.assertEqual(convert_for_annotation("бодуен", "RL"), "boduen")
         self.assertEqual(convert_for_annotation("нуриев", "RL"), "nuriev")
@@ -627,7 +626,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("имение", "RL", "imenie"), ("приемник", "RL", "priemnik"),
             ("ориенталистика", "RL", "orientalistika"),
             ("Дмитриевка", "RL", "Dmitrievka"),
-            ("ПРОЕКТ", "RL", "PROYEKT"), ("Тиеш", "N", "Tieş"),
+            ("ПРОЕКТ", "RL", "PROEKT"), ("Тиеш", "N", "Tieş"),
             ("иение", "RL", "ienie"), ("бийе", "N", "biye"),
             ("Вәлиев", "RL", "Wäliev"), ("Вәлиевнең", "N", "Wälievneñ"),
             ("Галиевләр", "RL", "Galievlär"),
@@ -655,10 +654,14 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 self.assertEqual(dsl, expected)
                 self.assertNotIn("{{", dsl)
 
-    def test_project_family_is_deterministic(self) -> None:
+    def test_reviewed_loan_stems_use_plain_e(self) -> None:
         cases = [
-            ("проект", "proyekt"), ("проекты", "proyektı"),
-            ("проектын", "proyektın"), ("проектының", "proyektınıñ"),
+            ("проект", "proekt"), ("проекты", "proektı"),
+            ("проектын", "proektın"), ("проектының", "proektınıñ"),
+            ("проект-эзләнү", "proekt-ezlänü"), ("видеопроектор", "videoproektor"),
+            ("Стройпроектнадзор", "Stroyproektnadzor"),
+            ("проекциясе", "proeksiäse"), ("траекториясен", "traektoriäsen"),
+            ("траекторияләренә", "traektoriälärenä"),
         ]
 
         for word, expected in cases:
@@ -700,34 +703,19 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 self.assertEqual(dsl, expected_dsl)
                 self.assertEqual(resolve_dsl(dsl), expected)
 
-    def test_mostaqil_is_policy_dsl(self) -> None:
+    def test_mostaqil_keeps_approved_stem_before_suffixes(self) -> None:
         cases = [
-            (
-                "мөстәкыйль",
-                "möstä{{MOSTAQIL|pdf=qil|antat=qıyl}}",
-                "möstäqil",
-                "möstäqıyl",
-            ),
-            (
-                "мөстәкыйльлеге",
-                "möstä{{MOSTAQIL|pdf=qil|antat=qıylʼ}}lege",
-                "möstäqillege",
-                "möstäqıylʼlege",
-            ),
-            (
-                "мөстәкыйльлек",
-                "möstä{{MOSTAQIL|pdf=qil|antat=qıylʼ}}lek",
-                "möstäqillek",
-                "möstäqıylʼlek",
-            ),
+            ("мөстәкыйль", "möstäqıyl"),
+            ("мөстәкыйльлеге", "möstäqıyllege"),
+            ("мөстәкыйльлек", "möstäqıyllek"),
         ]
 
-        for word, expected_dsl, pdf, antat in cases:
-            with self.subTest(word=word):
-                dsl = convert_for_annotation_dsl(word, "N")
-                self.assertEqual(dsl, expected_dsl)
-                self.assertEqual(resolve_dsl(dsl, {"MOSTAQIL": "pdf"}), pdf)
-                self.assertEqual(resolve_dsl(dsl), antat)
+        for word, expected in cases:
+            for origin in ("N", "RL"):
+                with self.subTest(word=word, origin=origin):
+                    dsl = convert_for_annotation_dsl(word, origin)
+                    self.assertEqual(dsl, expected)
+                    self.assertEqual(resolve_dsl(dsl, {"MOSTAQIL": "pdf"}), expected)
 
     def test_metal_family_keeps_written_l(self) -> None:
         cases = [
@@ -1550,9 +1538,9 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(len(analyzer.calls), 1)
 
     def test_focused_project_groups_only_safe_morphological_family_members(self) -> None:
-        words = ["проект", "проекты", "проектын", "проекте"]
+        words = ["поезд", "поезды", "поездын", "поезде"]
         analyzer = FakeMorphologyAnalyzer(
-            {word: ("проект", "n") for word in words}
+            {word: ("поезд", "n") for word in words}
         )
         with tempfile.TemporaryDirectory() as tmpdir:
             db_path = _write_annotation_db(
@@ -1576,7 +1564,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
         catchall = result.projects["catchall"]
         self.assertNotIn("e_glide", result.projects)
-        self.assertEqual(catchall.exported_words, ["проектын"])
+        self.assertEqual(catchall.exported_words, ["поездын"])
         self.assertEqual(catchall.report["covered_word_count"], len(words))
         self.assertEqual(result.report["covered_word_count"], len(words))
 
@@ -2015,7 +2003,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("дезинфекция", "dezinfeksiä"),
             ("дирекция", "direksiä"),
             ("вакцина", "vaksina"),
-            ("проекция", "proyeksiä"),
+            ("проекция", "proeksiä"),
             ("юрисдикция", "yurisdiksiä"),
             ("про-дукция", "pro-duksiä"),
             ("ммчредакциясенең", "mmçredaksiäseneñ"),
@@ -2125,7 +2113,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
                         "tatar": True,
                         "tokens": [
                             {"text": "вакыт", "label": "N"},
-                            {"text": "проект", "label": "RL"},
+                            {"text": "поезд", "label": "RL"},
                         ],
                     }
                 ],

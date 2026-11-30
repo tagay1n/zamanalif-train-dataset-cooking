@@ -30,7 +30,8 @@ rule illustrated by `Таня -> Tanya`.
 
 Following §33 of the reference PDF, write Cyrillic `ие` as `ie`, as in
 `тиеш -> tieş`, `Нуриев -> Nuriev`, and `Дмитриевка -> Dmitrievka`.
-The separate sequence `ое` in `проект -> proyekt` keeps its reviewed glide.
+The stems in `проект -> proekt`, `проекция -> proeksiä`, and
+`траектория -> traektoriä` use plain `e` across inflections and compounds.
 `E_GLIDE` is only retained to read and resolve legacy stored reviews; it is not
 an active DSL choice or Label Studio project for new annotation tasks.
 
@@ -608,8 +609,7 @@ In `sent_012621`, the damaged percentage `810/0-ты` was restored as
 The hourly unit in `sent_004241` was restored from `мкЗв/С` to `мкЗв/сәг.`.
 Both radiation passages use `мкЗв/сәг. → mkZv/säğ.`. The activity unit in
 `sent_013860` uses `200 Бк/куб. м → 200 Bk/kub. m`. Sentence export accepts
-the existing `proyektlağanda` and `proektlağanda` variants of `проектлаганда`
-and the existing `нормативка → normativqa` spelling.
+`проектлаганда → proektlağanda` and `нормативка → normativqa`.
 [Parallel planning document](https://fs01.cap.ru/gov17/orgs/govid_72/mestnie_normativi_gradostroiteljnogo_proektirovaniya.pdf)
 
 In `sent_003510`, the copper symbol was restored from `Си` to `Cu`. The
@@ -620,7 +620,7 @@ The contest formulas in `sent_003115` and `sent_012851` restore the Latin
 index `ki` in `П(ПКОki)` and render as `P(PKOki)`. In `sent_019790`,
 `Сд=Зф/Зп *100%` renders as `Sd=Zf/Zp *100%`. The restored payroll labels
 in `sent_011911` use `FOT`, `O_d`, and `0,3 * O_d` on both sides. Export
-accepts the existing `проектка → proyektqa` and `окладка → okladqa` reviews.
+accepts the existing `проектка → proektqa` and `окладка → okladqa` reviews.
 [Contest rules](https://pravo.tatarstan.ru/file/npa/2021-03/743169/npa_743170.pdf) ·
 [Payroll formula](https://pravo.tatarstan.ru/file/npa/2023-07/1232972/npa_1232973.pdf#page=4) ·
 [Program evaluation formula](https://pravo.tatarstan.ru/rus/file/npa/2019-03/345056/npa_345057.pdf)

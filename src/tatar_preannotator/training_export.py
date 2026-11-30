@@ -32,6 +32,7 @@ from .literal_projection import literal_source_view, reviewed_hard_sign_view
 from .spelling_validation import is_approved_spelling, spelling_matches
 from .word_export import (
     INTERNAL_DOUBLE_QUOTES,
+    PLAIN_E_LOAN_STEMS,
     TATAR_SUFFIXES_AFTER_QUOTE,
     ReviewedWord,
     _char_conversion,
@@ -875,6 +876,14 @@ def resolve_training_token(
             raise TrainingExportError(
                 f"{sample_id}: invalid DSL for {normalized!r}: {exc}"
             ) from exc
+    if any(stem in normalized for stem in PLAIN_E_LOAN_STEMS):
+        # Earlier reviews and focused Label Studio backups can supply the old glide.
+        resolved = re.sub(r"(?<=pro)y(?=ek[st])|(?<=tra)y(?=ekt)", "", resolved, flags=re.IGNORECASE)
+    # Old stem choices remain readable, while training export uses the reviewed forms.
+    if "иҗтимагый" in normalized:
+        resolved = re.sub(r"(ictimağ)i(?!y)", r"\g<1>ıy", resolved, flags=re.IGNORECASE)
+    if "мөстәкыйль" in normalized:
+        resolved = re.sub(r"(möstäq)(?:il|ıylʼ)", r"\g<1>ıyl", resolved, flags=re.IGNORECASE)
     with_internal_punctuation = _restore_internal_word_punctuation(
         text,
         resolved,

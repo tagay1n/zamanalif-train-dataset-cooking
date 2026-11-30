@@ -742,7 +742,7 @@ class LabelStudioImportTests(unittest.TestCase):
         self.assertEqual(reviewed["вазгыятьнең"].zamanalif_dsl, "wazğıyätneñ")
         self.assertEqual(set(next_export.projects["catchall"].exported_words), {"вакыт", "гамәл"})
 
-    def test_plain_mixed_catchall_policy_review_becomes_transferable_lexical_override(self) -> None:
+    def test_old_ijtimagiy_catchall_review_remains_importable(self) -> None:
         words = ["иҗтимагый", "иҗтимагыйлык"]
         analyzer = FakeMorphologyAnalyzer({w: ("иҗтимагый", "adj") for w in words})
         with TemporaryDirectory() as tmpdir:
@@ -754,9 +754,10 @@ class LabelStudioImportTests(unittest.TestCase):
                 morphology_analyzer=analyzer,
             )
             reviewed = load_reviewed_words(db)
-        self.assertEqual(summary.inherited_items, 1)
-        self.assertEqual(reviewed["иҗтимагыйлык"].zamanalif_dsl, "ictimağıylıq")
-        self.assertEqual(len(reviewed["иҗтимагыйлык"].variants), 1)
+        self.assertEqual(summary.imported_items, 1)
+        self.assertEqual(summary.inherited_items, 0)
+        self.assertEqual(reviewed["иҗтимагый"].zamanalif_dsl, "ictimağıy")
+        self.assertNotIn("иҗтимагыйлык", reviewed)
 
     def test_edited_representative_does_not_propagate(self) -> None:
         analyzer = FakeMorphologyAnalyzer(

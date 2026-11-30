@@ -1302,8 +1302,8 @@ PDF_GENERATED_WORD_CASES = [
     ('принципка', 'prinsipqa', 'RL'),
     ('принциптан', 'prinsiptan', 'RL'),
     ('пристаньдә', "pristanʼdä", 'RL'),
-    ('проектны', 'proyektnı', 'RL'),  # Deliberately differs from the PDF spelling; keep consistent with проект -> proyekt.
-    ('проектының', 'proyektınıñ', 'RL'),  # Deliberately differs from the PDF spelling; keep consistent with проект -> proyekt.
+    ('проектны', 'proektnı', 'RL'),
+    ('проектының', 'proektınıñ', 'RL'),
     ('проф', 'prof', 'RL'),
     ('профессор', 'professor', 'RL'),
     ('профсоюз', 'profsoyuz', 'RL'),
@@ -1313,7 +1313,7 @@ PDF_GENERATED_WORD_CASES = [
     ('промыйшленность', 'promıyşlennost', 'N'),
     ('процент', 'protsent', 'RL'),
     ('процессында', 'protsessında', 'RL'),
-    ('проекты', 'proyektı', 'RL'),
+    ('проекты', 'proyektı', 'RL'),  # Draft example. The dataset uses proektı.
     ('прх', 'prx', 'N'),
     ('псевдонимнарда', 'psevdonimnarda', 'RL'),
     ('психология', 'psixologiä', 'RL'),

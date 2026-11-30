@@ -31,8 +31,8 @@ is not an active annotation rule and no new conversion or export emits it.
   because of other conditional letters.
 - Cyrillic `ие` renders as `ie` in new conversions, following §33 of the
   reference PDF. Examples include `тиеш -> tieş`, `Нуриев -> Nuriev`, and
-  `Дмитриевка -> Dmitrievka`. The separate `ое` in `проект -> proyekt` keeps
-  its glide. `E_GLIDE` remains readable for legacy reviews.
+  `Дмитриевка -> Dmitrievka`. The reviewed stem `проект -> proekt` uses plain
+  `e` in all forms. `E_GLIDE` remains readable for legacy reviews.
 - `TS`, `RUS_SIGN`, `RUS_JOTATION`, and `RUS_SIGN_E` are retired: they are not
   registered DSL rules and old projects using them are unsupported.
 - `RL_Y`: removed as DSL. Cyrillic `ы` is always `ı`; an explicit following
@@ -67,6 +67,9 @@ is not an active annotation rule and no new conversion or export emits it.
 - `GIY_COMPACT`: removed as DSL. Deterministic lexical conventions handle
   reference compaction where applicable. The reviewed `шагыйрь` family
   keeps `ый -> ıy`, giving `шагыйрь -> şağıyr`.
+- `IJTIMAGIY_STEM` and `MOSTAQIL`: new conversions use `ictimağıy` and
+  `möstäqıyl`, including in `ictimağıy-säyäsi` and `möstäqıyllek`.
+  Both DSL rules remain readable for older reviews.
 - `ARABIC_FINAL_AT`: removed as DSL. Coherent reference cases such as
   `канәгать -> qanäğät`, `сәгать -> säğät`, and `җинаять -> cinayät` are handled
   by deterministic lexical conventions.

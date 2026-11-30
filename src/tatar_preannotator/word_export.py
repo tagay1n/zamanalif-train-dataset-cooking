@@ -27,9 +27,7 @@ from tatar_preannotator.conversion import (
     Choice,
     ConversionResult,
     DslError,
-    IJTIMAGIY_STEM_RULE,
     Literal,
-    MOSTAQIL_RULE,
     YA_RULE,
     ZAMANALIF_APOSTROPHE,
     normalize_zamanalif_apostrophes,
@@ -48,9 +46,14 @@ LEGACY_FOCUSED_DICTIONARY_TASK_SCHEMA_VERSION = 2
 FOCUSED_DICTIONARY_TASK_SCHEMA_VERSION = 3
 CATCHALL_TASK_SCHEMA_VERSION = 3
 SINGLE_SUGGESTION_PROJECT_KEYS = frozenset({"catchall"})
+PLAIN_E_LOAN_STEMS = ("проект", "проекц", "траект")
 # Accepted when reading a previously exported backup, but deliberately absent
 # from active routing and generated project-key lists.
 LEGACY_E_GLIDE_PROJECT_KEY = "e_glide"
+LEGACY_STEM_PROJECT_PREFIXES = {
+    "ijtimagiy_stem": "иҗтимагый",
+    "mostaqil": "мөстәкыйль",
+}
 DICTIONARY_DATA_FIELDS = frozenset(
     {"cyrl_word", "auto_zamanalif", "gemini_origin", "hints_html"}
 )
@@ -741,6 +744,11 @@ def word_belongs_to_project(word: str, origin: str, project_key: str) -> bool:
                 or "ие" in word.casefold()
             )
         )
+    if project_key in LEGACY_STEM_PROJECT_PREFIXES:
+        allowed_origins = {"N"} if project_key == "mostaqil" else {"N", "RL"}
+        return origin in allowed_origins and word.casefold().startswith(
+            LEGACY_STEM_PROJECT_PREFIXES[project_key],
+        )
     return False
 
 
@@ -1134,32 +1142,7 @@ def conversion_result_for_annotation(word: str, label: str) -> ConversionResult 
     compact = convert_for_annotation(word, label)
     if not compact:
         return None
-    result = ConversionResult((Literal(compact),))
-    result = result_with_ijtimagiy_stem_choices(word, result)
-    result = result_with_erzya_ya_choices(word, result)
-    return result_with_mostaqil_choices(word, result, label)
-
-
-def result_with_ijtimagiy_stem_choices(source: str, result: ConversionResult) -> ConversionResult:
-    """Annotate attested ``иҗтимагый`` spelling as ANTAT vs PDF policy."""
-    if not source.casefold().startswith("иҗтимагый"):
-        return result
-
-    segments: list[Literal | Choice] = []
-    changed = False
-    for segment in _merge_adjacent_literals(result).segments:
-        if isinstance(segment, Choice):
-            segments.append(segment)
-            continue
-        text = segment.text
-        stem = next((stem for stem in ("ictimağıy", "ictimaği") if text.startswith(stem)), "")
-        if not changed and stem:
-            segments.append(Choice(IJTIMAGIY_STEM_RULE.rule_id, IJTIMAGIY_STEM_RULE.options))
-            _append_literal_segment(segments, text[len(stem) :])
-            changed = True
-            continue
-        _append_literal_segment(segments, text)
-    return ConversionResult(tuple(segments)) if changed else result
+    return result_with_erzya_ya_choices(word, ConversionResult((Literal(compact),)))
 
 
 def result_with_erzya_ya_choices(source: str, result: ConversionResult) -> ConversionResult:
@@ -1178,38 +1161,6 @@ def result_with_erzya_ya_choices(source: str, result: ConversionResult) -> Conve
             prefix, suffix = text.split("erzya", 1)
             _append_literal_segment(segments, prefix + "erz")
             segments.append(Choice(YA_RULE.rule_id, YA_RULE.options))
-            _append_literal_segment(segments, suffix)
-            changed = True
-            continue
-        _append_literal_segment(segments, text)
-    return ConversionResult(tuple(segments)) if changed else result
-
-
-def result_with_mostaqil_choices(
-    source: str, result: ConversionResult, label: str
-) -> ConversionResult:
-    """Annotate the attested ``мөстәкыйль`` convention as PDF vs ANTAT policy."""
-    if label != "N" or not source.casefold().startswith("мөстәкыйль"):
-        return result
-
-    segments: list[Literal | Choice] = []
-    changed = False
-    for segment in result.segments:
-        if isinstance(segment, Choice):
-            segments.append(segment)
-            continue
-        text = segment.text
-        if not changed and text.startswith(("möstäkıyl", "möstäqıyl")):
-            stem = "möstäkıyl" if text.startswith("möstäkıyl") else "möstäqıyl"
-            suffix = text[len(stem) :]
-            _append_literal_segment(segments, "möstä")
-            antat_text = "qıyl" + ZAMANALIF_APOSTROPHE if suffix else "qıyl"
-            segments.append(
-                Choice(
-                    MOSTAQIL_RULE.rule_id,
-                    (("pdf", "qil"), ("antat", antat_text)),
-                )
-            )
             _append_literal_segment(segments, suffix)
             changed = True
             continue
@@ -2042,6 +1993,8 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
     index = 0
     # Use reviewed stems before converting the written endings.
     for prefixes, latin_stem in (
+        (("иҗтимагый",), "ictimağıy"),
+        (("мөстәкыйл",), "möstäqıyl"),
         (("кәгаз", "кагаз", "кагәз"), "qäğäz"),
         (("фигыл",), "fiğel"),
         (("билфигыл",), "bilfiğel"),
@@ -2177,7 +2130,6 @@ NATIVE_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = NATIVE_HAMZA_PREF
     ("дикъкать", "diqkat", "diqqat"),
     ("инкыйлаб", "inkıylab", "inqıylab"),
     ("инкар", "inkar", "inqar"),
-    ("иҗтимагый", "ictimağıy", "ictimaği"),
     ("игътибар", "iğtibar", "iğtibar"),
     ("каек", "qayık", "qayıq"),
     ("каракүл", "qaraqül", "qarakül"),
@@ -2520,6 +2472,9 @@ def _ya_conversion(word: str, index: int, label: str) -> str:
 
 def _e_conversion(word: str, index: int, label: str) -> str:
     previous = word[index - 1] if index > 0 else ""
+    if index >= 3 and word.startswith(PLAIN_E_LOAN_STEMS, index - 3):
+        # The loan stem has adjacent vowels, including in joined compounds.
+        return "e"
     if previous == "и":
         return "e"
     if previous == "ү":
@@ -2797,6 +2752,7 @@ def dictionary_project_keys() -> set[str]:
         "complex_multi_rule",
         *(_project_key_for_rule(rule_id) for rule_id in ACTIVE_RULES),
         LEGACY_E_GLIDE_PROJECT_KEY,
+        *LEGACY_STEM_PROJECT_PREFIXES,
         "catchall",
     }
 

@@ -87,11 +87,11 @@ class AntatSanityTests(unittest.TestCase):
                 db_path,
                 cyrillic_html="""
                 <html><body><p><b>sample</b> <i>n</i>
-                вакыт, проект, мәгънәле, фамилия</p></body></html>
+                вакыт, поезд, мәгънәле, фамилия</p></body></html>
                 """,
                 zamanalif_html="""
                 <html><body><p><b>sample</b> <i>n</i>
-                waqıt, proyekt, mäğnäle, familiä</p></body></html>
+                waqıt, poyezd, mäğnäle, familiä</p></body></html>
                 """,
             )
             pairs = extract_antat_word_pairs(db_path)
@@ -102,7 +102,7 @@ class AntatSanityTests(unittest.TestCase):
             [pair.cyrillic_word for pair in coverage.matched_native],
             ["вакыт", "мәгънәле"],
         )
-        self.assertEqual([pair.cyrillic_word for pair in coverage.matched_loanword], ["проект"])
+        self.assertEqual([pair.cyrillic_word for pair in coverage.matched_loanword], ["поезд"])
         self.assertEqual([pair.cyrillic_word for pair in coverage.matched_both], ["фамилия"])
         self.assertEqual(coverage.rule_gaps, [])
         self.assertEqual(
