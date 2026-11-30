@@ -1544,6 +1544,8 @@ class TrainingExportTests(unittest.TestCase):
             ("Камадагы", "Kamadağı", "N"),
             ("Сәгыйровның", "Säğıyrovnıñ", "N"),
             ("Минегазизович", "Mineğazizoviç", "RL"),
+            ("әсʻәлүкә", "äsʼälükä", "N"),
+            ("җәләʻә", "cäläʼä", "N"),
             ("культура-агарту", "kulʼtura-ağartu", "U"),
             ("проекцион", "proeksion", "RL"),
             ("проектируемых", "proektiruyemıx", "RL"),
@@ -1551,7 +1553,7 @@ class TrainingExportTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             db = _write_db(root / "zamanalif.sqlite", [
-                {"id": str(index), "text": source + ".", "tokens": [{"text": source, "label": origin}]}
+                {"id": f"{index:02d}", "text": source + ".", "tokens": [{"text": source, "label": origin}]}
                 for index, (source, _, origin) in enumerate(forms)
             ])
             for source, target, origin in forms:
@@ -1561,7 +1563,7 @@ class TrainingExportTests(unittest.TestCase):
             export_training_dataset(db, output)
 
             self.assertEqual(_read_jsonl(output), [
-                {"id": str(index), "cyrillic": source + ".", "zamanalif": target + "."}
+                {"id": f"{index:02d}", "cyrillic": source + ".", "zamanalif": target + "."}
                 for index, (source, target, _) in enumerate(forms)
             ])
 

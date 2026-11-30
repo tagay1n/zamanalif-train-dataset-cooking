@@ -33,9 +33,23 @@ In the `әүвәл` family, we keep the written `ү` visible as `ü`, as in `ә�
 
 ### Hamza
 
-Hamza is a glottal stop that can be hard to hear in everyday speech. Cyrillic can represent it with `э`, `ь`, or `ъ`, which also have other uses. We check the draft (§35) and pronunciation or historical spelling evidence for each stem, then carry `ʼ` through its inflections. The annotated stems include `иэтиляф → iʼtiläf`, `җөрьәт → cörʼät`, `Коръән → Qorʼän`, `мәсьәлә → mäsʼälä`, `мәсьүл → mäsʼül`, `мөэмин → möʼmin`, `тәэмин → täʼmin`, and `тәэсир → täʼsir`.
+Hamza is a glottal stop that can be hard to hear in everyday speech. Cyrillic can represent it with `э`, `ь`, or `ъ`, which also have other uses. We check the draft (§35), pronunciation, and historical spellings, then carry `ʼ` through inflections. Source variants keep their surrounding letters and separators.
 
-In the Quran variants `Көрьән` and `Көрән`, we use `Qörʼän` to preserve the written `ө` and retain the name’s `q` and hamza. Context identifies the signless form. The color word `көрән` is `körän`.
+| Words and variants | Dataset spellings |
+|---|---|
+| Common stems | `җөрьәт → cörʼät`, `иэтиляф → iʼtiläf`, `маэмай → maʼmay`, `мәсьәлә → mäsʼälä`, `мәсьүл → mäsʼül`, `мөэмин → möʼmin`, `тәэкид → täʼkid`, `тәэсир → täʼsir`, `тәэсис → täʼsis` |
+| `тәэмин` family | `тәэмин → täʼmin`, `гәэмин → gäʼmin`, `теэмин → teʼmin`, `тээмин → teʼmin`, `төэмин → töʼmin`, `тәэ-мин → täʼ-min`. The fragment `тәэ → täʼ` occurs before a page break that splits `тәэмин`. |
+| `мәсьәлә` variants | `мәсьә-ләдә → mäsʼä-lädä`, `мәсьәлсенә → mäsʼälsenä`, `масьолалере → masʼolalere`, `мосьоләләрен → mosʼolälären`, `мосьэлэлэрен → mosʼeleleren` |
+| Historical words and names | `мәэзүн → mäʼzün`, `маэзун → maʼzun`, `Мәэмүн → Mäʼmün`, `мәэмүрләрендән → mäʼmürlärendän`, `мээмүриятләрендә → meʼmüriätlärendä`, `мөәссир → möʼässir`, `тәэссорат → täʼssorat`. [Historical Tatar glossary](https://kazanutlary.ru/j-archive/journal-materials/1990-1/ike-yoz-eldan-so-inkyyraz) |
+| `мөәллиф` family | `мөәллиф → möʼällif`, `Мөәллиф → Möʼällif`, `мөәллифләре → möʼällifläre`, `мөәллифләренең → möʼällifläreneñ`, `мөэллифнең → möʼellifneñ` |
+| Historical titles | `маэөз → maʼöz`, `фәридатилгыйшәэи → färidatilğıyşäʼi`, `Миръател-әхлак → Mirʼatel-äxlaq`. [Turkish Manuscripts Institution](https://kutuphane.osmanlica.com/kitap/2463548) · [Arabic edition catalogue](https://www.nli.org.il/en/books/NNL_ALEPH990039036610205171/NLI) · [Turkish Historical Society catalogue](https://kutuphane.ttk.gov.tr/details?id=594772&materialType=KT&query=Nasihat.) |
+| Arabic names | `Луэйи → Luʼeyi`, `Люьлюьә → Lyuʼlyuʼä`. [Ibn Hisham’s biography](https://ablibrary.net/book_content/b/2978/95) · [Al-Maqdisi’s biography](https://www.darulkutub.co/pages/updatecounter.php?action=download&item_id=554) |
+
+Quran spellings preserve the written vowel and retain the name’s `q` and hamza, as in `Коръән → Qorʼän`, `Куръән → Qurʼän`, and `Көрьән → Qörʼän`. Context identifies the signless `Көрән → Qörʼän`. The color word `көрән` is `körän`.
+
+Arabic quotations retain hamza where the original confirms it. Examples include `әсʻәлүкә → äsʼälükä`, `җәләʻә → cäläʼä`, `зәәъикат → zääʼiqat`, and `ләһүәлбәләъүл → lähüälbäläʼül`. [Quran 3:185](https://quran.com/ali-imran/185) · [Quran 37:106](https://quran.com/as-saffat/106)
+
+The paired names `Яэҗүҗ → Yäʼcüc` and `Мәэҗүҗ → Mäʼcüc` preserve hamza where the source writes `э`. The shorter spellings give `Яҗүҗ → Yäcüc` and `Мәҗүҗ → Mäcüc`.
 
 ## е, ё, and vowel sequences
 

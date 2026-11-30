@@ -708,11 +708,13 @@ or `U`.
 
 ## Deterministic Hamza Preservation
 
-The converter preserves verified hamza positions as `ʼ` (U+02BC) in the
-lexical families `иэтиляф`, `маэмай`, `таэмин`/`тәэмин`, `тәэсир`, `мөэмин`,
-`мәсьәлә`, `мәсьүл`, `җөрьәт`, and `коръән`, including suffix forms and individual
-hyphenated components. Native examples are `iʼtiläf`, `maʼmay`, `täʼmin`,
-`täʼsirendä`, `möʼmin`, `mäsʼälä`, `mäsʼüliätne`, `cörʼät`, and `qorʼän`.
+The converter preserves verified hamza positions as `ʼ` (U+02BC) in lexical
+families, including suffix forms and individual hyphenated components.
+Examples include `iʼtiläf`, `maʼmay`, `täʼmin`, `täʼsirendä`, `möʼmin`, `mäsʼälä`,
+`mäsʼüliätne`, `cörʼät`, and `qorʼän`. The shared native and loanword rules
+also preserve hamza in historical stems such as `мәэзүн`, `мәэмүн`, `мәэмүр`,
+`мөәллиф`, `мөәссир`, and `тәэссорат`. Their verified spelling variants
+retain the written vowels, as in `төэмин → töʼmin` and `мөэллифнең → möʼellifneñ`.
 
 Both origin branches preserve hamza, although other letters can still depend
 on origin (`коръән`: native `qorʼän`, loanword `korʼän`). Unknown-origin
@@ -729,6 +731,13 @@ accepts these three exact pairs.
 The variant `Көрьән → Qörʼän` preserves written `ө` and retains the Quran
 name's initial `q` and hamza. In `sent_004569`, the signless `Көрән` also
 names the Quran and uses `Qörʼän` through a contextual review.
+The written `у` in `Куръән → Qurʼän` stays visible through endings,
+including `тәҗгаләл-Куръәнә → täcğaläl-Qurʼänä`.
+
+Reviews retain separators in printed breaks such as `тәэ-мин → täʼ-min`,
+and a contextual review marks hamza on the first fragment where a page break
+splits `тәэмин`. Verified historical titles use exact reviews, for example
+`Миръател-әхлак → Mirʼatel-äxlaq`.
 
 ## Russian-Loan Review Cases
 

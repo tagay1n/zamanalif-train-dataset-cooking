@@ -251,6 +251,25 @@ WORD_SPELLING_EXCEPTIONS = {
     "корганбековның": {"qorğanbekovnıñ"},
     "доерфер": {"doerfer"},
     "кадаʻүк": {"qadaʼük"},
+    "әсʻәлүкә": {"äsʼälükä"},
+    "җәләʻә": {"cäläʼä"},
+    # Retain hamza in identifiable source variants and printed breaks.
+    "гәэмин": {"gäʼmin"},
+    "тәэ-мин": {"täʼ-min"},
+    "мәсьә-ләдә": {"mäsʼä-lädä"},
+    "мәсьәлсенә": {"mäsʼälsenä"},
+    "масьолалере": {"masʼolalere"},
+    "мосьэлэлэрен": {"mosʼeleleren"},
+    "мосьоләләрен": {"mosʼolälären"},
+    # The original book titles establish these hamza positions.
+    "маэөз": {"maʼöz"},
+    "фәридатилгыйшәэи": {"färidatilğıyşäʼi"},
+    "миръател-әхлак": {"mirʼatel-äxlaq"},
+    # The Arabic originals confirm hamza in these quotations and names.
+    "зәәъикат": {"zääʼiqat"},
+    "ләһүәлбәләъүл": {"lähüälbäläʼül"},
+    "луэйи": {"luʼeyi"},
+    "люьлюьә": {"lyuʼlyuʼä"},
     "сәг.кадәр": {"säğ.qadär"},
     "с-алынган": {"c-alınğan"},
     "сәнгатьҝә": {"sänğatkä"},
@@ -658,6 +677,8 @@ WORD_SPELLING_EXCEPTIONS = {
 OCCURRENCE_SPELLING_EXCEPTIONS = {
     # This signless form names the Quran in the passage.
     ("sent_004569", 32, "Көрән"): {"qörʼän"},
+    # A page break splits тәэмин after the hamza.
+    ("sent_004637", 46, "тәэ"): {"täʼ"},
     # The dative -ка is attached to the place name Киев in this sentence.
     ("sent_001489", 2, "Киевка"): {"kievqa"},
     # These occurrences read written е as ё in the receiver stem.

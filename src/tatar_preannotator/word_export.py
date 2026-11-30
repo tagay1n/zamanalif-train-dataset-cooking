@@ -2007,6 +2007,7 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("рабигыльәүвәл",), "rabiğıläüwäl"),
         (("әфкяр",), "äfqär"),
         (("көрьән",), "qörʼän"),
+        (("куръән",), "qurʼän"),
         (("кызылармеец",), "qızılarmeyes"),
         (("акгвардеец",), "aqgvardeyes"),
         (("акгвардейц",), "aqgvardeys"),
@@ -2064,15 +2065,35 @@ def _apply_loanword_lexical_conventions(word: str, converted: str) -> str:
     return converted
 
 
-LOANWORD_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
-    # Verified hamza positions remain explicit even in the loanword branch.
-    ("иэтиляф", "ietilyaf", "iʼtilaf"),
+# Verified positions shared by the native and loanword branches.
+COMMON_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
+    ("яэҗүҗ", "yäecüc", "yäʼcüc"),
+    ("мәэҗүҗ", "mäecüc", "mäʼcüc"),
     ("маэмай", "maemay", "maʼmay"),
     ("таэмин", "taemin", "täʼmin"),
     ("тәэмин", "täemin", "täʼmin"),
     ("тәэсир", "täesir", "täʼsir"),
+    ("тәэсис", "täesis", "täʼsis"),
+    ("тәэкид", "täekid", "täʼkid"),
     ("мөэмин", "möemin", "möʼmin"),
+    ("мәэзүн", "mäezün", "mäʼzün"),
+    ("маэзун", "maezun", "maʼzun"),
+    ("мәэмүн", "mäemün", "mäʼmün"),
+    ("мәэмүр", "mäemür", "mäʼmür"),
+    ("мээмүр", "meemür", "meʼmür"),
+    ("мөәллиф", "möällif", "möʼällif"),
+    ("мөэллиф", "möellif", "möʼellif"),
+    ("мөәссир", "möässir", "möʼässir"),
+    ("тәэссорат", "täessorat", "täʼssorat"),
+    ("теэмин", "teemin", "teʼmin"),
+    ("тээмин", "teemin", "teʼmin"),
+    ("төэмин", "töemin", "töʼmin"),
 )
+
+
+LOANWORD_HAMZA_PREFIX_REPLACEMENTS = (
+    ("иэтиляф", "ietilyaf", "iʼtilaf"),
+) + COMMON_HAMZA_PREFIX_REPLACEMENTS
 
 
 LOANWORD_MIXED_SUFFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
@@ -2090,11 +2111,7 @@ LOANWORD_FINAL_KA_SUFFIX_STEMS = frozenset(
 # The loanword branch already preserves ь/ъ in the last four families.
 NATIVE_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
     ("иэтиляф", "ietilyäf", "iʼtiläf"),
-    ("маэмай", "maemay", "maʼmay"),
-    ("таэмин", "taemin", "täʼmin"),
-    ("тәэмин", "täemin", "täʼmin"),
-    ("тәэсир", "täesir", "täʼsir"),
-    ("мөэмин", "möemin", "möʼmin"),
+) + COMMON_HAMZA_PREFIX_REPLACEMENTS + (
     ("мәсьәлә", "mäsälä", "mäsʼälä"),
     ("мәсьүл", "mäsül", "mäsʼül"),
     ("җөрьәт", "cörät", "cörʼät"),
