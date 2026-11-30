@@ -379,8 +379,9 @@ The dative forms are `Жаекка -> Jayıqqa` and `Җаекка -> Cayıqqa`.
 The Project 59 submission `фидакярлекләр -> fidaqärleklär` uses `fidaqär-`.
 The validator accepts this exact pair.
 
-The reviewed compound `шагыйрь-шагыйрәләр -> şağiyr-şağıyrälär` retains the
-submitted spelling and the written hyphen. The validator accepts this exact pair.
+The `шагыйрь` family uses `şağıyr` throughout to preserve written `ый`.
+This gives `шагыйре -> şağıyre`, `шагыйрь-шагыйрәләр -> şağıyr-şağıyrälär`,
+and `Шагыйрьҗан -> Şağıyrcan`.
 
 The reviewed form `хосусыятьләре -> xosusıyätläre` uses `-ıyät-`, as in
 `җәмгыять -> cämğıyät`. The validator accepts this exact pair.

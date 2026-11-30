@@ -23,6 +23,21 @@ The corpus contains many loanwords from Russian, Arabic, and Persian. These made
 - **The `фигыль` stem.** We use the draft’s `fiğel` to reflect the pronounced `e` in the second syllable, including `фигыле → fiğele` and `холык-фигыль → xolıq-fiğel` (§7).
 - **The `шигырь` stem.** We use the draft’s `şiğer` to reflect the pronounced `e` in the second syllable, including `шигыре → şiğere` and `шигырьләр → şiğerlär` (§§8, 39).
 - **The `мәшгуль` stem.** We follow the draft’s `mäşğül`, including `мәшгульлек → mäşğüllek` and `үзмәшгуль → üzmäşğül` (§16).
+- **Compound adverb.** We write `берьюлы → beryulı` as in §51, keeping the `yu` of `юлы → yulı`. [Dictionary example](https://speak.tatar/en/dict/word/tat/saygak-iii/examples/literature/)
+
+### Cyrillic `ие`
+
+**Write `ие → ie`.** We replaced the earlier `iye` convention with §33 of the draft. It lets `i` carry the glide in the spelling, so a word can still be read with a glide, as in `задание → zadanie`. The rule applies across native words, loans, and names and carries through inflections and compounds.
+
+| Context | Examples |
+|---|---|
+| Words and Tatar endings | `тиеш → tieş`, `учреждение → uçrejdenie`, `заданиеләрен → zadanielären`, `задание-графигын → zadanie-grafigın` |
+| Names and patronymics | `Вәлиев → Wäliev`, `Галиевләр → Ğalievlär`, `Нургалиевич → Nurğalieviç`, `Киевка → Kievqa` |
+| Alongside compact `ия → iä` | `предприятие → predpriätie`, `мероприятиеләр → meropriätielär` |
+
+Keep a written `й` as `y`, as in `бийе → biye` and `Гыйльмиев → Ğıylmiev`. The separate `ое` in `проект → proyekt` keeps its reviewed glide. For written `е` read as `ё`, we use `yo`, as in `приемник → priyomnik`, `приемникта → priyomnikta`, and `приемникка → priyomnikqa`. The targeted mixed-script repair `Мəhдиев → Мәһдиев` gives `Mähdiev`. [Reviewed surname spellings](#personal-names-and-surnames)
+
+The corpus audit checked 9,352 occurrences with the default policy and with the legacy `E_GLIDE=plain` override. Of these, 9,348 use `ie`, and four use the reviewed `yo` reading. All passed the token-level checks.
 
 ### Cyrillic `ия` in Tatar and Russian text
 
@@ -81,14 +96,19 @@ We keep `Полония → Poloniä` in a Tatar passage referring to the Polish
 
 ### Departures from the reference
 
-- **Preserving `ы` and `ый`.** We write `ы → ı` and `ый → ıy` so readers can tell whether the source includes `й`. Keeping that `y` helps readers recognize familiar stems and surnames, as in `сыйр → sıyr` and `Гыйльмиев → Ğıylmiev` (draft `Ğilmiev`, §33). The same distinction gives `музыка → muzıka` (draft `muzıyka`, §33). In `Гыйльмиев`, `ie` still follows the draft's rule for `ие`.
-- **Preserving source vowels.** We keep source vowel patterns in examples such as `сәлам → sälam` and `сентябрь → sentyabrʼ`. This keeps the target close to the input where the draft proposes vowel-harmony restoration or different month spellings (`säläm`, `sentäbr`, §§39–40).
+- **Preserving `ы` and `ый`.** We write `ы → ı` and `ый → ıy` regardless of word origin. This keeps the written `й` visible and preserves source variants such as `кагыйдәләрен → qağıydälären` and `кагидәләрен → qağidälären`. It also gives `музыка → muzıka`, `гыйльми → ğıylmi`, and `Гыйльмиев → Ğıylmiev`. The draft gives `muzıyka` and `Ğilmiev` in §33 and `qağidä` and `ğilmi` in §39.
+- **The `шагыйрь` family.** We use `şağıyr` (draft `şağir`, §39) to retain the written `ый` and keep the stem recognizable across forms. Examples include `шагыйрьнең → şağıyrneñ`, `шагыйрә → şağıyrä`, `шагыйрь-шагыйрәләр → şağıyr-şağıyrälär`, and `Шагыйрьҗан → Şağıyrcan`.
+- **Preserving source vowels.** We keep the vowel pattern written in the source, as in `сәлам → sälam` (draft `säläm`, §39).
+- **Month names.** We use the general transliteration rules so dates preserve written variants, soft signs, and suffixes. Examples include `гыйнвар → ğıynwar`, `январь → yanvarʼ`, `июнь → iyunʼ`, and `сентябрь → sentyabrʼ` with `сентябрендә → sentyabrendä`. §40 of the draft gives adapted forms such as `ğinwar`, `iyün`, and `sentäbr`.
 - **`ниһаять → nihayät`.** We keep the mixed vowels `a` and `ä` in the dictionary spelling. [Tatar explanatory dictionary](https://speak.tatar/ru/dict/tat-tat/nihayat-i/)
-- **`берьюлы → beryulı`.** We keep `yu` in the second part of the compound, as in `юлы → yulı`. [Dictionary example](https://speak.tatar/en/dict/word/tat/saygak-iii/examples/literature/)
 
 ## Source preservation
 
 By default, the Latin target preserves the punctuation, whitespace, and letter case of the reviewed Cyrillic source, including joined words and mixed case. For example, `иде.Сөекле → ide.Söyekle` preserves the period and the join. Ordinary typos remain as source noise. We made targeted source repairs where OCR artifacts or mixed-script symbols could give misleading training pairs.
+
+We preserve written suffix boundaries in `съездда → syezdda` and retain the source separator in `2нче → 2nçe`, `2-нче → 2-nçe`, and `2 нче → 2 nçe`. The draft gives `syezda` and prescribes the hyphen in `2-nçe` (§§58, 65, 69).
+
+We keep the draft’s double `l` in `металл → metall` (§97). The Latin forms preserve the number of written `л`s in `металлар → metallar` and `металллы → metalllı`. §65 gives `metallı` for the latter suffix boundary.
 
 In reviewed country names, the stem keeps `-iä` with the ending or join as written. For example, `Венгрияден → Vengriäden` preserves `-ден`, `Италияд → İtaliäd` preserves the truncated ending, and `Россияһәм → Rossiähäm` preserves the join.
 
@@ -101,11 +121,14 @@ Reviewed stems keep their spelling across printed breaks, as in `хаки- ми�
 ### Cyrillic `е` and `ё`
 
 - **In words**, we use `e`, `ye`, or `yı` according to position, nearby vowels, and word origin to reflect pronunciation. Examples include `белем → belem`, `егет → yeget`, and `ел → yıl`.
-- **After Cyrillic `и`**, we write `е` as plain `e`, following §33 of the draft. This gives `тиеш → tieş`, `учреждение → uçrejdenie`, and `Вәлиев → Wäliev`. The same rule applies before inflections. An explicit Cyrillic `й` keeps its `y`, as in `бийе → biye`, and `ое` in `проект → proyekt` keeps its separately reviewed reading.
-- **In Russian loans**, we write `ё` as `yo`, as in `шофёр → şofyor` (§33). During review, we also use `yo` when the source writes `е` for a known `ё` reading. Examples include `зачет → zaçyot`, `актер → aktyor`, `учетка → uçyotka`, and `заем → zayom`. The reviewed receiver terms keep this reading through Tatar endings, as in `приемник → priyomnik`, `приемникта → priyomnikta`, and `приемникка → priyomnikqa`.
+- **In Russian loans**, we write `ё` as `yo`, as in `шофёр → şofyor` (§33). During review, we also use `yo` when the source writes `е` for a known `ё` reading. Examples include `зачет → zaçyot`, `актер → aktyor`, `учетка → uçyotka`, and `заем → zayom`.
 - **In reviewed administrative initialisms**, we render initial `Е` as `E` and keep the same uppercase stem across inflected forms so the identifier stays recognizable. Examples include `ЕГРИПка → EGRIPqa` and `ЕГРП-да → EGRP-da`. [Tatarstan correspondence table](https://tatarstan.ru/file/laws/laws/laws_59062.pdf) · [Tax service data formats](https://www.nalog.gov.ru/rn77/service/egrip2/egrip_vzayim/)
 
 Covered abbreviations are `ЕГИССО → EGISSO`, `ЕГИСТ → EGIST`, `ЕГРИП → EGRIP`, `ЕГРН → EGRN`, `ЕГРП → EGRP`, `ЕГРЮЛ → EGRUL`, and `ЕПГУ → EPGU`.
+
+### Soft signs in Russian loans and borrowed names
+
+We write `ь → ʼ` by default. The draft uses the apostrophe selectively (§35). Our broader rule preserves the written soft sign across positions and inflections, as in `автомобиль → avtomobilʼ`, `автомобильләр → avtomobilʼlär`, `Нью-Йорк → Nʼyu-York`, and `пьеса → pʼyesa`. Some reviewed surnames omit the sign, as in `Гыйльмиев → Ğıylmiev`. [Reviewed surnames](#personal-names-and-surnames)
 
 ### Cyrillic `ц` in loanwords
 
@@ -268,6 +291,8 @@ We use the organization’s official Latin acronym in `ЮНЕСКО → UNESCO` 
 - We carry the reviewed surname stem into feminine, inflected, and compound forms where we have established the relationship. For example, `Галиев → Ğaliev`, `Галиева → Ğalieva`, `Галиевләр → Ğalievlär`, and `Идрисов-Галиев → İdrisov-Ğaliev` retain the same `Ğaliev` stem, including `v` before the Tatar ending.
 
 ### Place names
+
+We write `-ск → -sk` and `-ски → -ski` in city names, preserving the source spelling. The draft’s §62 adds `i` to city names ending in `-ск`. Our convention keeps both written forms and their suffixes, as in `Томск → Tomsk`, `Томскида → Tomskida`, and `Новосибирск, Новосибирскига → Novosibirsk, Novosibirskiğa`.
 
 We keep `Kama` across reviewed forms of the river name and the city name `Түбән Кама`, as in `Камага → Kamağa`, `Каманың → Kamanıñ`, and `Түбән Камадагы → Tübän Kamadağı`.
 

@@ -1441,14 +1441,14 @@ class TrainingExportTests(unittest.TestCase):
         accepted = (
             ("вакыт", "waqıt"), ("вакыт", "vakıt"), ("Ял", "Yal"), ("Ял", "Al"),
             ("пицца", "pitsa"), ("Нуриев", "Nuriev"), ("Игълан", "İğlan"),
-            ("мәсьәлә", "mäsʼälä"), ("металл", "metal"), ("37°C", "37°C"),
+            ("мәсьәлә", "mäsʼälä"), ("металл", "metall"), ("37°C", "37°C"),
             ("аяк-яшь", "ayaq-äş"),
             ("реставрацияләүгә", "restavratsiäläwgä"),
             ("аккредитацияләве", "akkreditatsiäläwe"),
         )
         rejected = (
             ("вакыт", "wakıt"), ("Китап", "Kipat"), ("Китап", "Kıtap"),
-            ("яшь", "yäşa"), ("пицца", "pitstsa"), ("металл", "metall"),
+            ("яшь", "yäşa"), ("пицца", "pitstsa"), ("металл", "metal"),
             ("реставрацияләүгә", "restavratsiäläügä"),
             ("аккредитацияләве", "akkreditatsiäläve"),
         )

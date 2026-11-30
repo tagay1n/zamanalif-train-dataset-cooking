@@ -729,10 +729,14 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 self.assertEqual(resolve_dsl(dsl, {"MOSTAQIL": "pdf"}), pdf)
                 self.assertEqual(resolve_dsl(dsl), antat)
 
-    def test_final_double_l_is_deterministic_single_l(self) -> None:
+    def test_metal_family_keeps_written_l(self) -> None:
         cases = [
-            ("металл", "metal"),
-            ("металлга", "metalğa"),
+            ("метал", "metal"),
+            ("металл", "metall"),
+            ("металлга", "metallğa"),
+            ("металлар", "metallar"),
+            ("металллы", "metalllı"),
+            ("металлургия", "metallurgiä"),
         ]
 
         for word, expected in cases:
@@ -974,7 +978,11 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("гыйбарә", "ğıybarä"),
             ("гыйльми", "ğıylmi"),
             ("зәгыйфь", "zäğıyf"),
-            ("шагыйрь", "şağir"),
+            ("шагыйрь", "şağıyr"),
+            ("шагыйрьнең", "şağıyrneñ"),
+            ("шагыйрә", "şağıyrä"),
+            ("шагыйрь-шагыйрәләр", "şağıyr-şağıyrälär"),
+            ("Шагыйрьҗан", "Şağıyrcan"),
             ("кагыйдә", "qağıydä"),
             ("табигый", "tabiğıy"),
         ]

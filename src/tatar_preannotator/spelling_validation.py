@@ -205,7 +205,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "җаекка": {"cayıqqa"},
     "җаектагы": {"cayıqtağı"},
     "фидакярлекләр": {"fidaqärleklär"},
-    "шагыйрь-шагыйрәләр": {"şağiyr-şağıyrälär"},
     "хосусыятьләре": {"xosusıyätläre"},
     "жөнгыятьне": {"jönğıyätne"},
     "муаффәкыятьсез": {"muaffäqıyätsez"},

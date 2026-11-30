@@ -64,9 +64,9 @@ is not an active annotation rule and no new conversion or export emits it.
 - `ARABIC_INITIAL_GA`: removed as DSL. The `гади` family now follows the
   preferred plain initial `га` convention (`ğadi`, `ğadiläşterergä`); ANTAT
   front variants are preserved in fixture comments.
-- `GIY_COMPACT`: removed as DSL. Coherent reference cases such as
-  `гыйльми -> ğilmi`, `кагыйдә -> qağidä`, and `шагыйрь -> şağir` are handled by
-  deterministic lexical conventions.
+- `GIY_COMPACT`: removed as DSL. Deterministic lexical conventions handle
+  reference compaction where applicable. The reviewed `шагыйрь` family
+  keeps `ый -> ıy`, giving `шагыйрь -> şağıyr`.
 - `ARABIC_FINAL_AT`: removed as DSL. Coherent reference cases such as
   `канәгать -> qanäğät`, `сәгать -> säğät`, and `җинаять -> cinayät` are handled
   by deterministic lexical conventions.

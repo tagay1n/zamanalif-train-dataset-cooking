@@ -2046,6 +2046,7 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("фигыл",), "fiğel"),
         (("билфигыл",), "bilfiğel"),
         (("шигыр",), "şiğer"),
+        (("шагыйр",), "şağıyr"),
         (("үзмәшгулмәшгул",), "üzmäşğülmäşğül"),
         (("үзмәшгул", "үзмәшгүл"), "üzmäşğül"),
         (("мәшгул", "мәшгүл"), "mäşğül"),
@@ -2076,8 +2077,6 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
     # A joined source form can contain the poetry stem after another word.
     if "шигыр" in word:
         output = output.replace("şiğır", "şiğer")
-    if word.casefold().startswith("металл") and output.startswith("metall"):
-        output = "metal" + output[len("metall") :]
     if label == "N":
         output = _apply_native_lexical_conventions(word, output)
     if label == "RL":
@@ -2240,7 +2239,6 @@ NATIVE_FRAGMENT_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
     ("гыйбар", "ğıybar", "ğibär"),
     ("гыйльм", "ğıylm", "ğilm"),
     ("зәгыйф", "zäğıyf", "zäğif"),
-    ("шагыйр", "şağıyr", "şağir"),
     ("шигри", "şigri", "şiğri"),
     ("кагыйдә", "qağıydä", "qağidä"),
     ("табигый", "tabiğıy", "tabiği"),

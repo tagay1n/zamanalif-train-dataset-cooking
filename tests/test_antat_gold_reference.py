@@ -37,6 +37,8 @@ DELIBERATELY_EXCLUDED_ANTAT_POLICIES = frozenset(
         ("җәмгыять", 1849),  # Dataset preserves ы as ı in this stem.
         ("җәмгыятьтәге", 7960),
         ("кәгазе", 1001),  # The paper-word family follows the PDF stem qäğäz.
+        ("металл", 1765),  # Preserve the written лл, following the PDF stem metall.
+        ("металлга", 3141),
     }
 )
 NATIVE_UW_FOLLOWING_VOWELS = frozenset("аәоуөыэеиү")
