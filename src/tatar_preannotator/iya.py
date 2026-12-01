@@ -110,8 +110,8 @@ def stem_iya_slots(source: str) -> tuple[tuple[int, str | None], ...]:
             reviewed_tail = _REVIEWED_STEM_TAILS.get(base)
             if reviewed_tail and tail.startswith(reviewed_tail):
                 eligible = True
-            # Preserve the ambiguous form ияме.
-            if (base, tail) == ("ия", "ме"):
+            # Preserve the ambiguous form ияме and the Uzbek surname ending.
+            if (base, tail) == ("ия", "ме") or base == "алявия":
                 eligible = False
             vowel = "ä" if eligible else None
             if (

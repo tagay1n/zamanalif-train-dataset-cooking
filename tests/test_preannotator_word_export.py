@@ -863,6 +863,30 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 self.assertEqual(convert_for_annotation(word, "N"), expected)
                 self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
 
+    def test_azerbaijani_and_uzbek_surnames_keep_reviewed_stems(self) -> None:
+        cases = [
+            ("Азертюрк", "Azertürk"),
+            ("Азертюркнең", "Azertürkneñ"),
+            ("Алявия", "Aläviya"),
+            ("Алявиянең", "Aläviyaneñ"),
+        ]
+        for word, expected in cases:
+            for origin in ("N", "RL"):
+                with self.subTest(word=word, origin=origin):
+                    self.assertEqual(convert_for_annotation_dsl(word, origin), expected)
+
+    def test_khiva_uses_uzbek_stem_before_tatar_suffixes(self) -> None:
+        for word, expected in (("Хива", "Xiva"), ("хивалы", "xivalı"), ("Хиваның", "Xivanıñ")):
+            for origin in ("N", "RL"):
+                with self.subTest(word=word, origin=origin):
+                    self.assertEqual(convert_for_annotation_dsl(word, origin), expected)
+
+    def test_rkail_keeps_published_given_name_before_tatar_suffixes(self) -> None:
+        for word, expected in (("Ркаил", "Rkail"), ("Ркаилнең", "Rkailneñ")):
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
+                self.assertEqual(annotation_suggestion(word, "U"), expected)
+
     def test_native_garep_stem_uses_arabic_origin_g(self) -> None:
         self.assertEqual(
             convert_for_annotation("гәрәпчә-татарча", "N"),
@@ -1215,6 +1239,26 @@ class PreannotatorWordExportTests(unittest.TestCase):
                     self.assertEqual(convert_for_annotation_dsl(word, origin), expected)
             with self.subTest(word=word, origin="U"):
                 self.assertEqual(annotation_suggestion(word, "U"), expected)
+
+    def test_historical_zawq_stem_and_modern_zawyq(self) -> None:
+        for word, expected in (("Зәук", "Zäwq"), ("зәүкъ", "zäwq"), ("зәүкый", "zäwqıy")):
+            for origin in ("N", "RL"):
+                with self.subTest(word=word, origin=origin):
+                    self.assertEqual(convert_for_annotation_dsl(word, origin), expected)
+        self.assertEqual(convert_for_annotation_dsl("зәвыклы", "N"), "zäwıqlı")
+
+    def test_reviewed_arabic_lya_forms_use_front_vowel_without_glide(self) -> None:
+        cases = [
+            ("бәлягате", "bäläğate"),
+            ("өслүб-бәлягать", "öslüb-bäläğat"),
+            ("бәлагать", "bälağat"),
+            ("Хәлляж", "Xälläj"),
+            ("әл-хәлляҗгә", "äl-xälläcgä"),
+            ("Халлаҗ", "Xallac"),
+        ]
+        for word, expected in cases:
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
 
     def test_ya_stems_preserve_mixed_word_vowels(self) -> None:
         cases = [
