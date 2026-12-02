@@ -140,6 +140,8 @@ _REVIEWED_CYRILLIC_TOKENS = {
     "ѵлән": "үлән",
     "ѵткәргән": "үткәргән",
     "әзерләѵ": "әзерләү",
+    # The reviewed surname treats the source Қ as К.
+    "Қанильский": "Канильский",
     # Fixed readings preserve the printed token and its offsets.
     "айақ": "ayaq",
     "анынқысы": "anınqısı",
@@ -170,7 +172,6 @@ _REVIEWED_CYRILLIC_TOKENS = {
     "Қазахстанның": "Qazaxstannıñ",
     "Қамитеты": "Kamitetı",
     "Қанафин": "Qanafin",
-    "Қанильский": "Kanilʼskiy",
     "Қантка": "Kantqa",
     "Қантның": "Kantnıñ",
     "Қаринтиясен": "Kаринтиясен",

@@ -1961,6 +1961,12 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
         # rather than disappear from an otherwise clean-looking Latin word.
         return _conditional_char_conversion(char, word, index, label) or char
     if label == "RL" and char in {"ь", "ъ"}:
+        if (
+            char == "ь"
+            and word[index - 1 : index] == "ж"
+            and word[index + 1 : index + 2] in {"е", "я"}
+        ):
+            return ""
         if index + 1 < len(word) and word[index + 1] == "е":
             return ZAMANALIF_APOSTROPHE if char == "ь" else ""
         return ZAMANALIF_APOSTROPHE
@@ -2005,6 +2011,7 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("мәшгул", "мәшгүл"), "mäşğül"),
         (("әүвәл",), "äüwäl"),
         (("зәук", "зәүк"), "zäwq"),
+        (("саксаул",), "saqsaul"),
         (("хива",), "xiva"),
         (("ркаил",), "rkail"),
         (("рабигыльәүвәл",), "rabiğıläüwäl"),
@@ -2018,6 +2025,13 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("ядкяр", "ядкәр", "ядкар"), "yädkär"),
         (("йәдкәр",), "yädkär"),
         (("пәрһизкяр",), "pärhizkär"),
+        (("альберт",), "albert"),
+        (("альмира",), "almira"),
+        (("эльвина",), "elvina"),
+        (("эльвира",), "elvira"),
+        (("ильясов",), "ilyasov"),
+        (("вильдан", "вилдан"), "wildan"),
+        (("вильсур",), "wilsur"),
         (("көрьән",), "qörʼän"),
         (("куръән",), "qurʼän"),
         (("кызылармеец",), "qızılarmeyes"),

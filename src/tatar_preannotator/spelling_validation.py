@@ -23,6 +23,170 @@ from .word_export import (
 
 
 WORD_SPELLING_EXCEPTIONS = {
+    # Calendar uses of December follow the draft spelling.
+    "декабр": {"dekäbr"},
+    "декабре": {"dekäbre"},
+    "декабрен": {"dekäbren"},
+    "декабрена": {"dekäbrena"},
+    "декабренда": {"dekäbrenda"},
+    "декабрендэге": {"dekäbrendege"},
+    "декабрендә": {"dekäbrendä"},
+    "декабрендәге": {"dekäbrendäge"},
+    "декабреннан": {"dekäbrennan"},
+    "декабреннән": {"dekäbrennän"},
+    "декабренә": {"dekäbrenä"},
+    "декабрь": {"dekäbr"},
+    "декабрьга": {"dekäbrğa"},
+    "декабрьгә": {"dekäbrgä"},
+    "декабрьда": {"dekäbrda"},
+    "декабрьдан": {"dekäbrdan"},
+    "декабрьдә": {"dekäbrdä"},
+    "декабрьдән": {"dekäbrdän"},
+    "декабрьне": {"dekäbrne"},
+    # Calendar uses of November follow the draft spelling.
+    "ноябре": {"noyäbre"},
+    "ноябрена": {"noyäbrena"},
+    "ноябренда": {"noyäbrenda"},
+    "ноябрендагы": {"noyäbrendağı"},
+    "ноябрендге": {"noyäbrendge"},
+    "ноябрендеге": {"noyäbrendege"},
+    "ноябрендэ": {"noyäbrende"},
+    "ноябрендэге": {"noyäbrendege"},
+    "ноябрендә": {"noyäbrendä"},
+    "ноябрендәг": {"noyäbrendäg"},
+    "ноябрендәге": {"noyäbrendäge"},
+    "ноябренең": {"noyäbreneñ"},
+    "ноябреннән": {"noyäbrennän"},
+    "ноябренә": {"noyäbrenä"},
+    "ноябрь": {"noyäbr"},
+    "ноябрь-декабрь": {"noyäbr-dekäbr"},
+    "ноябрь-март": {"noyäbr-mart"},
+    "ноябрьга": {"noyäbrğa"},
+    "ноябрьгача": {"noyäbrğaça"},
+    "ноябрьгә": {"noyäbrgä"},
+    "ноябрьда": {"noyäbrda"},
+    "ноябрьдан": {"noyäbrdan"},
+    "ноябрьдә": {"noyäbrdä"},
+    "ноябрьдәге": {"noyäbrdäge"},
+    "ноябрьдән": {"noyäbrdän"},
+    "ноябрьнең": {"noyäbrneñ"},
+    # Calendar uses of October follow the draft spelling.
+    "октябре": {"oktäbre"},
+    "октябрена": {"oktäbrena"},
+    "октябренда": {"oktäbrenda"},
+    "октябрендагы": {"oktäbrendağı"},
+    "октябрендә": {"oktäbrendä"},
+    "октябрендәге": {"oktäbrendäge"},
+    "октябреннан": {"oktäbrennan"},
+    "октябреннән": {"oktäbrennän"},
+    "октябренә": {"oktäbrenä"},
+    "октябренәге": {"oktäbrenäge"},
+    "октябрь": {"oktäbr"},
+    "октябрьга": {"oktäbrğa"},
+    "октябрьгә": {"oktäbrgä"},
+    "октябрьда": {"oktäbrda"},
+    "октябрьдан": {"oktäbrdan"},
+    "октябрьдә": {"oktäbrdä"},
+    "октябрьдән": {"oktäbrdän"},
+    # Preserve the written hyphens in month ranges.
+    "август-сентябрь": {"avgust-sentäbr"},
+    "сентябрь-октябрь": {"sentäbr-oktäbr"},
+    "февраль-октябрь": {"fevralʼ-oktäbr"},
+    # Keep the written endings in these reviewed July forms.
+    "июльга": {"iyülga"},
+    "июльго": {"iyülgo"},
+    "июлендәге152-фз": {"iyülendäge152-fz"},
+    # Reviewed June forms use iyün and retain their written endings.
+    "июнь-августы": {"iyün-avgustı"},
+    "июньенә": {"iyünenä"},
+    # January uses the draft's i and retains the written glide.
+    "гыйнвар": {"ğiynwar"},
+    "гыйнвар-февраль": {"ğiynwar-fevralʼ"},
+    "гыйнварга": {"ğiynwarğa"},
+    "гыйнварда": {"ğiynwarda"},
+    "гыйнвардагы": {"ğiynwardağı"},
+    "гыйнвардан": {"ğiynwardan"},
+    "гыйнваредәге": {"ğiynwaredäge"},
+    "гыйнварена": {"ğiynwarena"},
+    "гыйнварендагы": {"ğiynwarendağı", "31ğiynwarendağı"},
+    "гыйнварендә": {"ğiynwarendä"},
+    "гыйнварендәге": {"ğiynwarendäge"},
+    "гыйнвареннән": {"ğiynwarennän"},
+    "гыйнваренә": {"ğiynwarenä"},
+    "гыйнвары": {"ğiynwarı"},
+    "гыйнварына": {"ğiynwarına"},
+    "гыйнварында": {"ğiynwarında"},
+    "гыйнварындагы": {"ğiynwarındağı"},
+    "гыйнварыннан": {"ğiynwarınnan"},
+    "гыйнварынын": {"ğiynwarının"},
+    "гыйнварының": {"ğiynwarınıñ"},
+    # The Arabic loan голяма has a glide-free lä, as in голәма.
+    "галим-голямаларның": {"ğalim-ğolämalarnıñ"},
+    "голяма": {"ğoläma"},
+    "голямаларының": {"ğolämalarınıñ"},
+    "голямасының": {"ğolämasınıñ"},
+    "голямәләре": {"ğolämäläre"},
+    # Both Cyrillic spellings of the calligrapher's name use the stem Näqqaş.
+    "нәккаш": {"näqqaş"},
+    "нәккашның": {"näqqaşnıñ"},
+    "нәккашка": {"näqqaşqa"},
+    # Reviewed names that preserve the consonant-softness mark.
+    "аксельродныкы": {"akselʼrodnıqı"},
+    "герольдовичка": {"gerolʼdoviçqa"},
+    "ельня": {"yelʼnya"},
+    "ельцов": {"yelʼtsov"},
+    "ельцовага": {"yelʼtsovağa"},
+    "кульма": {"qulʼma"},
+    "ланген-ельс": {"langen-elʼs"},
+    "мельников-печерский": {"melʼnikov-peçyorskiy"},
+    "могилев-подольский": {"mogilyov-podolʼskiy"},
+    "чепкас-ильмет": {"çepkas-ılʼmet"},
+    # Preserve the reviewed ё reading in the first part and the yi glide in the second.
+    "сущевско-марьинский": {"suşçyovsko-maryinskiy"},
+    # Reviewed personal names that omit the non-separating soft sign.
+    "маркс-энгельс": {"marks-engels"},
+    "энгельскә": {"engelska"},
+    "голль": {"goll"},
+    "голльга": {"gollğa"},
+    "гыйльфанович": {"ğıylfanoviç"},
+    "маркс-энгельс-ленин": {"marks-engels-lenin"},
+    # Reviewed names whose existing stem or Tatar ending also differs from the automatic spelling.
+    "аквильяновка": {"Akvilyanovqa"},
+    "афанасьевның": {"Afanasyevnıñ"},
+    "вальянның": {"Valyannıñ"},
+    "васильевичның": {"Vasilyeviçnıñ"},
+    "васильевнаның": {"Vasilyevnanıñ"},
+    "васильевның": {"Vasilyevnıñ"},
+    "васильевкаавыл": {"vasilyevkaawıl"},
+    "вильямсларның": {"Vilyamslarnıñ"},
+    "вильямсның": {"Vilyamsnıñ"},
+    "вьетнамның": {"vyetnamnıñ"},
+    "воробьев": {"Vorobyov"},
+    "воробьева": {"Vorobyova"},
+    "воробьевка": {"vorobyovka"},
+    "гакыйльевич": {"Ğaqıylyeviç"},
+    "дементьевның": {"Dementyevnıñ"},
+    "дьяконовның": {"Dyakonovnıñ"},
+    "евгеньевнаның": {"Yevgenyevnanıñ"},
+    "егорьевск": {"yegoryevsk"},
+    "ельяново": {"yelyanovo"},
+    "ефросинья": {"Yefrosinya"},
+    "закавказьедә": {"zakavkazyedä"},
+    "зиновьевка": {"Zinovyevqa"},
+    "зиновьевның": {"Zinovyevnıñ"},
+    "игнатьевка": {"İgnatyevqa"},
+    "касьяновка": {"Kasyanovqa"},
+    "киньябулатовның": {"Kinyabulatovnıñ"},
+    "кривозерье": {"krivozyorye"},
+    "лаврентьеваның": {"Lavrentyevanıñ"},
+    "муравьев": {"Muravyov"},
+    "муравьеваны": {"Muravyovanı"},
+    "потасьевның": {"Potasyevnıñ"},
+    "соловьев": {"Solovyov"},
+    "соловьева": {"Solovyova"},
+    "соловьеваның": {"Solovyovanıñ"},
+    "ульяновның": {"ULYANOVnıñ"},
+    "щекутьевка": {"Şçekutyevqa"},
     # Reviewed borrowed place names and their Tatar forms.
     "енакиево": {"yenakievo"},
     "ригага": {"rigağa"},
@@ -102,6 +266,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "галимҗанованың": {"ğalimcanovanıñ"},
     "гафиятовка": {"ğafiätovqa"},
     "мордовия": {"mordoviä"},
+    "крым": {"qırım"},
+    "ауропаныкы": {"awropanıkı"},
     "егоров": {"yegorov"},
     # Reviewed initialisms retain their Latin stems in inflected forms.
     "егиссо": {"EGISSO"},
@@ -128,8 +294,9 @@ WORD_SPELLING_EXCEPTIONS = {
     "елазның": {"ElAZnıñ"},
     "юнеско": {"UNESCO"},
     "юнесконың": {"UNESCOnıñ"},
-    "д'артаньян": {"d'artanʼyan"},
-    "д'артаньянның": {"d'artanʼyannıñ"},
+    "д'артаньян": {"d'artanyan"},
+    "д'артаньянның": {"d'artanyannıñ"},
+    "гайб": {"ğayb"},
     "гаяз": {"ğayaz"},
     "гаязга": {"ğayazğa"},
     "гаязны": {"ğayaznı"},
@@ -144,7 +311,9 @@ WORD_SPELLING_EXCEPTIONS = {
     "гаят": {"ğayät"},
     "гаять": {"ğayät"},
     "гаятьтән": {"ğayättän"},
-    # Reviewed forms that spell the loan stem zayom when the source has е.
+    # Reviewed forms with a Russian ё reading when the source prints е.
+    "наемщик": {"nayomşçik"},
+    "поднаемга": {"podnayomğa"},
     "заем": {"zayom"},
     "заемга": {"zayomğa"},
     "заемнан": {"zayomnan"},
@@ -169,6 +338,9 @@ WORD_SPELLING_EXCEPTIONS = {
     "заемына": {"zayomına"},
     "заемынын": {"zayomının"},
     "заемының": {"zayomınıñ"},
+    # Restore the documented ё reading in the given name and patronymic.
+    "федор": {"fyodor"},
+    "федорович": {"fyodoroviç"},
     "корьән": {"qorʼän"},
     "корьәнгә": {"qorʼängä"},
     "корьәндә": {"qorʼändä"},
@@ -213,7 +385,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "кярханәләрен": {"qärxanälären"},
     "гаптерәүф": {"ğapteräüf"},
     "гауни": {"ğauni"},
-    "калямне": {"qalämne"},
+    "калямне": {"kalämne"},
     "тәгаля": {"täğalä"},
     "әбел-галя": {"äbel-ğalä"},
     "мүгькыйл": {"müğqıyl"},
@@ -365,6 +537,11 @@ WORD_SPELLING_EXCEPTIONS = {
     "әминовка": {"äminovqa"},
     "әфләтуновка": {"äflätunovqa"},
     "әхметовка": {"äxmetovqa"},
+    # Keep the written ый across the reviewed Ğıylman surname forms.
+    "гыйльманов": {"ğıylmanov"},
+    "гыйльманова": {"ğıylmanova"},
+    "гыйльмановага": {"ğıylmanovağa"},
+    "гыйльмановның": {"ğıylmanovnıñ"},
     # Reviewed Galiev family, patronymic, and dependent compound.
     "галиев": {"ğaliev"},
     "галиева": {"ğalieva"},
@@ -460,7 +637,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "активлыкка": {"aktivlıqqa"},
     "александровичка": {"aleksandroviçqa"},
     "алексеевичка": {"alekseyeviçqa"},
-    "анатольевичка": {"anatolʼyeviçqa"},
+    "анатольевичка": {"anatolʼyeviçqa", "anatolyeviçqa"},
     "бангладешка": {"bangladeşqa"},
     "банкротлыкка": {"bankrotlıqqa"},
     "бариевичка": {"barieviçqa"},
@@ -469,7 +646,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "борисовичка": {"borisoviçqa"},
     "бюджетка": {"byudjetqa"},
     "варварлыкка": {"varvarlıqqa"},
-    "васильевичка": {"vasilʼyeviçqa"},
+    "васильевичка": {"vasilʼyeviçqa", "vasilyeviçqa"},
     "ведомостька": {"vedomostʼqa"},
     "велосипедка": {"velosipedqa"},
     "викторовичка": {"viktoroviçqa"},
@@ -479,7 +656,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "волостька": {"volostʼqa"},
     "ворошиловка": {"voroşilovqa"},
     "гарантка": {"garantqa"},
-    "геннадьевичка": {"gennadʼyeviçqa"},
+    "галлямовка": {"gallyamovqa"},
+    "геннадьевичка": {"gennadʼyeviçqa", "gennadyeviçqa"},
     "госмановка": {"ğosmanovqa"},
     "гражданлыкка": {"grajdanlıqqa"},
     "грантка": {"grantqa"},
@@ -564,7 +742,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "налогка": {"nalogqa"},
     "наркомзагка": {"narkomzagqa"},
     "николаевичка": {"nikolayeviçqa"},
-    "нью-йоркка": {"nʼyu-yorkqa"},
+    "нью-йоркка": {"nyu-yorkqa"},
+    "нью-йоркның": {"nyu-yorknıñ"},
     "объективка": {"obyektivqa"},
     "округка": {"okrugqa"},
     "оксидка": {"oksidqa"},
@@ -615,7 +794,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "участокка": {"uçastokqa"},
     "фактка": {"faktqa"},
     "фгоска": {"fgosqa"},
-    "федоровичка": {"fedoroviçqa"},
+    "федоровичка": {"fyodoroviçqa"},
     "халиковка": {"xalikovqa"},
     "характерсызлыкка": {"xaraktersızlıqqa"},
     "хулиганлыкка": {"xuliganlıqqa"},
@@ -653,7 +832,11 @@ WORD_SPELLING_EXCEPTIONS = {
     "комплектлылыгында": {"komplektlılığında"},
     "конкретлыктан": {"konkretlıqtan"},
     "консуллыгының": {"konsullığınıñ"},
-    "крестьянлыкның": {"krestʼyanlıqnıñ"},
+    "крестьяненең": {"krestyäneneñ"},
+    "крестьянка": {"krestyanka"},
+    "крестьянлыкның": {"krestyanlıqnıñ"},
+    "крестьянская": {"krestyanskaya"},
+    "крестьянство": {"krestyanstvo"},
     "культурасызлыктан": {"kulʼturasızlıqtan"},
     "кураторлыгында": {"kuratorlığında"},
     "ликвидаторлыкның": {"likvidatorlıqnıñ"},
@@ -671,6 +854,13 @@ WORD_SPELLING_EXCEPTIONS = {
     "эффективлыгына": {"effektivlığına"},
 }
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Treat the initial Қ in the reviewed surname as К.
+    ("sent_012498", 3, "Қанильский"): {"kanilʼskiy"},
+    # Personal dative forms that share source spellings with place names.
+    ("sent_005372", 28, "Терентьевка"): {"Terentyevqa"},
+    ("sent_011884", 17, "Соловьевка"): {"Solovyovqa"},
+    ("sent_023554", 6, "Соловьевка"): {"Solovyovka"},
+    ("sent_024565", 15, "Васильевка"): {"Vasilyevqa"},
     # This signless form names the Quran in the passage.
     ("sent_004569", 32, "Көрән"): {"qörʼän"},
     # A page break splits тәэмин after the hamza.
@@ -687,7 +877,7 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_000342", 3, "Плётцензее"): {"plyotsenzeye"},
     ("sent_000838", 28, "ПОППЕЛЬВИТЦ"): {"poppelʼvits"},
     ("sent_001621", 7, "ПУТЦИГЕР-НЕРУНГ"): {"putsiger-nerung"},
-    ("sent_002395", 4, "Плетцензее"): {"pletsenzeye"},
+    ("sent_002395", 4, "Плетцензее"): {"plyotsenzeye"},
     ("sent_003706", 3, "Гольвитцер"): {"golʼvitser"},
     ("sent_020976", 22, "Хюнтцигер"): {"xyuntsiger"},
     # This source variant keeps the reviewed yo reading of Plötzensee.
@@ -901,7 +1091,7 @@ def _has_embedded_literal(word: str) -> bool:
     return bool(_spelling(CYRILLIC_RE.sub("", word).replace(ZAMANALIF_APOSTROPHE, "")))
 
 
-def _mechanical_path(word: str, label: str) -> Path:
+def _mechanical_path(word: str, label: str, *, reviewed_soft_sign: bool = False) -> Path:
     pieces = []
     index = 0
     compact_vowels = dict(stem_iya_slots(word)) if "ия" in word else {}
@@ -929,6 +1119,9 @@ def _mechanical_path(word: str, label: str) -> Path:
             options.append(("ye", 0))
         elif char == "е" and fragment == "ye":
             options.append(("e", 1))
+        elif char == "ь" and reviewed_soft_sign and word[index + 1 : index + 2] in {"е", "ё", "и", "я", "ю", "о"}:
+            glide = "y" if word[index + 1] in {"и", "о"} else ""
+            options.append((glide, 0))
         pieces.append(tuple((_spelling(form), cost) for form, cost in options))
         index += consumed
     return tuple(pieces)
@@ -954,7 +1147,7 @@ def _component_paths(word: str, label: str, policy: Mapping[str, str]) -> tuple[
 def spelling_matches(
     source: str, target: str, policy: Mapping[str, str], *,
     legacy_e_glides: int = 0, reviewed_initial: bool = False,
-    reviewed_russian_final: bool = False,
+    reviewed_russian_final: bool = False, reviewed_soft_sign: bool = False,
 ) -> bool:
     """Match the rendered spelling to a complete native or loanword conversion."""
     word = normalize_word(source.translate(_TURKIC_LOWER))
@@ -988,9 +1181,13 @@ def spelling_matches(
         offsets: Offsets = {(0, 0)}
         for component in word.split("-"):
             part_label = _guess_hyphen_part_label(component, label)
+            paths = _component_paths(component, part_label, policy)
+            if reviewed_soft_sign and "ь" in component:
+                # A reviewed personal name can omit the soft sign and retain its glide.
+                paths += (_mechanical_path(component, part_label, reviewed_soft_sign=True),)
             offsets = set().union(*(
                 _match_path(path, core, offsets, legacy_e_glides)
-                for path in _component_paths(component, part_label, policy)
+                for path in paths
             ))
             if not offsets:
                 break

@@ -59,6 +59,8 @@ DOTTED_INITIAL_NAME_RE = re.compile(
 )
 REVIEWED_JOINED_SENTENCE_FORMS = frozenset({"галәмин.Уәссаләтү", "әҗмәгыйн.Бөтен", "иде.Сөекле"})
 REVIEWED_INTERNAL_MARKS = {
+    ("октябрь»гә", "oktäbrgä"): "oktäbr»gä",
+    ("октябрь»дән", "oktäbrdän"): "oktäbr»dän",
     ("гүаһла[р]", "güahlar"): "güahla[r",
     ("[та]шында", "taşında"): "ta]şında",
     ("Тәг[ал]әнең", "tägaläneñ"): "täg[al]äneñ",
@@ -68,8 +70,11 @@ REVIEWED_INTERNAL_MARKS = {
     ("юлы...»нда", "yulında"): "yulı...»nda",
     ("гидрит+лау", "gidritlaw"): "gidrit+law",
     ("гидрация+ләү", "gidratsiäläw"): "gidratsiä+läw",
-    ("д'Артаньян", "dʼartanʼyan"): "d'artanʼyan",
-    ("д'Артаньянның", "dʼartanʼyannıñ"): "d'artanʼyannıñ",
+    ("д'Артаньян", "dʼartanyan"): "d'artanyan",
+    ("д'Артаньянның", "dʼartanyannıñ"): "d'artanyannıñ",
+    # Older saved reviews include an extra mark for the soft sign.
+    ("д'Артаньян", "dʼartanʼyan"): "d'artanyan",
+    ("д'Артаньянның", "dʼartanʼyannıñ"): "d'artanyannıñ",
 }
 REVIEWED_JOINED_CASE_FORMS = {
     "ГАҖнең": "ĞACneñ",
@@ -103,7 +108,7 @@ REVIEWED_JOINED_CASE_FORMS = {
     "җирлегеБашкарма": "cirlegeBaşqarma",
     "ДамирГарифуллиншигырьләре": "DamirĞarifullinşiğerläre",
     "ТеплоЭнергоСнабжение": "TeploEnergoSnabjenie",
-    "пгтВасильево": "pgtVasilʼyevo",
+    "пгтВасильево": "pgtVasilyevo",
     "буенчаТатарстан": "buyençaTatarstan",
     "номерлыРоссия": "nomerlıRossiä",
     "ТатарТанае": "TatarTanayı",
@@ -112,9 +117,9 @@ REVIEWED_JOINED_CASE_FORMS = {
     "ЩУРОВАНы": "ŞÇUROVANı",
     "НОВО-СЕменовка": "NOVO-SEmyonovka",
     "ДЕВИЦАны": "DEVİTSAnı",
-    "конДРАТЬЕВА": "konDRATʼYEVA",
-    "ВАСИЛЬЕВСКАЯны": "VASİLʼYEVSKAYAnı",
-    "УЛЬЯНОВның": "ULʼYANOVnıñ",
+    "конДРАТЬЕВА": "konDRATYEVA",
+    "ВАСИЛЬЕВСКАЯны": "VASİLYEVSKAYAnı",
+    "УЛЬЯНОВның": "ULYANOVnıñ",
     "ЕлАЗ": "ElAZ",
     "ЕлАЗның": "ElAZnıñ",
     "Бикафест": "Bikafest",
@@ -495,10 +500,20 @@ def _convert_sentence(
         ):
             dotted = record.text.startswith(".", end)
             is_reviewed = conversion.source in {"dictionary", "contextual"}
+            spelling_target = conversion.text
+            if (
+                conversion.source == "contextual"
+                and conversion.origin == "RL"
+                and re.search(r"ние[мй]?$", conversion.normalized_word)
+            ):
+                # A contextual review can retain the glide in a quoted Russian ending.
+                spelling_target = re.sub(
+                    r"(?<=ni)y(?=e[my]?[^\w]*$)", "", spelling_target, flags=re.IGNORECASE,
+                )
             expected_counts = _expected_character_counts(
                 projected_text, conversion, policy, dotted=dotted,
             )
-            target_length = _spelling_length(conversion.text)
+            target_length = _spelling_length(spelling_target)
             if target_length not in expected_counts:
                 expected = ", ".join(str(count) for count in sorted(expected_counts))
                 character_error = (
@@ -506,10 +521,11 @@ def _convert_sentence(
                     f"{text!r} -> {conversion.text!r} (expected {expected}, got {target_length})"
                 )
             elif not spelling_matches(
-                projected_text, conversion.text, policy,
+                projected_text, spelling_target, policy,
                 legacy_e_glides=conversion.legacy_e_glides,
                 reviewed_initial=is_reviewed and text.isupper() and (dotted or text.endswith(".")),
                 reviewed_russian_final=is_reviewed and conversion.origin == "RL",
+                reviewed_soft_sign=is_reviewed,
             ):
                 character_error = (
                     f"{record.sample_id}: letter correspondence mismatch at token {token_index} "

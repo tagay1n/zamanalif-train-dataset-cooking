@@ -25,11 +25,13 @@ Targets generally keep the source’s punctuation, whitespace, digits, and case,
 
 | Feature | Dataset convention and motivation |
 |---|---|
-| Separators and doubled letters | Keep the written boundaries in `2нче → 2nçe`, `2-нче → 2-nçe`, `2 нче → 2 nçe`, and `съездда → syezdda` (§§58, 65, 69). Preserve the double consonant in `металл → metall` and `металллы → metalllı`. Doubled `ц` follows the separate rule below. |
+| Separators and doubled letters | Keep source spacing and punctuation in `2нче → 2nçe`, `2-нче → 2-nçe`, and `2 нче → 2 nçe` (§§58, 69). The draft’s §65 reduces some repeated consonants where a suffix joins a loanword, as in `poyezd-dan → poyezdan`. We preserve the written consonants so the end of the stem and the start of the suffix both stay visible, as in `съездда → syezdda` and `поездда → poyezdda`. We also preserve `лл` in `металл → metall` and `металллы → metalllı`. Doubled `ц` follows the separate rule below. |
 | Written `ы` and `ый` | Use `ı` and `ıy` to keep source `й` visible, including in `музыка → muzıka` (draft `muzıyka`, §33). Keep `шағыyr`, `ictimağıy`, and `möstäqıyl` across their word families, including `мөстәкыйльлек → möstäqıyllek` (draft `şağir`, `ictimaği`, and `möstäqil`, §§39, 75). |
 | Mixed vowel harmony | Keep written `а` and `ә` distinct, as in `үзидарә → üzidarä` and `үзидәрә → üzidärä`. The same principle gives `сәламәт → sälamät` and `гамәлгә → ğamälgä` (draft `sälämät` and `ğämälgä`, §39 and closing note). |
-| Soft sign | Use the modifier letter `ʼ` for `ь` in most Russian loans and names (`автомобиль → avtomobilʼ`, `Нью-Йорк → Nʼyu-York`). The draft uses the apostrophe more selectively (§35). Some established Tatar stems omit the written soft sign, as in `Гыйльмиев → Ğıylmiev` and `мөстәкыйль → möstäqıyl`. |
-| Months and city endings | Apply the ordinary rules to the written forms. This gives `гыйнвар → ğıynwar`, `июнь → iyunʼ`, and `сентябрь → sentyabrʼ` (draft `ğinwar`, `iyün`, `sentäbr`, §40). Preserve `-ск` and `-ски` as written, as in `Томск → Tomsk` and `Томскида → Tomskida` (§62). |
+| Soft sign | Use the modifier-letter apostrophe `ʼ` to show consonant softness in Russian loans and names, as in `автомобиль → avtomobilʼ` and `Польша → Polʼşa` (§35). A separating `ь` can also signal a glide. See [Soft signs in names and places](#soft-signs-in-names-and-places). |
+| Russian `я` and `й` | Keep `я → ya` and `й → y` in these sequences. `Дальняя → Dalʼnyaya` preserves the soft sign and both instances of `я`. `гуляй → gulyay` preserves the final `й`, and `Крайняя → Kraynyaya` preserves the `й` in `край-` and both instances of `я`. The repeated `y` keeps the source distinctions visible. |
+| Month names | Calendar month stems follow the draft’s §40, as in `апрель → aprel`, `июль → iyül`, and `декабрь → dekäbr`. January uses `гыйнвар → ğiynwar`, taking the `i` of the draft’s `ğinwar` and keeping `y` for the written `й`. Written endings carry through, as in `октябрендә → oktäbrendä`, and so do separators, as in `ноябрь-декабрь → noyäbr-dekäbr`. Established names and Russian date forms keep their stems, as in `Октябрь урамы → Oktyabrʼ uramı`, `Декабристлар → Dekabristlar`, and `ноября → noyabrya`. |
+| City endings | Preserve `-ск` and `-ски` as written, as in `Томск → Tomsk` and `Томскида → Tomskida` (§62). |
 
 In `әүвәл → äüwäl` and `мөрәүвәт → möräüwät`, we keep the written `ү` and `в` distinct as `ü` and `w`. The spelling carries into `әүвәлгеләрнең → äüwälgelärneñ`, while the source variant `әввәлге → äwwälge` keeps its written double `в`. [Arabic–Tatar–Russian loanword dictionary](https://garap-farsy.narod.ru/moor.htm)
 
@@ -42,6 +44,10 @@ Context determines the stem in `курган`. Burial mounds use the older Turki
 In `әүс`, `ү` represents the glide `w`, so we write `äws` in stems and before suffixes. Examples include `кәүсәдә → käwsädä`, `түләүсез → tüläwsez`, `Әүс → Äws`, and `Фирдәүс → Firdäws`. Burbiel records the diphthong `әү → äw`, and the draft uses the same glide in `söyläw` (§§6, 31). The written variants `Фирдәвес → Firdäwes` and `Фирдавус → Firdawus` retain their distinct spellings. [Burbiel’s Tatar grammar, pp. XIX–XX](https://ibtrussia.org/sites/default/files/files/TTR_Gram_R_web.pdf)
 
 The historical title `Зәук әл-ләбиб → Zäwq äl-läbib` uses `wq`, supported by the Arabic-script title `ذوق اللبيب` (*dhawq al-labīb*) and the Tatar spelling `Зәүк әл-ләбиб`. Its stem also appears in `зәүкый → zäwqıy`. The modern form `зәвык → zäwıq` preserves its written `ы`. [Kazan Federal University manuscript catalogue, no. 3780](https://eusp.org/sites/default/files/archive/islamology/Lichnaya_kollektsiya/%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3_%D1%82%D1%8E%D1%80%D0%BA%D1%81%D0%BA%D0%B8%D1%85_%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%B8%D1%81%D0%B5%D0%B9_%D0%9A%D0%A4%D0%A3.pdf) · [Study of Ğali Çoqrıy’s works](https://kpfu.ru/staff_files/F1414746606/Gali.Chokryj.mirasy.pdf)
+
+For `саксаул → saqsaul` (“saxaul”), two comparative studies record the Tatar form with `q` and `u`. The comparative lexicon uses `w` in the related Bashkir form `saqsawyl`, supporting the choice to retain `u` in the Tatar stem. [Comparative Turkic Lexicon, PDF p. 68](https://altaica.ru/LIBRARY/turks/SIGTYA_Leksika.pdf#page=68) · [Russian Academy of Sciences study, PDF p. 25](https://iling-ran.ru/Normanskaya/normanskaya/06.pdf#page=25)
+
+In a quotation from *Däftäre Çıñğıznamä*, `сауты → sawtı` means “armor.” The historical form uses `ау → aw`, as in the draft’s `тау → taw` (§31). The related modern form `савыты → sawıtı` keeps its written `ы` in the stem. [Published quotation, p. 12](https://ft.antat.ru/uploads/9074163ca468f298cc-%D0%A4%D0%A2-2022-3_%28%D0%B4%D0%BB%D1%8F_%D1%81%D0%B0%D0%B9%D1%82%D0%B0%29_compressed.pdf#page=12) · [Comparative Turkic etymological dictionary](https://altaica.ru/LIBRARY/ESTJA/Estja7.pdf#page=137)
 
 ### Hamza
 
@@ -63,13 +69,22 @@ Arabic quotations retain hamza where the original confirms it. Examples include 
 
 The paired names `Яэҗүҗ → Yäʼcüc` and `Мәэҗүҗ → Mäʼcüc` preserve hamza where the source writes `э`. The shorter spellings give `Яҗүҗ → Yäcüc` and `Мәҗүҗ → Mäcüc`.
 
+The fortress word `кальга` is written `qalğa`, as in `кальганың → qalğanıñ` and `кальгалар → qalğalar`. The Arabic source `قَلْعَة` has ʿayn (`ع`) after `l`. The Tatar pronunciation has a soft `l`, which we leave implicit so an apostrophe in this position does not suggest hamza. [Саттаров, p. 52](https://archive.nyu.edu/bitstream/2451/43239/1/isawdca_000744.pdf#page=53) · [Татар лексикологиясе, p. 186](https://www.antat.ru/ru/iyli/publishing/book/2021/%D0%9B%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_3_%D1%82%D0%BE%D0%BC-%D0%A7.2%202018%20%281%29.pdf#page=186)
+
 ## е, ё, and vowel sequences
+
+Write Russian `жье → jye` and `жья → jya`, as in `Поволжье → Povoljye`, `Поволжья → Povoljya`, and `Запорожьега → Zaporojyeğa`. The draft leaves these sequences implicit. Section 33 writes the glide as `y`, and §35 uses an apostrophe to mark consonant softness in Russian loans. Here `ж` stays hard, and `y` alone records the glide signaled by the separating `ь`. [Russian Academy orthography reference](https://oross.ruslang.ru/paragraph)
 
 Use `e`, `ye`, or `yı` according to the word, as in `белем → belem`, `егет → yeget`, and `ел → yıl`. A known Russian `ё` reading gives `yo` even when the source prints `е`. Examples include `шофёр → şofyor`, `зачет → zaçyot`, `актер → aktyor`, and `заем → zayom`.
 
+In both technical passages, `приемник` refers to a cartridge receiver, Russian `приёмник`. The Cyrillic source keeps the printed `е`, while the Latin stem records the `ё` reading in `приемник → priyomnik`, `приемникта → priyomnikta`, and `приемникка → priyomnikqa`. [Artillery Museum proceedings, p. 25](https://www.artillery-museum.ru/assets/files/conference-vio-2021-vol-1-web.pdf#page=25)
+
+`Плётцензее`, `Плетцензее`, and `Плецензее` all refer to Berlin’s Plötzensee prison and give `Plyotsenzeye`. The Latin spelling uses `yo` across the three variants and a single `ts` for German `tz`. The Cyrillic source retains each printed spelling. [Plötzensee Memorial](https://www.gedenkstaette-ploetzensee.de/en/)
+
 The same spelling rule applies after `ж`. In `тяжелые → tyajyolıye`, printed `е` stands for the `ё` in `тяжёлые`. The `yo` records that spelling distinction even though Russian has no separate `y` sound here, as in `Биржёвка → Birjyovka`. [Russian Language Institute spelling reference](https://oross.ruslang.ru/abc/part/be?end=14557&start=14257)
 
-- **`ие → ie`** follows §33 across native words, loans, and names. Compact spelling can still represent a glide in speech, as in `задание → zadanie`. Other examples are `тиеш → tieş` and `Вәлиевнең → Wälievneñ`. A written `й` stays visible in `бийер → biyer`. The `ё` reading accounts for `приемник → priyomnik`.
+- **`ие → ie`** is the §33 default across native words, loans, and names, as in `тиеш → tieş`, `задание → zadanie`, and `Вәлиевнең → Wälievneñ`. A written `й` stays visible in `бийер → biyer`.
+- **`ние → niye` in clear Russian quotations and titles** makes the Russian glide explicit. The same book title contains `Назревание → Nazrevaniye` and `проявление → proyavleniye`. Russian inflections keep it too, as in `описанием → opisaniyem` in a cited title. Tatar usage keeps the compact spelling, as in `заданиегә → zadaniegä`.
 - **Plain `e` after a vowel** reflects the glide-free reading in the stems of `проект → proekt`, `проекция → proeksiä`, and `траекториясен → traektoriäsen`. It carries through compounds and inflections. In `проектируемых → proektiruyemıx`, the ending has its own `ye`. The `е` in `поезд → poyezd` likewise has a glide. [Russian Language Institute, §3](https://oross.ruslang.ru/paragraph/3)
 
 ### How ия changes with the stem and context
@@ -100,7 +115,17 @@ Use `ä` when the Tatar reading has a front vowel without a glide, as in `кяф
 - **Historical vocabulary.** `кяне → käne` uses `kä` in the phrase `мөрәүвәт кяне` (“source of sincerity”), where Persian `kān` has the figurative sense “source.” `мәкян → mäkän` (“place”) uses the same `кя → kä` reading. In `мөкяләмә → möqälämä` (“conversation”), the dataset uses `qä` for `кя`. The Tatar Academy also attests `мөкәләмә`, which supports the vowel `ä`. [Persian dictionary](https://vajehyab.com/amid/%DA%A9%D8%A7%D9%86) · [Tuqay’s glossary](https://gabdullatukay.ru/news/articles-1911/yana-eserler-quot-hemitnen-heyaty-quot) · [Tatar Academy publication](https://antat.ru/ru/iyli/publishing/book/2019/%D0%9C%D0%9C%D0%9C-%D0%A1%D1%82%D0%B5%D1%80%D0%BB%D0%B8%D0%B1%D0%B0%D1%88-2021-2.pdf#page=14)
 - **Names and titles.** `Миллят → Millät` follows the Tatar publisher’s name `Милләт`. `Нязиф → Näzif` uses the front vowel also seen in `Нәзифә → Näzifä`. The angel’s name follows the written vowel in `Микяил → Mikäil` and `Микаил → Miqail`. [National Library of Tatarstan](https://kitap.tatar.ru/tt/ask_librarian/detail/396/) · [Bashkir name dictionary](https://kitaptar.bashkort.org/storage/books/SP9fz32TwDS5Coz89wd1GEsRF0vAwfzB09oVjhBv.pdf#page=189) · [Tatarstan Muslim Spiritual Directorate](https://dumrt.ru/netcat_files/557/751/DVM2020_03.pdf#page=6)
 
+`Әбел-Галя → Äbel-Ğalä` uses `ля → lä`, supported by the spelling `Әбел-Галә` for the same Bulgar scholar. The source hyphen and capitalization carry through. [Фәнни Татарстан](https://ft.antat.ru/uploads/260805e99808b877a3-%D0%A4%D0%A2-2020-1_compressed.pdf#page=126)
+
+The Arabic loan `голяма → ğoläma` (“scholars”) uses glide-free `ля → lä`, as supported by Tatar `голәма` and `голәмә` and Arabic `علماء` (*ʿulamāʾ*). Preserve the following vowel as written, as in `голямасының → ğolämasınıñ` and `голямәләре → ğolämäläre`. [Tatar–Russian dictionary](https://speak.tatar/ru/dict/tat-rus/galim-golama-iv/) · [Hans Wehr’s Arabic dictionary](https://kutub.nur.nu/Arabic-Language/Hans-Wehr.pdf#page=541)
+
+In `хөкүмәтгяһларың → xökümätğählarıñ`, the Tatar rendering of the Persian place-forming element `-gāh` uses `гяһ → ğäh`. The attested Ottoman form `hükümetgâh` supports the reading without a glide. The same spelling appears in `караргяһы → qararğähı`. [Istanbul University study, p. 153](https://nek.istanbul.edu.tr/ekos/TEZ/ET004120.pdf#page=153) · [Encyclopaedia Iranica](https://www.iranicaonline.org/articles/gah/)
+
 In the Arabic loan `бәлягать`, write `ля` as `lä` for the front vowel without a glide. This gives `бәлягате → bäläğate` and `өслүб-бәлягать → öslüb-bäläğat`. The source variant `бәлагать → bälağat` keeps its written `а`.
+
+The Arabic loan `игълям → iğläm` (“announcement”) uses `ля → lä` without a glide and `гъ → ğ`. The dataset attests the capitalized form `Игълям → İğläm` in Ibn Qayyim’s book title. [Arabic–Tatar–Russian loanword dictionary](https://djvu.online/file/jusQ0nYXic3b1) · [Princeton manuscript catalogue](https://static-prod.lib.princeton.edu/scsites/arabic/Mach_Yahuda.pdf#page=94)
+
+The Arabic loan `кәлям → käläm` (“speech” or “theology”) gives `кәляме → käläme`. In `калямне → kalämne`, we keep the loan’s `k` and glide-free `ля → lä`, along with the written first vowel `а`. The separate word `каләмне → qalämne` means “the pen.” [Tatar Academy dictionary](https://suzlek.antat.ru/text2.php?id=329172&kind=0&sourname=9) · [National Library of Tatarstan](https://kitap.tatar.ru/ru/ask_librarian/detail/396/)
 
 The Arabic loan `хәляс → xäläs` also uses `ля → lä`. The Arabic source `خَلَاص` (*xalāṣ*, “deliverance”) supports the glide-free reading. Historical Tatar texts attest both `хәляс` and `хәлас`. The latter keeps its written `а` in `хәлас → xälas`. [Tatar archival edition](https://www.echovek.ru/ru/article/torle-zhmtdin-hlyas-itr) · [Möxämmädyar’s poems, note 86](https://speak.tatar/tt/lit/tat/text/shigyrlar-muhammadyar/) · [Birzeit University Arabic lexicon](https://sina.birzeit.edu/qabas/lemma/2021849500)
 
@@ -134,15 +159,43 @@ For adapted Tatar loans, §37 gives `s` at the beginning or end of a word and af
 
 The company name `Монолитспецсервис → Monolitspetsservis` stays joined as printed. At the first boundary, the final `t` of `Monolit` meets the initial `s` of `spets`. At the second, the `ts` of `spets` meets the initial `s` of `servis`, giving `tss`.
 
+The historical county name `Бельцский → Belʼtsskiy` keeps `ts` from the place-name stem and `s` from `-ский`. Writing `tss` preserves the distinction between `Бельцский`, attested in the 1940 law, and the spelling `Бельцкий`. [1940 newspaper printing of the law](https://electro.nekrasovka.ru/books/6149471/pages/1)
+
 ## Names and places
 
+For Charles de Gaulle, `Голль → Goll` and `Голльга → Gollğa` preserve the doubled `лл` and use the same apostrophe-free stem. The separate particle stays lowercase in `де Голль → de Goll`. [Élysée biography](https://www.elysee.fr/charles-de-gaulle) · [Académie française](https://www.academie-francaise.fr/nicolas-e-france)
+
+For the physicist `Роальд Сәгъдиев → Roald Säğdiev`, the University of Maryland’s spelling `Roald Sagdeev` supports `Roald` without an apostrophe. The Tatar Encyclopedia identifies `Сәгъдиев` as the Tatar form of the surname, and the dataset carries `Säğdiev` through Tatar endings, as in `Сәгъдиевкә → Säğdievkä`. [University of Maryland](https://www.umdphysics.umd.edu/directory/faculty/emeritus.html?start=5) · [Tatar Encyclopedia, p. 188](https://tatarica.org/application/files/6917/1775/9004/TE-rus-5.pdf#page=188)
+
 Keep a recognizable stem across feminine forms, Tatar endings, and compounds. Use the name’s origin and context to choose its spelling, as in `Кави → Qawi`, `Егоров → Yegorov`, and `Галиев → Ğaliev` with `Галиева → Ğalieva` and `Галиевләр → Ğalievlär`.
+
+The Tatar ethnonym `калмык → qalmıq` uses `q` for both consonants and preserves the written `ы` as `ı`. Historical sources document the ethnonym in Volga Turkic, which supports the Tatar reading in `калмыклар → qalmıqlar` and `Калмыкстаны → Qalmıqstanı`. The Russian-form administrative name `Калмыкия → Kalmıkiä` and surnames such as `Калмыков → Kalmıkov` keep their established `k` spellings. [Drëmov, p. 98](https://www.drevnyaya.ru/vyp/2014_3/part_13.pdf#page=1) · [*Kalmyk Identity in Historical Perspective*](https://doi.org/10.30965/23761202-20220017)
+
+Context distinguishes Kazakhs from Cossacks when the source writes `казак`. Use `qazaq` for Kazakhs in `казакъ → qazaq` and `казаклар → qazaqlar` in a list of nationalities. This matches the Kazakh self-name `қазақ → qazaq`. Use `kazak` for Cossacks, as in `казаклар → kazaklar` and `Дон казагы → Don kazagı`. The source variant `казахлар` keeps its written `х`, giving `qazaxlar`. The place name `Казаклар` gives `Kazaklar`. [Tatar explanatory dictionary](https://speak.tatar/en/dict/tat-tat/qazak/) · [Tatarica on the Don Cossacks](https://tatarica.org/tat/razdely/istoriya/srednie-veka/znachimye-sobytiya/1670-1671-ellardagy-krstiyannr-kuzgalyshy) · [Kazakh ensemble Turan’s *Qazaq Eli*](https://www.youtube.com/watch?v=ornQ6f6hNF8)
+
+### Soft signs in names and places
+
+Use the apostrophe `ʼ` where `ь` marks a soft consonant and the Latin spelling would otherwise lose that cue. This applies to people and places alike. Section 35 marks soft consonants after back vowels in Russian loans and gives `Польша → Polʼşa` and `Харьков → Xarʼkov` as examples. The dataset uses the same cue in `Ольга → Olʼga` and `Севастополь → Sevastopolʼ`. Carry the mark through consonant-initial suffixes, as in `Севастопольдә → Sevastopolʼdä` (§57). The draft omits the mark before a front-vowel-initial suffix, as in `rolendä` alongside `rolʼdä`.
+
+The same rule applies to `нь` in names converted from Russian transcriptions of Mandarin. The Palladius system writes a syllable-final Mandarin `-n` as `нь` and `-ng` as `н`. Keep that written distinction in Zamanalif, as in `Чэнь → Çenʼ`, `Синьпин → Sinʼpin`, `Энь-лай → Enʼ-lay`, and `Шаньдун → Şanʼdun`. [Palladius correspondence table](https://aclanthology.org/www.mt-archive.info/10/AMTA-2012-Young.pdf#page=1)
+
+Before a vowel, a separating `ь` can also signal a glide. In reviewed personal names we use `y` on its own when the glide is the cue we want to carry over, as in `Илья → İlya`, `Васильевич → Vasilyeviç`, and `Соловьёв → Solovyov`. For `ьи` we use `yi` in people’s names and place names, as in `Массильи → Massilyi`, `Ильинка → İlyinka`, and `Марьино → Maryino`. We use `yo` for separating `ьо` in reviewed names such as `Мурильо → Murilyo`, `Хейньоки → Xeynyoki`, and `Шильон → Şilyon`. Section 33 gives the general rule for audible `y`. These spellings make the glide explicit and leave consonant softness implicit. Use the same stem in related personal and place names, as in `Ульянов-Ленин → Ulyanov-Lenin` and `Ульяновск → Ulyanovsk`, or `Васильев → Vasilyev` and `Васильево → Vasilyevo`. Apply this distinction to each sign in a name. In `Козьмодемьянск → Kozʼmodemyansk`, `ʼ` marks the soft `з` and `y` carries the glide after `м`. In `Юрьев-Польский → Yuryev-Polʼskiy`, `y` carries the first glide and `ʼ` marks the non-separating `ль` in the second part. We write separating `ью` with `yu`, as in `Нью-Йорк → Nyu-York`, which also appears in §44. In `Наньюань → Nanyuanʼ`, the final apostrophe marks the separate, non-separating `нь`. The draft’s `talʼyan` (§35) shows that the draft sometimes writes both cues. [Reference draft](docs/Latin%20grafikas%C4%B1%20nigezend%C3%A4%20tatar%20alfavit%C4%B1n%20tor%C4%B1zu%20tur%C4%B1nda.pdf)
+
+A documented Latin spelling or an established original-language transcription can guide the choice of stem. Examples include `Голль → Goll`, `Роальд → Roald`, and `Энгельс → Engels`. Established Tatar stems can also omit the sign, as in `Гыйльмиев → Ğıylmiev`. The printed apostrophe in `d'Artanyan` and the hamza in `Luʼeyi` have their own functions.
+
+### Other name conventions
+
+The calligrapher’s name uses the stem `Näqqaş` for both `Нәккаш` and `Нәкъкаш`. The latter spelling and the museum’s Latin form *Naqqash* support the doubled `q`. This keeps the name recognizable across source variants and case endings, as in `Нәккашның → Näqqaşnıñ` and `Нәккашка → Näqqaşqa`. [Tatarica](https://tatarica.org/tat/razdely/kultura/iskusstvo/izobrazitelnoe-iskusstvo-i-dpi/personalii/nkkash-nip) · [World Calligraphy Museum](https://www.calligraphy-museum.com/en/participants/ru/Nazip_Ismagilov)
+
+The historical place names `Бьярмия → Biarmia` and `Бьярмланд → Bjarmaland` use their attested Latin spellings. Tatar endings attach to the historical stem in `Бьярмияне → Biarmiane` and `Бьярмиянеке → Biarmianeke`, retaining the `-ia` of `Biarmia`. [Tatarica](https://tatarica.org/ru/razdely/istoriya/srednie-veka/biarmiya) · [Jackson, *Bjarmaland*](https://www.cambridge.org/core/books/abs/eastern-europe-in-icelandic-sagas/bjarmaland/33CE416380B1F9421896AB7DED4CDB44)
 
 For the Turkish writer Namık Kemal, `Кямал → Kemal` follows his published Turkish name. The other corpus spelling, `Кемал-ның → Kemal-nıñ`, uses the same stem and preserves the written hyphen. [Turkish Historical Society catalogue](https://kutuphane.ttk.gov.tr/search?field=author&pageSize=50&query=Nam%C4%B1k+Kemal.&sort=sort_title+desc)
 
 For the writer Ркаил Зәйдулла, use `Ркаил → Rkail` with the `k` used on his official site. The same stem takes Tatar case endings, as in `Ркаилнең → Rkailneñ`. [Writer’s official site](https://rkail-zaydulla.tatar/)
 
 For the historian Альта Мәхмүтова, use `Альта → Alta` without an apostrophe, following her Latin-script author credit in *Tatarica*. The origin of her given name is uncertain, so the dataset follows the published spelling. [Tatarica, p. 176](https://kpfu.ru/portal/docs/F_1262969984/Tatarika_12_1__2019.pdf)
+
+Use `Вәдим → Vädim` and `Вадим → Vadim`. The story *Күпер* consistently spells the first name `Вәдим`, including in inflected forms, so the conversion preserves the written `ә` as `ä`. The association with the Russian given name `Вадим` supports initial `V` in both forms. [Published story](https://madanizhomga.ru/news/dbi-skhif/axtam-zaripov-kuper) · [Speak Tatar author profile](https://speak.tatar/en/lit/tat/author/vadim-faruar-uly-yslametdin/)
 
 For Dwight Eisenhower, `Эйзенхауэр → Eisenhower` uses the documented Latin spelling so readers can recognize the surname. Tatar case endings attach to that stem, as in `Эйзенхауэрның → Eisenhowernıñ`. The decree’s all-caps form gives `ЭЙЗЕНХАУЭРНЫ → EISENHOWERNI`. [U.S. National Archives](https://www.archives.gov/nhprc/projects/catalog/dwight-eisenhower)
 
@@ -160,9 +213,15 @@ The Azerbaijani surname `Azərtürk` informs `Азертюрк → Azertürk`. W
 
 The Uzbek surname `Alaviya` informs `Алявия → Aläviya`. We retain the Tatar form’s front vowel `ä` and the Uzbek surname’s `v` and `-iya`. The Tatar genitive attaches to that stem in `Алявиянең → Aläviyaneñ`. [Tashkent State University of Uzbek Language and Literature proceedings](https://conferences.tsuull.uz/index.php/conferences/article/download/400/398)
 
+In `д'Артаньян → d'Artanyan` and `д'Артаньянның → d'Artanyannıñ`, the straight apostrophe comes from the printed name. The stem `Artanyan` follows the reference draft (§76, note 4), with `y` marking the glide in `нья`. A printed apostrophe also marks the suffix boundary in `EMSD'та → EMSD'ta`. When a printed apostrophe substitutes for Cyrillic `ъ`, as in `об'ектларын → obyektların`, the target writes the glide as `y`. [Reference draft](docs/Latin%20grafikas%C4%B1%20nigezend%C3%A4%20tatar%20alfavit%C4%B1n%20tor%C4%9F%C4%B1zu%20tur%C4%B1nda.pdf)
+
 For the Uzbek city and historical khanate, `Хива → Xiva` follows the city’s official Uzbek Latin spelling. The same stem takes Tatar suffixes, as in `хивалы → xivalı`. [Xiva city administration](https://gov.uz/oz/xivashahar/pages/about)
 
+Use the established Tatar name `Qırım` for the Crimean peninsula, including where the source writes `Крым`. The wartime text uses the Russian name `СТАРЫЙ КРЫМ` for the settlement near Mariupol. In that name, `КРЫМНЫ → KRIMNI` preserves the written stem and transliterates the attached Tatar suffix `-ны`. [Tatarica](https://tatarica.org/tat/razdely/istoriya/srednie-veka/gosudarstva/kyrym-hanlygy) · [History of the newspaper *Qırım*](https://ppu.gov.ua/en/press-center/35-rokiv-tomu-7-lypnia-1989-roku-vyyshov-pershyy-nomer-krymskotatarskoi-hazety-k-r-m-qirim/) · [Mariupol State University map report, p. 155](https://mu.edu.ua/storage/MSU/pages/museum/archaeological_expedition/%D0%97%D0%B2%D1%96%D1%82%20%D0%B7%20%D1%80%D0%BE%D0%B7%D0%B2%D1%96%D0%B4%D0%BA%D0%B8-2021.pdf#page=155)
+
 For the Kazanka tributary, `Нокса → Noksa` preserves the spelling used in the corpus, the Tatarstan place-name register, and Tatar-language reference works. The origin of the river name is uncertain, so we use the attested spelling as the basis for conversion. [Tatarstan place-name register](https://toponym.antat.ru/toponym/1476) · [Tatarica](https://tatarica.org/tat/razdely/priroda/gidrograficheskaya-set/reki/noksa)
+
+For the Omsk district name `Колосау → Kolosaw`, we treat the final `ау` as a glide sequence, following the draft’s `тау → taw` example (§31). The Omsk Tatar press attests `Колосау` in writing. The corpus also uses `Колосовка → Kolosovka` in references to the same district. [Omsk Tatar newspaper](https://tatar-congress.org/wp-content/uploads/2016/02/Tatarskiy-Mir.pdf#page=2) · [Azatlıq](https://www.azatliq.org/a/24975027.html)
 
 The administrative spelling `Елаур` gives `Yılaur`, with the written `у` retained as `u`. The local school also writes `Елаур` on its Tatar page, while the place-name register gives `Ялаур` as the Tatar name. The dataset follows the form used in the source documents. [Official school page](https://edu.tatar.ru/nurlat/elaursch/elaursch/info) · [Tatarstan place-name register](https://fpd.tatarstan.ru/file/fpd/File/%D0%9D%D1%83%D1%80%D0%BB%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.%20%D0%9D%D1%83%D1%80%D0%BB%D0%B0%D1%82%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D1%8B.pdf)
 
@@ -185,5 +244,11 @@ For the Moscow hockey club, use `ЦСКА → CSKA`. The established Latin acron
 | Uppercase `ЦС → TSS` | `ВЦСПС → VTSSPS`, `ВЦСПСның → VTSSPSnıñ`, `ЦСУ → TSSU`, `КЦСР → KTSSR`. Both source letters contribute to the Latin stem. |
 | Uppercase `Я → YA` and `Ю → YU` within initialisms | `КамгэсЗЯБ → KamgesZYAB`, `ЯАЖнең → YAAJneñ`, `ЯАҖнә → YAACnä`, `ЮМРның → YUMRnıñ`. |
 | Context-specific symbols and short forms | The `s` of the expanded word carries into `150 ц → 150 s` (centner), `50 Гц → 50 Gs` (hertz), and `ц/б → s/b` (cement concrete). Price labels use the initial `s` of `цена → sena`, giving `Сбц → Sbs` and `РЦ → RS`. |
+
+### Islamic honorifics
+
+The Latin text keeps each source form’s dots, spaces, and parentheses. The blessing for Muhammad appears as `с.г.в. → s.ğ.w.`, `с. г. в. → s. ğ. w.`, `сгв → sğw`, `с.г.с. → s.ğ.s.`, and `сагв. → sağw.`. Both four-letter spellings, `с.г.в.с.` and `с.г.у.с.`, give `s.ğ.w.s.`. Tatar endings stay outside the parentheses, as in `(с.г.в.)нең → (s.ğ.w.)neñ`. [Миллият сүзлеге](https://kazanutlary.ru/images/uploads/ckeditor/pdf/5f1dc303af351_2004_5.pdf#page=173) · [Published use of сагв.](https://dosya.erkammedya.com/ISLAMICPUBLISHING/KITAPLAR/kazan-tatar/kazan-tatarca-52-hutbe.pdf#page=171)
+
+The Arabic blessing ligature `ﷺ` is preserved as a symbol. The honorific `г.с. → ğ.s.` abbreviates `галәйһиссәләм` (“peace be upon him”), as in `Гайсә (г.с.) → Ğaysä (ğ.s.)`. [Миллият сүзлеге](https://kazanutlary.ru/images/uploads/ckeditor/pdf/5f1dc2c81aaef_2004_1.pdf#page=173)
 
 For the wider mapping and additional notation examples, see the [annotator reference](docs/zamanalif_conversion_rules.md).

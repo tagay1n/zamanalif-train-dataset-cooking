@@ -187,6 +187,33 @@ class TrainingExportTests(unittest.TestCase):
                 "zamanalif": ", ".join(target for _, target in forms) + ".",
             }])
 
+    def test_reviewed_kanil_soft_sign_keeps_the_source_qa(self) -> None:
+        source = "Инженер Исхаков, стахановчы Қанильский."
+        forms = (
+            ("Инженер", "инженер", "injener"),
+            ("Исхаков", "исхаков", "isxakov"),
+            ("стахановчы", "стахановчы", "staxanovçı"),
+            ("Қанильский", "канильский", "kanilʼskiy"),
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [{
+                "id": "sent_012498",
+                "text": source,
+                "tokens": [{"text": word, "label": "RL"} for word, _, _ in forms],
+            }])
+            for _, word, spelling in forms:
+                save_reviewed_word(database, word, spelling, "RL")
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "sent_012498",
+                "cyrillic": source,
+                "zamanalif": "İnjener İsxakov, staxanovçı Kanilʼskiy.",
+            }])
+
     def test_reviewed_k_variants_in_abbreviations_keep_source_and_suffixes(self) -> None:
         forms = (
             ("АҚШ", "AQŞ"),
@@ -749,7 +776,7 @@ class TrainingExportTests(unittest.TestCase):
                 "zamanalif": "«obyektların», obyektlarnı, obyektlarına, obyektların, obyedineniese.",
             }])
 
-    def test_reviewed_name_preserves_written_apostrophe_and_soft_sign(self) -> None:
+    def test_reviewed_name_preserves_written_apostrophe_and_uses_artanyan(self) -> None:
         source = "д'Артаньян, д'Артаньянның."
         forms = (
             ("д'Артаньян", "dʼartanʼyan"),
@@ -771,7 +798,40 @@ class TrainingExportTests(unittest.TestCase):
             self.assertEqual(_read_jsonl(output), [{
                 "id": "name",
                 "cyrillic": source,
-                "zamanalif": "d'Artanʼyan, d'Artanʼyannıñ.",
+                "zamanalif": "d'Artanyan, d'Artanyannıñ.",
+            }])
+
+    def test_reviewed_names_preserve_glides_and_marked_softness(self) -> None:
+        forms = (
+            ("Илья", "ilya", "İlya"),
+            ("Массильи", "massilyi", "Massilyi"),
+            ("Тассиньи", "tassinyi", "Tassinyi"),
+            ("Мундиньо", "mundinyo", "Mundinyo"),
+            ("Мурильоның", "murilyonıñ", "Murilyonıñ"),
+            ("Ольга", "olʼga", "Olʼga"),
+            ("Польша", "polʼşa", "Polʼşa"),
+            ("Харьков", "xarʼkov", "Xarʼkov"),
+            ("Севастопольдә", "sevastopolʼdä", "Sevastopolʼdä"),
+            ("Нью-Йорк", "nyu-york", "Nyu-York"),
+        )
+        source = ", ".join(word for word, _, _ in forms) + "."
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            database = _write_db(root / "db.sqlite", [{
+                "id": "names",
+                "text": source,
+                "tokens": [{"text": word, "label": "RL"} for word, _, _ in forms],
+            }])
+            for word, spelling, _ in forms:
+                save_reviewed_word(database, word.lower(), spelling, "RL")
+            output = root / "train.jsonl"
+
+            export_training_dataset(database, output)
+
+            self.assertEqual(_read_jsonl(output), [{
+                "id": "names",
+                "cyrillic": source,
+                "zamanalif": ", ".join(target for _, _, target in forms) + ".",
             }])
 
     def test_reviewed_transcriptions_use_spelling_apostrophes(self) -> None:

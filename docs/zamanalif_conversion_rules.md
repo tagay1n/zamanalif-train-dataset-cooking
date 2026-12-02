@@ -365,9 +365,9 @@ The reviewed `зачет -> zaçyot` reflects Russian `зачёт` in academic a
 accounting contexts. The validator also accepts `зачет-ларга -> zaçyot-larğa`
 with the written hyphen.
 
-The reviewed written forms `диккатъ` and `диккать` both use `diqqat`,
-matching the earlier `дикъкать -> diqqat` review. The validator accepts both
-exact pairs.
+The stem in `дикъкать -> diqqat`, `диккатъ -> diqqat`, and `диккать -> diqqat`
+keeps the written `а` as `a`, including in `дикъкатен -> diqqaten`.
+The quoted spelling `диккәт -> dikkät` keeps its written `ә`.
 
 The reviewed forms `еглавы -> yığlawı` and `еглаучыларны -> yığlawçılarnı`
 use the `yığla-` stem from `еглаган -> yığlağan`. The validator accepts both
@@ -401,7 +401,7 @@ The `фидакяр`, `фидакәр`, and `фидакарь` variants share `f
 The reviewed names `Гаптерәүф -> Ğapteräüf` and `Гауни -> Ğauni` retain
 `äü` and `au`, respectively. The validator accepts those exact pairs.
 
-The reviews `калямне -> qalämne`, `Тәгаля -> Täğalä`, and
+The reviews `калямне -> kalämne`, `Тәгаля -> Täğalä`, and
 `Әбел-Галя -> Äbel-Ğalä` use `lä` for written `ля`. The validator accepts
 these exact pairs. The earlier `кәлям` review uses `käläm`, matching
 `кәляме -> käläme`.
@@ -798,9 +798,20 @@ Important caveats:
 
 ## Deliberately Excluded PDF Policies
 
-The target dataset will not use deliberate vowel-harmony restoration for words
-that are disharmonic in Cyrillic, the PDF's rewritten month names, or phonetic
-lengthening of Cyrillic `ы` to `ıy`. These are not registered DSL alternatives.
+The target dataset excludes deliberate vowel-harmony restoration for words
+that are disharmonic in Cyrillic and phonetic lengthening of Cyrillic `ы` to
+`ıy`. These are not registered DSL alternatives. Month spellings are reviewed
+individually. January uses `гыйнвар → ğiynwar`, retaining the written glide
+alongside the draft's `i`. The calendar forms `апрель → aprel`,
+`июнь → iyün`, `июль → iyül`, `сентябрь → sentäbr`, `октябрь → oktäbr`,
+`ноябрь → noyäbr`, and `декабрь → dekäbr` follow the draft. These stems carry
+through written Tatar suffixes and month ranges, as in
+`ноябрь-декабрь → noyäbr-dekäbr`.
+Contextual reviews preserve `Oktyabrʼ` in names for the revolution, streets,
+and organizations. The Russian date forms `сентября → sentyabrya`,
+`октября → oktyabrya`, and `ноября → noyabrya` keep their Russian stems.
+The historical and street name `Декабристлар → Dekabristlar` also keeps its
+stem.
 
 The generated PDF fixture still contains examples from both groups for audit
 purposes. They must not be interpreted as the preferred dataset policy during
