@@ -47,6 +47,15 @@ FOCUSED_DICTIONARY_TASK_SCHEMA_VERSION = 3
 CATCHALL_TASK_SCHEMA_VERSION = 3
 SINGLE_SUGGESTION_PROJECT_KEYS = frozenset({"catchall"})
 PLAIN_E_LOAN_STEMS = ("проект", "проекц", "траект")
+# Reviewed spellings for these local personal names.
+PERSONAL_NAMES_WITHOUT_FRONT_SOFTNESS_MARK = {
+    "ильская": "ilskaya",
+    "ильскаяга": "ilskayağa",
+    "шамильский": "şamilskiy",
+    "шамильскийның": "şamilskiynıñ",
+    "даниэль": "daniel",
+    "нинель": "ninel",
+}
 # Accepted when reading a previously exported backup, but deliberately absent
 # from active routing and generated project-key lists.
 LEGACY_E_GLIDE_PROJECT_KEY = "e_glide"
@@ -1999,6 +2008,8 @@ def _convert_known_label(word: str, label: str) -> str:
 
 
 def _convert_known_label_without_hyphen(word: str, label: str) -> str:
+    if word in PERSONAL_NAMES_WITHOUT_FRONT_SOFTNESS_MARK:
+        return PERSONAL_NAMES_WITHOUT_FRONT_SOFTNESS_MARK[word]
     converted: list[str] = []
     index = 0
     # Use reviewed stems before converting the written endings.
@@ -2029,6 +2040,21 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("ядкяр", "ядкәр", "ядкар"), "yädkär"),
         (("йәдкәр",), "yädkär"),
         (("пәрһизкяр",), "pärhizkär"),
+        # A non-separating ь in these Tatar names does not add a Latin mark.
+        (("абульханов",), "abulxanov"),
+        (("альбиков",), "albikov"),
+        (("бигильдин",), "bigildin"),
+        (("гильфанов",), "gilfanov"),
+        (("гульчечек",), "gulçeçek"),
+        (("ильдар",), "ildar"),
+        (("ильдус",), "ildus"),
+        (("ильмира",), "ilmira"),
+        (("ильсур",), "ilsur"),
+        (("кульдяшев",), "kuldyaşev"),
+        (("кульдяш",), "kuldyaş"),
+        (("уразгильдеев",), "urazgildeyev"),
+        # Preserve the reviewed Tatar reading of Рафаиль.
+        (("рафаиль",), "rafail"),
         (("альберт",), "albert"),
         (("альмира",), "almira"),
         (("эльвина",), "elvina"),
