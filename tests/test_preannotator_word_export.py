@@ -937,6 +937,8 @@ class PreannotatorWordExportTests(unittest.TestCase):
         cases = [
             ("киловатт-сәгәт", "kilovatt-säğät"),
             ("фәнни-публицистик", "fänni-publitsistik"),
+            ("күн-галантерея", "kün-galantereya"),
+            ("прогресс-тәрәкъкыят", "progress-täräqqıyät"),
         ]
 
         for word, expected in cases:
@@ -1034,7 +1036,6 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("табигатьтән", "tabiğattän"),
             ("җәмәгать", "cämäğat"),
             ("мөрәҗәгать", "möräcäğat"),
-            ("җинаятьчелек", 'cinayatçelek'),
         ]
 
         for word, expected in cases:
@@ -1055,11 +1056,11 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_jamgiyat_stem_preserves_dotless_i_and_explicit_glide(self) -> None:
         cases = [
-            ("җәмгыять", "cämğıyat"),
-            ("җәмгыяте", "cämğıyate"),
-            ("җәмгыятьтәге", "cämğıyattäge"),
-            ("җәмгыять-җәмгыять", "cämğıyat-cämğıyat"),
-            ("Җәмгыяте", "Cämğıyate"),
+            ("җәмгыять", "cämğıyät"),
+            ("җәмгыяте", "cämğıyäte"),
+            ("җәмгыятьтәге", "cämğıyättäge"),
+            ("җәмгыять-җәмгыять", "cämğıyät-cämğıyät"),
+            ("Җәмгыяте", "Cämğıyäte"),
         ]
 
         for word, expected in cases:
@@ -1265,13 +1266,34 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("киная", 'kinaya'),
             ("кинаяле", 'kinayale'),
             ("кинаяләп", "kinayaläp"),
-            ("кыяфәт", "qıyafät"),
-            ("кыяфәте", "qıyafäte"),
-            ("кыяфәтле", "qıyafätle"),
-            ("кыяфәттә", "qıyafättä"),
-            ("хыянәт", "xıyanät"),
-            ("хыянәтче", "xıyanätçe"),
-            ("хыянәтчеләрчә", "xıyanätçelärçä"),
+            ("кыяфәт", "qıyäfät"),
+            ("кыяфәте", "qıyäfäte"),
+            ("кыяфәтле", "qıyäfätle"),
+            ("кыяфәттә", "qıyäfättä"),
+            ("төс-кыяфәтен", "tös-qıyäfäten"),
+            ("хыянәт", "xıyänät"),
+            ("хыянәтчеләрчә", "xıyänätçelärçä"),
+            ("ямь", "yäm"),
+            ("ямьсез", "yämsez"),
+            ("япь-яшь", "yäp-yäş"),
+            ("яп-яшь", "yäp-yäş"),
+            ("яп-яш", "yäp-yäş"),
+            ("идеяләрендә", "ideyalärendä"),
+            ("батареяләрнең", "batareyalärneñ"),
+            ("ассамблеясе", "assambleyase"),
+            ("өязендәге", "öyäzendäge"),
+            ("ящикларын", "yaşçikların"),
+            ("вәзгыятендә", "wäzğıyätendä"),
+            ("вазгыятеннән", "wazğıyätennän"),
+            ("вилаятенә", "wilayatenä"),
+            ("җинаятьчелек", "cinayätçelek"),
+            ("җинаятенә", "cinayätenä"),
+            ("жинаят", "jinayät"),
+            ("җинаять-үтәтү", "cinayät-ütätü"),
+            ("шәргыя", "şärğıyä"),
+            ("шәргыясенә", "şärğıyäsenä"),
+            ("тәрәкъкыятенә", "täräqqıyätenä"),
+            ("зар-шикаятьләре", "zar-şiqayätläre"),
         ]
 
         for word, expected in cases:

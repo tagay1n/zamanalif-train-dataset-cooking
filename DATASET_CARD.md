@@ -57,6 +57,12 @@ The target generally keeps source punctuation, whitespace, digits, and capitaliz
 
 In Russian sequences with `я → ya` and `й → y`, keep both cues even when the result repeats `y`, as in `Крайняя → Kraynyaya` and `гуляй → gulyay`.
 
+Choose `ya` or `yä` for the stem and keep it through suffixes. The suffix follows its own written vowel. Thus `идея → ideya` gives `идеяләр → ideyalär`, and `өяз → öyäz` gives `өязендәге → öyäzendäge`. The draft gives `хыянәт → xıyänät` (§32), which carries into `хыянәтчеләрнең → xıyänätçelärneñ`. The same principle gives `ямь → yäm` and `ямьсез → yämsez`, or `ящик → yaşçik` and `ящиклар → yaşçiklar`.
+
+The stem vowel also stays when the written `ь` drops before a vowel, as in `җинаять → cinayät` and `җинаятенә → cinayätenä`. The spelling variants `вазгыять → wazğıyät` and `вәзгыять → wäzğıyät` share `yä` and preserve their written first vowels.
+
+A Russian loan stem can keep `ya` before a front-vowel Tatar suffix, as in `статья → statʼya` and `статьяләренә → statʼyalärenä`, or `крестьян → krestyan` and `крестьяненең → krestyaneneñ`.
+
 ### я in Arabic and Persian loans
 
 Use `ä` where the Tatar reading has a front vowel without a glide. The draft gives general sound-based guidance (§§2, 20, 33, 39). Actual readings vary by family, as in `инкяр → inqär` and `сәяхәт → säyäxät`. Both `kä` and `qä` are possible, depending on the consonant. Keep the rest of the stem and its endings visible.

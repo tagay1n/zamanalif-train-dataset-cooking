@@ -1974,6 +1974,10 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
 
 
 def _convert_known_label(word: str, label: str) -> str:
+    if word == "яп-яш":
+        return "yäp-yäş"
+    if word.startswith(("яп-яшь", "япь-яшь")):
+        return "yäp-" + _convert_known_label(word.split("-", 1)[1], "N")
     if "-" in word:
         parts = word.split("-")
         joined = "".join(parts)
@@ -2183,7 +2187,6 @@ NATIVE_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = NATIVE_HAMZA_PREF
     ("каракүл", "qaraqül", "qarakül"),
     ("киная", "kinaya", "kinayä"),
     ("кыек", "qıyık", "qıyıq"),
-    ("кыяфәт", "qıyafät", "qıyäfät"),
     ("лаек", "layık", "layıq"),
     ("мыек", "mıyık", "mıyıq"),
     ("мөкатдәс", "mökatdäs", "möqatdäs"),
@@ -2210,7 +2213,6 @@ NATIVE_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = NATIVE_HAMZA_PREF
     ("вакиф", "wakif", "waqif"),
     ("фәкать", "fäkat", "fäqat"),
     ("фәкыйрь", "fäkıyr", "fäqıyr"),
-    ("хыянәт", "xıyanät", "xıyänät"),
     ("әхлак", "äxlak", "äxlaq"),
     ("югыйсә", "yuğıysä", "yuğisä"),
     ("шәфкать", "şäfkat", "şäfqat"),
@@ -2251,8 +2253,6 @@ NATIVE_FRAGMENT_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
     ("сәгәт", "sägät", "säğät"),
     ("сәнгат", "sänğat", "sänğät"),
     ("табигать", "tabiğat", "tabiğät"),
-    ("җәмгыят", "cämğıyat", "cämğıyät"),
-    ("җинаять", "cinayat", "cinayät"),
     ("җәмәгать", "cämäğat", "cämäğät"),
     ("мөрәҗәгать", "möräcäğat", "möräcäğät"),
 )
@@ -2486,8 +2486,26 @@ def _ya_conversion(word: str, index: int, label: str) -> str:
     # Keep the draft's ädäbiyat pattern in the reviewed spelling variants.
     if prefix in {"әдәби", "одаби"}:
         return "ya"
-    if prefix.rsplit("-", 1)[-1] == "маки" and word.startswith("яж", index):
+    component_prefix = prefix.rsplit("-", 1)[-1]
+    if (
+        component_prefix in {"иде", "батаре", "ассамбле", "галантере"}
+        or (component_prefix == "маки" and word.startswith("яж", index))
+        or (component_prefix == "вила" and word.startswith("ят", index))
+        or (not component_prefix and word.startswith("ящик", index))
+    ):
         return "ya"
+    if (
+        component_prefix == "шәргы"
+        or (component_prefix == "ө" and word.startswith("яз", index))
+        or (component_prefix == "хы" and word.startswith("янәт", index))
+        or (component_prefix == "кы" and word.startswith("яфәт", index))
+        or (
+            component_prefix in {"җина", "жина", "җәмгы", "шика", "вазгы", "вәзгы", "тәрәкъкы"}
+            and word.startswith("ят", index)
+        )
+        or (not component_prefix and word.startswith("ямь", index))
+    ):
+        return "yä"
     previous = word[index - 1] if index > 0 else ""
     if previous == "и":
         # The retained typo ассоцияция uses ya in its first ия.
@@ -2507,8 +2525,6 @@ def _ya_conversion(word: str, index: int, label: str) -> str:
     if index == 0:
         if word == "я" or word.startswith("яшь"):
             return "yä"
-        if word == "ящик":
-            return "ya"
 
     context = _local_vowel_context(word, index)
     if context == "front":

@@ -821,8 +821,8 @@ class LabelStudioImportTests(unittest.TestCase):
         self.assertEqual(reviewed["казакларын"].zamanalif_dsl, "kazakların")
 
     def test_new_direct_correction_refreshes_an_older_inherited_review(self) -> None:
-        words = ["өязендә", "өязендәдер", "өязенең"]
-        analyzer = FakeMorphologyAnalyzer({word: ("өяз", "n") for word in words})
+        words = ["хикәядә", "хикәядәдер", "хикәянең"]
+        analyzer = FakeMorphologyAnalyzer({word: ("хикәя", "n") for word in words})
         with TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             db_path = _database(root / "db.sqlite")
@@ -832,13 +832,13 @@ class LabelStudioImportTests(unittest.TestCase):
                 db_path,
                 _backup(
                     root / "first.json",
-                    [_task("өязендәдер", "öyazendäder", "RL")],
+                    [_task("хикәядәдер", "xikäyadäder", "RL")],
                 ),
                 morphology_analyzer=analyzer,
             )
-            corrected = _task("өязенең", "öyazeneñ", "RL")
+            corrected = _task("хикәянең", "xikäyaneñ", "RL")
             corrected["annotations"][0]["result"][0]["value"]["text"] = [
-                "öyäzeneñ"
+                "xikäyäneñ"
             ]
 
             summary = import_labelstudio_annotations(
@@ -851,13 +851,13 @@ class LabelStudioImportTests(unittest.TestCase):
                 source = conn.execute(
                     """
                     select source_word from reviewed_word_derivations
-                    where normalized_word = 'өязендә'
+                    where normalized_word = 'хикәядә'
                     """
                 ).fetchone()
 
         self.assertEqual(summary.inherited_items, 1)
-        self.assertEqual(reviewed["өязендә"].zamanalif_dsl, "öyäzendä")
-        self.assertEqual(source, ("өязенең",))
+        self.assertEqual(reviewed["хикәядә"].zamanalif_dsl, "xikäyädä")
+        self.assertEqual(source, ("хикәянең",))
 
     def test_historical_shared_stem_correction_backfills_prefix_member(self) -> None:
         analyzer = FakeMorphologyAnalyzer(

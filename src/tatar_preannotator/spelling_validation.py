@@ -520,6 +520,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "чубукаева": {"çubuqayeva"},
     "шагаева": {"şağayeva"},
     "җинаятьләренә": {"cinayätlärenä"},
+    # This reviewed compound combines a Tatar stem with a Russian adjective.
+    "жинаять-процессуаль": {"jinayät-protsessualʼ"},
     "галим-шәркыятче": {"ğalim-şärqıyätçe"},
     "шәркыять": {"şärqıyät"},
     "шәркыятьче": {"şärqıyätçe"},
@@ -891,7 +893,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "комплектлылыгында": {"komplektlılığında"},
     "конкретлыктан": {"konkretlıqtan"},
     "консуллыгының": {"konsullığınıñ"},
-    "крестьяненең": {"krestyäneneñ"},
+    "крестьяненең": {"krestyaneneñ"},
     "крестьянка": {"krestyanka"},
     "крестьянлыкның": {"krestyanlıqnıñ"},
     "крестьянская": {"krestyanskaya"},
