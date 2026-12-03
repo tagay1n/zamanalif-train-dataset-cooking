@@ -115,8 +115,7 @@ def stem_iya_slots(source: str) -> tuple[tuple[int, str | None], ...]:
                 eligible = False
             vowel = "ä" if eligible else None
             if (
-                (base == "макия" and tail.startswith("ж"))
-                or (base == "аллаһия" and tail.startswith("р"))
+                (base == "аллаһия" and tail.startswith("р"))
                 or (base == "бадия" and tail.startswith("н"))
                 or (base == "имтия" and tail.startswith("з"))
                 or (base == "ишния" and tail.startswith("з"))

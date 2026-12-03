@@ -1546,6 +1546,15 @@ class TrainingExportTests(unittest.TestCase):
                 "помещения", "pomeççeniya", PREFERRED_POLICY, reviewed_russian_final=True,
             ))
 
+    def test_reviewed_name_can_render_tts_as_one_affricate(self) -> None:
+        self.assertTrue(spelling_matches(
+            "Хюнтцигер", "Xyuntsiger", PREFERRED_POLICY, reviewed_russian_final=True,
+        ))
+        self.assertFalse(spelling_matches("Хюнтцигер", "Xyuntsiger", PREFERRED_POLICY))
+        self.assertFalse(spelling_matches(
+            "НТЦ", "NTS", PREFERRED_POLICY, reviewed_russian_final=True,
+        ))
+
     def test_reviewed_russian_adjective_endings_preserve_the_whole_stem(self) -> None:
         cases = {
             "Царское": ("tsarskoye", "Tsarskoye"),

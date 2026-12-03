@@ -2482,8 +2482,11 @@ def _native_conditional_char(char: str, word: str, index: int) -> str:
 
 
 def _ya_conversion(word: str, index: int, label: str) -> str:
+    prefix = word[:index].replace("\xad", "")
     # Keep the draft's ädäbiyat pattern in the reviewed spelling variants.
-    if word[:index].replace("\xad", "") in {"әдәби", "одаби"}:
+    if prefix in {"әдәби", "одаби"}:
+        return "ya"
+    if prefix.rsplit("-", 1)[-1] == "маки" and word.startswith("яж", index):
         return "ya"
     previous = word[index - 1] if index > 0 else ""
     if previous == "и":

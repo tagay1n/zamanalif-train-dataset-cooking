@@ -940,7 +940,6 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_001621", 7, "ПУТЦИГЕР-НЕРУНГ"): {"putsiger-nerung"},
     ("sent_002395", 4, "Плетцензее"): {"plyotsenzeye"},
     ("sent_003706", 3, "Гольвитцер"): {"golʼvitser"},
-    ("sent_020976", 22, "Хюнтцигер"): {"xyuntsiger"},
     # This source variant keeps the reviewed yo reading of Plötzensee.
     ("sent_005757", 4, "Плецензее"): {"plyotsenzeye"},
     # The historical quotation joins borrowed stems with native алпавытлар.
@@ -1152,7 +1151,9 @@ def _has_embedded_literal(word: str) -> bool:
     return bool(_spelling(CYRILLIC_RE.sub("", word).replace(ZAMANALIF_APOSTROPHE, "")))
 
 
-def _mechanical_path(word: str, label: str, *, reviewed_soft_sign: bool = False) -> Path:
+def _mechanical_path(
+    word: str, label: str, *, reviewed_soft_sign: bool = False, reviewed_single_ts: bool = False,
+) -> Path:
     pieces = []
     index = 0
     compact_vowels = dict(stem_iya_slots(word)) if "ия" in word else {}
@@ -1183,6 +1184,12 @@ def _mechanical_path(word: str, label: str, *, reviewed_soft_sign: bool = False)
         elif char == "ь" and reviewed_soft_sign and word[index + 1 : index + 2] in {"е", "ё", "и", "я", "ю", "о"}:
             glide = "y" if word[index + 1] in {"и", "о"} else ""
             options.append((glide, 0))
+        elif (
+            reviewed_single_ts and char == "т" and word[index + 1 : index + 2] == "ц"
+            and _char_conversion("ц", word, index + 1, label) == "ts"
+        ):
+            # The next letter supplies the complete affricate in a reviewed name.
+            options.append(("", 0))
         pieces.append(tuple((_spelling(form), cost) for form, cost in options))
         index += consumed
     return tuple(pieces)
@@ -1228,6 +1235,7 @@ def spelling_matches(
 
     branches = conversion_branches(word)
     embedded_literal = _has_embedded_literal(word)
+    reviewed_single_ts = reviewed_russian_final and source.istitle() and "тц" in word
     for label in ("N", "RL"):
         if not embedded_literal:
             canonical = _canonical_path(branches.suggestion(label), policy)
@@ -1243,9 +1251,12 @@ def spelling_matches(
         for component in word.split("-"):
             part_label = _guess_hyphen_part_label(component, label)
             paths = _component_paths(component, part_label, policy)
-            if reviewed_soft_sign and "ь" in component:
-                # A reviewed personal name can omit the soft sign and retain its glide.
-                paths += (_mechanical_path(component, part_label, reviewed_soft_sign=True),)
+            if (reviewed_soft_sign and "ь" in component) or (reviewed_single_ts and "тц" in component):
+                # Check reviewed name spellings while preserving the other letters.
+                paths += (_mechanical_path(
+                    component, part_label, reviewed_soft_sign=reviewed_soft_sign,
+                    reviewed_single_ts=reviewed_single_ts,
+                ),)
             offsets = set().union(*(
                 _match_path(path, core, offsets, legacy_e_glides)
                 for path in paths
