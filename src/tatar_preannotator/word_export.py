@@ -47,6 +47,19 @@ FOCUSED_DICTIONARY_TASK_SCHEMA_VERSION = 3
 CATCHALL_TASK_SCHEMA_VERSION = 3
 SINGLE_SUGGESTION_PROJECT_KEYS = frozenset({"catchall"})
 PLAIN_E_LOAN_STEMS = ("проект", "проекц", "траект")
+# These loanword stems represent the separating soft sign by the glide alone.
+GLIDE_ONLY_LOANWORD_STEMS = tuple(
+    (stem, stem.index("ь"))
+    for stem in (
+        "ателье", "барьер", "браконьер", "варенье", "гулянье", "дьяк", "жалованье",
+        "интерьер", "карьер", "клинья", "компьютер", "комьютер", "курьер", "листья",
+        "нтервью", "особенностью", "печенье", "подьяч", "поместье",
+        "поспешностью", "премьер", "пьес", "рантье",
+        "семье", "семья", "статьё", "статья", "судья", "счастье", "тьютор",
+        "стьяннарны", "устье", "фельетон", "хрестьянны",
+        "шифоньер",
+    )
+)
 # Reviewed spellings for these local personal names.
 PERSONAL_NAMES_WITHOUT_FRONT_SOFTNESS_MARK = {
     "ильская": "ilskaya",
@@ -1970,13 +1983,30 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
         # rather than disappear from an otherwise clean-looking Latin word.
         return _conditional_char_conversion(char, word, index, label) or char
     if label == "RL" and char in {"ь", "ъ"}:
+        following = word[index + 1 : index + 2]
+        if (
+            char == "ь" and following == "о" and index == word.index("ь")
+            and word.startswith(("батальон", "гильотин", "компаньон", "павильон", "почтальон"))
+        ):
+            return ZAMANALIF_APOSTROPHE + "y"
+        if char == "ь" and any(
+            index >= offset and word.startswith(stem, index - offset)
+            for stem, offset in GLIDE_ONLY_LOANWORD_STEMS
+        ):
+            return ""
+        if (
+            char == "ь" and following == "и"
+            and not word.startswith(("контрольисәп", "тәнкыйтьител", "әльислах"))
+        ):
+            # Separating ь supplies the glide before и in Russian spellings.
+            return "y"
         if (
             char == "ь"
             and word[index - 1 : index] == "ж"
-            and word[index + 1 : index + 2] in {"е", "я"}
+            and following in {"е", "я"}
         ):
             return ""
-        if index + 1 < len(word) and word[index + 1] == "е":
+        if following == "е":
             return ZAMANALIF_APOSTROPHE if char == "ь" else ""
         return ZAMANALIF_APOSTROPHE
     return _deterministic_char(char)

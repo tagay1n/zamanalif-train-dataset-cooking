@@ -61,7 +61,7 @@ Choose `ya` or `yä` for the stem and keep it through suffixes. The suffix follo
 
 The stem vowel also stays when the written `ь` drops before a vowel, as in `җинаять → cinayät` and `җинаятенә → cinayätenä`. The spelling variants `вазгыять → wazğıyät` and `вәзгыять → wäzğıyät` share `yä` and preserve their written first vowels.
 
-A Russian loan stem can keep `ya` before a front-vowel Tatar suffix, as in `статья → statʼya` and `статьяләренә → statʼyalärenä`, or `крестьян → krestyan` and `крестьяненең → krestyaneneñ`.
+A Russian loan stem can keep `ya` before a front-vowel Tatar suffix, as in `статья → statya` and `статьяләренә → statyalärenä`, or `крестьян → krestyan` and `крестьяненең → krestyaneneñ`.
 
 ### я in Arabic and Persian loans
 
@@ -81,7 +81,13 @@ Written vowel variants can remain distinct, as in `бәлягате → bäläğ
 
 §35 uses the apostrophe for hamza and for soft consonants after back vowels in Russian loans. The dataset uses the modifier-letter apostrophe `ʼ` for these readings, as in `Польша → Polʼşa`, `Ольга → Olʼga`, and `Севастопольдә → Sevastopolʼdä`. Other loan spellings can also preserve it, as in `автомобиль → avtomobilʼ`. In Russian transcriptions of Mandarin, it keeps syllable-final `нь` distinct from `н`, as in `Чэнь → Çenʼ` and `Шаньдун → Şanʼdun`. [Palladius correspondence table](https://aclanthology.org/www.mt-archive.info/10/AMTA-2012-Young.pdf#page=1)
 
-A separating `ь` before a vowel can be represented by the glide alone. Examples include `Илья → İlya`, `Ильинка → İlyinka`, `Соловьёв → Solovyov`, and `Нью-Йорк → Nyu-York`. Write `жье → jye` and `жья → jya`, as in `Поволжье → Povoljye` and `Поволжья → Povoljya`, because `ж` stays hard. Treat each sign separately in `Козьмодемьянск → Kozʼmodemyansk`. Preserve a printed apostrophe when it belongs to the name or marks a boundary, as in `д'Артаньян → d'Artanyan` and `EMSD'та → EMSD'ta`. In `об'ектларын → obyektların`, the printed apostrophe serves as a hard sign and the target records the glide. [Russian Language Institute, §3](https://oross.ruslang.ru/paragraph/3)
+A separating `ь` before a vowel can be represented by the glide alone. Write Russian separating `ьи → yi` in names and ordinary words, as in `Марьино → Maryino` and `семьи → semyi`. The draft also uses the glide alone in `компьютер → kompyuter` and `пьеса → pyesa` (§§85, 93). The dataset follows the same pattern in `интервью → intervyu`, `тьютор → tyutor`, `ателье → atelye`, `премьер → premyer`, and `семья → semya`. Other examples include `Илья → İlya`, `Ильинка → İlyinka`, `Соловьёв → Solovyov`, and `Нью-Йорк → Nyu-York`. Write `жье → jye` and `жья → jya`, as in `Поволжье → Povoljye` and `Поволжья → Povoljya`, because `ж` stays hard. Treat each sign separately in `Козьмодемьянск → Kozʼmodemyansk`. Preserve a printed apostrophe when it belongs to the name or marks a boundary, as in `д'Артаньян → d'Artanyan` and `EMSD'та → EMSD'ta`. In `об'ектларын → obyektların`, the printed apostrophe serves as a hard sign and the target records the glide. [Russian Language Institute, §3](https://oross.ruslang.ru/paragraph/3)
+
+Keep both `ʼ` and `y` when the reviewed reading preserves consonant softness as well as a glide. §35 shows both in `talʼyan` and `konʼyak` after back vowels. In some front-vowel loans, the same distinction preserves the audible soft `l`, as in `рельеф → relʼyef`, `модельер → modelʼyer`, `бильярд → bilʼyard`, `трельяжи → trelʼyaji`, and `эскадрильялары → eskadrilʼyaları`.
+
+The reviewed `льо` and `ньо` spellings use `lʼyo` and `nʼyo` to record both consonant softness and the glide before `o`. Examples include `батальон → batalʼyon`, `павильон → pavilʼyon`, `почтальон → poçtalʼyon`, `гильотинада → gilʼyotinada`, and `компаньоны → kompanʼyonı`. [Russian Language Institute, §3.5](https://oross.ruslang.ru/paragraph/3)
+
+The glide alone is sufficient for reviewed `рье` families such as `барьер → baryer`, `карьера → karyera`, `курьер → kuryer`, and `интерьерын → interyerın`. The same treatment applies to reviewed `нье` forms such as `варенье → varenye`, `жалованье → jalovanye`, and `шифоньер → şifonyer`, and to `дья` forms such as `судья → sudya` and `дьяконнар → dyakonnar`. These back-vowel examples depart from §35's convention for marking consonant softness. The dataset uses the glide alone in `стье` and `стья` forms such as `счастье → sçastye` and `листья → listya`, and in `статья → statya`, where the law in the reference PDF writes `statʼya`.
 
 ### Reviewed hamza spellings
 

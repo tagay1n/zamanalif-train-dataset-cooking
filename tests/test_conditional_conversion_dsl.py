@@ -277,7 +277,7 @@ class ConditionalConversionDslTests(unittest.TestCase):
 
     def test_russian_sign_before_glide_is_deterministic(self) -> None:
         cases = [
-            ("компьютер", "kompʼyuter"),
+            ("компьютер", "kompyuter"),
             ("нью-йорк", "nʼyu-york"),
         ]
 
@@ -287,7 +287,7 @@ class ConditionalConversionDslTests(unittest.TestCase):
                 self.assertEqual(dsl, expected)
                 self.assertNotIn("RUS_SIGN", dsl)
 
-        self.assertEqual(convert_for_annotation_dsl("барьер", "RL"), "barʼyer")
+        self.assertEqual(convert_for_annotation_dsl("барьер", "RL"), "baryer")
 
     def test_russian_soft_sign_is_deterministic(self) -> None:
         cases = [

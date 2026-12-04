@@ -42,6 +42,14 @@ DELIBERATELY_EXCLUDED_ANTAT_POLICIES = frozenset(
         ("мөстәкыйльлеге", 6954),  # The reviewed stem takes suffixes without an apostrophe.
         ("мөстәкыйльлек", 4675),
         ("әүвәл", 840),  # Preserve the written ү as ü.
+        ("ателье", 8236),  # Reviewed loanwords carry the separating glide alone.
+        ("печенье", 940),
+        ("премьер-министр", 6513),
+        ("барьер", 757),  # Reviewed рье families use the glide alone.
+        ("карьер", 1416),
+        ("карьера", 1416),
+        ("курьер", 5426),
+        ("поместье", 3134),  # Reviewed стье spelling uses the glide alone.
     }
 )
 NATIVE_UW_FOLLOWING_VOWELS = frozenset("аәоуөыэеиү")
@@ -73,8 +81,12 @@ def _uses_retired_russian_dsl_policy(cyrillic: str, expected: str) -> bool:
 
 
 def _uses_deterministic_russian_soft_sign_o_policy(cyrillic: str, expected: str) -> bool:
-    """Exclude only ANTAT's former ьо alternatives, not general soft signs."""
-    return "ьо" in cyrillic.casefold() and "ʼyo" in _normalize_gold_zamanalif(expected)
+    """Exclude Antat's ьо alternatives outside the reviewed glide spellings."""
+    word = cyrillic.casefold()
+    return (
+        "ьо" in word and "ʼyo" in _normalize_gold_zamanalif(expected)
+        and not word.startswith(("батальон", "гильотин", "компаньон", "павильон", "почтальон"))
+    )
 
 
 def _normalize_gold_zamanalif(value: str) -> str:

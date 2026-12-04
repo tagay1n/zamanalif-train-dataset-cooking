@@ -1325,19 +1325,19 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation_dsl("коньяк", "RL"), "konʼyak")
         self.assertEqual(convert_for_annotation_dsl("тальян", "RL"), "talʼyan")
         self.assertEqual(convert_for_annotation_dsl("объективлык", "RL"), "obyektivlıq")
-        self.assertEqual(convert_for_annotation_dsl("ателье", "RL"), "atelʼye")
+        self.assertEqual(convert_for_annotation_dsl("ателье", "RL"), "atelye")
         cases = {
-            "батальон": "batalʼon",
-            "павильон": "pavilʼon",
-            "компаньон": "kompanʼon",
-            "почтальон": "poçtalʼon",
-            "гильотина": "gilʼotina",
+            "батальон": "batalʼyon",
+            "павильон": "pavilʼyon",
+            "компаньон": "kompanʼyon",
+            "почтальон": "poçtalʼyon",
+            "гильотина": "gilʼyotina",
             "мурильо": "murilʼo",
             "казаньоргсинтез": "kazanʼorgsintez",
-            "батальонга": "batalʼonğa",
-            "павильоннарында": "pavilʼonnarında",
-            "Батальон": "Batalʼon",
-            "БАТАЛЬОН": "BATALʼON",
+            "батальонга": "batalʼyonğa",
+            "павильоннарында": "pavilʼyonnarında",
+            "Батальон": "Batalʼyon",
+            "БАТАЛЬОН": "BATALʼYON",
             "батьобьо": "batʼobʼo",
         }
         for word, expected in cases.items():
@@ -1345,7 +1345,6 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 converted = convert_for_annotation_dsl(word, "RL")
                 self.assertEqual(converted, expected)
                 self.assertNotIn("RUS_SOFT_SIGN_O", converted)
-                self.assertNotIn("ʼyo", converted.casefold())
 
     def test_removed_russian_soft_sign_o_dsl_is_unknown(self) -> None:
         old_dsl = "batal{{RUS_SOFT_SIGN_O|omit=|preserve=ʼ|apostrophe_y=ʼy}}on"
@@ -1356,19 +1355,21 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_russian_sign_e_is_deterministic_in_every_context(self) -> None:
         cases = {
-            "пьеса": "pʼyesa",
-            "ателье": "atelʼye",
-            "барьер": "barʼyer",
-            "премьер": "premʼyer",
-            "печенье": "peçenʼye",
+            "пьеса": "pyesa",
+            "ателье": "atelye",
+            "барьер": "baryer",
+            "премьер": "premyer",
+            "печенье": "peçenye",
+            "статья": "statya",
+            "статьёй": "statyoy",
             "объект": "obyekt",
             "съезд": "syezd",
             "подъезд": "podyezd",
             "субъект": "subyekt",
-            "пьесахье": "pʼyesaxʼye",
-            "пьесапьеса": "pʼyesapʼyesa",
-            "Пьеса": "Pʼyesa",
-            "ПЬЕСА": "PʼYESA",
+            "пьесахье": "pyesaxʼye",
+            "пьесапьеса": "pyesapyesa",
+            "Пьеса": "Pyesa",
+            "ПЬЕСА": "PYESA",
         }
         for word, expected in cases.items():
             with self.subTest(word=word):
@@ -1432,6 +1433,16 @@ class PreannotatorWordExportTests(unittest.TestCase):
             "geralʼdika",
         )
         self.assertEqual(resolve_dsl(dsl), "geralʼdika")
+
+    def test_separating_soft_sign_before_i(self) -> None:
+        cases = {
+            "мурьино": "muryino",
+            "семьи": "semyi",
+            "контрольисәп": "kontrolʼisäp",
+        }
+        for word, expected in cases.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
     def test_russian_jotated_softening_and_final_soft_sign_are_deterministic(self) -> None:
         dsl = convert_for_annotation_dsl("князь", "RL")
@@ -1911,7 +1922,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 db_path, morphology_analyzer=self.analyzer
             )
         task = result.projects["catchall"].tasks[0]
-        self.assertEqual(task["data"]["auto_zamanalif"], "batalʼon")
+        self.assertEqual(task["data"]["auto_zamanalif"], "batalʼyon")
         self.assertNotIn("{{", task["data"]["auto_zamanalif"])
         self.assertNotIn("\n", task["data"]["auto_zamanalif"])
         self.assertNotIn("rus_soft_sign_o", result.projects)
@@ -2063,7 +2074,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("цунамилар", "sunamilar"),
             ("ценниклар", "senniklar"),
             ("канцтоварлар", "kanstovarlar"),
-            ("блиц-нтервью", "blits-ntervʼyu"),
+            ("блиц-нтервью", "blits-ntervyu"),
             ("цефазолин", "sefazolin"),
             ("ципрофлоксацин", "siprofloksatsin"),
             ("пинцетлар", "pinsetlar"),
