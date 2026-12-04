@@ -54,6 +54,7 @@ _REVIEWED_TRANSCRIPTION_RE = re.compile(r"(?<!\w)(?:уз'ым|Хәй’йә)(?!\
 _TRANSCRIPTION_APOSTROPHES = str.maketrans({"'": ZAMANALIF_APOSTROPHE, "’": ZAMANALIF_APOSTROPHE})
 CASE_SEPARATORS_RE = re.compile(r"([-\u2019'()])")
 DOTTED_CASE_SEPARATORS_RE = re.compile(r"([-.\u2019'()])")
+COMPACT_Y_INITIALS = frozenset({"е", "ю", "я"})
 DOTTED_INITIAL_NAME_RE = re.compile(
     r"[^\w.]*(?:[А-ЯЁӘӨҮҖҢҺ]\.)+[А-ЯЁӘӨҮҖҢҺ][а-яёәөүҗңһ]"
 )
@@ -847,7 +848,14 @@ def resolve_training_token(
     reviewed_resolution: str | None = None
     origin = resolution if resolution in {"N", "RL", "U"} else label
     source = "automatic"
-    if is_contextual_homonym and branches.state == "origin_independent":
+    origin_independent_homonym = is_contextual_homonym and branches.state == "origin_independent"
+    compact_initial = (
+        contextual is not None
+        and normalized in COMPACT_Y_INITIALS
+        and text.isupper()
+        and contextual.zamanalif_dsl == "y"
+    )
+    if origin_independent_homonym and not compact_initial:
         dsl = branches.native_dsl
     elif contextual is not None:
         if contextual.normalized_word != normalized:
@@ -856,7 +864,10 @@ def resolve_training_token(
                 f"{token_index}"
             )
         dsl = contextual.zamanalif_dsl
-        origin, source = contextual.origin, "contextual"
+        # A reviewed single-letter initial can override the spelling without assigning an origin.
+        if not (origin_independent_homonym and compact_initial):
+            origin = contextual.origin
+        source = "contextual"
     else:
         if is_contextual_homonym:
             return TokenConversion(source_word, None, origin, "contextual_homonym")
