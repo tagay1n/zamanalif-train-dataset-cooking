@@ -12,7 +12,7 @@ class RomanLiteralTests(unittest.TestCase):
             "ХIX": "XIX", "ХVII": "XVII", "XVІІ": "XVII", "ХIII": "XIII",
             "ХХIII": "XXIII", "ХX": "XX", "ХІІ": "XII", "ХІІІ": "XIII",
             "ХХI": "XXI", "ХXII": "XXII", "ХХII": "XXII", "ІX": "IX",
-            "ХIХ": "XIX",
+            "ХIХ": "XIX", "ХΙХ": "XIX",
         }
         for source, expected in cases.items():
             with self.subTest(source=source):
@@ -26,7 +26,7 @@ class RomanLiteralTests(unittest.TestCase):
         self.assertEqual(roman_literal_view(result), result)
 
     def test_ordinary_words_initials_and_chemical_formulae_are_untouched(self):
-        source = "Халык, СХІ, НСІ, М.Х., И.И., һ.б., ХХ, Х, І., СМ, ХІХләр."
+        source = "Халык, СХІ, НСІ, М.Х., И.И., һ.б., ХХ, Х, І., СМ, ХІХләр, ΙΙ."
         self.assertEqual(roman_literal_view(source), source)
 
     def test_isolated_i_and_fractional_markers_retain_formatting(self):

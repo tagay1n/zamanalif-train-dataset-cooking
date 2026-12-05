@@ -4,16 +4,16 @@ from __future__ import annotations
 import re
 
 
-_CANDIDATE_RE = re.compile(r"(?<!\w)[IVXLCDMІХ]+(?!\w)")
+_CANDIDATE_RE = re.compile(r"(?<!\w)[IVXLCDMІΙХ]+(?!\w)")
 _CENTURY_RANGE_RE = re.compile(
-    r"(?<!\w)([IVXLCDMІХ]+)([ \t]*[-–—][ \t]*)([IVXLCDMІХ]+)(?!\w)"
+    r"(?<!\w)([IVXLCDMІΙХ]+)([ \t]*[-–—][ \t]*)([IVXLCDMІΙХ]+)(?!\w)"
     r"(?=[ \t]+(?:гасыр|йөз))"
 )
 _CANONICAL_RE = re.compile(
     r"M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})"
 )
 _LATIN_LETTERS = frozenset("IVXLCDM")
-_LOOKALIKES = str.maketrans({"І": "I", "Х": "X"})
+_LOOKALIKES = str.maketrans({"І": "I", "Ι": "I", "Х": "X"})
 _ISOLATED_I_RE = re.compile(r"(?<!\w)І(?![\w.])")
 _FRACTIONAL_I_RE = re.compile(r"(?<!\w)ІІ1/2(?!\w)")
 _REVIEWED_BRIGADE_II_RE = re.compile(r"(?<!\w)ІЇ(?=, Галимов һәм Мөхәметҗанов иптәшләр)")
@@ -30,7 +30,7 @@ def roman_literal_view(text: str) -> str:
     """Project complete canonical Roman sequences to Latin, retaining offsets.
 
     Canonical multi-character sequences with Ukrainian І, or Cyrillic Х mixed
-    with Latin Roman letters, qualify. Century ranges also allow Cyrillic Х
+    with Latin Roman letters or Greek Ι, qualify. Century ranges also allow Cyrillic Х
     at either end. Isolated І markers and the fractional literal ІІ1/2 use
     Latin I. Specific reviewed contexts recover damaged numerals. Every
     change preserves source offsets.
@@ -39,7 +39,7 @@ def roman_literal_view(text: str) -> str:
         source = match.group()
         if len(source) < 2 or not (
             "І" in source
-            or ("Х" in source and any(char in _LATIN_LETTERS for char in source))
+            or ("Х" in source and ("Ι" in source or any(char in _LATIN_LETTERS for char in source)))
         ):
             return source
         latin = source.translate(_LOOKALIKES)

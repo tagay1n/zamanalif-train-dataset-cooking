@@ -146,12 +146,36 @@ Ethnonyms can also depend on context. Use `казаклар → qazaqlar` for Ka
 
 Keep the abbreviated stem’s case through suffixes, as in `КДУ → QDU` and `КДУның → QDUnıñ`. Use the expanded language form when it changes the reading. `КАИ → QAİ` stands for Tatar *Qazan aviatsiä institutı*, while `КАИ → KAİ` stands for the Russian name. A documented Latin form can supply the stem, as in `ЮНЕСКОның → UNESCOnıñ` and `ЕлАЗ → ElAZ`. [Tatarstan heritage committee](https://okn.tatarstan.ru/tat/index.htm/news/2380336.htm)
 
+For an initialism formed from a Tatar phrase, take the first Latin letter of each expanded word. This gives one `Y` for a word beginning with `Е`, `Я`, or `Ю` when its Latin form starts with `y`. The expanded words also determine choices such as `k/q` and `g/ğ`. An initialism carried over in its Russian form uses Russian-loan letter mappings, including `Я → YA`, `Ю → YU`, and `Е → YE` where the Russian reading has the glide. Administrative identifiers follow the established forms below. For example, `КамгэсЗЯБ → KamgesZYAB` uses `YA` for the `Я` in *завод ячеистых бетонов*. [Naberezhnye Chelny business reporting](https://chelny-biz.ru/news/635324/)
+
+| Tatar initialism | Expanded phrase | Latin form |
+|---|---|---|
+| `ГТХКһәмЯКТИК` | emergency and fire-safety commission abbreviations joined by `һәм` | `ĞTXKhämYQTİK` |
+| `КҖП` | күптармаклы җитештерү предприятиесе | `KCP` |
+| `КККны` | каты коммуналь калдыклар | `QKQnı` |
+| `КУУГ` | коммуникатив универсаль уку гамәлләре | `KUUĞ` |
+| `КФҮга` | күпфункцияле үзәк | `KFÜğa` |
+| `КХР`, `КХРның` | Кытай Халык Республикасы | `QXR`, `QXRnıñ` |
+| `СЮКБОларда` | социаль юнәлешле коммерциячел булмаган оешмалар | `SYKBOlarda` |
+| `ТАКШ` | Төньяк Америка Кушма Штатлары, a historical abbreviation for the United States | `TAQŞ` |
+| `ТРЯИФ` | Татарстан Республикасы яшьләр иҗтимагый фонды, here «Сәләт» | `TRYİF` |
+| `ТЯГ` | Татарстан — яңа гасыр | `TYĞ` |
+| `ҮЯВ`, `ҮЯВдә` | үпкәләрне ясалма вентиляцияләү | `ÜYV`, `ÜYVdä` |
+| `ФДКУГА` | федераль дәүләт казна учреждениесе, with uppercase dative `-ГА` | `FDKUĞA` |
+| `ЭЯСС` | likely эшче яшьләрнең социалистик союзы | `EYSS` |
+| `ЮВЛдан` | югары вольтлы линия | `YVLdan` |
+| `ЮЙК` | юл йөрү кагыйдәләре | `YYQ` |
+| `ЯАҖнә` | ябык акционерлык җәмгыяте | `YACnä` |
+| `ЯККШӘ` | яшелчәчелек коммерциягә карамаган ширкәт әгъзасы | `YKQŞÄ` |
+| `ЯҮМР` | Яшел Үзән муниципаль районы | `YÜMR` |
+
+Keep the source punctuation and spacing in short forms. `ю.к.к. → y.k.k.` abbreviates *юнәлеш төрләренең күзәтелү күләме*, and `а/ю → a/y` abbreviates *автомобиль юлы*. Personal initials also use compact letters, as in the `Ю → Y` of `В.Ю Төхвәтуллинның`, with the source dots preserved.
+
 | Rule | Examples |
 |---|---|
 | Initial `Е → E` in administrative identifiers | `ЕГИССО → EGISSO`, `ЕГИСТ → EGIST`, `ЕГРИП → EGRIP`, `ЕГРН → EGRN`, `ЕГРП → EGRP`, `ЕГРЮЛ → EGRUL`, `ЕПГУ → EPGU`, `ЕГИСТа → EGISTa`, `ЕГРИПка → EGRIPqa`. |
 | `Ц → TS` in initialisms | `МФЦ → MFTS`, `ТЭЦ → TETS`, `ЦК → TSK`, `ЦКС → TSKS`, `ЦВР → TSVR`, `ВЦИК → VTSİK`, `ЦНИИгеолнеруд → TSNİİgeolnerud`, `ТатЦИК → TatTSİK`, `ЦОДны → TSODnı`, `МФЦга → MFTSğa`, `ЦКлары → TSKları`. The model identifier gives `Ц20 → Ts20`. |
 | Adjacent initials | Each initial contributes its letters, giving `ВЦСПС → VTSSPS`, `ВЦСПСның → VTSSPSnıñ`, `ЦСУ → TSSU`, `КЦСР → KTSSR`, `ЦСКА → TSSKA`, and `НТЦ → NTTS`. |
-| Uppercase `Я → YA` and `Ю → YU` | `КамгэсЗЯБ → KamgesZYAB`, `ЯАЖнең → YAAJneñ`, `ЯАҖнә → YAACnä`, `ЮМРның → YUMRnıñ`. |
 | Units and contextual short forms | The expanded term gives `150 ц → 150 s` for centners, `50 Гц → 50 Gs` for hertz, and `ц/б → s/b` for cement concrete. Price labels use the initial of `цена → sena`, giving `Сбц → Sbs` and `РЦ → RS`. |
 | Scientific symbols and Roman numerals | Use conventional Latin symbols such as `37 °С → 37 °C` and `pH`. Source `рН` is repaired to `pH`. In numeral contexts, Cyrillic lookalikes yield Latin numerals, as in `ХХ → XX` and `ХІХ → XIX`. |
 

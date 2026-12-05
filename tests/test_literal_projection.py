@@ -4,6 +4,12 @@ from tatar_preannotator.literal_projection import literal_source_view
 
 
 class LiteralProjectionTests(unittest.TestCase):
+    def test_reviewed_ocr_lookalikes_keep_token_offsets(self):
+        source = "Хәbәрнамәне һəм мəктəп; хәbәрне; ѵз-ѵзләрен."
+        expected = "Хәбәрнамәне һәм мәктәп; хәbәрне; үз-үзләрен."
+        self.assertEqual(literal_source_view(source), expected)
+        self.assertEqual(len(source), len(expected))
+
     def test_reviewed_paper_spelling_projects_only_the_exact_token(self):
         source = "«Қәгазь», Қәгазьләр, Қыелышта, аҚәгазь."
         expected = "«Кәгазь», Қәгазьләр, Қыелышта, аҚәгазь."
