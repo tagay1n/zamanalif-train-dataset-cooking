@@ -23,6 +23,45 @@ from .word_export import (
 
 
 WORD_SPELLING_EXCEPTIONS = {
+    # Established initial Ye in these reviewed names and their written forms.
+    "евтушенко": {"yevtuşenko"},
+    "егор": {"yegor"},
+    "егорова": {"yegorova"},
+    "егоровның": {"yegorovnıñ"},
+    "екатерина": {"yekaterina"},
+    "екатеринбург": {"yekaterinburg"},
+    "екатеринбургта": {"yekaterinburgta"},
+    "екатеринбургтан": {"yekaterinburgtan"},
+    "екатеринский": {"yekaterinskiy"},
+    # Keep the reviewed u in the Tatar name and its derivatives.
+    "гатаулла": {"ğataulla"},
+    "гатауллин": {"ğataullin"},
+    "гатауллина": {"ğataullina"},
+    "гатауллинаның": {"ğataullinanıñ"},
+    "гатаулловичка": {"ğataulloviçqa"},
+    # These forms have the Russian ё reading although printed with е.
+    "влагоемкость": {"vlagoyomkostʼ"},
+    "тяжелые": {"tyajyolıye"},
+    "федоровна": {"fyodorovna"},
+    "алешкин-саплык": {"alyoşkin-saplıq"},
+    "наем": {"nayom"},
+    # Exact spellings documented in the dataset card.
+    "акгвардияче": {"aqgvardiäçe"},
+    "бьярмланд": {"bjarmaland"},
+    "гыйләҗевнең": {"ğıyläcevneñ"},
+    "колосау": {"kolosaw"},
+    "кямал": {"kemal"},
+    "кяне": {"käne"},
+    "кятиб": {"kätib"},
+    "мәкян": {"mäkän"},
+    "микяил": {"mikäil"},
+    "мөнәүвәр": {"mönäüwär"},
+    "мөрәүвәт": {"möräüwät"},
+    "мунълау": {"muñlaw"},
+    "сягать": {"säğat"},
+    "цыбулевка": {"tsıbulyovka"},
+    "шөрәкясе": {"şöräkäse"},
+    "эйзенхауэр": {"eisenhower"},
     # Historical Tatar titles use the glide-free reading also written саләт.
     "салят": {"salät"},
     # Keep the loanword or name stem before a reviewed Tatar dative -qa.
@@ -959,6 +998,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "эффективлыгына": {"effektivlığına"},
 }
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    ("sent_007949", 21, "НОВО-СЕменовка"): {"NOVO-SEmyonovka"},
+    ("sent_001658", 2, "Федоровның"): {"Fyodorovnıñ"},
     ("sent_000060", 22, "Семенов"): {"Semyonov"},
     ("sent_000368", 1, "Федоров"): {"Fyodorov"},
     ("sent_000966", 13, "Семенов"): {"Semyonov"},
