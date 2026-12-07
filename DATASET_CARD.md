@@ -46,6 +46,10 @@ The released file is a single collection. It has no predefined validation or tes
 2. **Annotation.** Gemini supplied sentence and token pre-annotations. Rule-based conversion handled determinate forms. Human review focused on ambiguous word forms and specific occurrences in context, with reviewed spellings shared across compatible inflections where the stem and suffix behavior allowed it.
 3. **Export and checks.** The exporter checked word alignment, permitted characters and spellings, capitalization, punctuation, whitespace, and digits. Of the 29,884 annotated sentences, it excluded 327 marked as non-Tatar and removed six exact duplicate pairs. All 29,557 sentences marked as Tatar had resolved targets at export.
 
+## Privacy protection
+
+We protected private details in **180 of 29,551 pairs** by replacing names, addresses, and contact details or generalizing identifying context. Replacement emails use `example.invalid`. Randomized phone and fax numbers may belong to others and should not be used.
+
 ## Conversion rules at a glance
 
 The reference is Tatarstan’s law No. 2352 of 15 September 1999, together with the orthography draft dated 15 July 2000 in the same PDF. The law provides the 34-letter Latin alphabet. The draft explains its use in spelling, loanwords, suffixes, and names. The English summary below describes how this dataset applies those conventions. Numbered sections in the rest of the card refer to the draft unless specified. [Reference PDF — Latin grafikası nigezendä tatar alfavitın torğızu turında](docs/Latin%20grafikas%C4%B1%20nigezend%C3%A4%20tatar%20alfavit%C4%B1n%20tor%C4%9F%C4%B1zu%20tur%C4%B1nda.pdf)
