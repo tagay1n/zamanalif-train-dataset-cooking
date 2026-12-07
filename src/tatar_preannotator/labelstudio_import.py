@@ -3,7 +3,6 @@ from __future__ import annotations
 from contextlib import closing
 from dataclasses import dataclass, replace
 from datetime import datetime, timezone
-from difflib import SequenceMatcher
 import json
 from pathlib import Path
 import sqlite3
@@ -23,6 +22,14 @@ from .contextual_review import (
 )
 from .conflict_resolver import ensure_word_resolution_schema
 from .conversion import DslError, parse_dsl
+from .family_spellings import transfer_family_review
+from .review_variants import (
+    ReviewedVariant,
+    annotation_display_variants,
+    annotation_variants,
+    load_stored_variants,
+    replace_stored_variants,
+)
 from .morphology import (
     MorphIdentity,
     MorphologyAnalyzer,
@@ -39,10 +46,7 @@ from .word_export import (
     FOCUSED_DICTIONARY_DATA_FIELDS,
     SINGLE_SUGGESTION_PROJECT_KEYS,
     LEGACY_FOCUSED_DICTIONARY_TASK_SCHEMA_VERSION,
-    ReviewedVariant,
     TASK_SCHEMA_VERSION,
-    annotation_display_variants,
-    annotation_variants,
     classify_project,
     conversion_branches,
     dictionary_project_keys,
@@ -289,7 +293,7 @@ def import_labelstudio_annotations(
                         """
                     ).fetchall()
                 }
-                existing_variants = _load_stored_variants(conn)
+                existing_variants = load_stored_variants(conn)
                 derived_words = {
                     str(row[0])
                     for row in conn.execute(
@@ -345,7 +349,7 @@ def import_labelstudio_annotations(
                                 "where normalized_word=?",
                                 (zamanalif_dsl, origin, now, item.normalized_word),
                             )
-                            _replace_stored_variants(conn, item.normalized_word, item.variants, now)
+                            replace_stored_variants(conn, item.normalized_word, item.variants, now)
                             existing[item.normalized_word] = current
                             existing_variants[item.normalized_word] = item.variants
                             imported += 1
@@ -379,7 +383,7 @@ def import_labelstudio_annotations(
                         ),
                     )
                     existing[item.normalized_word] = current
-                    _replace_stored_variants(
+                    replace_stored_variants(
                         conn,
                         item.normalized_word,
                         item.variants,
@@ -578,61 +582,6 @@ def _regular_values(item: ReviewedAnnotation) -> tuple[str, str]:
     return item.origin, item.zamanalif_dsl
 
 
-def _load_stored_variants(
-    conn: sqlite3.Connection,
-) -> dict[str, tuple[ReviewedVariant, ...]]:
-    grouped: dict[str, list[ReviewedVariant]] = {}
-    for word, _, zamanalif, policies_json in conn.execute(
-        """
-        select normalized_word, position, zamanalif, policies_json
-        from reviewed_word_variants
-        order by normalized_word, position
-        """
-    ).fetchall():
-        raw_policies = json.loads(str(policies_json))
-        policies = tuple(
-            tuple((str(rule), str(option)) for rule, option in policy.items())
-            for policy in raw_policies
-        )
-        grouped.setdefault(str(word), []).append(
-            ReviewedVariant(str(zamanalif), policies)
-        )
-    return {word: tuple(variants) for word, variants in grouped.items()}
-
-
-def _replace_stored_variants(
-    conn: sqlite3.Connection,
-    word: str,
-    variants: tuple[ReviewedVariant, ...],
-    now: str,
-) -> None:
-    conn.execute(
-        "delete from reviewed_word_variants where normalized_word = ?",
-        (word,),
-    )
-    conn.executemany(
-        """
-        insert into reviewed_word_variants(
-            normalized_word, position, zamanalif, policies_json, updated_at
-        ) values (?, ?, ?, ?, ?)
-        """,
-        [
-            (
-                word,
-                position,
-                variant.zamanalif,
-                json.dumps(
-                    [dict(policy) for policy in variant.policies],
-                    ensure_ascii=False,
-                    separators=(",", ":"),
-                ),
-                now,
-            )
-            for position, variant in enumerate(variants)
-        ],
-    )
-
-
 def _store_homonym_decision(
     conn: sqlite3.Connection,
     word: str,
@@ -824,30 +773,12 @@ def _propagate_imported_family(
                 f"{project_key} family morphology changed for {word!r}"
             )
         member_canonical = conversion_branches(word).suggestion(origin)
-        collapsed = _collapsed_family_member_variant(
-            canonical,
-            zamanalif_dsl,
-            item.variants,
-            member_canonical,
+        inherited = transfer_family_review(
+            canonical, zamanalif_dsl, item.variants, member_canonical,
         )
-        if collapsed is not None:
-            member_zamanalif = collapsed.zamanalif
-            member_variants = (collapsed,)
-        else:
-            member_zamanalif = _family_member_zamanalif(
-                canonical,
-                zamanalif_dsl,
-                member_canonical,
-            )
-            if not member_zamanalif:
-                continue
-            member_variants = _family_member_variants(
-                canonical,
-                item.variants,
-                member_canonical,
-            )
-        if item.variants and not member_variants:
+        if inherited is None:
             continue
+        member_zamanalif, member_variants = inherited
         inserted += _store_inherited_review(
             conn,
             word=word,
@@ -916,30 +847,12 @@ def _backfill_reviewed_families(
         member_canonical = conversion_branches(word).suggestion(origin)
         source_canonical = conversion_branches(source).suggestion(origin)
         source_variants = existing_variants.get(source, ())
-        collapsed = _collapsed_family_member_variant(
-            source_canonical,
-            existing[source][0],
-            source_variants,
-            member_canonical,
+        inherited = transfer_family_review(
+            source_canonical, existing[source][0], source_variants, member_canonical,
         )
-        if collapsed is not None:
-            zamanalif_dsl = collapsed.zamanalif
-            member_variants = (collapsed,)
-        else:
-            zamanalif_dsl = _family_member_zamanalif(
-                source_canonical,
-                existing[source][0],
-                member_canonical,
-            )
-            if not zamanalif_dsl:
-                continue
-            member_variants = _family_member_variants(
-                source_canonical,
-                source_variants,
-                member_canonical,
-            )
-        if source_variants and not member_variants:
+        if inherited is None:
             continue
+        zamanalif_dsl, member_variants = inherited
         inserted += _store_inherited_review(
             conn,
             word=word,
@@ -955,141 +868,6 @@ def _backfill_reviewed_families(
             now=now,
         )
     return inserted
-
-
-def _family_member_zamanalif(
-    source_canonical: str,
-    source_reviewed: str,
-    member_canonical: str,
-) -> str:
-    """Transfer only manual edits contained in a family's shared Latin prefix."""
-    if not source_canonical or not member_canonical:
-        return ""
-    if source_reviewed == source_canonical:
-        return member_canonical
-    if any("{{" in value for value in (source_canonical, source_reviewed, member_canonical)):
-        return ""
-
-    common_length = 0
-    for source_char, member_char in zip(
-        source_canonical,
-        member_canonical,
-        strict=False,
-    ):
-        if source_char != member_char:
-            break
-        common_length += 1
-    if common_length == 0:
-        return ""
-
-    patches: list[tuple[int, int, str]] = []
-    for tag, source_start, source_end, reviewed_start, reviewed_end in SequenceMatcher(
-        None,
-        source_canonical,
-        source_reviewed,
-        autojunk=False,
-    ).get_opcodes():
-        if tag == "equal":
-            continue
-        if source_start == source_end:
-            if source_start >= common_length:
-                continue
-        elif source_end > common_length:
-            continue
-        patches.append(
-            (source_start, source_end, source_reviewed[reviewed_start:reviewed_end])
-        )
-    if not patches:
-        return ""
-
-    result = member_canonical
-    for start, end, replacement in reversed(patches):
-        result = result[:start] + replacement + result[end:]
-    try:
-        parse_dsl(result)
-    except DslError:
-        return ""
-    return result
-
-
-def _family_member_variants(
-    source_canonical_dsl: str,
-    source_reviewed: tuple[ReviewedVariant, ...],
-    member_canonical_dsl: str,
-) -> tuple[ReviewedVariant, ...]:
-    """Transfer focused-project edits for every matching policy rendering."""
-    if not source_reviewed:
-        return ()
-    source_canonical = annotation_variants(source_canonical_dsl)
-    member_canonical = annotation_variants(member_canonical_dsl)
-    source_by_policy: dict[tuple[tuple[str, str], ...], tuple[str, str]] = {}
-    for canonical, reviewed in zip(source_canonical, source_reviewed, strict=True):
-        for policy in canonical.policies:
-            source_by_policy[policy] = (canonical.zamanalif, reviewed.zamanalif)
-
-    transferred: list[ReviewedVariant] = []
-    for member in member_canonical:
-        values: set[str] = set()
-        for policy in member.policies:
-            source = source_by_policy.get(policy)
-            if source is None:
-                return ()
-            value = _family_member_zamanalif(
-                source[0],
-                source[1],
-                member.zamanalif,
-            )
-            if not value:
-                return ()
-            values.add(value)
-        if len(values) != 1:
-            return ()
-        transferred.append(ReviewedVariant(values.pop(), member.policies))
-    return tuple(transferred)
-
-
-def _collapsed_family_member_variant(
-    source_canonical_dsl: str,
-    source_reviewed_dsl: str,
-    source_variants: tuple[ReviewedVariant, ...],
-    member_canonical_dsl: str,
-) -> ReviewedVariant | None:
-    """Transfer a one-variant lexical override to a safe family member."""
-    if (
-        len(source_variants) != 1
-        or source_reviewed_dsl != source_variants[0].zamanalif
-        or not parse_dsl(source_canonical_dsl).has_choices
-    ):
-        return None
-    selected = source_variants[0]
-    source_options = annotation_variants(source_canonical_dsl)
-    source_option = next(
-        (
-            option
-            for option in source_options
-            if set(option.policies) & set(selected.policies)
-        ),
-        None,
-    )
-    if source_option is None:
-        return None
-    member_options = annotation_variants(member_canonical_dsl)
-    member_option = next(
-        (
-            option
-            for option in member_options
-            if set(option.policies) & set(selected.policies)
-        ),
-        None,
-    )
-    if member_option is None:
-        return None
-    value = _family_member_zamanalif(
-        source_option.zamanalif,
-        selected.zamanalif,
-        member_option.zamanalif,
-    )
-    return ReviewedVariant(value, selected.policies) if value else None
 
 
 def _store_inherited_review(
@@ -1167,7 +945,7 @@ def _store_inherited_review(
                     word,
                 ),
             )
-            _replace_stored_variants(conn, word, variants, now)
+            replace_stored_variants(conn, word, variants, now)
             existing[word] = current
             if existing_variants is not None:
                 existing_variants[word] = variants
@@ -1197,7 +975,7 @@ def _store_inherited_review(
             now,
         ),
     )
-    _replace_stored_variants(conn, word, variants, now)
+    replace_stored_variants(conn, word, variants, now)
     existing[word] = current
     if existing_variants is not None:
         existing_variants[word] = variants

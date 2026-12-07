@@ -110,13 +110,14 @@ def load_word_resolutions(db_path: str | Path) -> dict[str, WordResolution]:
         return {}
     with closing(sqlite3.connect(database)) as conn:
         ensure_word_resolution_schema(conn)
-        rows = conn.execute(
-            "select normalized_word, decision from word_resolutions"
-        ).fetchall()
-    return {
-        str(row[0]): WordResolution(normalized_word=str(row[0]), decision=str(row[1]))
-        for row in rows
-    }
+        return {
+            word: WordResolution(normalized_word=word, decision=decision)
+            for word, decision in read_word_decisions(conn).items()
+        }
+
+
+def read_word_decisions(conn: sqlite3.Connection) -> dict[str, str]:
+    return dict(conn.execute("select normalized_word, decision from word_resolutions"))
 
 
 def save_word_resolution(

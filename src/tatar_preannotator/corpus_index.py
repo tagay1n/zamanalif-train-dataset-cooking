@@ -8,8 +8,11 @@ from pathlib import Path
 import sqlite3
 import unicodedata
 
-from .conflict_resolver import ensure_word_resolution_schema
-from .contextual_review import ContextualReview, ContextualReviewError, OccurrenceKey, _token_spans, ensure_contextual_review_schema
+from .conflict_resolver import ensure_word_resolution_schema, read_word_decisions
+from .contextual_review import (
+    ContextualReviewError, OccurrenceKey, _token_spans, ensure_contextual_review_schema,
+    read_contextual_reviews,
+)
 from .training_export import TokenConversion, TrainingExportError, parse_policy_overrides, resolve_training_token
 from .literal_projection import literal_source_view
 from .word_export import ensure_review_state_schema, load_reviewed_words, normalize_word
@@ -109,14 +112,8 @@ def occurrences(connection: sqlite3.Connection, form_id: int, *, after_sample: s
 class CorpusResolver:
     def __init__(self, path: Path, connection: sqlite3.Connection, policy: dict):
         self.words = load_reviewed_words(path, connection=connection)
-        self.context = {
-            OccurrenceKey(row["sample_id"], row["token_index"]): ContextualReview(**dict(row))
-            for row in connection.execute("""
-                select sample_id, token_index, normalized_word, zamanalif_dsl, origin
-                from contextual_reviews
-            """)
-        }
-        self.resolutions = dict(connection.execute("select normalized_word, decision from word_resolutions"))
+        self.context = read_contextual_reviews(connection)
+        self.resolutions = read_word_decisions(connection)
         self.policy = policy
         self.ordinary = lru_cache(maxsize=200_000)(self._ordinary)
 

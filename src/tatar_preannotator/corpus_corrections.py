@@ -14,12 +14,8 @@ from uuid import uuid4
 from .contextual_review import _token_spans, effective_contextual_homonym_words, validate_contextual_review
 from .conversion import parse_dsl, resolve_dsl
 from .corpus_index import CorpusAuditError, CorpusResolver, IndexWriter, connect, records, search, state
-from .labelstudio_import import (
-    _collapsed_family_member_variant,
-    _family_member_variants,
-    _family_member_zamanalif,
-    _replace_stored_variants,
-)
+from .family_spellings import family_member_zamanalif, transfer_family_review
+from .review_variants import replace_stored_variants
 from .schema import Sample
 from .training_export import CYRILLIC_RE, TrainingExportError, _validate_resolved_sentence
 from .validate import validate_response
@@ -106,7 +102,7 @@ class CorrectionBatch:
             set zamanalif_dsl = excluded.zamanalif_dsl, origin = excluded.origin, updated_at = excluded.updated_at
         """, (word, review.zamanalif_dsl, review.origin, self.now))
         if old is None or old.variants != review.variants:
-            _replace_stored_variants(self.connection, word, review.variants, self.now)
+            replace_stored_variants(self.connection, word, review.variants, self.now)
         if direct:
             for table in ("reviewed_word_derivations", "reviewed_word_compound_derivations"):
                 self.connection.execute(f"delete from {table} where normalized_word = ?", (word,))
@@ -295,18 +291,14 @@ class CorrectionBatch:
                 source_base = conversion_branches(donor).suggestion(source.origin)
                 member_base = conversion_branches(word).suggestion(source.origin)
                 try:
-                    variant = _collapsed_family_member_variant(
+                    inherited = transfer_family_review(
                         source_base, source.zamanalif_dsl, source.variants, member_base,
                     )
-                    if variant:
-                        value, variants = variant.zamanalif, (variant,)
-                    else:
-                        value = _family_member_zamanalif(source_base, source.zamanalif_dsl, member_base)
-                        variants = _family_member_variants(source_base, source.variants, member_base) if source.variants else ()
                 except ValueError:
-                    value, variants = "", ()
-                if not value or (source.variants and not variants):
+                    inherited = None
+                if inherited is None:
                     raise CorpusAuditError(f"{word}: add an explicit correction for the review derived from {donor}.")
+                value, variants = inherited
                 self.save_word(ReviewedWord(word, value, source.origin, variants), reason="family")
             if len(remaining) == len(pending):
                 break
@@ -347,7 +339,7 @@ class CorrectionBatch:
             if source and not source.variants and origins == {source.origin} and is_compatible_family_member(
                 donor, word, family["lemma"], source.origin,
             ):
-                value = _family_member_zamanalif(
+                value = family_member_zamanalif(
                     conversion_branches(donor).suggestion(source.origin), source.zamanalif_dsl,
                     conversion_branches(word).suggestion(source.origin),
                 )

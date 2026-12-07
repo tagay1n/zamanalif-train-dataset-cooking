@@ -527,13 +527,17 @@ def load_contextual_reviews(
 ) -> dict[OccurrenceKey, ContextualReview]:
     with closing(sqlite3.connect(db_path)) as conn, conn:
         ensure_contextual_review_schema(conn)
-        rows = conn.execute(
-            """
-            select sample_id, token_index, normalized_word, zamanalif_dsl, origin
-            from contextual_reviews
-            order by sample_id, token_index
-            """
-        ).fetchall()
+        return read_contextual_reviews(conn)
+
+
+def read_contextual_reviews(conn: sqlite3.Connection) -> dict[OccurrenceKey, ContextualReview]:
+    rows = conn.execute(
+        """
+        select sample_id, token_index, normalized_word, zamanalif_dsl, origin
+        from contextual_reviews
+        order by sample_id, token_index
+        """
+    )
     return {
         OccurrenceKey(str(row[0]), int(row[1])): ContextualReview(
             sample_id=str(row[0]),

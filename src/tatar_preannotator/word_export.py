@@ -6,7 +6,6 @@ from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 from functools import lru_cache
 from html import escape
-from itertools import product
 import json
 from pathlib import Path
 import re
@@ -14,6 +13,14 @@ import sqlite3
 from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, Any, Iterable
 
+from .family_spellings import family_member_zamanalif
+from .review_variants import (
+    AnnotationVariant,
+    ReviewedVariant,
+    annotation_display_variants,
+    annotation_variants,
+    load_stored_variants,
+)
 from tatar_preannotator.token_alignment import TokenAlignmentError, token_spans
 from tatar_preannotator.iya import compact_stem_iya
 from tatar_preannotator.labelstudio_instructions import render_project_instructions
@@ -271,18 +278,6 @@ class ReviewedWord:
 
 
 @dataclass(frozen=True)
-class ReviewedVariant:
-    zamanalif: str
-    policies: tuple[tuple[tuple[str, str], ...], ...]
-
-
-@dataclass(frozen=True)
-class AnnotationVariant:
-    zamanalif: str
-    policies: tuple[tuple[tuple[str, str], ...], ...]
-
-
-@dataclass(frozen=True)
 class CatchallWord:
     normalized_word: str
     origin: str
@@ -374,71 +369,6 @@ def annotation_suggestion(word: str, label: str) -> str:
     if label != "U":
         return branches.suggestion(label)
     return branches.loanword_dsl or branches.native_dsl
-
-
-def annotation_display_variants(
-    zamanalif_dsl: str,
-    *,
-    limit: int = 3,
-) -> tuple[str, ...]:
-    """Resolve a DSL suggestion into a preferred plain word and alternatives."""
-    if not zamanalif_dsl or limit < 1:
-        return ()
-    result = parse_dsl(zamanalif_dsl)
-    preferred = result.resolve()
-    variants = [preferred]
-    choices: dict[str, tuple[str, ...]] = {}
-    for segment in result.segments:
-        if isinstance(segment, Choice) and segment.rule_id not in choices:
-            choices[segment.rule_id] = tuple(option for option, _ in segment.options)
-    for selected in product(*(choices.values())):
-        policy = dict(zip(choices, selected, strict=True))
-        try:
-            candidate = result.resolve(policy)
-        except DslError:
-            continue
-        if candidate not in variants:
-            variants.append(candidate)
-        if len(variants) >= limit:
-            break
-    return tuple(variants)
-
-
-def annotation_variants(
-    zamanalif_dsl: str,
-    *,
-    default_policy: dict[str, str] | None = None,
-) -> tuple[AnnotationVariant, ...]:
-    """Return every distinct plain rendering and the policies that select it."""
-    if not zamanalif_dsl:
-        return ()
-    result = parse_dsl(zamanalif_dsl)
-    choices: dict[str, tuple[str, ...]] = {}
-    for segment in result.segments:
-        if isinstance(segment, Choice) and segment.rule_id not in choices:
-            choices[segment.rule_id] = tuple(option for option, _ in segment.options)
-    if not choices:
-        return (AnnotationVariant(result.resolve(), ((),)),)
-
-    grouped: dict[str, list[tuple[tuple[str, str], ...]]] = {}
-    order: list[str] = []
-    preferred = result.resolve(default_policy)
-    order.append(preferred)
-    grouped[preferred] = []
-    for selected in product(*(choices.values())):
-        policy = tuple(zip(choices, selected, strict=True))
-        try:
-            rendered = result.resolve({**(default_policy or {}), **dict(policy)})
-        except DslError:
-            continue
-        if rendered not in grouped:
-            grouped[rendered] = []
-            order.append(rendered)
-        grouped[rendered].append(policy)
-    return tuple(
-        AnnotationVariant(zamanalif=value, policies=tuple(grouped[value]))
-        for value in order
-    )
 
 
 def is_safe_family_member(
@@ -1799,29 +1729,13 @@ def load_reviewed_words(
             order by normalized_word
             """
         ).fetchall()
-        variant_rows = conn.execute(
-            """
-            select normalized_word, position, zamanalif, policies_json
-            from reviewed_word_variants
-            order by normalized_word, position
-            """
-        ).fetchall()
-    variants_by_word: dict[str, list[ReviewedVariant]] = {}
-    for word, _, zamanalif, policies_json in variant_rows:
-        raw_policies = json.loads(policies_json)
-        policies = tuple(
-            tuple((str(rule), str(option)) for rule, option in policy.items())
-            for policy in raw_policies
-        )
-        variants_by_word.setdefault(str(word), []).append(
-            ReviewedVariant(str(zamanalif), policies)
-        )
+        variants_by_word = load_stored_variants(conn)
     reviewed = {
         row[0]: ReviewedWord(
             normalized_word=row[0],
             zamanalif_dsl=row[1],
             origin=row[2],
-            variants=tuple(variants_by_word.get(row[0], ())),
+            variants=variants_by_word.get(row[0], ()),
         )
         for row in rows
     }
@@ -1839,8 +1753,6 @@ def _filter_valid_compound_reviews(
     Human edits invalidate dependent compounds until they are recomposed; a
     direct whole-word review clears this provenance and takes precedence.
     """
-    from .labelstudio_import import _family_member_zamanalif
-
     query = ("select normalized_word, components_json, analyzer_revision "
              "from reviewed_word_compound_derivations")
     if connection is None:
@@ -1889,7 +1801,7 @@ def _filter_valid_compound_reviews(
                     source = proof["source_word"]
                     origin = reviewed[source].origin
                     valid &= is_compatible_family_member(source, part, proof["lemma"], origin)
-                    valid &= _family_member_zamanalif(
+                    valid &= family_member_zamanalif(
                         conversion_branches(source).suggestion(origin),
                         reviewed[source].zamanalif_dsl,
                         conversion_branches(part).suggestion(origin),

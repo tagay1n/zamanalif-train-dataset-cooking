@@ -20,10 +20,7 @@ import subprocess
 
 from tatar_preannotator import word_export as converter
 from tatar_preannotator.conversion import RULES, parse_dsl, resolve_dsl
-from tatar_preannotator.labelstudio_import import (
-    _collapsed_family_member_variant, _family_member_variants,
-    _family_member_zamanalif,
-)
+from tatar_preannotator.family_spellings import transfer_family_review
 from tatar_preannotator.morphology import (
     ApertiumTatarAnalyzer, MorphIdentity, _escape_apertium_stream,
     _first_unescaped, _lexical_units, _split_unescaped, _unescape,
@@ -173,14 +170,10 @@ def suffix_evidence(source, candidate, lemma, origin):
 def transfer(source, candidate, review):
     left = conversion_branches(source).suggestion(review.origin)
     right = conversion_branches(candidate).suggestion(review.origin)
-    collapsed = _collapsed_family_member_variant(left, review.zamanalif_dsl, review.variants, right)
-    if collapsed is not None:
-        dsl, variants = collapsed.zamanalif, (collapsed,)
-    else:
-        dsl = _family_member_zamanalif(left, review.zamanalif_dsl, right)
-        variants = _family_member_variants(left, review.variants, right)
-    if not dsl or (review.variants and not variants):
+    transferred = transfer_family_review(left, review.zamanalif_dsl, review.variants, right)
+    if transferred is None:
         return None
+    dsl, variants = transferred
     inherited = ReviewedWord(candidate, dsl, review.origin, variants)
     preferred = reviewed_plain(inherited)
     for variant in variants:

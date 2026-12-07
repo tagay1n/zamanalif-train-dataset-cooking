@@ -25,10 +25,55 @@ from tatar_preannotator.training_export import (
     export_training_dataset,
     parse_policy_overrides,
 )
-from tatar_preannotator.word_export import save_reviewed_word
+from tatar_preannotator.word_export import load_reviewed_words, save_reviewed_word
 
 
 class TrainingExportTests(unittest.TestCase):
+    def test_export_uses_one_snapshot_across_a_committed_correction(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            db = _write_db(root / "corpus.sqlite", [{
+                "id": "sample", "text": "Мин.", "tokens": [{"text": "Мин", "label": "N"}],
+            }])
+            output = root / "train.jsonl"
+            save_reviewed_word(db, "мин", "min", "N")
+            with closing(sqlite3.connect(db)) as writer:
+                writer.execute("pragma journal_mode = wal")
+
+                def correct_after_dictionary_read(*args, **kwargs):
+                    reviewed = load_reviewed_words(*args, **kwargs)
+                    with writer:
+                        writer.execute("update samples set text = 'Шат!' where id = 'sample'")
+                        writer.execute(
+                            "update preannotation_state set tokens_json = ? where sample_id = 'sample'",
+                            (json.dumps([{"text": "Шат", "label": "N"}]),),
+                        )
+                        writer.execute(
+                            "insert into contextual_reviews values ('sample', 0, 'шат', 'şat', 'N', 'now')"
+                        )
+                    return reviewed
+
+                with patch("tatar_preannotator.training_export.load_reviewed_words", correct_after_dictionary_read):
+                    export_training_dataset(db, output)
+            self.assertEqual(_read_jsonl(output), [{"id": "sample", "cyrillic": "Мин.", "zamanalif": "Min."}])
+            export_training_dataset(db, output)
+            self.assertEqual(_read_jsonl(output), [{"id": "sample", "cyrillic": "Шат!", "zamanalif": "Şat!"}])
+
+    def test_many_failures_report_the_total_and_first_ten_samples(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            db = _write_db(root / "corpus.sqlite", [
+                {"id": f"row_{i:02}", "text": "Мин.", "tokens": [{"text": "юк", "label": "N"}]}
+                for i in reversed(range(13))
+            ])
+            with self.assertRaises(TrainingExportError) as caught:
+                export_training_dataset(db, root / "train.jsonl", allow_empty=True)
+            self.assertEqual(str(caught.exception).splitlines(), [
+                "Conversion failed for 13 sentence(s):",
+                *(f"  row_{i:02}: token 0 is missing or out of order: 'юк'" for i in range(10)),
+                "  … 3 more",
+            ])
+
     def test_export_rejects_destinations_that_are_the_source_database(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)

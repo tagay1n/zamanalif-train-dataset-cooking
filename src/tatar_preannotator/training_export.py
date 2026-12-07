@@ -1,7 +1,7 @@
 from __future__ import annotations
 
-from collections import Counter
-from contextlib import closing
+from collections import Counter, defaultdict
+from contextlib import closing, contextmanager
 from dataclasses import dataclass
 from itertools import groupby, zip_longest
 import json
@@ -12,7 +12,7 @@ import re
 import sqlite3
 import tempfile
 import unicodedata
-from typing import Iterable
+from typing import Iterable, Iterator
 
 from .conversion import (
     CYRILLIC_LETTER_REFERENCES,
@@ -22,11 +22,12 @@ from .conversion import (
     parse_dsl,
     resolve_dsl,
 )
-from .conflict_resolver import load_word_resolutions
+from .conflict_resolver import ensure_word_resolution_schema, read_word_decisions
 from .contextual_review import (
     ContextualReview,
     OccurrenceKey,
-    load_contextual_reviews,
+    ensure_contextual_review_schema,
+    read_contextual_reviews,
 )
 from .literal_projection import literal_source_view, reviewed_hard_sign_view
 from .spelling_validation import is_approved_spelling, spelling_matches
@@ -38,6 +39,7 @@ from .word_export import (
     ReviewedWord,
     _char_conversion,
     conversion_branches,
+    ensure_review_state_schema,
     load_reviewed_words,
     normalize_word,
     vowel_harmony_class,
@@ -191,6 +193,49 @@ class _ConvertedSentence:
     usable_output_error: str | None = None
 
 
+class _ExportFailures:
+    def __init__(self) -> None:
+        self.counts: Counter[str] = Counter()
+        self.examples: dict[str, list[str]] = defaultdict(list)
+
+    def add(self, category: str, message: str) -> None:
+        self.counts[category] += 1
+        if self.counts[category] <= MAX_FAILURE_EXAMPLES:
+            self.examples[category].append(message)
+
+    def collect_sentence(self, sentence: _ConvertedSentence) -> bool:
+        failed = False
+        for category, message in (
+            ("Word alignment", sentence.word_alignment_error),
+            ("Punctuation and whitespace", sentence.punctuation_error),
+            ("Character validation", sentence.character_error),
+            ("Capitalization", sentence.capitalization_error),
+            ("Digit preservation", sentence.digit_error),
+            ("Usable output", sentence.usable_output_error),
+        ):
+            if message:
+                self.add(category, message)
+                failed = True
+        return failed
+
+    def report(self) -> list[str]:
+        lines = []
+        for category in (
+            "Word alignment", "Punctuation and whitespace", "Character validation",
+            "Capitalization", "Digit preservation", "Conflicting duplicates",
+            "Usable output", "Target validation", "Conversion",
+        ):
+            count = self.counts[category]
+            if count:
+                unit = "source group(s)" if category == "Conflicting duplicates" else "sentence(s)"
+                lines.append(f"{category} failed for {count} {unit}:")
+                examples = self.examples[category]
+                lines.extend(f"  {message}" for message in examples)
+                if count > len(examples):
+                    lines.append(f"  … {count - len(examples)} more")
+        return lines
+
+
 def parse_policy_overrides(values: Iterable[str]) -> tuple[dict[str, str], dict[str, str]]:
     """Build an effective DSL policy from registered defaults and CLI overrides."""
     effective = {
@@ -238,14 +283,6 @@ def export_training_dataset(
             raise TrainingExportError(f"export destination is the source database: {destination}")
 
     effective_policy, overrides = parse_policy_overrides(choice_overrides)
-    reviewed = load_reviewed_words(database)
-    contextual_reviews = load_contextual_reviews(database)
-    word_resolutions = {
-        word: resolution.decision
-        for word, resolution in load_word_resolutions(database).items()
-    }
-    _validate_reviewed_dictionary(reviewed)
-
     output.parent.mkdir(parents=True, exist_ok=True)
     skipped: Counter[str] = Counter()
     total_annotated = 0
@@ -255,20 +292,17 @@ def export_training_dataset(
     duplicate_pairs = 0
     targets_by_source: dict[str, dict[str, str]] = {}
     exported_pairs: set[tuple[str, str]] = set()
-    word_alignment_errors: list[str] = []
-    punctuation_errors: list[str] = []
-    character_errors: list[str] = []
-    capitalization_errors: list[str] = []
-    digit_errors: list[str] = []
-    usable_output_errors: list[str] = []
-    target_errors: list[str] = []
-    conversion_errors: list[str] = []
+    errors = _ExportFailures()
 
     output_temp = _temporary_path(output)
     manifest_temp = _temporary_path(manifest)
     try:
-        with output_temp.open("w", encoding="utf-8") as handle:
-            for record in _read_annotated_records(database):
+        with _export_snapshot(database) as conn, output_temp.open("w", encoding="utf-8") as handle:
+            reviewed = load_reviewed_words(database, connection=conn)
+            contextual_reviews = read_contextual_reviews(conn)
+            word_resolutions = read_word_decisions(conn)
+            _validate_reviewed_dictionary(reviewed)
+            for record in _read_annotated_records(conn):
                 total_annotated += 1
                 if not record.tatar:
                     non_tatar_sentences += 1
@@ -285,39 +319,21 @@ def export_training_dataset(
                 except TrainingExportError as exc:
                     message = str(exc)
                     prefix = f"{record.sample_id}: "
-                    conversion_errors.append(prefix + message.removeprefix(prefix))
+                    errors.add("Conversion", prefix + message.removeprefix(prefix))
                     continue
                 if isinstance(converted, _NotReady):
                     skipped[converted.reason] += 1
                     continue
-                if converted.word_alignment_error:
-                    word_alignment_errors.append(converted.word_alignment_error)
-                if converted.punctuation_error:
-                    punctuation_errors.append(converted.punctuation_error)
-                if converted.character_error:
-                    character_errors.append(converted.character_error)
-                if converted.capitalization_error:
-                    capitalization_errors.append(converted.capitalization_error)
-                if converted.digit_error:
-                    digit_errors.append(converted.digit_error)
-                if converted.usable_output_error:
-                    usable_output_errors.append(converted.usable_output_error)
-                else:
+                has_errors = errors.collect_sentence(converted)
+                if not converted.usable_output_error:
                     targets = targets_by_source.setdefault(record.text, {})
                     targets.setdefault(converted.text, record.sample_id)
                 try:
                     _validate_resolved_sentence(record.sample_id, converted.text)
                 except TrainingExportError as exc:
-                    target_errors.append(str(exc))
+                    errors.add("Target validation", str(exc))
                     continue
-                if (
-                    converted.word_alignment_error
-                    or converted.punctuation_error
-                    or converted.character_error
-                    or converted.capitalization_error
-                    or converted.digit_error
-                    or converted.usable_output_error
-                ):
+                if has_errors:
                     continue
                 pair = (record.text, converted.text)
                 # Records arrive in sample ID order, so the first eligible ID wins.
@@ -339,30 +355,12 @@ def export_training_dataset(
                 )
                 exported_count += 1
 
-        duplicate_errors = [
-            ", ".join(f"{sample_id} -> {target!r}" for target, sample_id in targets.items())
-            for targets in targets_by_source.values()
-            if len(targets) > 1
-        ]
-        error_groups = (
-            ("Word alignment", "sentence(s)", word_alignment_errors),
-            ("Punctuation and whitespace", "sentence(s)", punctuation_errors),
-            ("Character validation", "sentence(s)", character_errors),
-            ("Capitalization", "sentence(s)", capitalization_errors),
-            ("Digit preservation", "sentence(s)", digit_errors),
-            ("Conflicting duplicates", "source group(s)", duplicate_errors),
-            ("Usable output", "sentence(s)", usable_output_errors),
-            ("Target validation", "sentence(s)", target_errors),
-            ("Conversion", "sentence(s)", conversion_errors),
-        )
-        failures: list[str] = []
-        for check, unit, errors in error_groups:
-            if errors:
-                examples = errors[:MAX_FAILURE_EXAMPLES]
-                failures.append(f"{check} failed for {len(errors)} {unit}:")
-                failures.extend(f"  {error}" for error in examples)
-                if len(errors) > len(examples):
-                    failures.append(f"  … {len(errors) - len(examples)} more")
+        for targets in targets_by_source.values():
+            if len(targets) > 1:
+                errors.add("Conflicting duplicates", ", ".join(
+                    f"{sample_id} -> {target!r}" for target, sample_id in targets.items()
+                ))
+        failures = errors.report()
         if not exported_count and not allow_empty:
             failures.append(
                 f"Usable output failed: zero usable pairs ({sum(skipped.values())} awaiting review). "
@@ -403,39 +401,42 @@ def export_training_dataset(
     )
 
 
-def _read_annotated_records(db_path: Path) -> Iterable[_SentenceRecord]:
-    with closing(sqlite3.connect(db_path)) as conn:
-        conn.row_factory = sqlite3.Row
-        try:
-            rows = conn.execute(
-                """
-                select s.id, s.text, p.tatar, p.tokens_json
-                from preannotation_state p
-                join samples s on s.id = p.sample_id
-                where p.status = 'annotated'
-                  and p.tatar is not null
-                  and p.tokens_json is not null
-                order by s.id
-                """
-            ).fetchall()
-        except sqlite3.Error as exc:
-            raise TrainingExportError(f"cannot read annotation database: {exc}") from exc
+@contextmanager
+def _export_snapshot(database: Path) -> Iterator[sqlite3.Connection]:
+    with closing(sqlite3.connect(database)) as conn:
+        # Prepare older databases before opening the read transaction.
+        with conn:
+            conn.execute("begin")
+            ensure_review_state_schema(conn)
+            ensure_contextual_review_schema(conn)
+            ensure_word_resolution_schema(conn)
+        conn.execute("begin")
+        yield conn
 
-    for row in rows:
-        try:
-            tokens = json.loads(row["tokens_json"])
-        except json.JSONDecodeError as exc:
-            raise TrainingExportError(
-                f"{row['id']}: invalid tokens_json: {exc}"
-            ) from exc
-        if not isinstance(tokens, list):
-            raise TrainingExportError(f"{row['id']}: tokens_json must contain a list")
-        yield _SentenceRecord(
-            sample_id=str(row["id"]),
-            text=str(row["text"]),
-            tatar=bool(row["tatar"]),
-            tokens=tokens,
+
+def _read_annotated_records(conn: sqlite3.Connection) -> Iterator[_SentenceRecord]:
+    try:
+        rows = conn.execute(
+            """
+            select s.id, s.text, p.tatar, p.tokens_json
+            from preannotation_state p
+            join samples s on s.id = p.sample_id
+            where p.status = 'annotated'
+              and p.tatar is not null
+              and p.tokens_json is not null
+            order by s.id
+            """
         )
+        for sample_id, text, tatar, raw_tokens in rows:
+            try:
+                tokens = json.loads(raw_tokens)
+            except json.JSONDecodeError as exc:
+                raise TrainingExportError(f"{sample_id}: invalid tokens_json: {exc}") from exc
+            if not isinstance(tokens, list):
+                raise TrainingExportError(f"{sample_id}: tokens_json must contain a list")
+            yield _SentenceRecord(str(sample_id), str(text), bool(tatar), tokens)
+    except sqlite3.Error as exc:
+        raise TrainingExportError(f"cannot read annotation database: {exc}") from exc
 
 
 def _convert_sentence(

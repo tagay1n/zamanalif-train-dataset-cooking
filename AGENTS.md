@@ -7,7 +7,7 @@ The pipeline selects Tatar sentences, stores annotations and reviews in SQLite, 
 | Candidate selection and scoring | `src/zamanalif_selector/selector.py`, `features.py` | `test_cli.py`, `test_selector_report.py`, `test_features.py` |
 | Pre-annotation and response validation | `src/tatar_preannotator/annotate.py`, `validate.py` | `test_preannotator_annotate.py`, `test_preannotator_validation.py` |
 | Transliteration and DSL alternatives | `word_export.py` computes spellings. `conversion.py` defines and resolves DSL choices. See the [conversion rules](docs/zamanalif_conversion_rules.md). | `test_zamanalif_pdf_reference.py`, `test_antat_gold_reference.py`, `test_conversion_dsl.py` |
-| Label Studio review | `word_export.py`, `contextual_review.py`, `labelstudio_import.py`. See the [annotation scope](docs/annotation_scope.md). | `test_preannotator_word_export.py`, `test_contextual_review.py`, `test_labelstudio_import.py` |
+| Label Studio review | `word_export.py`, `contextual_review.py`, `labelstudio_import.py`. Word-family spelling transfers live in `family_spellings.py` and policy variants in `review_variants.py`. See the [annotation scope](docs/annotation_scope.md). | `test_preannotator_word_export.py`, `test_contextual_review.py`, `test_labelstudio_import.py` |
 | Training export and spelling validation | `training_export.py`, `spelling_validation.py`. Word-wide and occurrence-specific approvals live in `reviewed_spellings.py`. | `test_training_export.py` |
 | Corpus search and corrections | `corpus_index.py`, `corpus_corrections.py` | `test_corpus_audit.py` |
 
