@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from collections import Counter
+from contextlib import closing, contextmanager
 import json
 from pathlib import Path
 import sqlite3
@@ -103,13 +104,7 @@ class ManualPreannotateWebTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmpdir:
             db_path = Path(tmpdir) / "db.sqlite"
             _create_db(db_path, [("sent_1", "Мин проект турында әйттем.")])
-            service = ManualWebReviewService(db_path)
-            server = _make_server(service, host="127.0.0.1", port=0)
-            thread = threading.Thread(target=server.serve_forever, daemon=True)
-            thread.start()
-            try:
-                host, port = server.server_address[:2]
-                base = f"http://{host}:{port}"
+            with _running_server(db_path) as base:
                 item = _get_json(f"{base}/api/item?index=0")
                 self.assertEqual(item["sample"]["id"], "sent_1")
 
@@ -125,11 +120,6 @@ class ManualPreannotateWebTests(unittest.TestCase):
                 }
                 result = _post_json(f"{base}/api/save", payload)
                 self.assertTrue(result["ok"])
-            finally:
-                server.shutdown()
-                server.server_close()
-                service.close()
-                thread.join(timeout=2)
             row = _state_row(db_path, "sent_1")
 
         self.assertEqual(row["status"], "annotated")
@@ -139,20 +129,10 @@ class ManualPreannotateWebTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmpdir:
             db_path = Path(tmpdir) / "db.sqlite"
             _create_db(db_path, [("sent_1", "Мин проект турында әйттем.")])
-            service = ManualWebReviewService(db_path)
-            server = _make_server(service, host="127.0.0.1", port=0)
-            thread = threading.Thread(target=server.serve_forever, daemon=True)
-            thread.start()
-            try:
-                host, port = server.server_address[:2]
+            with _running_server(db_path) as base:
                 with self.assertRaises(HTTPError) as ctx:
-                    _post_json(f"http://{host}:{port}/api/save", {"id": "sent_1", "tatar": "yes"})
+                    _post_json(f"{base}/api/save", {"id": "sent_1", "tatar": "yes"})
                 self.assertEqual(ctx.exception.code, 400)
-            finally:
-                server.shutdown()
-                server.server_close()
-                service.close()
-                thread.join(timeout=2)
 
     def test_token_row_click_does_not_swallow_form_control_changes(self) -> None:
         self.assertIn('closest("input,label,button")', HTML_PAGE)
@@ -161,6 +141,22 @@ class ManualPreannotateWebTests(unittest.TestCase):
         self.assertIn("Sentence id:", HTML_PAGE)
         self.assertNotIn('class="homonym" ${token.homonym ? "checked" : ""} ${', HTML_PAGE)
         self.assertNotIn('token.label !== "RL"', HTML_PAGE)
+
+
+@contextmanager
+def _running_server(db_path: Path):
+    with (
+        closing(ManualWebReviewService(db_path)) as service,
+        _make_server(service, host="127.0.0.1", port=0) as server,
+    ):
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            host, port = server.server_address[:2]
+            yield f"http://{host}:{port}"
+        finally:
+            server.shutdown()
+            thread.join(timeout=2)
 
 
 def _get_json(url: str) -> dict:
@@ -180,7 +176,7 @@ def _post_json(url: str, payload: dict) -> dict:
 
 
 def _create_db(db_path: Path, samples: list[tuple[str, str]]) -> None:
-    with sqlite3.connect(db_path) as conn:
+    with closing(sqlite3.connect(db_path)) as conn, conn:
         conn.execute(
             """
             create table samples (

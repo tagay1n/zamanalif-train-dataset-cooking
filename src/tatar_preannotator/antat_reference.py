@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from html import unescape
@@ -69,7 +70,7 @@ def download_antat_reference(
     fetch_text = fetch_text or fetch_url_text
     log = log or (lambda message: None)
 
-    with sqlite3.connect(output) as conn:
+    with closing(sqlite3.connect(output)) as conn, conn:
         conn.row_factory = sqlite3.Row
         if force:
             reset_antat_tables(conn)

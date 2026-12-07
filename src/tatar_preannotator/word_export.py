@@ -14,6 +14,7 @@ import sqlite3
 from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, Any, Iterable
 
+from tatar_preannotator.token_alignment import TokenAlignmentError, token_spans
 from tatar_preannotator.iya import compact_stem_iya
 from tatar_preannotator.labelstudio_instructions import render_project_instructions
 from tatar_preannotator.morphology import (
@@ -1263,20 +1264,10 @@ def _context_token_spans(
     tokens: list[Any],
 ) -> list[tuple[int, int]] | None:
     """Return ordered token spans, or None when source alignment is invalid."""
-    cursor = 0
-    spans: list[tuple[int, int]] = []
-    for token in tokens:
-        if not isinstance(token, dict):
-            return None
-        text = token.get("text")
-        if not isinstance(text, str) or not text:
-            return None
-        found = sentence.find(text, cursor)
-        if found < 0:
-            return None
-        spans.append((found, found + len(text)))
-        cursor = found + len(text)
-    return spans
+    try:
+        return token_spans(sentence, tokens)
+    except TokenAlignmentError:
+        return None
 
 
 def _context_excerpt(

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from contextlib import redirect_stdout
+from contextlib import closing, redirect_stdout
 from io import StringIO
 import json
 from pathlib import Path
@@ -70,7 +70,7 @@ class ContextualReviewExportTests(unittest.TestCase):
     def test_concrete_resolution_clears_raw_homonym_flag(self) -> None:
         with TemporaryDirectory() as tmpdir:
             db_path = _database(Path(tmpdir) / "db.sqlite")
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into word_resolutions(normalized_word, decision, updated_at)
@@ -94,7 +94,7 @@ class ContextualReviewExportTests(unittest.TestCase):
         with TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             db_path = _database(root / "db.sqlite")
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     "insert into samples(id, source_id, text) values ('sent_g', 'src', 'Г.')"
                 )
@@ -137,7 +137,7 @@ class ContextualReviewExportTests(unittest.TestCase):
             )
 
             summary = import_labelstudio_annotations(db_path, backup)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 stored = conn.execute(
                     """
                     select origin, zamanalif_dsl
@@ -323,7 +323,7 @@ class ContextualReviewExportTests(unittest.TestCase):
                     )
 
                     summary = import_labelstudio_annotations(db_path, backup)
-                    with sqlite3.connect(db_path) as conn:
+                    with closing(sqlite3.connect(db_path)) as conn, conn:
                         stored = conn.execute(
                             """
                             select origin, zamanalif_dsl
@@ -357,7 +357,7 @@ class ContextualReviewExportTests(unittest.TestCase):
     def test_repeated_initial_letters_keep_distinct_target_slots(self) -> None:
         with TemporaryDirectory() as tmpdir:
             db_path = _database(Path(tmpdir) / "db.sqlite")
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into word_resolutions(normalized_word, decision, updated_at)
@@ -420,7 +420,7 @@ class ContextualReviewExportTests(unittest.TestCase):
 
             audit = audit_labelstudio_export(db_path, backup)
             summary = import_labelstudio_annotations(db_path, backup)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 stored = conn.execute(
                     """
                     select sample_id, zamanalif_dsl, origin
@@ -472,7 +472,7 @@ class ContextualReviewExportTests(unittest.TestCase):
                 "conflicting annotations for initial reference",
             ):
                 import_labelstudio_annotations(db_path, backup)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 count = conn.execute(
                     "select count(*) from contextual_reviews"
                 ).fetchone()[0]
@@ -488,7 +488,7 @@ class ContextualReviewExportTests(unittest.TestCase):
             unrelated = next(
                 task for task in exported.tasks if task["data"]["cyrl_word"] == "Акты"
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into contextual_reviews(
@@ -503,7 +503,7 @@ class ContextualReviewExportTests(unittest.TestCase):
             )
 
             summary = import_labelstudio_annotations(db_path, backup)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 initial_count = conn.execute(
                     """
                     select count(*) from contextual_reviews
@@ -517,7 +517,7 @@ class ContextualReviewExportTests(unittest.TestCase):
 
 
 def _database(path: Path) -> Path:
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         conn.executescript(
             """
             create table samples (
@@ -595,7 +595,7 @@ def _add_initial_sentences(path: Path) -> None:
         ("initial_4", "К. Насыйридан өйрәнгән.", "Насыйридан", "өйрәнгән"),
         ("initial_5", "К. Ушинский язган.", "Ушинский", "язган"),
     ]
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         conn.execute(
             """
             insert into word_resolutions(normalized_word, decision, updated_at)

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 import json
 from pathlib import Path
 import sqlite3
@@ -88,7 +89,7 @@ def _write_db(
     annotated: list[tuple[str, str, list[dict]]],
     unprocessable: list[tuple[str, str, str]],
 ) -> Path:
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         conn.execute(
             """
             create table samples (

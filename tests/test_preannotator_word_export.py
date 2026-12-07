@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from contextlib import redirect_stdout
+from contextlib import closing, redirect_stdout
 from io import StringIO
 import json
 from pathlib import Path
@@ -499,7 +499,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
                     },
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "авыл", "N")
 
             result = export_labelstudio_tasks_from_db(db_path, sort_by="word")
@@ -523,7 +523,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
                     },
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "сер", "contextual_homonym")
 
             result = export_labelstudio_tasks_from_db(db_path, sort_by="word")
@@ -2557,7 +2557,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
                     }
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.executescript(
                     """
                     create table exported_words (
@@ -2577,7 +2577,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
             result = export_labelstudio_tasks_from_db(db_path, sort_by="word")
             export_contextual_tasks_from_db(db_path)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 old_tables = {
                     row[0]
                     for row in conn.execute(
@@ -2601,7 +2601,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
 
 def _write_annotation_db(path: Path, rows: list[dict]) -> Path:
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         conn.execute(
             """
             create table samples (

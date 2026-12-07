@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 import json
 import sqlite3
 import tempfile
@@ -645,7 +646,7 @@ class _db_path:
 
 
 def _states(path: str) -> list[sqlite3.Row]:
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         conn.row_factory = sqlite3.Row
         return conn.execute(
             """
@@ -658,7 +659,7 @@ def _states(path: str) -> list[sqlite3.Row]:
 
 
 def _status(path: str, sample_id: str) -> str:
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         row = conn.execute(
             "SELECT status FROM preannotation_state WHERE sample_id=?",
             (sample_id,),

@@ -38,7 +38,7 @@ class CorpusAuditTests(unittest.TestCase):
         export_training_dataset(db, output)
         row = json.loads(output.read_text())
         self.assertEqual((row["cyrillic"], row["zamanalif"]), ("ћәм һәм.", "häm häm."))
-        with sqlite3.connect(db) as connection:
+        with closing(sqlite3.connect(db)) as connection, connection:
             self.assertEqual(connection.execute("select text from samples").fetchone()[0], "ћәм һәм.")
             self.assertEqual(json.loads(connection.execute(
                 "select tokens_json from preannotation_state"

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 import json
 from pathlib import Path
 import sqlite3
@@ -88,7 +89,7 @@ class ConflictResolverTests(unittest.TestCase):
                     ]),
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "һәм", "N")
             service = ConflictReviewService(db_path)
             try:
@@ -167,7 +168,7 @@ class ConflictResolverTests(unittest.TestCase):
                     ("sent_2", "Йөз.", [{"text": "Йөз", "label": "U"}]),
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "йөз", "U")
 
             summary = auto_resolve_conflicts(db_path)
@@ -188,7 +189,7 @@ class ConflictResolverTests(unittest.TestCase):
 
 
 def _write_db(path: Path, rows: list[tuple[str, str, list[dict]]]) -> Path:
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         conn.execute(
             """
             create table samples (

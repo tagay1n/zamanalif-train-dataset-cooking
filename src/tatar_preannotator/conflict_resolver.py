@@ -438,15 +438,13 @@ def serve_conflict_resolver_web(
     log=print,
 ) -> None:
     """Run the local conflict resolver UI until interrupted."""
-    service = ConflictReviewService(db_path, limit=limit)
-    server = _make_server(service, host=host, port=port)
-    try:
+    with (
+        closing(ConflictReviewService(db_path, limit=limit)) as service,
+        _make_server(service, host=host, port=port) as server,
+    ):
         actual_host, actual_port = server.server_address[:2]
         log(f"word conflict resolver web UI: http://{actual_host}:{actual_port}")
         server.serve_forever()
-    finally:
-        server.server_close()
-        service.close()
 
 
 def _make_server(service: ConflictReviewService, *, host: str, port: int) -> HTTPServer:

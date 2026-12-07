@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from contextlib import redirect_stdout
+from contextlib import closing, redirect_stdout
 from io import StringIO
 import json
 from pathlib import Path
@@ -120,7 +120,7 @@ class LabelStudioImportTests(unittest.TestCase):
                 if case != "missing":
                     _add_words(db_path, [word], origin="RL" if case == "changed_origin" else "N")
                 if case == "homonym":
-                    with sqlite3.connect(db_path) as conn:
+                    with closing(sqlite3.connect(db_path)) as conn, conn:
                         conn.execute(
                             "insert into word_resolutions values (?, 'contextual_homonym', 'now')",
                             (word,),
@@ -509,7 +509,7 @@ class LabelStudioImportTests(unittest.TestCase):
             root = Path(tmpdir)
             db_path = _database(root / "db.sqlite")
             _add_words(db_path, ["культура"], origin="RL")
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     "insert into samples(id, source_id, text) "
                     "values ('sent_3', 'src', 'культураны')"
@@ -692,7 +692,7 @@ class LabelStudioImportTests(unittest.TestCase):
                 morphology_analyzer=analyzer,
             )
             reviewed = load_reviewed_words(db_path)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 derivations = conn.execute(
                     """
                     select normalized_word, source_word, lemma, part_of_speech
@@ -847,7 +847,7 @@ class LabelStudioImportTests(unittest.TestCase):
                 morphology_analyzer=analyzer,
             )
             reviewed = load_reviewed_words(db_path)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 source = conn.execute(
                     """
                     select source_word from reviewed_word_derivations
@@ -982,7 +982,7 @@ class LabelStudioImportTests(unittest.TestCase):
             root = Path(tmpdir)
             db_path = _database(root / "db.sqlite")
             _add_words(db_path, words)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 rows = conn.execute(
                     "select sample_id, tokens_json from preannotation_state"
                 ).fetchall()
@@ -1050,7 +1050,7 @@ class LabelStudioImportTests(unittest.TestCase):
             _add_words(db_path, ["торган", "торганнары"])
             save_reviewed_word(db_path, "торганнары", "torğannarı", "N")
             save_reviewed_word(db_path, "торган", "torğan", "N")
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into reviewed_word_derivations(
@@ -1071,7 +1071,7 @@ class LabelStudioImportTests(unittest.TestCase):
                 morphology_analyzer=analyzer,
             )
             reviewed = load_reviewed_words(db_path)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 derivation = conn.execute(
                     """
                     select source_word from reviewed_word_derivations
@@ -1148,7 +1148,7 @@ class LabelStudioImportTests(unittest.TestCase):
             second = import_labelstudio_annotations(db_path, backup)
             contextual = export_contextual_tasks_from_db(db_path)
             reviewed = load_reviewed_words(db_path)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 resolutions = dict(
                     conn.execute(
                         "select normalized_word, decision from word_resolutions"
@@ -1200,7 +1200,7 @@ class LabelStudioImportTests(unittest.TestCase):
                 _backup(root / "initial-family.json", [initial_task]),
                 morphology_analyzer=analyzer,
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into word_resolutions(normalized_word, decision, updated_at)
@@ -1224,7 +1224,7 @@ class LabelStudioImportTests(unittest.TestCase):
                 sort_by="word",
                 morphology_analyzer=analyzer,
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 resolutions = dict(
                     conn.execute(
                         "select normalized_word, decision from word_resolutions"
@@ -1625,7 +1625,7 @@ def _backup(path: Path, tasks: list[dict[str, object]]) -> Path:
 
 
 def _add_words(path: Path, words: list[str], *, origin: str = "N") -> None:
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         for index, word in enumerate(words, start=2):
             sample_id = f"sent_{index}"
             conn.execute(

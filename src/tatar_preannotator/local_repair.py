@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 from dataclasses import dataclass
 import json
 from pathlib import Path
@@ -48,7 +49,7 @@ def repair_unprocessable(
     if not database.exists():
         raise ManualPreannotateError(f"database file does not exist: {database}")
 
-    with db.connect(database) as conn:
+    with closing(db.connect(database)) as conn, conn:
         db.ensure_preannotation_schema(conn)
         reviewed = load_reviewed_words(database)
         prior_labels, prior_homonyms = _load_prior_token_stats(conn)

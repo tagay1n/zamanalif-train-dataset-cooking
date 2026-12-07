@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 from pathlib import Path
 import sqlite3
 import tempfile
@@ -123,7 +124,7 @@ def _write_antat_fixture(
     cyrillic_html: str = CYRILLIC_HTML,
     zamanalif_html: str = ZAMANALIF_HTML,
 ) -> None:
-    with sqlite3.connect(db_path) as conn:
+    with closing(sqlite3.connect(db_path)) as conn, conn:
         conn.row_factory = sqlite3.Row
         ensure_schema(conn)
         conn.execute(

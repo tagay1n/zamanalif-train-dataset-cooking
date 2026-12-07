@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 from dataclasses import dataclass
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -146,15 +147,13 @@ def serve_manual_preannotation_web(
     log=print,
 ) -> None:
     """Run the local browser UI until interrupted."""
-    service = ManualWebReviewService(db_path, limit=limit)
-    server = _make_server(service, host=host, port=port)
-    try:
+    with (
+        closing(ManualWebReviewService(db_path, limit=limit)) as service,
+        _make_server(service, host=host, port=port) as server,
+    ):
         actual_host, actual_port = server.server_address[:2]
         log(f"manual preannotation web UI: http://{actual_host}:{actual_port}")
         server.serve_forever()
-    finally:
-        server.server_close()
-        service.close()
 
 
 def _make_server(

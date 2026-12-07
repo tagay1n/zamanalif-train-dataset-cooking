@@ -11,6 +11,7 @@ import sqlite3
 from typing import Any, Iterable
 
 from .conversion import DslError, parse_dsl
+from .token_alignment import TokenAlignmentError, token_spans
 from .word_export import (
     TASK_SCHEMA_VERSION,
     ConversionBranches,
@@ -445,17 +446,17 @@ def _raw_initial_reference_identity(
 
 
 def _task_for_occurrence(item: ContextualOccurrence) -> dict[str, Any]:
-    _validate_token_alignment(item.key.sample_id, item.sentence, item.tokens)
+    spans = _token_spans(item.key.sample_id, item.sentence, item.tokens)
+    start, end = spans[item.key.token_index]
     branches = contextual_conversion_branches(item.normalized_word)
     suggestion = branches.suggestion(item.label)
     return {
         "data": {
             "cyrl_word": item.token_text,
             "sentence": item.sentence,
-            "context_html": _highlighted_context(
-                item.sentence,
-                item.tokens,
-                item.key.token_index,
+            "context_html": (
+                f"{escape(item.sentence[:start])}<mark>{escape(item.sentence[start:end])}</mark>"
+                f"{escape(item.sentence[end:])}"
             ),
             "gemini_origin": item.label,
             "auto_zamanalif": suggestion,
@@ -484,57 +485,15 @@ def contextual_conversion_branches(word: str) -> ConversionBranches:
     )
 
 
-def _validate_token_alignment(
-    sample_id: str,
-    sentence: str,
-    tokens: list[Any],
-) -> None:
-    _token_spans(sample_id, sentence, tokens)
-
-
 def _token_spans(
     sample_id: str,
     sentence: str,
     tokens: list[Any],
 ) -> list[tuple[int, int]]:
-    cursor = 0
-    spans: list[tuple[int, int]] = []
-    for token_index, token in enumerate(tokens):
-        if not isinstance(token, dict):
-            raise ContextualReviewError(
-                f"{sample_id}: token {token_index} must be an object"
-            )
-        text = token.get("text")
-        if not isinstance(text, str) or not text:
-            raise ContextualReviewError(
-                f"{sample_id}: token {token_index} has invalid text"
-            )
-        found = sentence.find(text, cursor)
-        if found < 0:
-            raise ContextualReviewError(
-                f"{sample_id}: token {token_index} is missing or out of order: {text!r}"
-            )
-        spans.append((found, found + len(text)))
-        cursor = found + len(text)
-    return spans
-
-
-def _highlighted_context(
-    sentence: str,
-    tokens: list[dict[str, Any]],
-    target_index: int,
-) -> str:
-    cursor = 0
-    pieces: list[str] = []
-    for token_index, token in enumerate(tokens):
-        text = str(token["text"])
-        found = sentence.find(text, cursor)
-        pieces.append(escape(sentence[cursor:found]))
-        rendered = escape(text)
-        pieces.append(f"<mark>{rendered}</mark>" if token_index == target_index else rendered)
-        cursor = found + len(text)
-    pieces.append(escape(sentence[cursor:]))
-    return "".join(pieces)
+    try:
+        return token_spans(sentence, tokens)
+    except TokenAlignmentError as exc:
+        raise ContextualReviewError(f"{sample_id}: {exc}") from exc
 
 
 def _contextual_hints(native: str, loanword: str) -> str:

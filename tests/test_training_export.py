@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from contextlib import redirect_stdout
+from contextlib import closing, redirect_stdout
 from io import StringIO
 import json
 from pathlib import Path
@@ -29,6 +29,23 @@ from tatar_preannotator.word_export import save_reviewed_word
 
 
 class TrainingExportTests(unittest.TestCase):
+    def test_export_rejects_destinations_that_are_the_source_database(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            output = root / "train.jsonl"
+            db = _write_db(root / "train.jsonl.manifest.json", [{
+                "id": "sample", "text": "OK", "tokens": [],
+            }])
+            alias = root / "alias"
+            alias.hardlink_to(db)
+            for destination in (db, alias, output, root / "new" / ".." / db.name):
+                with self.subTest(destination=destination):
+                    with self.assertRaisesRegex(TrainingExportError, "source database"):
+                        export_training_dataset(db, destination)
+                    with closing(sqlite3.connect(db)) as conn:
+                        self.assertEqual(conn.execute("select text from samples").fetchone(), ("OK",))
+                    self.assertFalse(output.exists())
+
     def test_tex_fraction_braces_are_distinct_from_unresolved_dsl(self) -> None:
         formula = r"$$ \frac{OD_{540}}{(0,01 \times \text{reaktsiyä waqıtı})} $$"
         _validate_resolved_sentence("formula", formula)
@@ -176,7 +193,7 @@ class TrainingExportTests(unittest.TestCase):
                 "id": "qa", "text": source,
                 "tokens": [{"text": word, "label": "N"} for word, _ in forms],
             }])
-            with sqlite3.connect(database) as conn:
+            with closing(sqlite3.connect(database)) as conn, conn:
                 save_word_resolution(conn, "кызыл", "contextual_homonym")
             output = root / "training.jsonl"
 
@@ -265,7 +282,7 @@ class TrainingExportTests(unittest.TestCase):
                 {(row["cyrillic"], row["zamanalif"]) for row in _read_jsonl(output)},
                 {(source + ".", target + ".") for source, target in cases},
             )
-            with sqlite3.connect(db) as connection:
+            with closing(sqlite3.connect(db)) as connection, connection:
                 for source, _ in cases:
                     row = connection.execute(
                         "select s.text, p.tokens_json from samples s join preannotation_state p "
@@ -286,7 +303,7 @@ class TrainingExportTests(unittest.TestCase):
             db = _write_db(root / "db.sqlite", [{
                 "id": "sent_006932", "text": text, "tokens": tokens,
             }])
-            with sqlite3.connect(db) as connection:
+            with closing(sqlite3.connect(db)) as connection, connection:
                 ensure_contextual_review_schema(connection)
                 connection.execute(
                     "insert into contextual_reviews values (?, ?, ?, ?, ?, ?)",
@@ -296,7 +313,7 @@ class TrainingExportTests(unittest.TestCase):
             export_training_dataset(db, output)
             row = _read_jsonl(output)[0]
             self.assertEqual((row["cyrillic"], row["zamanalif"]), (text, "eş " * 21 + "Şihapova."))
-            with sqlite3.connect(db) as connection:
+            with closing(sqlite3.connect(db)) as connection, connection:
                 self.assertEqual(connection.execute("select text from samples").fetchone()[0], text)
                 self.assertEqual(json.loads(connection.execute(
                     "select tokens_json from preannotation_state"
@@ -326,7 +343,7 @@ class TrainingExportTests(unittest.TestCase):
             ])
             for source, review, _ in cases:
                 save_reviewed_word(db, source.strip("«»").lower(), review, "RL")
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 before = {table: conn.execute(f"select * from {table} order by 1").fetchall()
                           for table in ("samples", "preannotation_state", "reviewed_words")}
             export_training_dataset(db, root / "train.jsonl")
@@ -334,7 +351,7 @@ class TrainingExportTests(unittest.TestCase):
                 {row["id"]: (row["cyrillic"], row["zamanalif"]) for row in _read_jsonl(root / "train.jsonl")},
                 {source: (source + ".", expected + ".") for source, _, expected in cases},
             )
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 for table, rows in before.items():
                     self.assertEqual(conn.execute(f"select * from {table} order by 1").fetchall(), rows)
 
@@ -373,7 +390,7 @@ class TrainingExportTests(unittest.TestCase):
             ])
             for source, review, origin, _ in cases:
                 save_reviewed_word(db, source.lower(), review, origin)
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 before = {table: conn.execute(f"select * from {table} order by 1").fetchall()
                           for table in ("samples", "preannotation_state", "reviewed_words")}
             export_training_dataset(db, root / "train.jsonl")
@@ -381,7 +398,7 @@ class TrainingExportTests(unittest.TestCase):
                 {row["id"]: (row["cyrillic"], row["zamanalif"]) for row in _read_jsonl(root / "train.jsonl")},
                 {source: (source + ".", expected + ".") for source, _, _, expected in cases},
             )
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 for table, rows in before.items():
                     self.assertEqual(conn.execute(f"select * from {table} order by 1").fetchall(), rows)
 
@@ -412,7 +429,7 @@ class TrainingExportTests(unittest.TestCase):
                 "id": "models", "cyrillic": text,
                 "zamanalif": "Ts20, «Ts20»; (Ts20), TS201 — TS-20; ts20, SİRK.",
             }])
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 self.assertEqual(conn.execute("select text from samples").fetchone()[0], text)
                 self.assertEqual(
                     [token["text"] for token in json.loads(conn.execute(
@@ -446,7 +463,7 @@ class TrainingExportTests(unittest.TestCase):
                 ]},
                 {"id": "gaps", "text": text, "tokens": [{"text": "С.", "label": "N"}]},
             ])
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 before = conn.execute("select * from samples order by id").fetchall()
                 before_tokens = conn.execute(
                     "select sample_id, tokens_json from preannotation_state order by sample_id"
@@ -457,7 +474,7 @@ class TrainingExportTests(unittest.TestCase):
             self.assertEqual(json.loads(summary.manifest_path.read_text())["counts"]["duplicate_pairs"], 2)
             self.assertEqual({row["cyrillic"] for row in rows}, {text})
             self.assertEqual({row["zamanalif"] for row in rows}, {"37 °C; 140°C; 37 °C. S."})
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 self.assertEqual(conn.execute("select * from samples order by id").fetchall(), before)
                 self.assertEqual(conn.execute(
                     "select sample_id, tokens_json from preannotation_state order by sample_id"
@@ -501,7 +518,7 @@ class TrainingExportTests(unittest.TestCase):
                 export_training_dataset(db, output)
             self.assertEqual(output.read_text(encoding="utf-8"), "previous dataset\n")
             self.assertEqual(manifest.read_text(encoding="utf-8"), "previous manifest\n")
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 self.assertEqual(conn.execute("select text from samples").fetchone()[0], "Қ")
 
     def test_isolated_i_literals_are_distinct_from_phonetic_tatar_i(self) -> None:
@@ -548,7 +565,7 @@ class TrainingExportTests(unittest.TestCase):
                 ]},
                 {"id": "gaps", "text": text, "tokens": []},
             ])
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 before = conn.execute("select * from samples order by id").fetchall()
                 before_tokens = conn.execute(
                     "select sample_id, tokens_json from preannotation_state order by sample_id"
@@ -559,7 +576,7 @@ class TrainingExportTests(unittest.TestCase):
             self.assertEqual(json.loads(summary.manifest_path.read_text())["counts"]["duplicate_pairs"], 2)
             self.assertEqual({row["cyrillic"] for row in rows}, {text})
             self.assertEqual({row["zamanalif"] for row in rows}, {"«XIX»–XXI; II, XXIX!"})
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 self.assertEqual(conn.execute("select * from samples order by id").fetchall(), before)
                 self.assertEqual(conn.execute(
                     "select sample_id, tokens_json from preannotation_state order by sample_id"
@@ -634,7 +651,7 @@ class TrainingExportTests(unittest.TestCase):
                 ],
             )
             save_reviewed_word(db_path, "идарә", "idarä", "N")
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into reviewed_word_variants(
@@ -1006,7 +1023,7 @@ class TrainingExportTests(unittest.TestCase):
                 "pro{{E_GLIDE|plain=e|glide=ye}}kt",
                 "RL",
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.executemany(
                     """
                     insert into reviewed_word_variants(
@@ -1046,7 +1063,7 @@ class TrainingExportTests(unittest.TestCase):
                 ],
             )
             save_reviewed_word(db_path, "проект", "proyekt", "RL")
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into reviewed_word_variants(
@@ -1143,7 +1160,7 @@ class TrainingExportTests(unittest.TestCase):
                     }
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "сер", "contextual_homonym")
 
             summary = export_training_dataset(db_path, root / "train.jsonl")
@@ -1213,7 +1230,7 @@ class TrainingExportTests(unittest.TestCase):
                     }
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "һәм", "N")
             output = root / "train.jsonl"
 
@@ -1235,7 +1252,7 @@ class TrainingExportTests(unittest.TestCase):
                     }
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "авыл", "N")
             output = root / "train.jsonl"
 
@@ -1269,7 +1286,7 @@ class TrainingExportTests(unittest.TestCase):
                     },
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "акты", "contextual_homonym")
                 ensure_contextual_review_schema(conn)
                 conn.execute(
@@ -1293,7 +1310,7 @@ class TrainingExportTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             db_path = _write_db(root / "zamanalif.sqlite", [])
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into reviewed_words(normalized_word, zamanalif_dsl, origin, updated_at)
@@ -1528,7 +1545,7 @@ class TrainingExportTests(unittest.TestCase):
                 {"id": key, "text": source, "tokens": [{"text": "ПОМЕЩЕНИЯ", "label": "RL"}]}
                 for key, source in (("reviewed", "«ПОМЕЩЕНИЯ» 1"), ("automatic", "«ПОМЕЩЕНИЯ» 2"))
             ])
-            with sqlite3.connect(database) as conn:
+            with closing(sqlite3.connect(database)) as conn, conn:
                 ensure_contextual_review_schema(conn)
                 conn.execute(
                     "insert into contextual_reviews values (?, ?, ?, ?, ?, ?)",
@@ -1587,7 +1604,7 @@ class TrainingExportTests(unittest.TestCase):
                 {"id": sample_id, "text": source, "tokens": [{"text": "Принципы", "label": "RL"}]}
                 for sample_id, source in (("title", "«Принципы» 1"), ("ordinary", "«Принципы» 2"))
             ])
-            with sqlite3.connect(db) as conn:
+            with closing(sqlite3.connect(db)) as conn, conn:
                 ensure_contextual_review_schema(conn)
                 conn.execute(
                     "insert into contextual_reviews values (?, ?, ?, ?, ?, ?)",
@@ -1800,7 +1817,7 @@ class TrainingExportTests(unittest.TestCase):
             self.assertEqual(counts["exported_sentences"], 1)
             self.assertEqual(counts["duplicate_pairs"], 2)
             self.assertEqual(summary.skipped_count, 0)
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 self.assertEqual(conn.execute("select count(*) from samples").fetchone()[0], 3)
                 self.assertEqual(conn.execute("select count(*) from preannotation_state").fetchone()[0], 3)
 
@@ -1825,7 +1842,7 @@ class TrainingExportTests(unittest.TestCase):
             save_reviewed_word(db_path, "вн-005507-мр", "wn-005501-mr", "N")
             save_reviewed_word(db_path, "ми12н шат", "min 12şat", "N")
             save_reviewed_word(db_path, "шат", "12şat", "N")
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 save_word_resolution(conn, "акты", "contextual_homonym")
                 ensure_contextual_review_schema(conn)
                 conn.executemany(
@@ -1893,7 +1910,7 @@ class TrainingExportTests(unittest.TestCase):
                     }
                 ],
             )
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.execute(
                     """
                     insert into reviewed_words(
@@ -1947,7 +1964,7 @@ class TrainingExportTests(unittest.TestCase):
 
 
 def _write_db(path: Path, rows: list[dict]) -> Path:
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         conn.execute(
             """
             create table samples (

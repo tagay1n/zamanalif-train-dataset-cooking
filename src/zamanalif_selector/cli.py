@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import closing
 import argparse
 from collections import Counter
 import hashlib
@@ -352,7 +353,7 @@ def _read_parquet(path: str | Path) -> list[dict[str, Any]]:
 def _write_selected_sqlite(path: str | Path, rows: list[dict[str, Any]], *, force: bool) -> None:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with sqlite3.connect(path) as conn:
+    with closing(sqlite3.connect(path)) as conn, conn:
         conn.execute("PRAGMA foreign_keys = ON")
         has_samples = _sqlite_table_exists(conn, "samples")
         has_state = _sqlite_table_exists(conn, "preannotation_state")

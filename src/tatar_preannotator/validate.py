@@ -5,6 +5,7 @@ import re
 from typing import Any, Iterable
 
 from .schema import ALLOWED_LABELS, Sample, ValidationResult
+from .token_alignment import find_token_span
 
 
 PUNCT_ONLY_RE = re.compile(r"^\W+$", re.UNICODE)
@@ -116,12 +117,12 @@ def _validate_tokens(
             if homonym is not True:
                 errors.append(f"{sample_id}: token {token_index} homonym must be exactly true")
                 continue
-        found = sentence.find(text, cursor)
-        if found < 0:
+        span = find_token_span(sentence, text, cursor)
+        if span is None:
             errors.append(f"{sample_id}: token {token_index} text is missing or out of order: {text}")
             continue
-        cursor = found + len(text)
-        spans.append((found, cursor))
+        spans.append(span)
+        cursor = span[1]
         normalized_token: dict[str, Any] = {"text": text, "label": label}
         if homonym is True:
             normalized_token["homonym"] = True

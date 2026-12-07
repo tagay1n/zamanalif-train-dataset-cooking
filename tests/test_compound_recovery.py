@@ -1,3 +1,4 @@
+from contextlib import closing
 from dataclasses import asdict
 import json
 from pathlib import Path
@@ -30,7 +31,7 @@ class CompoundRecoveryTests(unittest.TestCase):
         self.store("азык-төлек", "azığ-tölek", self.components)
 
     def store(self, word, dsl, components):
-        with sqlite3.connect(self.db) as conn:
+        with closing(sqlite3.connect(self.db)) as conn, conn:
             ensure_review_state_schema(conn)
             conn.execute("insert into reviewed_words values (?, ?, 'U', 'recovered')", (word, dsl))
             conn.execute("insert into reviewed_word_compound_derivations values (?, ?, ?, 'recovered')",
@@ -59,7 +60,7 @@ class CompoundRecoveryTests(unittest.TestCase):
         save_reviewed_word(self.db, "азык", "azıq", "N")
         save_reviewed_word(self.db, "азык-төлек", "azıq-töläk", "N")
         self.assertEqual(self.convert().text, "Azıq-töläk.")
-        with sqlite3.connect(self.db) as conn:
+        with closing(sqlite3.connect(self.db)) as conn, conn:
             self.assertEqual(conn.execute("select count(*) from reviewed_word_compound_derivations").fetchone()[0], 0)
 
     def test_safe_family_component_rechecks_human_prefix_edit(self):
@@ -74,7 +75,7 @@ class CompoundRecoveryTests(unittest.TestCase):
         self.store("кирәк-яраклары", "kiräk-yaräqları", components)
         self.assertIn("кирәк-яраклары", load_reviewed_words(self.db))
         components[1]["family"]["lemma"] = "яраклар"
-        with sqlite3.connect(self.db) as conn:
+        with closing(sqlite3.connect(self.db)) as conn, conn:
             conn.execute("update reviewed_word_compound_derivations set components_json=? where normalized_word='кирәк-яраклары'",
                          (json.dumps(components),))
         self.assertNotIn("кирәк-яраклары", load_reviewed_words(self.db))

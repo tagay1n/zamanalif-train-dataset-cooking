@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from contextlib import redirect_stdout
+from contextlib import closing, redirect_stdout
 from io import StringIO
 from pathlib import Path
 import sqlite3
@@ -65,7 +65,7 @@ class AntatReferenceTests(unittest.TestCase):
         self.assertNotIn("<script", text)
 
     def test_schema_save_and_resume_helpers(self) -> None:
-        with sqlite3.connect(":memory:") as conn:
+        with closing(sqlite3.connect(":memory:")) as conn, conn:
             conn.row_factory = sqlite3.Row
             ensure_schema(conn)
             entries = parse_listing_page(LISTING_HTML, source_id=SOURCE_CYRILLIC, page=1)
@@ -77,7 +77,7 @@ class AntatReferenceTests(unittest.TestCase):
         self.assertEqual(len(rows), 2)
 
     def test_align_page_records_aligned_and_missing_side_statuses(self) -> None:
-        with sqlite3.connect(":memory:") as conn:
+        with closing(sqlite3.connect(":memory:")) as conn, conn:
             conn.row_factory = sqlite3.Row
             ensure_schema(conn)
             cyr = parse_listing_page(LISTING_HTML, source_id=SOURCE_CYRILLIC, page=1)
@@ -102,7 +102,7 @@ class AntatReferenceTests(unittest.TestCase):
         self.assertEqual(statuses, ["aligned", "missing_side", "missing_side"])
 
     def test_align_entries_recovers_after_shifted_source_page(self) -> None:
-        with sqlite3.connect(":memory:") as conn:
+        with closing(sqlite3.connect(":memory:")) as conn, conn:
             conn.row_factory = sqlite3.Row
             ensure_schema(conn)
             cyr_html = """
@@ -170,7 +170,7 @@ class AntatReferenceTests(unittest.TestCase):
                     log=log_messages.append,
                 )
 
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 listing_count = conn.execute(
                     "select count(*) from antat_listing_entries"
                 ).fetchone()[0]
@@ -187,7 +187,7 @@ class AntatReferenceTests(unittest.TestCase):
     def test_download_refuses_existing_antat_rows_without_resume_or_force(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             db_path = Path(tmpdir) / "zamanalif.sqlite"
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn, conn:
                 conn.row_factory = sqlite3.Row
                 ensure_schema(conn)
                 save_listing_entries(

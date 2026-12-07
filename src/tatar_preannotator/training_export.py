@@ -30,6 +30,7 @@ from .contextual_review import (
 )
 from .literal_projection import literal_source_view, reviewed_hard_sign_view
 from .spelling_validation import is_approved_spelling, spelling_matches
+from .token_alignment import find_token_span
 from .word_export import (
     INTERNAL_DOUBLE_QUOTES,
     PLAIN_E_LOAN_STEMS,
@@ -229,6 +230,13 @@ def export_training_dataset(
     if not database.exists():
         raise TrainingExportError(f"database file does not exist: {database}")
 
+    output = Path(output_path)
+    manifest = Path(str(output) + ".manifest.json")
+    for destination in (output, manifest):
+        resolved = destination.resolve()
+        if resolved.exists() and resolved.samefile(database):
+            raise TrainingExportError(f"export destination is the source database: {destination}")
+
     effective_policy, overrides = parse_policy_overrides(choice_overrides)
     reviewed = load_reviewed_words(database)
     contextual_reviews = load_contextual_reviews(database)
@@ -238,9 +246,7 @@ def export_training_dataset(
     }
     _validate_reviewed_dictionary(reviewed)
 
-    output = Path(output_path)
     output.parent.mkdir(parents=True, exist_ok=True)
-    manifest = Path(str(output) + ".manifest.json")
     skipped: Counter[str] = Counter()
     total_annotated = 0
     tatar_sentences = 0
@@ -466,13 +472,13 @@ def _convert_sentence(
             raise TrainingExportError(
                 f"{record.sample_id}: token {token_index} has invalid label: {label!r}"
             )
-        found = record.text.find(text, cursor)
-        if found < 0:
+        span = find_token_span(record.text, text, cursor)
+        if span is None:
             raise TrainingExportError(
                 f"{record.sample_id}: token {token_index} is missing or out of order: {text!r}"
             )
+        found, end = span
         pieces.append(literal_view[cursor:found])
-        end = found + len(text)
         projected_text = literal_view[found:end]
 
         conversion = resolve_training_token(

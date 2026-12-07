@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from contextlib import redirect_stdout
+from contextlib import closing, redirect_stdout
 from collections import Counter
 from io import StringIO
 import random
@@ -241,7 +241,7 @@ class CliTests(unittest.TestCase):
 
             _write_selected_sqlite(path, rows, force=False)
 
-            with sqlite3.connect(path) as conn:
+            with closing(sqlite3.connect(path)) as conn, conn:
                 sample_columns = [
                     row[1] for row in conn.execute("PRAGMA table_info(samples)").fetchall()
                 ]
@@ -277,7 +277,7 @@ class CliTests(unittest.TestCase):
         rows = [{"id": "doc-a", "sentence": "Әни шәһәргә бара."}]
         with tempfile.TemporaryDirectory() as tmpdir:
             path = f"{tmpdir}/zamanalif.sqlite"
-            with sqlite3.connect(path) as conn:
+            with closing(sqlite3.connect(path)) as conn, conn:
                 conn.execute(
                     """
                     CREATE TABLE antat_listing_entries (
@@ -301,7 +301,7 @@ class CliTests(unittest.TestCase):
             _write_selected_sqlite(path, rows, force=False)
             _write_selected_sqlite(path, rows, force=True)
 
-            with sqlite3.connect(path) as conn:
+            with closing(sqlite3.connect(path)) as conn, conn:
                 antat_count = conn.execute(
                     "SELECT COUNT(*) FROM antat_listing_entries"
                 ).fetchone()[0]
