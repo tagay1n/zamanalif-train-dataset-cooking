@@ -9,6 +9,7 @@ import random
 import sqlite3
 import tempfile
 import unittest
+from unittest.mock import Mock, patch
 
 from tatar_preannotator.contextual_review import ensure_contextual_review_schema
 from zamanalif_selector.cli import (
@@ -106,6 +107,38 @@ class CliTests(unittest.TestCase):
         self.assertIn("--min-tatar-specific-letters", output.getvalue())
         self.assertNotIn("--min-tatar-score", output.getvalue())
 
+    def test_prepare_publishes_only_after_input_finishes(self) -> None:
+        def documents():
+            yield {"id": "first", "text": "Ел башында шәһәрдә вакыт бар."}
+            raise RuntimeError("interrupted input")
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            path = Path(tmpdir) / "candidates.jsonl"
+            path.write_bytes(b"previous output")
+            args = ["prepare", "--output", str(path), "--quiet"]
+            dataset = Mock()
+            with patch.dict("sys.modules", {"datasets": dataset}), redirect_stdout(StringIO()):
+                dataset.load_dataset.return_value = documents()
+                with self.assertRaisesRegex(RuntimeError, "interrupted input"):
+                    main(args)
+                self.assertEqual(path.read_bytes(), b"previous output")
+                self.assertEqual(list(path.parent.iterdir()), [path])
+
+                # The writer must encounter the first row before the next input is read.
+                def invalid_source():
+                    yield {"id": object(), "text": "Ел башында шәһәрдә вакыт бар."}
+                    self.fail("read past a row that could not be written")
+
+                dataset.load_dataset.return_value = invalid_source()
+                with self.assertRaisesRegex(TypeError, "JSON serializable"):
+                    main(args)
+                self.assertEqual(path.read_bytes(), b"previous output")
+
+                # Reaching the cap publishes the first document without reading the next.
+                dataset.load_dataset.return_value = documents()
+                self.assertEqual(main([*args, "--max-candidates", "1"]), 0)
+                self.assertEqual(json.loads(path.read_bytes())["id"], "first")
+
     def test_select_help_includes_quiet(self) -> None:
         output = StringIO()
         with self.assertRaises(SystemExit), redirect_stdout(output):
@@ -168,7 +201,7 @@ class CliTests(unittest.TestCase):
 
     def test_diagnostic_summary_uses_compact_labels(self) -> None:
         summary = _diagnostic_summary(
-            [{}] * 12,
+            12,
             Counter({
                 "prefilter:kept:conditional": 5,
                 "prefilter:kept:mixed_harmony": 3,
@@ -191,13 +224,30 @@ class CliTests(unittest.TestCase):
             max_doc_chars=2_000,
             window_chars=500,
             windows_per_doc=4,
-            rng=random.Random(13),
         )
 
         self.assertEqual(len(windows), 4)
         self.assertEqual(windows[0][1], 0)
         self.assertEqual(windows[-1][1], 9_500)
         self.assertTrue(all(len(window_text) <= 500 for _, _, window_text in windows))
+
+    def test_document_windows_respect_partial_budgets_and_offsets(self) -> None:
+        text = "абвгд" * 437
+        for budget, widths in [(1_100, [500, 500, 100]), (150, [150]), (0, [])]:
+            with self.subTest(budget=budget):
+                windows = _document_windows(
+                    text, exhaustive=False, max_doc_chars=budget, window_chars=500, windows_per_doc=4,
+                )
+                self.assertEqual([len(part) for _, _, part in windows], widths)
+                for index, start, part in windows:
+                    self.assertEqual(part, text[start:start + widths[index]])
+                if windows:
+                    self.assertEqual(windows[0][1], 0)
+                if len(windows) > 1:
+                    self.assertEqual(windows[-1][1] + widths[-1], len(text))
+        self.assertEqual(_document_windows(
+            text, exhaustive=True, max_doc_chars=150, window_chars=500, windows_per_doc=4,
+        ), [(0, 0, text)])
 
     def test_document_windows_use_full_short_text(self) -> None:
         text = "Ел башында вакыт бар."
@@ -207,7 +257,6 @@ class CliTests(unittest.TestCase):
             max_doc_chars=2_000,
             window_chars=500,
             windows_per_doc=4,
-            rng=random.Random(13),
         )
 
         self.assertEqual(windows, [(0, 0, text)])

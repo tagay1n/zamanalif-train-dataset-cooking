@@ -13,6 +13,8 @@ from tatar_preannotator.spelling_validation import WORD_SPELLING_EXCEPTIONS
 from tatar_preannotator.training_export import export_training_dataset
 from tatar_preannotator.word_export import APERTIUM_TAT_REVISION, save_reviewed_word
 
+from zamanalif_selector.cli import _write_selected_sqlite
+
 from test_training_export import _write_db
 
 
@@ -147,6 +149,36 @@ class CorpusAuditTests(unittest.TestCase):
                                    [("merge", 2), ("split", 1)])
             connection.execute("insert into reviewed_word_variants values ('идарә', 0, 'ıdarä', '[{}]', 'now')")
         reindex(self.db, [])
+
+    def test_force_replacement_invalidates_search_only_on_commit(self):
+        db = _write_db(self.root / "replacement.sqlite", [
+            {"id": "sent_000001", "text": "Мин.", "tokens": [token("Мин")]},
+        ])
+        reindex(db, [])
+        replacement = [{"sentence": "Шат!"}]
+        with closing(connect(db)) as conn:
+            with conn:
+                conn.execute("create table retained (sample_id text references samples(id))")
+                conn.execute("insert into retained values ('sent_000001')")
+            with self.assertRaises(sqlite3.IntegrityError):
+                _write_selected_sqlite(db, replacement, force=True)
+            self.assertEqual(search(conn, "cyrillic", "exact", "мин")[0]["occurrences"], 1)
+            with conn:
+                conn.execute("drop table retained")
+
+            _write_selected_sqlite(db, replacement, force=True)
+            with self.assertRaisesRegex(CorpusAuditError, "reindex"):
+                search(conn, "cyrillic", "exact", "мин")
+            with conn:
+                conn.execute("update preannotation_state set status='annotated', tatar=1, tokens_json=?",
+                             (json.dumps([token("Шат")]),))
+            reindex(db, [])
+            self.assertEqual(search(conn, "cyrillic", "exact", "мин"), [])
+            self.assertEqual(search(conn, "cyrillic", "exact", "шат")[0]["occurrences"], 1)
+            with conn:
+                conn.execute("update preannotation_state set status='pending'")
+            with self.assertRaisesRegex(CorpusAuditError, "reindex"):
+                search(conn, "cyrillic", "exact", "шат")
 
     def test_literal_search_case_and_context(self):
         with closing(connect(self.db)) as connection:

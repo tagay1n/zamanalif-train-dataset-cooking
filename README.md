@@ -29,7 +29,9 @@ Annotation state is tracked separately in `preannotation_state`. If selected
 sample tables already exist, pass `--force` to replace those tables in one
 transaction. Each sample ID with contextual reviews must keep its source ID
 and exact sentence text. Use a fresh output database for a selection that
-removes or reassigns a reviewed ID. Add `--report data/report.json` to `select`
+removes or reassigns a reviewed ID. If the database has a corpus search index,
+run `corpus-audit reindex` after replacement to refresh it before searching.
+Add `--report data/report.json` to `select`
 to save a coverage report with the seed and scoring settings used for that selection.
 
 The current local application database is `data/zamanalif.sqlite` with 30,000
@@ -44,7 +46,10 @@ sqlite3 data/zamanalif.sqlite \
 large documents, prioritizes conditional-letter and mixed-vowel-harmony
 sentences, requires at least two Tatar-specific Cyrillic letters (`ә ө ү җ ң һ`)
 by default, filters obvious markdown/list/glossary artifacts, and stops at the
-configured candidate pool size.
+configured candidate pool size. For large documents, `--max-doc-chars` bounds
+the total characters scanned across all windows. The final window uses any
+remaining budget. `prepare` writes candidates one document at a time and
+replaces the output file when preparation succeeds.
 
 Useful controls:
 

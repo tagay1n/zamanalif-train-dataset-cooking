@@ -9,7 +9,7 @@ import random
 import re
 import sqlite3
 from tempfile import TemporaryDirectory
-from typing import Any, Iterator
+from typing import Any, Generator, Iterable, Iterator
 
 from .features import (
     TATAR_SPECIFIC_LETTERS,
@@ -95,29 +95,40 @@ def _prepare(args: argparse.Namespace) -> int:
         raise SystemExit("Install project dependencies before running prepare.") from exc
 
     dataset = load_dataset(args.dataset, split=args.split)
-    rows: list[dict[str, Any]] = []
     diagnostics: Counter[str] = Counter()
+    seen_sentences: set[str] = set()
+    with closing(_iter_candidate_rows(dataset, args, diagnostics, seen_sentences)) as rows:
+        write_jsonl(args.output, rows)
+    print(f"wrote {len(seen_sentences)} candidates to {args.output}")
+    if diagnostics:
+        diagnostic_summary = ", ".join(
+            f"{key}={diagnostics[key]}" for key in sorted(diagnostics)
+        )
+        print(f"sentence split diagnostics: {diagnostic_summary}")
+    return 0
+
+
+def _iter_candidate_rows(
+    dataset: Iterable[dict[str, Any]], args: argparse.Namespace,
+    diagnostics: Counter[str], seen_sentences: set[str],
+) -> Generator[dict[str, Any], None, None]:
     total_docs = _safe_len(dataset)
     if args.max_docs is not None and total_docs is not None:
         total_docs = min(total_docs, args.max_docs)
     rng = random.Random(args.seed)
-    seen_sentences: set[str] = set()
+    limit = None if args.exhaustive else args.max_candidates
     with cli_progress(quiet=args.quiet) as progress:
         task = progress.add_task("prepare documents", total=total_docs)
         for doc_index, source in enumerate(dataset):
             if args.max_docs is not None and doc_index >= args.max_docs:
                 diagnostics["stopped:max_docs"] += 1
                 break
-            if not args.exhaustive and args.max_candidates is not None and len(rows) >= args.max_candidates:
+            if limit is not None and len(seen_sentences) >= limit:
                 diagnostics["stopped:max_candidates"] += 1
                 break
-            text = source.get("text") or ""
-            remaining_candidates = None
-            if not args.exhaustive and args.max_candidates is not None:
-                remaining_candidates = args.max_candidates - len(rows)
-            doc_rows = _prepare_source_rows(
+            yield from _prepare_source_rows(
                 source,
-                text,
+                source.get("text") or "",
                 exhaustive=args.exhaustive,
                 min_chars=args.min_chars,
                 max_chars=args.max_chars,
@@ -125,28 +136,17 @@ def _prepare(args: argparse.Namespace) -> int:
                 window_chars=args.window_chars,
                 windows_per_doc=args.windows_per_doc,
                 max_candidates_per_doc=args.max_candidates_per_doc,
-                max_candidates_for_doc=remaining_candidates,
+                max_candidates_for_doc=None if limit is None else limit - len(seen_sentences),
                 general_keep_probability=args.general_keep_probability,
                 min_tatar_specific_letters=args.min_tatar_specific_letters,
                 rng=rng,
                 seen_sentences=seen_sentences,
                 diagnostics=diagnostics,
             )
-            rows.extend(doc_rows)
-            if not args.exhaustive and args.max_candidates is not None and len(rows) >= args.max_candidates:
+            progress.advance(task, summary=_diagnostic_summary(len(seen_sentences), diagnostics))
+            if limit is not None and len(seen_sentences) >= limit:
                 diagnostics["stopped:max_candidates"] += 1
-                progress.advance(task, summary=_diagnostic_summary(rows, diagnostics))
                 break
-            progress.advance(task, summary=_diagnostic_summary(rows, diagnostics))
-        with progress.status(f"writing candidates to {args.output}"):
-            write_jsonl(args.output, rows)
-    print(f"wrote {len(rows)} candidates to {args.output}")
-    if diagnostics:
-        diagnostic_summary = ", ".join(
-            f"{key}={diagnostics[key]}" for key in sorted(diagnostics)
-        )
-        print(f"sentence split diagnostics: {diagnostic_summary}")
-    return 0
 
 
 def _prepare_source_rows(
@@ -175,7 +175,6 @@ def _prepare_source_rows(
         max_doc_chars=max_doc_chars,
         window_chars=window_chars,
         windows_per_doc=windows_per_doc,
-        rng=rng,
     )
     if not exhaustive and len(text) > max_doc_chars:
         diagnostics["prepare:docs_windowed"] += 1
@@ -263,27 +262,24 @@ def _document_windows(
     max_doc_chars: int,
     window_chars: int,
     windows_per_doc: int,
-    rng: random.Random,
 ) -> list[tuple[int, int, str]]:
     if exhaustive or len(text) <= max_doc_chars:
         return [(0, 0, text)]
-    if window_chars <= 0 or windows_per_doc <= 0:
+    if max_doc_chars <= 0 or window_chars <= 0 or windows_per_doc <= 0:
         return []
 
-    budget = max(1, min(max_doc_chars, window_chars * windows_per_doc))
-    window_count = max(1, min(windows_per_doc, (budget + window_chars - 1) // window_chars))
-    max_start = max(0, len(text) - window_chars)
-    starts: set[int] = {0, max_start}
-    if window_count > 2:
-        for index in range(1, window_count - 1):
-            starts.add(round(max_start * index / (window_count - 1)))
-    while len(starts) < window_count:
-        starts.add(rng.randint(0, max_start))
-    ordered = sorted(starts)[:window_count]
-    return [
-        (window_index, start, text[start : start + window_chars])
-        for window_index, start in enumerate(ordered)
-    ]
+    budget = min(max_doc_chars, window_chars * windows_per_doc)
+    if budget <= window_chars:
+        return [(0, 0, text[:budget])]
+
+    window_count = (budget + window_chars - 1) // window_chars
+    tail_width = budget - (window_count - 1) * window_chars
+    last_start = len(text) - tail_width
+    windows = []
+    for index in range(window_count):
+        start = round(last_start * index / (window_count - 1))
+        windows.append((index, start, text[start : start + window_chars]))
+    return windows
 
 
 def _keep_priority(keep_reason: str) -> int:
@@ -410,6 +406,9 @@ def _write_selected_sqlite(path: str | Path, rows: list[dict[str, Any]], *, forc
         if _sqlite_table_exists(conn, "contextual_reviews"):
             _check_reviewed_samples(conn, sample_rows, has_samples=has_samples)
         if force:
+            # Dropping the tables also drops their audit revision triggers.
+            if _sqlite_table_exists(conn, "audit_state"):
+                conn.execute("UPDATE audit_state SET revision = revision + 1 WHERE id = 1")
             conn.execute("DROP TABLE IF EXISTS preannotation_state")
             conn.execute("DROP TABLE IF EXISTS samples")
         conn.execute(
@@ -507,8 +506,8 @@ def _safe_len(value: object) -> int | None:
         return None
 
 
-def _diagnostic_summary(rows: list[dict[str, Any]], diagnostics: Counter[str]) -> str:
-    parts = [f"cand={len(rows)}"]
+def _diagnostic_summary(candidate_count: int, diagnostics: Counter[str]) -> str:
+    parts = [f"cand={candidate_count}"]
     for label, key in [
         ("win", "prepare:windows_scanned"),
         ("wdoc", "prepare:docs_windowed"),

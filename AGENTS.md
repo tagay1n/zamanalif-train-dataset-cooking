@@ -11,6 +11,8 @@ The pipeline selects Tatar sentences, stores annotations and reviews in SQLite, 
 | Training export and spelling validation | `training_export.py`, `spelling_validation.py`. Word-wide and occurrence-specific approvals live in `reviewed_spellings.py`. | `test_training_export.py` |
 | Corpus search and corrections | `corpus_index.py`, `corpus_corrections.py` | `test_corpus_audit.py` |
 
+When changing how selection replaces sample tables, run both `test_cli.py` and `test_corpus_audit.py` to cover annotation state and search index invalidation.
+
 Use the project virtual environment from the repository root. Run one test file by name or omit the pattern for the full suite.
 
 ```sh
