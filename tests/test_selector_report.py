@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from itertools import permutations
 from pathlib import Path
 import tempfile
 import unittest
@@ -16,6 +17,19 @@ from zamanalif_selector.selector import (
 
 
 class SelectorReportTests(unittest.TestCase):
+    def test_streaming_shortlist_keeps_best_tied_keys_in_every_input_order(self) -> None:
+        rows = [{"id": str(i), "sentence": "Әни шәһәргә бара" + ending}
+                for i, ending in enumerate((".", "!", "?", "…", ""))]
+        scored = score_candidates(rows, seed=13)
+        self.assertEqual(len({item.score for item in scored}), 1)
+        expected = {item.row["id"] for item in sorted(scored, key=lambda item: item.sort_key)[:2]}
+        with tempfile.TemporaryDirectory() as tmpdir:
+            path = Path(tmpdir) / "candidates.jsonl"
+            for order in permutations(rows):
+                path.write_text("".join(json.dumps(row) + "\n" for row in order), encoding="utf-8")
+                result = select_candidates_streaming(path, seed=13, target_size=2, shortlist_size=2)
+                self.assertEqual({row["id"] for row in result.selected}, expected)
+
     def test_same_seed_produces_same_output_order(self) -> None:
         rows = [
             {"id": "a", "source_sentence_index": 0, "genre": "news", "sentence": "ел килә вакыт бара."},

@@ -6,11 +6,20 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from tatar_preannotator.training_export import export_training_dataset
-from tools.verify_training_export import main
+from tools.verify_training_export import _row_difference, main
 from test_training_export import _write_db
 
 
 class VerifyTrainingExportTests(unittest.TestCase):
+    def test_offsets_count_decoded_characters_and_handle_prefixes(self):
+        baseline = {"id": "sample", "cyrillic": "Әни", "zamanalif": "Äni"}
+        expected = json.dumps(baseline).encode()
+        for field, value, offset in (("cyrillic", "Әнә", 2), ("zamanalif", "Än", 2), ("zamanalif", "Änil", 3)):
+            with self.subTest(value=value):
+                actual = json.dumps({**baseline, field: value}, ensure_ascii=False).encode()
+                message = _row_difference(expected, actual)
+                self.assertIn(f"sample 'sample', field {field!r}, zero-based character offset {offset}", message)
+
     def test_exact_match_and_first_difference(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -28,7 +37,9 @@ class VerifyTrainingExportTests(unittest.TestCase):
 
             expected = baseline.read_bytes()
             for content, message in (
-                (expected.replace(b"OK", b"no"), "baseline 'sample', export 'sample'"),
+                (expected.replace(b"OK", b"no"), "sample 'sample', field 'cyrillic', zero-based character offset 0"),
+                (json.dumps(json.loads(expected)).encode(), "sample 'sample', serialization differs"),
+                (expected.replace(b'"sample"', b'"other"'), "baseline 'other', export 'sample'"),
                 (b"", "baseline end of file, export 'sample'"),
                 (expected + expected, "baseline 'sample', export end of file"),
             ):

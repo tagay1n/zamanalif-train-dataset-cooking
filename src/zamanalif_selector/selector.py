@@ -38,6 +38,9 @@ class ScoredCandidate:
         return self.base_score + self.diversity_score - self.quality_penalty
 
 
+_ShortlistEntry = tuple[float, int, int, ScoredCandidate]
+
+
 @dataclass(frozen=True)
 class StreamingSelectionResult:
     selected: list[dict[str, Any]]
@@ -329,7 +332,7 @@ def _stream_shortlist(
     progress: Any | None = None,
 ) -> list[ScoredCandidate]:
     per_pool_limit = max(target_size * 2, max(1, shortlist_size // 4))
-    pools: dict[str, list[tuple[float, str, int, ScoredCandidate]]] = {
+    pools: dict[str, list[_ShortlistEntry]] = {
         "multi": [],
         "conditional": [],
         "mixed": [],
@@ -359,13 +362,15 @@ def _stream_shortlist(
             quality_penalty=quality.penalty,
             sort_key=_stable_sort_key(row, seed),
         )
+        # A min-heap evicts the lowest score, then the largest fixed-width SHA-256 key.
+        entry = (item.score, -int(item.sort_key, 16), sequence, item)
         if extracted.conditional_letter_count >= 2:
-            _push_shortlist(pools["multi"], per_pool_limit, item, sequence)
+            _push_shortlist(pools["multi"], per_pool_limit, entry)
         if extracted.conditional_letter_count >= 1:
-            _push_shortlist(pools["conditional"], per_pool_limit, item, sequence)
+            _push_shortlist(pools["conditional"], per_pool_limit, entry)
         if extracted.mixed_harmony_word_counts:
-            _push_shortlist(pools["mixed"], per_pool_limit, item, sequence)
-        _push_shortlist(pools["overall"], per_pool_limit, item, sequence)
+            _push_shortlist(pools["mixed"], per_pool_limit, entry)
+        _push_shortlist(pools["overall"], per_pool_limit, entry)
         shortlist_count = sum(len(pool) for pool in pools.values())
         _advance_progress(progress, task, summary=f"pool={shortlist_count}")
 
@@ -380,16 +385,13 @@ def _stream_shortlist(
 
 
 def _push_shortlist(
-    heap: list[tuple[float, str, int, ScoredCandidate]],
+    heap: list[_ShortlistEntry],
     limit: int,
-    item: ScoredCandidate,
-    sequence: int,
+    entry: _ShortlistEntry,
 ) -> None:
-    entry = (item.score, item.sort_key, sequence, item)
     if len(heap) < limit:
         heapq.heappush(heap, entry)
-        return
-    if item.score > heap[0][0] or (item.score == heap[0][0] and item.sort_key < heap[0][1]):
+    elif entry[:2] > heap[0][:2]:
         heapq.heapreplace(heap, entry)
 
 

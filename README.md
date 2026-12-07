@@ -27,8 +27,10 @@ samples(id, source_id, text)
 
 Annotation state is tracked separately in `preannotation_state`. If selected
 sample tables already exist, pass `--force` to replace those tables in one
-transaction. Add `--report data/report.json` to `select` to save a coverage
-report with the seed and scoring settings used for that selection.
+transaction. Each sample ID with contextual reviews must keep its source ID
+and exact sentence text. Use a fresh output database for a selection that
+removes or reassigns a reviewed ID. Add `--report data/report.json` to `select`
+to save a coverage report with the seed and scoring settings used for that selection.
 
 The current local application database is `data/zamanalif.sqlite` with 30,000
 selected sentences. Inspect the live annotation state with:

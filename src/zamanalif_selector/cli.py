@@ -407,6 +407,8 @@ def _write_selected_sqlite(path: str | Path, rows: list[dict[str, Any]], *, forc
         has_state = _sqlite_table_exists(conn, "preannotation_state")
         if (has_samples or has_state) and not force:
             raise SystemExit(f"{path} already has selected samples; pass --force to replace them.")
+        if _sqlite_table_exists(conn, "contextual_reviews"):
+            _check_reviewed_samples(conn, sample_rows, has_samples=has_samples)
         if force:
             conn.execute("DROP TABLE IF EXISTS preannotation_state")
             conn.execute("DROP TABLE IF EXISTS samples")
@@ -441,6 +443,28 @@ def _write_selected_sqlite(path: str | Path, rows: list[dict[str, Any]], *, forc
             """,
             state_rows,
         )
+
+
+def _check_reviewed_samples(
+    conn: sqlite3.Connection, sample_rows: list[tuple[str, str | None, str]], *, has_samples: bool,
+) -> None:
+    reviewed = {row[0] for row in conn.execute("SELECT DISTINCT sample_id FROM contextual_reviews")}
+    if not reviewed:
+        return
+    before = {}
+    if has_samples:
+        before = {
+            sample_id: (source, text) for sample_id, source, text in conn.execute(
+                "SELECT id, source_id, text FROM samples WHERE id IN (SELECT sample_id FROM contextual_reviews)"
+            )
+        }
+    after = {sample_id: (source, text) for sample_id, source, text in sample_rows if sample_id in reviewed}
+    for sample_id in sorted(reviewed):
+        if before.get(sample_id) != after.get(sample_id):
+            raise SystemExit(
+                f"Selection would remove or reassign {sample_id}, which has contextual reviews. "
+                "Choose a fresh --output database for this selection."
+            )
 
 
 def _sqlite_table_exists(conn: sqlite3.Connection, table_name: str) -> bool:

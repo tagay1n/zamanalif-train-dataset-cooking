@@ -12,7 +12,7 @@ from tempfile import TemporaryDirectory
 from tatar_preannotator.training_export import export_training_dataset
 
 
-def _sample_id(line: bytes | None) -> str:
+def _read_sample(line: bytes | None) -> dict | str:
     if line is None:
         return "end of file"
     try:
@@ -20,8 +20,31 @@ def _sample_id(line: bytes | None) -> str:
     except ValueError:
         return "invalid JSON"
     if isinstance(record, dict) and isinstance(record.get("id"), str):
-        return repr(record["id"])
+        return record
     return "missing sample ID"
+
+
+def _row_difference(expected: bytes | None, actual: bytes | None) -> str:
+    baseline = _read_sample(expected)
+    export = _read_sample(actual)
+    if not isinstance(baseline, dict) or not isinstance(export, dict) or baseline["id"] != export["id"]:
+        left = repr(baseline["id"]) if isinstance(baseline, dict) else baseline
+        right = repr(export["id"]) if isinstance(export, dict) else export
+        return f"baseline {left}, export {right}"
+
+    sample = f"sample {baseline['id']!r}"
+    for field in sorted(baseline.keys() | export.keys()):
+        if field not in baseline or field not in export:
+            return f"{sample}, field {field!r} missing from {'baseline' if field not in baseline else 'export'}"
+        left, right = baseline[field], export[field]
+        if type(left) is type(right) and left == right:
+            continue
+        if isinstance(left, str) and isinstance(right, str):
+            for offset, (a, b) in enumerate(zip_longest(left, right)):
+                if a != b:
+                    return f"{sample}, field {field!r}, zero-based character offset {offset}"
+        return f"{sample}, field {field!r} differs"
+    return f"{sample}, serialization differs"
 
 
 def _manifest_difference(expected, actual, path: str = "manifest") -> str | None:
@@ -54,10 +77,7 @@ def verify(db: Path, baseline: Path, choices: list[str]) -> int:
         with export.output_path.open("rb") as actual_rows:
             for number, (expected, actual) in enumerate(zip_longest(expected_rows, actual_rows), 1):
                 if expected != actual:
-                    raise ValueError(
-                        f"JSONL differs at row {number} (baseline {_sample_id(expected)}, "
-                        f"export {_sample_id(actual)})"
-                    )
+                    raise ValueError(f"JSONL differs at row {number} ({_row_difference(expected, actual)})")
         actual_manifest = export.manifest_path.read_bytes()
         if expected_manifest != actual_manifest:
             field = _manifest_difference(json.loads(expected_manifest), json.loads(actual_manifest))

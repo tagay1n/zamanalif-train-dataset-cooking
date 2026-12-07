@@ -10,6 +10,7 @@ import sqlite3
 import tempfile
 import unittest
 
+from tatar_preannotator.contextual_review import ensure_contextual_review_schema
 from zamanalif_selector.cli import (
     _candidate_keep_reason,
     _diagnostic_summary,
@@ -21,6 +22,30 @@ from zamanalif_selector.cli import (
 
 
 class CliTests(unittest.TestCase):
+    def test_force_keeps_reviewed_ids_attached_to_the_same_source_and_text(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            path = Path(tmpdir) / "selection.sqlite"
+            original = {"id": "source", "sentence": "Мин."}
+            other = {"id": "other", "sentence": "Шат!"}
+            _write_selected_sqlite(path, [original, other], force=False)
+            with closing(sqlite3.connect(path)) as conn, conn:
+                ensure_contextual_review_schema(conn)
+                conn.execute("insert into contextual_reviews values ('sent_000001', 0, 'мин', 'min', 'N', 'now')")
+                conn.execute("update preannotation_state set status='annotated' where sample_id='sent_000001'")
+            for rows in ([other, original], [{**original, "id": None}], [{**original, "sentence": "Мин!"}], []):
+                with self.subTest(rows=rows), self.assertRaisesRegex(SystemExit, "sent_000001.*contextual reviews"):
+                    _write_selected_sqlite(path, rows, force=True)
+            with closing(sqlite3.connect(path)) as conn:
+                self.assertEqual(conn.execute("select count(*) from samples").fetchone()[0], 2)
+                self.assertEqual(conn.execute(
+                    "select status from preannotation_state where sample_id='sent_000001'"
+                ).fetchone()[0], "annotated")
+            _write_selected_sqlite(path, [original], force=True)
+            with closing(sqlite3.connect(path)) as conn:
+                self.assertEqual(conn.execute(
+                    "select s.text, r.zamanalif_dsl from contextual_reviews r join samples s on s.id=r.sample_id"
+                ).fetchall(), [("Мин.", "min")])
+
     def test_select_report_uses_scored_rows_and_actual_settings(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
