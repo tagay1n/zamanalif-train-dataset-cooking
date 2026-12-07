@@ -3,6 +3,8 @@ from __future__ import annotations
 from contextlib import closing, redirect_stdout
 from collections import Counter
 from io import StringIO
+import json
+from pathlib import Path
 import random
 import sqlite3
 import tempfile
@@ -19,6 +21,54 @@ from zamanalif_selector.cli import (
 
 
 class CliTests(unittest.TestCase):
+    def test_select_report_uses_scored_rows_and_actual_settings(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            candidates = root / "candidates.jsonl"
+            candidates.write_text(json.dumps({
+                "id": "doc", "sentence": "Юл гадел дәүләт күрә һәм шәһәргә бара.",
+            }) + "\n", encoding="utf-8")
+            output = root / "selection.sqlite"
+            report = root / "report.json"
+            args = ["select", "--candidates", str(candidates), "--output", str(output),
+                    "--target-size", "1", "--seed", "7", "--min-word-frequency", "1",
+                    "--source-penalty", "0.5", "--min-tatar-specific-letters", "3", "--quiet"]
+            with redirect_stdout(StringIO()):
+                self.assertEqual(main([*args, "--report", str(report)]), 0)
+            data = json.loads(report.read_bytes())
+            self.assertEqual(data["selected_sentence_count"], 1)
+            self.assertEqual(data["seed"], 7)
+            self.assertEqual(data["selection_strategy"], "adaptive_coverage")
+            self.assertEqual(data["config"]["source_penalty"], 0.5)
+            self.assertEqual(data["tatar_specific_letter_filter"]["min_count"], 3)
+            self.assertTrue(data["top_features"])
+            for collision in (output, candidates, Path(str(output) + "-wal")):
+                with self.assertRaisesRegex(SystemExit, "distinct"):
+                    main([*args, "--report", str(collision), "--force"])
+            report.write_bytes(b"previous report")
+            with self.assertRaisesRegex(SystemExit, "already has selected samples"):
+                main([*args, "--report", str(report)])
+            self.assertEqual(report.read_bytes(), b"previous report")
+
+    def test_force_failure_preserves_samples_and_annotation_state(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            path = Path(tmpdir) / "selection.sqlite"
+            _write_selected_sqlite(path, [{"sentence": "original"}], force=False)
+            with closing(sqlite3.connect(path)) as conn, conn:
+                conn.execute("update preannotation_state set status='annotated', tokens_json='[]'")
+                conn.execute("create table retained (sample_id text references samples(id))")
+                conn.execute("insert into retained values ('sent_000001')")
+            with self.assertRaisesRegex(SystemExit, "no sentence/text"):
+                _write_selected_sqlite(path, [{}], force=True)
+            # The protected sample makes the second DROP fail after the first succeeds.
+            with self.assertRaises(sqlite3.IntegrityError):
+                _write_selected_sqlite(path, [{"sentence": "replacement"}], force=True)
+            with closing(sqlite3.connect(path)) as conn:
+                self.assertEqual(conn.execute("select text from samples").fetchall(), [("original",)])
+                self.assertEqual(conn.execute(
+                    "select sample_id, status, tokens_json from preannotation_state"
+                ).fetchall(), [("sent_000001", "annotated", "[]")])
+
     def test_prepare_help_includes_quiet(self) -> None:
         output = StringIO()
         with self.assertRaises(SystemExit), redirect_stdout(output):

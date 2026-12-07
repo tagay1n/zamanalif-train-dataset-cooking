@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from contextlib import closing
+from contextlib import closing, contextmanager
 import argparse
 from collections import Counter
 import hashlib
@@ -8,7 +8,8 @@ from pathlib import Path
 import random
 import re
 import sqlite3
-from typing import Any
+from tempfile import TemporaryDirectory
+from typing import Any, Iterator
 
 from .features import (
     TATAR_SPECIFIC_LETTERS,
@@ -58,6 +59,7 @@ def main(argv: list[str] | None = None) -> int:
     select = subparsers.add_parser("select", help="Select weighted sentence examples.")
     select.add_argument("--candidates", default="data/candidates.jsonl")
     select.add_argument("--output", default=DEFAULT_DB_PATH)
+    select.add_argument("--report", type=Path, help="Write a JSON report from this scored selection.")
     select.add_argument("--target-size", type=int, default=10_000)
     select.add_argument("--seed", type=int, default=13)
     select.add_argument("--min-word-frequency", type=int, default=2)
@@ -299,25 +301,58 @@ def _sentence_key(sentence: str) -> str:
 
 
 def _select(args: argparse.Namespace) -> int:
+    settings = dict(
+        target_size=args.target_size,
+        min_word_frequency=args.min_word_frequency,
+        max_word_frequency=args.max_word_frequency,
+        conditional_target_ratio=args.conditional_target_ratio,
+        multi_conditional_target_ratio=args.multi_conditional_target_ratio,
+        shortlist_size=args.shortlist_size,
+        source_penalty=args.source_penalty,
+        min_tatar_specific_letters=args.min_tatar_specific_letters,
+    )
+    if args.report is not None:
+        report = args.report.resolve()
+        database = Path(args.output).resolve()
+        protected = (database, Path(args.candidates).resolve(),
+                     *(Path(str(database) + suffix) for suffix in ("-wal", "-shm", "-journal")))
+        for path in protected:
+            if report == path or (report.exists() and path.exists() and report.samefile(path)):
+                raise SystemExit("--report must be distinct from the database, its journal files, and --candidates")
+        if report.is_dir():
+            raise SystemExit(f"report path is a directory: {report}")
     with cli_progress(quiet=args.quiet) as progress:
-        result = select_candidates_streaming(
-            args.candidates,
-            target_size=args.target_size,
-            seed=args.seed,
-            min_word_frequency=args.min_word_frequency,
-            max_word_frequency=args.max_word_frequency,
-            conditional_target_ratio=args.conditional_target_ratio,
-            multi_conditional_target_ratio=args.multi_conditional_target_ratio,
-            shortlist_size=args.shortlist_size,
-            source_penalty=args.source_penalty,
-            min_tatar_specific_letters=args.min_tatar_specific_letters,
-            progress=progress,
-        )
-        selected = result.selected
-        with progress.status(f"writing selected SQLite to {args.output}"):
-            _write_selected_sqlite(args.output, selected, force=args.force)
-    print(f"wrote {len(selected)} selected sentences to {args.output}")
+        result = select_candidates_streaming(args.candidates, seed=args.seed, progress=progress, **settings)
+        with _selection_report(args, result.selected, settings):
+            with progress.status(f"writing selected SQLite to {args.output}"):
+                _write_selected_sqlite(args.output, result.selected, force=args.force)
+    print(f"wrote {len(result.selected)} selected sentences to {args.output}")
     return 0
+
+
+@contextmanager
+def _selection_report(
+    args: argparse.Namespace, selected: list[dict[str, Any]], settings: dict[str, Any],
+) -> Iterator[None]:
+    """Stage the report and publish it once the SQLite selection commits."""
+    report = args.report
+    if report is None:
+        yield
+        return
+    config = {
+        **settings,
+        "selection_strategy": "adaptive_coverage",
+        "language_filter": "tatar_specific_letters" if args.min_tatar_specific_letters > 0 else "none",
+    }
+    report.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=report.parent) as staging:
+        staged = Path(staging) / "report.json"
+        write_json(staged, build_report(selected, seed=args.seed, config=config))
+        yield
+        try:
+            staged.replace(report)
+        except OSError as exc:
+            raise SystemExit(f"Selection saved to {args.output}, but writing {report} failed: {exc}") from exc
 
 
 def _report(args: argparse.Namespace) -> int:
@@ -351,10 +386,23 @@ def _read_parquet(path: str | Path) -> list[dict[str, Any]]:
 
 
 def _write_selected_sqlite(path: str | Path, rows: list[dict[str, Any]], *, force: bool) -> None:
+    now = _utc_now()
+    sample_rows = []
+    state_rows = []
+    for index, row in enumerate(rows, start=1):
+        sample_id = f"sent_{index:06d}"
+        source_id = row.get("id")
+        sentence = row.get("sentence") or row.get("text")
+        if sentence is None:
+            raise SystemExit(f"selected row {index} has no sentence/text field")
+        sample_rows.append((sample_id, str(source_id) if source_id is not None else None, str(sentence)))
+        state_rows.append((sample_id, "pending", None, None, 0, None, now))
+
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     with closing(sqlite3.connect(path)) as conn, conn:
         conn.execute("PRAGMA foreign_keys = ON")
+        conn.execute("BEGIN IMMEDIATE")
         has_samples = _sqlite_table_exists(conn, "samples")
         has_state = _sqlite_table_exists(conn, "preannotation_state")
         if (has_samples or has_state) and not force:
@@ -384,17 +432,6 @@ def _write_selected_sqlite(path: str | Path, rows: list[dict[str, Any]], *, forc
             )
             """
         )
-        now = _utc_now()
-        sample_rows = []
-        state_rows = []
-        for index, row in enumerate(rows, start=1):
-            sample_id = f"sent_{index:06d}"
-            source_id = row.get("id")
-            sentence = row.get("sentence") or row.get("text")
-            if sentence is None:
-                raise SystemExit(f"selected row {index} has no sentence/text field")
-            sample_rows.append((sample_id, str(source_id) if source_id is not None else None, str(sentence)))
-            state_rows.append((sample_id, "pending", None, None, 0, None, now))
         conn.executemany("INSERT INTO samples (id, source_id, text) VALUES (?, ?, ?)", sample_rows)
         conn.executemany(
             """

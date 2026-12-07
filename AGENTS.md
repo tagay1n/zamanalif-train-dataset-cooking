@@ -17,3 +17,5 @@ Use the project virtual environment from the repository root. Run one test file 
 .venv/bin/python -m unittest discover -s tests -p 'test_training_export.py'
 .venv/bin/python -m unittest discover -s tests
 ```
+
+For changes that should preserve training output, run `.venv/bin/python tools/verify_training_export.py`. It exports a temporary copy of `data/zamanalif.sqlite` and compares both files against `data/training.jsonl` and its manifest. For another corpus or policy, pass `--db`, `--baseline`, and the same `--choice RULE=OPTION` arguments used for its export.
