@@ -1972,6 +1972,8 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("саксаул",), "saqsaul"),
         (("поселок", "посёлок"), "posyolok"),
         (("поселог", "посёлог"), "posyolog"),
+        (("режиссер", "режиссёр"), "rejissyor"),
+        (("кинорежиссер", "кинорежиссёр"), "kinorejissyor"),
         (("шофер", "шофёр"), "şofyor"),
         (("актер", "актёр"), "aktyor"),
         (("самолет", "самолёт"), "samolyot"),

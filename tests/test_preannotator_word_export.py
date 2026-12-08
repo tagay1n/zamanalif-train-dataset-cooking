@@ -1449,6 +1449,17 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_director_stem_in_inflections_and_compounds(self) -> None:
+        for word, expected in {
+            "Режиссер": "Rejissyor",
+            "режиссерларының": "rejissyorlarınıñ",
+            "кинорежиссеры": "kinorejissyorı",
+            "режиссёра": "rejissyora",
+            "режиссура": "rejissura",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_section_33_yo_stems_with_written_endings(self) -> None:
         for word, expected in {
             "Шофер": "Şofyor",
