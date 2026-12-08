@@ -2007,6 +2007,8 @@ WORD_SPELLING_EXCEPTIONS = {
 }
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # The Актүбә passage reads е as ё and retains the source ы after л.
+    ("sent_016953", 19, "поселыгында"): {"posyolıgında"},
     # In this Russian quotation, written легкими is the adjective лёгкими.
     ("sent_000916", 31, "легкими"): {"lyogkimi"},
     ("sent_005197", 3, "Хосоеновка"): {"Xosoyenovqa"},
