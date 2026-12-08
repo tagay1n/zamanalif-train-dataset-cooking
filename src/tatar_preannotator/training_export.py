@@ -734,6 +734,8 @@ def _expected_character_counts(
         # branch unresolved. Use bounds from the letters present in the source.
         fixed = source_length - sum(word.count(char) for char in "ьъц")
         minimum = fixed + sum(word.count(char) for char in "ёющ") + ts_runs
+        # Both branches use one letter for printed ё after a sibilant.
+        minimum -= len(re.findall("[жчшщ]ё", word))
         optional = ya_count + e_count + ts_runs + sign_count
         maximum = minimum + optional
         return set(range(minimum, maximum + 1))

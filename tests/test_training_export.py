@@ -1525,6 +1525,8 @@ class TrainingExportTests(unittest.TestCase):
     def test_character_count_accepts_both_ya_lengths_and_known_exceptions(self) -> None:
         cases = [
             ("Цирк", "N", None, "Sirk"),
+            ("отчёт", "RL", None, "otçot"),
+            ("счётка", "RL", "sçotqa", "sçotqa"),
             ("Як", "N", "yaq", "Yaq"),
             ("Ял", "N", "al", "Al"),
             ("Ерзя", "RL", "erz{{YA|ya=ya|ya_front=yä|a=a|ae=ä}}", "Erzä"),

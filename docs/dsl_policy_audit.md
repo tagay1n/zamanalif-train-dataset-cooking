@@ -22,8 +22,8 @@ is not an active annotation rule and no new conversion or export emits it.
   rule and focused project remain unsupported; 114 old reviews were migrated
   to plain preserved spellings on 2026-10-07.
 - Ordinary Russian `ь/ъ` signs are always preserved as `ʼ` in new conversions.
-- Russian consonant + `я/ю/ё` always uses an explicit `y` glide in new
-  conversions.
+- Russian consonant + `я/ю/ё` usually has a `y` glide. Printed `ё` immediately
+  after `ж`, `ч`, `ш`, or `щ` gives `o`, as in `отчёт → otçot`.
 - Cyrillic `ц` always renders as plain `ts` in new conversions.
 - Russian `ье` always renders as `ʼye`; Russian `ъе` always renders as `ye`.
 - Russian `ьо` always renders as `ʼo`; neither `ʼyo` nor omission is active.

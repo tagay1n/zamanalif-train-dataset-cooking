@@ -326,7 +326,8 @@ The command writes 500-task batch files such as
 `project_contextual_homonym_batch_001_of_027.json`. Import each batch into the
 multi-rule projects. New conversions deterministically preserve ordinary
 Russian soft/hard signs as `ʼ` and use an explicit `y` glide for Russian
-consonant + `я/ю/ё`. Russian `ье` deterministically becomes `ʼye`, Russian
+consonant + `я/ю/ё` except when printed `ё` directly follows `ж`, `ч`, `ш`,
+or `щ`. There it gives `o`, as in `щётка → şçotka`. Russian `ье` deterministically becomes `ʼye`, Russian
 `ъе` becomes `ye`, and Russian `ьо` becomes `ʼo`. These have no DSL
 alternatives and follow ordinary routing, appearing as plain editable text
 when review is otherwise required; other conditional letters may still send a

@@ -1413,10 +1413,18 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 self.assertEqual(dsl, expected)
                 self.assertNotIn("RUS_JOTATION", dsl)
 
-    def test_russian_shch_yo_is_deterministic(self) -> None:
-        dsl = convert_for_annotation_dsl("щётка", "RL")
-
-        self.assertEqual(dsl, "şçyotka")
+    def test_printed_yo_after_russian_sibilants(self) -> None:
+        for word, expected in {
+            "щётка": "şçotka",
+            "отчёт": "otçot",
+            "Биржёвка": "Birjovka",
+            "шёпот": "şopot",
+            "ОТЧЁТ": "OTÇOT",
+            "шофёр": "şofyor",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation(word, "RL"), expected)
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
     def test_russian_jotated_softening_composes_with_iya_deterministically(self) -> None:
         dsl = convert_for_annotation_dsl("бюрократия", "RL")

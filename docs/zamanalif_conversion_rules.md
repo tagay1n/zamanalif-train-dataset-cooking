@@ -690,7 +690,8 @@ Words containing these letters deserve converter analysis:
   `Спецстрой → Spetsstroy`.
   Each new compound of this kind requires maintainer approval.
 - In Russian-origin words, ordinary `ь/ъ` becomes `ʼ`, consonant + `я/ю/ё`
-  uses explicit `y`, `ье` becomes `ʼye`, `ъе` becomes `ye`, and `ьо` becomes
+  generally uses explicit `y`. Printed `ё` immediately after `ж`, `ч`, `ш`,
+  or `щ` gives `o`, as in §36’s `щётка → şçotka`. Russian `ье` becomes `ʼye`, `ъе` becomes `ye`, and `ьо` becomes
   `ʼo`. Russian-sign conversions are deterministic: `ʼyo` and omission are
   not alternatives.
 

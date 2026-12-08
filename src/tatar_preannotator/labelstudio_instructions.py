@@ -72,8 +72,8 @@ CATCHALL_GUIDANCE = (
     ),
     (
         "Russian consonant + я/ю/ё",
-        "defaults to an explicit y glide; edit the plain suggestion for a verified exception",
-        ("бюро → byuro", "шофёр → şofyor", "щётка → şçyotka"),
+        "usually has a y glide. Printed ё gives o immediately after ж, ч, ш or щ",
+        ("бюро → byuro", "шофёр → şofyor", "щётка → şçotka"),
     ),
     (
         "у / ү",
@@ -143,7 +143,8 @@ def _focus(project_key: str, rule_ids: Iterable[str]) -> str:
             "  <p>For ordinary Russian soft or hard signs (ь/ъ), the suggestion "
             "preserves the sign as ʼ, for example федераль → federalʼ, культура → "
             "kulʼtura, and роль → rolʼ. Russian ье converts to ʼye and ъе to ye. "
-            "Russian consonant + я/ю/ё uses an explicit <b>y</b> glide.</p>\n"
+            "Russian consonant + я/ю/ё usually has a <b>y</b> glide. "
+            "Printed ё immediately after ж, ч, ш or щ gives <b>o</b>.</p>\n"
             "  <p>Russian soft sign + о is deterministic: <b>ьо → ʼo</b>. "
             "Neither ʼyo nor omission is an active alternative; words with other "
             "conditional letters still follow ordinary catch-all review.</p>\n"

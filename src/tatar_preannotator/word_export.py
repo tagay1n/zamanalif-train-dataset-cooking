@@ -1865,6 +1865,8 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
         return char
     if char in APOSTROPHE_VARIANTS:
         return ZAMANALIF_APOSTROPHE
+    if char == "ё" and index > 0 and word[index - 1] in "жчшщ":
+        return "o"
     if char == "ц":
         if index > 0 and word[index - 1] == "ц":
             return ""
