@@ -1451,6 +1451,9 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_section_33_yo_stems_with_written_endings(self) -> None:
         for word, expected in {
+            "Шофер": "Şofyor",
+            "шоферларга": "şofyorlarğa",
+            "шофёрны": "şofyornı",
             "Самолетлар": "Samolyotlar",
             "самолётларның": "samolyotlarnıñ",
             "пулеметчик": "pulemyotçik",
