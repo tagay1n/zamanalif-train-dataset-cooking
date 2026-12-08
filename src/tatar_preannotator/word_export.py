@@ -14,6 +14,7 @@ from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, Any, Iterable
 
 from .family_spellings import family_member_zamanalif
+from .loan_suffixes import REDUCED_LOAN_INFLECTIONS
 from .review_variants import (
     AnnotationVariant,
     ReviewedVariant,
@@ -1946,6 +1947,8 @@ def _convert_known_label(word: str, label: str) -> str:
 
 
 def _convert_known_label_without_hyphen(word: str, label: str) -> str:
+    if word in REDUCED_LOAN_INFLECTIONS:
+        return REDUCED_LOAN_INFLECTIONS[word]
     if word in PERSONAL_NAMES_WITHOUT_FRONT_SOFTNESS_MARK:
         return PERSONAL_NAMES_WITHOUT_FRONT_SOFTNESS_MARK[word]
     converted: list[str] = []

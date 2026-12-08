@@ -717,13 +717,25 @@ class PreannotatorWordExportTests(unittest.TestCase):
                     self.assertEqual(dsl, expected)
                     self.assertEqual(resolve_dsl(dsl, {"MOSTAQIL": "pdf"}), expected)
 
+    def test_reviewed_loan_boundaries_and_overlapping_suffix_corrections(self) -> None:
+        for word, expected in (
+            ("факттагы", "faktağı"),
+            ("фронттагыларның", "frontağılarnıñ"),
+            ("дизайн-проекттан", "dizayn-proektan"),
+            ("мартта", "martta"),
+            ("посттравматик", "posttravmatik"),
+            ("спектакльләр", "spektaklʼlär"),
+        ):
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation(word, "RL"), expected)
+
     def test_metal_family_keeps_written_l(self) -> None:
         cases = [
             ("метал", "metal"),
             ("металл", "metall"),
             ("металлга", "metallğa"),
             ("металлар", "metallar"),
-            ("металллы", "metalllı"),
+            ("металллы", "metallı"),
             ("металлургия", "metallurgiä"),
         ]
 
@@ -1975,7 +1987,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("принципал", "prinsipal"),
             ("концерт", "konsert"),
             ("концертка", "konsertqa"),
-            ("концерннарны", "konsernnarnı"),
+            ("концерннарны", "konsernarnı"),
             ("концедент", "konsedent"),
             ("Нефтеконсорциум", "Neftekonsorsium"),
             ("писцовый", "pissovıy"),
