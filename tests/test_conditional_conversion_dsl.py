@@ -160,7 +160,8 @@ class ConditionalConversionDslTests(unittest.TestCase):
 
     def test_month_names_use_ordinary_conversion_and_other_rules(self) -> None:
         cases = [
-            ("гыйнвар", "N", "ğıynwar", "ğıynwar"),
+            ("гыйнвар", "N", "ğinwar", "ğinwar"),
+            ("гыйнварына", "N", "ğinwarına", "ğinwarına"),
             ("июнь", "RL", "iyunʼ", "iyunʼ"),
             ("июль", "RL", "iyulʼ", "iyulʼ"),
             ("сентябрендә", "RL", "sentyabrendä", "sentyabrendä"),

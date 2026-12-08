@@ -7,7 +7,7 @@ import json
 import sqlite3
 
 
-def apply_review_changes(path, update_spelling, expected_sha256):
+def apply_review_changes(path, update_spelling, expected_sha256, *, update_evidence=None):
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as db, db:
         db.execute("begin immediate")
         batch = []
@@ -22,6 +22,8 @@ def apply_review_changes(path, update_spelling, expected_sha256):
                 after = update_spelling(word, before)
                 if after != before:
                     batch.append((table, *row, after))
+        if update_evidence is not None:
+            update_evidence(db)
         if not batch:
             return 0
         signature = hashlib.sha256(json.dumps(batch, ensure_ascii=False).encode()).hexdigest()

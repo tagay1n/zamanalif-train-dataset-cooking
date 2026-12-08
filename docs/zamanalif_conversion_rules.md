@@ -794,8 +794,8 @@ Important caveats:
 The target dataset excludes deliberate vowel-harmony restoration for words
 that are disharmonic in Cyrillic and phonetic lengthening of Cyrillic `ы` to
 `ıy`. These are not registered DSL alternatives. Month spellings are reviewed
-individually. January uses `гыйнвар → ğiynwar`, retaining the written glide
-alongside the draft's `i`. The calendar forms `апрель → aprel`,
+individually. January follows §40 in `гыйнвар → ğinwar` and
+`гыйнварына → ğinwarına`. The calendar forms `апрель → aprel`,
 `июнь → iyün`, `июль → iyül`, `сентябрь → sentäbr`, `октябрь → oktäbr`,
 `ноябрь → noyäbr`, and `декабрь → dekäbr` follow the draft. These stems carry
 through written Tatar suffixes and month ranges, as in

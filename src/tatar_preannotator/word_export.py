@@ -1955,6 +1955,7 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
     index = 0
     # Use reviewed stems before converting the written endings.
     for prefixes, latin_stem in (
+        (("гыйнвар",), "ğinwar"),
         (("иҗтимагый",), "ictimağıy"),
         (("мөстәкыйл",), "möstäqıyl"),
         (("кәгаз",), "qäğaz"),
