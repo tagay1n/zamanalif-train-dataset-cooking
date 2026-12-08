@@ -471,8 +471,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "шәфкәтьле": {"şäfqätle"},
     "эвангарддык": {"evangarddıq"},
     "эгоистлыгыңны": {"egoistlığıñnı"},
-    "эйзенхауэрны": {"EISENHOWERNI"},
-    "эйзенхауэрның": {"Eisenhowernıñ"},
     "экологик-агарту": {"ekologik-ağartu"},
     "экономияләүгә": {"ekonomiäläwgä"},
     "экономияләүдән": {"ekonomiäläwdän"},
@@ -638,8 +636,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "бикколовны": {"Bikqolovnı"},
     "бураҡаева": {"Buraqayeva"},
     "бушуева": {"Buşuyeva"},
-    "бьярмияне": {"Biarmiane"},
-    "бьярмиянеке": {"Biarmianeke"},
     "вагиз": {"Wağiz"},
     "вагыйзовның": {"Wağıyzovnıñ"},
     "валеева": {"Waleyeva"},
@@ -985,7 +981,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "наем": {"nayom"},
     # Exact spellings documented in the dataset card.
     "акгвардияче": {"aqgvardiäçe"},
-    "бьярмланд": {"bjarmaland"},
     "гыйләҗевнең": {"ğıyläcevneñ"},
     "колосау": {"kolosaw"},
     "кямал": {"kemal"},
@@ -999,7 +994,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "сягать": {"säğat"},
     "цыбулевка": {"tsıbulyovka"},
     "шөрәкясе": {"şöräkäse"},
-    "эйзенхауэр": {"eisenhower"},
     # Historical Tatar titles use the glide-free reading also written саләт.
     "салят": {"salät"},
     # Keep the loanword or name stem before a reviewed Tatar dative.
@@ -1178,8 +1172,6 @@ WORD_SPELLING_EXCEPTIONS = {
     # Reviewed personal names that omit the non-separating soft sign.
     "маркс-энгельс": {"marks-engels"},
     "энгельскә": {"engelska"},
-    "голль": {"goll"},
-    "голльга": {"gollğa"},
     "гыйльфанович": {"ğıylfanoviç"},
     "маркс-энгельс-ленин": {"marks-engels-lenin"},
     # Reviewed names whose existing stem or Tatar ending also differs from the automatic spelling.

@@ -1970,6 +1970,9 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("әүвәл",), "äüwäl"),
         (("зәук", "зәүк"), "zäwq"),
         (("саксаул",), "saqsaul"),
+        (("елаур",), "yelaur"),
+        (("бьярмия",), "byarmiä"),
+        (("бьярмланд",), "byarmland"),
         (("хива",), "xiva"),
         (("ркаил",), "rkail"),
         (("рабигыльәүвәл",), "rabiğıläüwäl"),
@@ -2290,7 +2293,9 @@ def _surname_sequence_conversion(word: str, index: int) -> tuple[str, int] | Non
             ("габделвәлиев", "ğabdelwäliev"),
             ("шәвәлиев", "şäwäliev"),
             ("ризванов", "rizwanov"),
-            ("яушев", "yawşev"),
+            ("яушев", "yauşev"),
+            ("голль", "gollʼ"),
+            ("эйзенхауэр", "eyzenxauer"),
             ("азертюрк", "azertürk"),
             ("алявия", "aläviya"),
             ("гилязов", "gilyazov"),
@@ -2479,7 +2484,7 @@ def _ya_conversion(word: str, index: int, label: str) -> str:
             return "ya"
         if word.casefold().startswith((
             "әүлия", "приямк", "приямок", "риялы",
-            "алияров", "андриян", "данияр", "диятков", "кемиярви", "киприян",
+            "алияров", "андриян", "диятков", "кемиярви", "киприян",
             "киясов", "куприян", "руссиянов", "свияжск",
         )):
             return "ya"

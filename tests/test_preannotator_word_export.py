@@ -764,6 +764,19 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("рабигыльәүвәл", "N"), "rabiğıläüwäl")
         self.assertEqual(convert_for_annotation("рабигыль-әүвәл", "N"), "rabiğıl-äüwäl")
 
+    def test_reviewed_name_stems_and_endings_in_both_origins(self) -> None:
+        for word, expected in {
+            "Голльның": "Gollʼnıñ",
+            "Эйзенхауэрның": "Eyzenxauernıñ",
+            "Бьярмияне": "Byarmiäne",
+            "Бьярмланд": "Byarmland",
+            "Елаур": "Yelaur",
+            "даниялеләрне": "daniälelärne",
+        }.items():
+            for label in ("N", "RL"):
+                with self.subTest(word=word, label=label):
+                    self.assertEqual(convert_for_annotation(word, label), expected)
+
     def test_surname_v_endings_are_converted_as_v(self) -> None:
         self.assertEqual(convert_for_annotation("гыймадиева", "RL"), "ğıymadieva")
         self.assertEqual(convert_for_annotation("гыймадиевна", "RL"), "ğıymadievna")
@@ -777,8 +790,8 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation("Ризванов", "RL"), "Rizwanov")
         self.assertEqual(convert_for_annotation("Ризванованың", "N"), "Rizwanovanıñ")
         self.assertEqual(convert_for_annotation("Ризвановка", "RL"), "Rizwanovqa")
-        self.assertEqual(convert_for_annotation("Яушевларның", "N"), "Yawşevlarnıñ")
-        self.assertEqual(convert_for_annotation("Яушевләрнең", "RL"), "Yawşevlärneñ")
+        self.assertEqual(convert_for_annotation("Яушевларның", "N"), "Yauşevlarnıñ")
+        self.assertEqual(convert_for_annotation("Яушевләрнең", "RL"), "Yauşevlärneñ")
         self.assertEqual(convert_for_annotation("Гилязов", "N"), "Gilyazov")
         self.assertEqual(convert_for_annotation("Гилязовага", "N"), "Gilyazovağa")
         self.assertEqual(convert_for_annotation("миңнегалиевага", "N"), "miñneğalievağa")
