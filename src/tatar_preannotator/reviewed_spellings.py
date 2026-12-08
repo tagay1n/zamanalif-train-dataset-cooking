@@ -979,7 +979,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "гатаулловичка": {"ğataulloviçqa"},
     # These forms have the Russian ё reading although printed with е.
     "влагоемкость": {"vlagoyomkostʼ"},
-    "тяжелые": {"tyajyolıye"},
+    "тяжелые": {"tyajolıye"},
     "федоровна": {"fyodorovna"},
     "алешкин-саплык": {"alyoşkin-saplıq"},
     "наем": {"nayom"},
@@ -2015,6 +2015,8 @@ WORD_SPELLING_EXCEPTIONS = {
 }
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # In this Russian quotation, written легкими is the adjective лёгкими.
+    ("sent_000916", 31, "легкими"): {"lyogkimi"},
     ("sent_005197", 3, "Хосоеновка"): {"Xosoyenovqa"},
     ("sent_014175", 28, "Хасавнехка"): {"Xasavnexqa"},
     ("sent_011985", 36, "Коневка"): {"Konevqa"},
