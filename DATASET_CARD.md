@@ -132,7 +132,7 @@ A separating `ь` before a vowel can be represented by the glide alone. Russian 
 
 Reviewed readings that preserve consonant softness as well as a glide use both `ʼ` and `y`. §35 shows both in `talʼyan` and `konʼyak` after back vowels. In some front-vowel loans, the same distinction preserves the audible soft `l`, as in `рельеф → relʼyef`, `модельер → modelʼyer`, `бильярд → bilʼyard`, `трельяжи → trelʼyaji`, and `эскадрильялары → eskadrilʼyaları`.
 
-The reviewed `льо` and `ньо` spellings use `lʼyo` and `nʼyo` to record both consonant softness and the glide before `o`. Examples include `батальон → batalʼyon`, `павильон → pavilʼyon`, `почтальон → poçtalʼyon`, `гильотинада → gilʼyotinada`, and `компаньоны → kompanʼyonı`. [Russian Language Institute, §3.5](https://oross.ruslang.ru/paragraph/3)
+In these five loanword families, `льо` and `ньо` are written `lʼo` and `nʼo`. The apostrophe marks softness before `o`, as in `батальон → batalʼon`, `павильон → pavilʼon`, `почтальон → poçtalʼon`, `гильотинада → gilʼotinada`, and `компаньоны → kompanʼonı`.
 
 The glide alone is sufficient for reviewed `рье` families such as `барьер → baryer`, `карьера → karyera`, `курьер → kuryer`, and `интерьерын → interyerın`. The same treatment applies to reviewed `нье` forms such as `варенье → varenye`, `жалованье → jalovanye`, and `шифоньер → şifonyer`, and to `дья` forms such as `судья → sudya` and `дьяконнар → dyakonnar`. These back-vowel examples depart from §35's convention for marking consonant softness. The dataset uses the glide alone in `стье` and `стья` forms such as `счастье → sçastye` and `листья → listya`, and in `статья → statya`, where the law in the reference PDF writes `statʼya`.
 

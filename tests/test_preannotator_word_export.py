@@ -1339,17 +1339,17 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation_dsl("объективлык", "RL"), "obyektivlıq")
         self.assertEqual(convert_for_annotation_dsl("ателье", "RL"), "atelye")
         cases = {
-            "батальон": "batalʼyon",
-            "павильон": "pavilʼyon",
-            "компаньон": "kompanʼyon",
-            "почтальон": "poçtalʼyon",
-            "гильотина": "gilʼyotina",
+            "батальон": "batalʼon",
+            "павильон": "pavilʼon",
+            "компаньон": "kompanʼon",
+            "почтальон": "poçtalʼon",
+            "гильотина": "gilʼotina",
             "мурильо": "murilʼo",
             "казаньоргсинтез": "kazanʼorgsintez",
-            "батальонга": "batalʼyonğa",
-            "павильоннарында": "pavilʼyonnarında",
-            "Батальон": "Batalʼyon",
-            "БАТАЛЬОН": "BATALʼYON",
+            "батальонга": "batalʼonğa",
+            "павильоннарында": "pavilʼonnarında",
+            "Батальон": "Batalʼon",
+            "БАТАЛЬОН": "BATALʼON",
             "батьобьо": "batʼobʼo",
         }
         for word, expected in cases.items():
@@ -1934,7 +1934,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 db_path, morphology_analyzer=self.analyzer
             )
         task = result.projects["catchall"].tasks[0]
-        self.assertEqual(task["data"]["auto_zamanalif"], "batalʼyon")
+        self.assertEqual(task["data"]["auto_zamanalif"], "batalʼon")
         self.assertNotIn("{{", task["data"]["auto_zamanalif"])
         self.assertNotIn("\n", task["data"]["auto_zamanalif"])
         self.assertNotIn("rus_soft_sign_o", result.projects)

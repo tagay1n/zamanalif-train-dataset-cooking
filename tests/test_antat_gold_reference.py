@@ -82,12 +82,8 @@ def _uses_retired_russian_dsl_policy(cyrillic: str, expected: str) -> bool:
 
 
 def _uses_deterministic_russian_soft_sign_o_policy(cyrillic: str, expected: str) -> bool:
-    """Exclude Antat's ьо alternatives outside the reviewed glide spellings."""
-    word = cyrillic.casefold()
-    return (
-        "ьо" in word and "ʼyo" in _normalize_gold_zamanalif(expected)
-        and not word.startswith(("батальон", "гильотин", "компаньон", "павильон", "почтальон"))
-    )
+    """Antat can write an explicit glide where the dataset uses ʼo."""
+    return "ьо" in cyrillic.casefold() and "ʼyo" in _normalize_gold_zamanalif(expected)
 
 
 def _normalize_gold_zamanalif(value: str) -> str:

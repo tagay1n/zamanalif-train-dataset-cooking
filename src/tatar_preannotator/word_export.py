@@ -1893,11 +1893,6 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
         return _conditional_char_conversion(char, word, index, label) or char
     if label == "RL" and char in {"ь", "ъ"}:
         following = word[index + 1 : index + 2]
-        if (
-            char == "ь" and following == "о" and index == word.index("ь")
-            and word.startswith(("батальон", "гильотин", "компаньон", "павильон", "почтальон"))
-        ):
-            return ZAMANALIF_APOSTROPHE + "y"
         if char == "ь" and any(
             index >= offset and word.startswith(stem, index - offset)
             for stem, offset in GLIDE_ONLY_LOANWORD_STEMS
