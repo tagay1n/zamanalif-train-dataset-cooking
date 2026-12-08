@@ -2007,6 +2007,10 @@ WORD_SPELLING_EXCEPTIONS = {
 }
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Undotted ё in Russian pronouns in these quotations.
+    ("sent_003331", 14, "Все"): {"Vsyo"},
+    ("sent_004096", 14, "ее"): {"yeyo"},
+    ("sent_012128", 14, "Все"): {"Vsyo"},
     # The Актүбә passage reads е as ё and retains the source ы after л.
     ("sent_016953", 19, "поселыгында"): {"posyolıgında"},
     # In this Russian quotation, written легкими is the adjective лёгкими.
