@@ -1426,6 +1426,19 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 self.assertEqual(dsl, expected)
                 self.assertNotIn("RUS_JOTATION", dsl)
 
+    def test_settlement_stem_keeps_yo_and_its_written_final_consonant(self) -> None:
+        for word, expected in {
+            "Поселок": "Posyolok",
+            "посёлок": "posyolok",
+            "поселогын": "posyologın",
+            "посёлогында": "posyologında",
+            "поселогындә": "posyologındä",
+            "поселение": "poselenie",
+        }.items():
+            for label in ("N", "RL"):
+                with self.subTest(word=word, label=label):
+                    self.assertEqual(convert_for_annotation_dsl(word, label), expected)
+
     def test_printed_yo_after_russian_sibilants(self) -> None:
         for word, expected in {
             "щётка": "şçotka",

@@ -1970,6 +1970,8 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("әүвәл",), "äüwäl"),
         (("зәук", "зәүк"), "zäwq"),
         (("саксаул",), "saqsaul"),
+        (("поселок", "посёлок"), "posyolok"),
+        (("поселог", "посёлог"), "posyolog"),
         (("елаур",), "yelaur"),
         (("бьярмия",), "byarmiä"),
         (("бьярмланд",), "byarmland"),
