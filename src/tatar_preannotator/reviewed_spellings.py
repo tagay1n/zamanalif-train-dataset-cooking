@@ -2077,6 +2077,11 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_020107", 11, "Ашимовка"): {"Aşimovqa"},
     ("sent_002315", 12, "АҚШка"): {"AQŞqa"},
     ("sent_018041", 7, "АҚШка"): {"AQŞqa"},
+    # These appeals name the recipient Б. В. Грызлов in the dative.
+    ("sent_002680", 33, "Грызловка"): {"Grızlovqa"},
+    ("sent_011242", 32, "Грызловка"): {"Grızlovqa"},
+    ("sent_020759", 24, "Грызловка"): {"Grızlovqa"},
+    ("sent_029928", 31, "Грызловка"): {"Grızlovqa"},
     ("sent_014574", 32, "Б.В.Грызловка"): {"B.V.Grızlovqa"},
     ("sent_027568", 25, "Б.В.Грызловка"): {"B.V.Grızlovqa"},
     ("sent_026680", 19, "БАЙКОВКА"): {"BAYKOVQA"},
