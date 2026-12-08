@@ -53,14 +53,10 @@ is not an active annotation rule and no new conversion or export emits it.
   including before Tatar endings and in country names. Examples include
   `орфография -> orfografiä`, `академиясе -> akademiäse`, and `Россия -> Rossiä`.
   Internal sequences such as `әдәбият -> ädäbiyat` use their lexical spelling.
-- `KAGAZ_STEM`: new conversions use the reference PDF stem `qäğäz` in the
-  paper-word family. The DSL rule remains readable for legacy reviews.
-- `FIGYL_STEM`: new conversions use the reference PDF stem `fiğel`, reflecting
-  the pronounced second-syllable `e`. The DSL rule remains readable for legacy reviews.
-- `SHIGYR_STEM`: new conversions use the reference PDF stem `şiğer`, reflecting
-  the pronounced second-syllable `e`. The DSL rule remains readable for legacy reviews.
-- `MASHGUL_STEM`: new conversions use the reference PDF stem `mäşğül` in
-  inflections and compounds. The DSL rule remains readable for legacy reviews.
+- `KAGAZ_STEM`, `FIGYL_STEM`, `SHIGYR_STEM`, and `MASHGUL_STEM` remain
+  readable for legacy reviews. New conversions retain the written stem vowels,
+  giving `qäğaz`, `fiğıl`, `şiğır`, and `mäşğul`. The paper-word variants
+  `кагаз` and `кагәз` give `qağaz` and `qağäz`.
 - `ARABIC_INITIAL_GA`: removed as DSL. The `гади` family now follows the
   preferred plain initial `га` convention (`ğadi`, `ğadiläşterergä`); ANTAT
   front variants are preserved in fixture comments.

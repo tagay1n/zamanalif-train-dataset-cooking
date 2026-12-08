@@ -461,23 +461,16 @@ The validator accepts `дәгваларын -> däğwaların`,
 Each follows earlier reviewed spellings and preserves the written endings
 and boundaries.
 
-The paper stem follows the reference PDF as `qäğäz`, including in inflected and
-hyphenated forms. The variants `кагаз` and `кагәз` use the same Latin stem.
-The source token `Қәгазь` renders as `Qäğäz` through an offset-preserving
-projection to `Кәгазь`. The source and preannotation in `sent_024416` and
+The paper stem keeps its written vowels in `кәгазь → qäğaz`, `кагаз → qağaz`,
+and `кагәздә → qağäzdä`, including in compounds. The source token `Қәгазь`
+renders as `Qäğaz` through an offset-preserving projection to `Кәгазь`.
+The source and preannotation in `sent_024416` and
 `sent_005485` use the corrected `Җыелышта` and `җыелышы` and their existing
 reviews `Cıyılışta` and `cıyılışı`.
 
-The stem `фигыль` follows the reference PDF as `fiğel`, reflecting the
-pronounced second-syllable `e`. This also applies to `фигыле → fiğele`,
-`фигыльләр → fiğellär`, and `холык-фигыль → xolıq-fiğel`.
-
-The stem `шигырь` likewise uses `şiğer` in `шигыре → şiğere`,
-`шигырьләр → şiğerlär`, and `шигырь-поэма → şiğer-poema`.
-
-The stem `мәшгуль` follows the reference PDF as `mäşğül`, including
-`мәшгульлек → mäşğüllek`, `үзмәшгуль → üzmäşğül`, and the repeated source form
-`үзмәшгулмәшгульләр → üzmäşğülmäşğüllär`.
+Written ы and у likewise carry through in `фигыле → fiğıle`,
+`холык-фигыль → xolıq-fiğıl`, `шигырьләр → şiğırlär`, and
+`мәшгульлек → mäşğullek`. The spelling `мәшгүл` gives `mäşğül` with written ү.
 
 The source and preannotation in `sent_018782` and `sent_024206` use
 `күрсәтелә -> kürsätelä` and `меңьеллыкка -> meñyıllıqqa`, respectively.

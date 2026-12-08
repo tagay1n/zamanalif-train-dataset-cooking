@@ -194,7 +194,7 @@ class TrainingExportTests(unittest.TestCase):
             ("галәмин.Уәссаләтү", "галәмин.уәссаләтү", "ğalämin.uässalätü", "ğalämin.Uässalätü"),
             ("әҗмәгыйн.Бөтен", "әҗмәгыйн.бөтен", "äcmäğıyn.böten", "äcmäğıyn.Böten"),
             ("иде.Сөекле", "иде.сөекле", "ide.söyekle", "ide.Söyekle"),
-            ("ДамирГарифуллиншигырьләре", "дамиргарифуллиншигырьләре", "damirğarifullinşiğerläre", "DamirĞarifullinşiğerläre"),
+            ("ДамирГарифуллиншигырьләре", "дамиргарифуллиншигырьләре", "damirğarifullinşiğırläre", "DamirĞarifullinşiğırläre"),
         )
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
@@ -220,13 +220,13 @@ class TrainingExportTests(unittest.TestCase):
                 "id": "paper", "text": "Қәгазь, кагәздә.",
                 "tokens": [{"text": word, "label": "N"} for word in ("Қәгазь", "кагәздә")],
             }])
-            save_reviewed_word(db_path, "кәгазь", "qäğäz", "N")
+            save_reviewed_word(db_path, "кәгазь", "qäğaz", "N")
             output = root / "training.jsonl"
 
             export_training_dataset(db_path, output)
 
             self.assertEqual(_read_jsonl(output), [{
-                "id": "paper", "cyrillic": "Қәгазь, кагәздә.", "zamanalif": "Qäğäz, qäğäzdä.",
+                "id": "paper", "cyrillic": "Қәгазь, кагәздә.", "zamanalif": "Qäğaz, qağäzdä.",
             }])
 
     def test_reviewed_qa_spellings_keep_the_source_and_word_reading(self) -> None:

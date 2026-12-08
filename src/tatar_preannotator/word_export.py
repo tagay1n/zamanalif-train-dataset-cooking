@@ -1954,14 +1954,18 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
     for prefixes, latin_stem in (
         (("иҗтимагый",), "ictimağıy"),
         (("мөстәкыйл",), "möstäqıyl"),
-        (("кәгаз", "кагаз", "кагәз"), "qäğäz"),
-        (("фигыл",), "fiğel"),
-        (("билфигыл",), "bilfiğel"),
-        (("шигыр",), "şiğer"),
+        (("кәгаз",), "qäğaz"),
+        (("кагаз",), "qağaz"),
+        (("кагәз",), "qağäz"),
+        (("фигыл",), "fiğıl"),
+        (("билфигыл",), "bilfiğıl"),
+        (("шигыр",), "şiğır"),
         (("шагыйр",), "şağıyr"),
-        (("үзмәшгулмәшгул",), "üzmäşğülmäşğül"),
-        (("үзмәшгул", "үзмәшгүл"), "üzmäşğül"),
-        (("мәшгул", "мәшгүл"), "mäşğül"),
+        (("үзмәшгулмәшгул",), "üzmäşğulmäşğul"),
+        (("үзмәшгул",), "üzmäşğul"),
+        (("үзмәшгүл",), "üzmäşğül"),
+        (("мәшгул",), "mäşğul"),
+        (("мәшгүл",), "mäşğül"),
         (("әүвәл",), "äüwäl"),
         (("зәук", "зәүк"), "zäwq"),
         (("саксаул",), "saqsaul"),
@@ -2026,9 +2030,6 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
             converted.append(_char_conversion(char, word, index, label))
         index += 1
     output = "".join(converted)
-    # A joined source form can contain the poetry stem after another word.
-    if "шигыр" in word:
-        output = output.replace("şiğır", "şiğer")
     if label == "N":
         output = _apply_native_lexical_conventions(word, output)
     if label == "RL":

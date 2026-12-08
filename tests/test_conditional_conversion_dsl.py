@@ -182,14 +182,14 @@ class ConditionalConversionDslTests(unittest.TestCase):
             "catchall",
         )
 
-    def test_figyl_stem_uses_the_reference_spelling(self) -> None:
+    def test_figyl_stem_preserves_written_vowels(self) -> None:
         cases = [
-            ("фигыль", "fiğel"),
-            ("фигыльләрдә", "fiğellärdä"),
-            ("фигыле", "fiğele"),
-            ("фигылъ", "fiğel"),
-            ("билфигыль", "bilfiğel"),
-            ("шөгыль-фигыль", "şöğıl-fiğel"),
+            ("фигыль", "fiğıl"),
+            ("фигыльләрдә", "fiğıllärdä"),
+            ("фигыле", "fiğıle"),
+            ("фигылъ", "fiğıl"),
+            ("билфигыль", "bilfiğıl"),
+            ("шөгыль-фигыль", "şöğıl-fiğıl"),
         ]
 
         for word, expected in cases:
@@ -201,13 +201,13 @@ class ConditionalConversionDslTests(unittest.TestCase):
         self.assertEqual(resolve_dsl(legacy), "fiğellärdä")
         self.assertEqual(resolve_dsl(legacy, {"FIGYL_STEM": "antat"}), "fiğıllärdä")
 
-    def test_shigyr_stem_uses_the_reference_spelling(self) -> None:
+    def test_shigyr_stem_preserves_written_vowels(self) -> None:
         cases = [
-            ("шигырь", "şiğer"),
-            ("шигыре", "şiğere"),
-            ("шигырънең", "şiğerneñ"),
-            ("шигырҗләренең", "şiğercläreneñ"),
-            ("шигырь-шигри", "şiğer-şiğri"),
+            ("шигырь", "şiğır"),
+            ("шигыре", "şiğıre"),
+            ("шигырънең", "şiğırneñ"),
+            ("шигырҗләренең", "şiğırcläreneñ"),
+            ("шигырь-шигри", "şiğır-şiğri"),
         ]
 
         for word, expected in cases:
@@ -219,13 +219,13 @@ class ConditionalConversionDslTests(unittest.TestCase):
         self.assertEqual(resolve_dsl(legacy), "şiğerlärdä")
         self.assertEqual(resolve_dsl(legacy, {"SHIGYR_STEM": "antat"}), "şiğırlärdä")
 
-    def test_paper_stem_uses_the_reference_spelling(self) -> None:
+    def test_paper_stem_preserves_written_vowels(self) -> None:
         cases = (
-            ("кәгазь", "qäğäz"),
-            ("кәгазъдә", "qäğäzdä"),
-            ("кагазләрен", "qäğäzlären"),
-            ("кагәздә", "qäğäzdä"),
-            ("кәгазь-каләм", "qäğäz-qaläm"),
+            ("кәгазь", "qäğaz"),
+            ("кәгазъдә", "qäğazdä"),
+            ("кагазләрен", "qağazlären"),
+            ("кагәздә", "qağäzdä"),
+            ("кәгазь-каләм", "qäğaz-qaläm"),
         )
         for word, expected in cases:
             with self.subTest(word=word):
@@ -236,13 +236,13 @@ class ConditionalConversionDslTests(unittest.TestCase):
         self.assertEqual(resolve_dsl(legacy), "qäğäzdä")
         self.assertEqual(resolve_dsl(legacy, {"KAGAZ_STEM": "antat"}), "käğazdä")
 
-    def test_mashgul_stem_uses_the_reference_spelling(self) -> None:
+    def test_mashgul_stem_preserves_written_vowels(self) -> None:
         cases = (
-            ("мәшгуль", "mäşğül"),
+            ("мәшгуль", "mäşğul"),
             ("мәшгүл", "mäşğül"),
-            ("мәшгульлек", "mäşğüllek"),
-            ("үзмәшгуль", "üzmäşğül"),
-            ("үзмәшгулмәшгульләр", "üzmäşğülmäşğüllär"),
+            ("мәшгульлек", "mäşğullek"),
+            ("үзмәшгуль", "üzmäşğul"),
+            ("үзмәшгулмәшгульләр", "üzmäşğulmäşğullär"),
         )
         for word, expected in cases:
             with self.subTest(word=word):

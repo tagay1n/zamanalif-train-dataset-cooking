@@ -36,7 +36,7 @@ DELIBERATELY_EXCLUDED_ANTAT_POLICIES = frozenset(
         ("мәсьәлә", 2066),
         ("җәмгыять", 1849),  # Dataset preserves ы as ı in this stem.
         ("җәмгыятьтәге", 7960),
-        ("кәгазе", 1001),  # The paper-word family follows the PDF stem qäğäz.
+        ("кәгазе", 1001),  # The paper-word family retains q and the written vowels.
         ("металл", 1765),  # Preserve the written лл, following the PDF stem metall.
         ("металлга", 3141),
         ("мөстәкыйльлеге", 6954),  # The reviewed stem takes suffixes without an apostrophe.
