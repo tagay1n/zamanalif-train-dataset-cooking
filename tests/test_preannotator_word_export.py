@@ -1439,6 +1439,17 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 with self.subTest(word=word, label=label):
                     self.assertEqual(convert_for_annotation_dsl(word, label), expected)
 
+    def test_section_33_yo_stems_with_written_endings(self) -> None:
+        for word, expected in {
+            "Самолетлар": "Samolyotlar",
+            "самолётларның": "samolyotlarnıñ",
+            "пулеметчик": "pulemyotçik",
+            "пулемётлар": "pulemyotlar",
+        }.items():
+            for label in ("RL", "N"):
+                with self.subTest(word=word, label=label):
+                    self.assertEqual(convert_for_annotation_dsl(word, label), expected)
+
     def test_printed_yo_after_russian_sibilants(self) -> None:
         for word, expected in {
             "щётка": "şçotka",
