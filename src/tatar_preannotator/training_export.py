@@ -124,8 +124,8 @@ REVIEWED_JOINED_CASE_FORMS = {
     "конДРАТЬЕВА": "konDRATYEVA",
     "ВАСИЛЬЕВСКАЯны": "VASİLYEVSKAYAnı",
     "УЛЬЯНОВның": "ULYANOVnıñ",
-    "ЕлАЗ": "ElAZ",
-    "ЕлАЗның": "ElAZnıñ",
+    "ЕлАЗ": "YelAZ",
+    "ЕлАЗның": "YelAZnıñ",
     "Бикафест": "Bikafest",
     "кВт": "kVt",
     "кВт-с": "kVt-s",
@@ -134,7 +134,7 @@ REVIEWED_JOINED_CASE_FORMS = {
     "МкВ": "MkV",
 }
 E_GLIDE_RE = re.compile(r"Y[EOI]")
-APPROVED_IDENTIFIER_CASE = {"Ц20": "Ts20"}
+APPROVED_IDENTIFIER_CASE = {"Ц20": "Ts20", "ЮНЕСКО": "YuNESKO", "ЮХИДИ": "YuXİDİ"}
 REVIEWED_MIXED_STEM_RE = re.compile(r"([^\w]*)КамАЗ([а-яёәөүҗңһ]*)([^\w]*)")
 UPPERCASE_PREFIX_LETTER_VARIANTS = {
     "А": "a", "Ә": "ä", "Б": "b", "В": "vw", "Г": "gğ", "Д": "d",
@@ -1024,7 +1024,7 @@ def _apply_source_case(source: str, target: str) -> str:
 
 
 def _approved_identifier_case(source: str, target: str) -> str | None:
-    """Preserve approved model casing without changing letters or separators."""
+    """Preserve approved identifier casing without changing letters or separators."""
     for original, rendered in APPROVED_IDENTIFIER_CASE.items():
         if source.count(original) != 1:
             continue

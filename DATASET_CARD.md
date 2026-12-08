@@ -195,7 +195,15 @@ Neighboring Cyrillic alphabets and older newspaper transcriptions sometimes use 
 
 ### Abbreviations, units, and symbols
 
-The abbreviated stem retains its case through suffixes, as in `КДУ → QDU` and `КДУның → QDUnıñ`. The expanded form determines the reading in language-dependent cases. `КАИ → QAİ` stands for Tatar *Qazan aviatsiä institutı*, while `КАИ → KAİ` stands for the Russian name. A documented Latin form can supply the stem, as in `ЮНЕСКОның → UNESCOnıñ` and `ЕлАЗ → ElAZ`. [Tatarstan heritage committee](https://okn.tatarstan.ru/tat/index.htm/news/2380336.htm)
+The abbreviated stem retains its case through suffixes, as in `КДУ → QDU` and `КДУның → QDUnıñ`. The expanded form determines the reading in language-dependent cases. `КАИ → QAİ` stands for Tatar *Qazan aviatsiä institutı*, while `КАИ → KAİ` stands for the Russian name. The reviewed bases below retain their spelling through inflection, as in `ЮНЕСКОның → YuNESKOnıñ` and `ЕГРИПка → YEGRİPqa`.
+
+| Cyrillic base | Zamanalif base | Basis |
+|---|---|---|
+| `ЕГИССО` | `YEGİSSO` | Russian administrative initialism with initial `YE` and dotted `İ`. |
+| `ЕГРИП` | `YEGRİP` | The same reading of Russian `Е` and `И`. |
+| `ЕлАЗ` | `YelAZ` | The dataset preserves written `Ел-` and uppercase `АЗ`. §89 gives `AlAZ` from *Alabuğa avtomobil zavodı*. |
+| `ЮНЕСКО` | `YuNESKO` | Printed in §88. |
+| `ЮХИДИ` | `YuXİDİ` | Printed in §88 from *yul xäräkäte iminlege däwlät inspeksiäse*. |
 
 For an initialism formed from a Tatar phrase, each expanded word supplies its first Latin letter. This gives one `Y` for a word beginning with `Е`, `Я`, or `Ю` when its Latin form starts with `y`. The expanded words also determine choices such as `k/q` and `g/ğ`. An initialism carried over in its Russian form uses Russian-loan letter mappings, including `Я → YA`, `Ю → YU`, and `Е → YE` where the Russian reading has the glide. Administrative identifiers follow the established forms below. For example, `КамгэсЗЯБ → KamgesZYAB` uses `YA` for the `Я` in *завод ячеистых бетонов*. [Naberezhnye Chelny business reporting](https://chelny-biz.ru/news/635324/)
 
@@ -224,7 +232,7 @@ Short forms retain source punctuation and spacing. `ю.к.к. → y.k.k.` abbrev
 
 | Rule | Examples |
 |---|---|
-| Initial `Е → E` in administrative identifiers | `ЕГИССО → EGISSO`, `ЕГИСТ → EGIST`, `ЕГРИП → EGRIP`, `ЕГРН → EGRN`, `ЕГРП → EGRP`, `ЕГРЮЛ → EGRUL`, `ЕПГУ → EPGU`, `ЕГИСТа → EGISTa`, `ЕГРИПка → EGRIPqa`. |
+| Other administrative identifiers with initial `Е` | The current export has `ЕГРН → EGRN`, `ЕГРП → EGRP`, `ЕГРЮЛ → EGRUL`, `ЕПГУ → EPGU`, and `ЕГИСТа → EGISTa`. These readings and the base of `ЕГИСТа` await review. |
 | `Ц → TS` in initialisms | `МФЦ → MFTS`, `ТЭЦ → TETS`, `ЦК → TSK`, `ЦКС → TSKS`, `ЦВР → TSVR`, `ВЦИК → VTSİK`, `ЦНИИгеолнеруд → TSNİİgeolnerud`, `ТатЦИК → TatTSİK`, `ЦОДны → TSODnı`, `МФЦга → MFTSğa`, `ЦКлары → TSKları`. The model identifier gives `Ц20 → Ts20`. |
 | Adjacent initials | Each initial contributes its letters, giving `ВЦСПС → VTSSPS`, `ВЦСПСның → VTSSPSnıñ`, `ЦСУ → TSSU`, `КЦСР → KTSSR`, `ЦСКА → TSSKA`, and `НТЦ → NTTS`. |
 | Units and contextual short forms | The expanded term gives `150 ц → 150 s` for centners, `50 Гц → 50 Gs` for hertz, and `ц/б → s/b` for cement concrete. Price labels use the initial of `цена → sena`, giving `Сбц → Sbs` and `РЦ → RS`. |

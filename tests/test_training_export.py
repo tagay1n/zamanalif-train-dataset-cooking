@@ -917,17 +917,19 @@ class TrainingExportTests(unittest.TestCase):
 
     def test_reviewed_initialisms_keep_stem_case_and_suffixes(self) -> None:
         forms = (
-            ("ЕГРИП", "EGRIP"),
-            ("ЕГРИПка", "EGRIPqa"),
-            ("ЕГРИПКА", "EGRIPQA"),
+            ("ЕГИССОга", "YEGİSSOğa"),
+            ("ЮХИДИ", "YuXİDİ"),
+            ("ЕГРИП", "YEGRİP"),
+            ("ЕГРИПка", "YEGRİPqa"),
+            ("ЕГРИПКА", "YEGRİPQA"),
             ("ЕГРП-да", "EGRP-da"),
             ("ЕГРЮЛГА", "EGRULĞA"),
             ("ЕГРЮЛдан", "EGRULdan"),
             ("ЕПГУда", "EPGUda"),
-            ("ЕлАЗ", "ElAZ"),
-            ("ЕлАЗның", "ElAZnıñ"),
-            ("ЮНЕСКО", "UNESCO"),
-            ("ЮНЕСКОның", "UNESCOnıñ"),
+            ("ЕлАЗ", "YelAZ"),
+            ("ЕлАЗның", "YelAZnıñ"),
+            ("ЮНЕСКО", "YuNESKO"),
+            ("ЮНЕСКОның", "YuNESKOnıñ"),
         )
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
@@ -938,16 +940,18 @@ class TrainingExportTests(unittest.TestCase):
                 "tokens": [{"text": word, "label": "RL"} for word, _ in forms],
             }])
             for word, spelling in (
-                ("егрип", "EGRIP"),
-                ("егрипка", "EGRIPqa"),
+                ("егиссога", "YEGİSSOğa"),
+                ("юхиди", "YuXİDİ"),
+                ("егрип", "YEGRİP"),
+                ("егрипка", "YEGRİPqa"),
                 ("егрп-да", "EGRP-da"),
                 ("егрюлга", "EGRULğa"),
                 ("егрюлдан", "EGRULdan"),
                 ("епгуда", "EPGUda"),
-                ("елаз", "elaz"),
-                ("елазның", "elaznıñ"),
-                ("юнеско", "UNESCO"),
-                ("юнесконың", "UNESCOnıñ"),
+                ("елаз", "yelaz"),
+                ("елазның", "yelaznıñ"),
+                ("юнеско", "YuNESKO"),
+                ("юнесконың", "YuNESKOnıñ"),
             ):
                 save_reviewed_word(database, word, spelling, "RL")
             output = root / "train.jsonl"
