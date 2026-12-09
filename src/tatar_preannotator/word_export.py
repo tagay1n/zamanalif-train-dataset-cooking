@@ -1093,6 +1093,11 @@ def eligible_project_words(
     }
 
 
+REVIEWED_SHIP_FORMS = frozenset({
+    "кораб", "корабла-рын", "кораблар", "корабларын", "корабларына", "корабны", "корабын",
+})
+
+
 def convert_for_annotation(word: str, label: str) -> str:
     """Convert one normalized word using the branch implied by Gemini label."""
     label = label.strip()
@@ -1103,6 +1108,9 @@ def convert_for_annotation(word: str, label: str) -> str:
         converted = _best_effort_unknown(word)
     else:
         converted = _convert_known_label(word, label)
+    # The noun кораб shares its first letters with forms of the verb кору.
+    if word in REVIEWED_SHIP_FORMS and converted.startswith("qorab"):
+        converted = "k" + converted[1:]
     converted = compact_stem_iya(word, converted)
     converted = UNDOTTED_YO_READINGS.get((word, converted), converted)
     converted = reviewed_russian_ending(word, converted)
@@ -2010,6 +2018,10 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
     # Use reviewed stems before converting the written endings.
     for prefixes, latin_stem in (
         (("гыйнвар",), "ğinwar"),
+        (("камзул",), "kamzul"),
+        (("карават",), "karawat"),
+        (("якшәмбе",), "yäkşämbe"),
+        (("мияубикә",), "miyawbikä"),
         (("иҗтимагый",), "ictimağıy"),
         (("мөстәкыйл",), "möstäqıyl"),
         (("кәгаз",), "qäğaz"),

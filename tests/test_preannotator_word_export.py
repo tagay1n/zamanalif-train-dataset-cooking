@@ -1883,7 +1883,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_miyaw_lexical_override_respects_mixed_word_vowels(self) -> None:
         cases = [
-            ("мияубикә", "miyäwbikä"),
+            ("мияубикә", "miyawbikä"),
             ("мияулап", "miyäwlap"),
             ("мияуларга", "miyäwlarğa"),
             ("мияулау", "miyäwlaw"),
@@ -1893,6 +1893,15 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation(word, "N"), expected)
                 self.assertEqual(convert_for_annotation_dsl(word, "N"), expected)
+
+    def test_printed_stems_across_inflections(self) -> None:
+        for word, label, expected in (
+            ("камзуллар", "RL", "kamzullar"), ("караватта", "RL", "karawatta"),
+            ("якшәмбедән", "N", "yäkşämbedän"), ("Кораб", "N", "Korab"),
+            ("корабла-рын", "N", "korabla-rın"), ("корабыз", "N", "qorabız"),
+        ):
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, label), expected)
 
     def test_miyaw_stem_rule_does_not_rewrite_other_iya_u_words(self) -> None:
         self.assertEqual(
