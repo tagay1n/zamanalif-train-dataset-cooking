@@ -1966,6 +1966,8 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         return "molodyoj"
     if word in ("молодежная", "молодежный", "молодежи"):
         word = word.replace("деж", "дёж")
+    if word in ("казенный", "казенно"):
+        word = word.replace("зен", "зён")
     if word in ("зеленая", "зеленый"):
         word = word.replace("лен", "лён")
     if word in ("озелененные", "озеленённые"):

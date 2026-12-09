@@ -1502,6 +1502,15 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_kazyonny_preserves_the_printed_compound_ending(self) -> None:
+        for word, expected in {
+            "казенный": "kazyonnıy",
+            "казенно-либераль": "kazyonno-liberalʼ",
+            "казенный-либераль": "kazyonnıy-liberalʼ",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_kozyryok_stem_with_tatar_endings(self) -> None:
         for word, expected in {
             "козырек": "kozıryok",
