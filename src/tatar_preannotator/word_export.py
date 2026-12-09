@@ -237,6 +237,9 @@ BORROWED_COMPOUND_STEMS = (
     "словаки", "телевидени", "телекоммуникаци", "терапевт", "фабрик",
     "фестивал", "шовинизм", "шовинист", "штурмовик",
 )
+# These reviewed Tatar forms also occur inside otherwise loan-labeled compounds.
+TATAR_COMPOUND_FORMS = frozenset({"гыйльми", "караш", "уку", "урынга", "чыгу", "чыгыш", "югары"})
+
 FAMILY_DIVERGENCE_RISK_LETTERS = (
     frozenset(CONDITIONAL_LETTERS) | RL_REVIEW_LETTERS
 )
@@ -2946,8 +2949,9 @@ def _split_report(
 
 
 def _guess_hyphen_part_label(part: str, parent_label: str) -> str:
-    if parent_label == "RL" and part.casefold().startswith(BORROWED_COMPOUND_STEMS):
+    folded = part.casefold()
+    if parent_label == "RL" and folded.startswith(BORROWED_COMPOUND_STEMS):
         return "RL"
-    if any(char in TATAR_SPECIFIC_PART_LETTERS for char in part.casefold()):
+    if folded in TATAR_COMPOUND_FORMS or any(char in TATAR_SPECIFIC_PART_LETTERS for char in folded):
         return "N"
     return parent_label
