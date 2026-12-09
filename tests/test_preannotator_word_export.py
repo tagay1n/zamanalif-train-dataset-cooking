@@ -1469,6 +1469,16 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_youth_noun_and_adjective_with_unprinted_yo(self) -> None:
+        for word, expected in {
+            "молодежь": "molodyoj",
+            "молодежи": "molodyoji",
+            "Молодежная": "Molodyojnaya",
+            "Молодежный": "Molodyojnıy",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_partner_stem_with_tatar_endings(self) -> None:
         for word, expected in {
             "партнер": "partnyor",
