@@ -2057,6 +2057,17 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Group 88 reviewed signs and name readings.
+    ("sent_000268", 20, "Мавәраэннәһер"): {"Mawäraʼennäher"},
+    ("sent_000792", 34, "Мавәраәннәһердә"): {"Mawäraʼännäherdä"},
+    ("sent_001018", 8, "Мәварәэ"): {"Mäwaräʼe"},
+    ("sent_003491", 19, "Мәварәэннәһер"): {"Mäwaräʼennäher"},
+    ("sent_003491", 46, "Мәварәэннәһердә"): {"Mäwaräʼennäherdä"},
+    ("sent_004087", 20, "Мәвараэннәһәрдәге"): {"Mäwaraʼennähärdäge"},
+    ("sent_008953", 23, "Киньябулатовның"): {"Kinyäbulatovnıñ"},
+    ("sent_009756", 13, "Мәвараэннәһердә"): {"Mäwaraʼennäherdä"},
+    ("sent_009838", 35, "Аквильяновка"): {"Akvilʼyanovqa"},
+    ("sent_013109", 8, "Мәварәэннәһер"): {"Mäwaräʼennäher"},
     # Group 87 readings verified for these specific people, places and senses.
     ("sent_000216", 28, "Чернышев"): {"Çernışov"},
     ("sent_000489", 12, "Березово"): {"Beryozovo"},
