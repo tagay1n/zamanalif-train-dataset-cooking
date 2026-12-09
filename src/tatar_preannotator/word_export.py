@@ -2216,6 +2216,13 @@ SHORT_LOAN_DATIVE_STEMS = frozenset({
 })
 
 
+# Retain the suffix reading when another ending follows the reviewed locative or verb.
+REVIEWED_BACK_LOCATIVES = frozenset({"заводында", "планда", "флотта", "цехта", "штатта"})
+REVIEWED_BACK_VERB_STEMS = frozenset({
+    "ачыл", "демонтажла", "планлаштыр", "формалаштыр", "характерла",
+})
+
+
 # Only these verified lexical prefixes identify hamza. Ordinary э/ь/ъ do not.
 # The loanword branch already preserves ь/ъ in the last four families.
 NATIVE_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
@@ -2477,6 +2484,10 @@ def _loanword_suffix_gk_conversion(char: str, word: str, index: int) -> str:
         "ләргә",
     } and len(prefix) >= 5:
         return "ğ" if suffix in {"га", "ларга"} else "g"
+    if suffix.startswith("гы") and prefix in REVIEWED_BACK_LOCATIVES:
+        return "ğ"
+    if suffix.startswith(("ган", "гач")) and prefix in REVIEWED_BACK_VERB_STEMS:
+        return "ğ"
     if suffix.startswith("гы") and prefix + "к" in LOANS_WITH_LYQ_SUFFIX:
         return "ğ"
     if suffix == "гын" and word[:index + 1] in LOAN_STEMS_ENDING_IN_G:
