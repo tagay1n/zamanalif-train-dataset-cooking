@@ -1531,6 +1531,7 @@ class TrainingExportTests(unittest.TestCase):
             ("Цирк", "N", None, "Sirk"),
             ("отчёт", "RL", None, "otçot"),
             ("счётка", "RL", "sçotqa", "sçotqa"),
+            ("зачет-ларга", "RL", "zaçot-larğa", "zaçot-larğa"),
             ("Як", "N", "yaq", "Yaq"),
             ("Ял", "N", "al", "Al"),
             ("Ерзя", "RL", "erz{{YA|ya=ya|ya_front=yä|a=a|ae=ä}}", "Erzä"),
