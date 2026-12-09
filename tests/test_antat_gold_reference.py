@@ -43,8 +43,6 @@ DELIBERATELY_EXCLUDED_ANTAT_POLICIES = frozenset(
         ("мөстәкыйльлеге", 6954),  # The reviewed stem takes suffixes without an apostrophe.
         ("мөстәкыйльлек", 4675),
         ("әүвәл", 840),  # Preserve the written ү as ü.
-        ("ателье", 8236),  # Reviewed loanwords carry the separating glide alone.
-        ("печенье", 940),
         ("премьер-министр", 6513),
         ("барьер", 757),  # Reviewed рье families use the glide alone.
         ("карьер", 1416),

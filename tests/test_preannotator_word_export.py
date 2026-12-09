@@ -1388,7 +1388,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
         self.assertEqual(convert_for_annotation_dsl("коньяк", "RL"), "konʼyak")
         self.assertEqual(convert_for_annotation_dsl("тальян", "RL"), "talʼyan")
         self.assertEqual(convert_for_annotation_dsl("объективлык", "RL"), "obyektivlıq")
-        self.assertEqual(convert_for_annotation_dsl("ателье", "RL"), "atelye")
+        self.assertEqual(convert_for_annotation_dsl("ателье", "RL"), "atelʼye")
         cases = {
             "батальон": "batalʼon",
             "павильон": "pavilʼon",
@@ -1419,10 +1419,10 @@ class PreannotatorWordExportTests(unittest.TestCase):
     def test_russian_sign_e_is_deterministic_in_every_context(self) -> None:
         cases = {
             "пьеса": "pyesa",
-            "ателье": "atelye",
+            "ателье": "atelʼye",
             "барьер": "baryer",
             "премьер": "premyer",
-            "печенье": "peçenye",
+            "печенье": "peçenʼye",
             "статья": "statya",
             "статьёй": "statyoy",
             "объект": "obyekt",

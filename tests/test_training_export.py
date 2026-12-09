@@ -865,7 +865,10 @@ class TrainingExportTests(unittest.TestCase):
 
     def test_reviewed_names_preserve_glides_and_marked_softness(self) -> None:
         forms = (
-            ("Илья", "ilya", "İlya"),
+            ("Илья", "ilʼya", "İlʼya"),
+            ("пгтВасильево", "pgtvasilʼyevo", "pgtVasilʼyevo"),
+            ("ВАСИЛЬЕВСКАЯны", "vasilʼyevskayanı", "VASİLʼYEVSKAYAnı"),
+            ("УЛЬЯНОВның", "ulʼyanovnıñ", "ULʼYANOVnıñ"),
             ("Массильи", "massilyi", "Massilyi"),
             ("Тассиньи", "tassinyi", "Tassinyi"),
             ("Мундиньо", "mundinyo", "Mundinyo"),
