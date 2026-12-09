@@ -1958,6 +1958,8 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         return "sçottağı"
     if word in ("березовая", "березовый", "березовские", "березовскийдан", "березовканы"):
         word = word.replace("рез", "рёз")
+    if word in ("кишинев", "кишинёв"):
+        return "kişinyov"
     if word in ("орелга", "орёлга"):
         return "oryolğa"
     if word in ("орел", "орелдан"):

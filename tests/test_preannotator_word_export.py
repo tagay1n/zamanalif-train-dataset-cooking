@@ -1502,6 +1502,16 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_kishinyov_city_name_and_hyphenated_form(self) -> None:
+        for word, expected in {
+            "Кишинев": "Kişinyov",
+            "Кишинёв": "Kişinyov",
+            "яссы-кишинев": "yassı-kişinyov",
+        }.items():
+            for label in ("N", "RL"):
+                with self.subTest(word=word, label=label):
+                    self.assertEqual(convert_for_annotation_dsl(word, label), expected)
+
     def test_kazyonny_preserves_the_printed_compound_ending(self) -> None:
         for word, expected in {
             "казенный": "kazyonnıy",
