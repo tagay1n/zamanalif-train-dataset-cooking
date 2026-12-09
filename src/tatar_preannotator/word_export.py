@@ -1944,6 +1944,9 @@ def _convert_known_label(word: str, label: str) -> str:
 
 
 def _convert_known_label_without_hyphen(word: str, label: str) -> str:
+    if word in {"пугачев", "пугачева", "пугачевның", "чебышев"}:
+        # The reviewed surnames have stressed ё in these forms.
+        word = word.replace("чев", "чёв").replace("шев", "шёв")
     # Russian derivatives such as счетовой need a separate stress decision.
     if word.startswith(("счет", "субсчет")):
         prefix, _, ending = word.partition("счет")
