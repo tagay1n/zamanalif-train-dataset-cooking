@@ -267,7 +267,8 @@ For an initialism formed from a Tatar phrase, each expanded word supplies its fi
 |---|---|---|
 | `ГТХКһәмЯКТИК` | emergency and fire-safety commission abbreviations joined by `һәм` | `ĞTXKhämYQTİK` |
 | `КҖП` | күптармаклы җитештерү предприятиесе | `KCP` |
-| `КККны` | каты коммуналь калдыклар | `QKQnı` |
+| `КИЭП` | Кабул итү эвакуация пункты | `QİEP` |
+| `ККК` | каты коммуналь калдыклар | `QKQ` |
 | `КУУГ` | коммуникатив универсаль уку гамәлләре | `KUUĞ` |
 | `КФУ` | Казан федераль университеты | `QFU`, from `Qazan`, as in `КФУның → QFUnıñ`. |
 | `КФУ` | күпфункцияле үзәк, printed with final `У` | `KFU`, from `küp`, with `U` for the written `У`. |
@@ -282,7 +283,8 @@ For an initialism formed from a Tatar phrase, each expanded word supplies its fi
 | `ЭЯСС` | likely эшче яшьләрнең социалистик союзы | `EYSS` |
 | `ЮВЛдан` | югары вольтлы линия | `YVLdan` |
 | `ЮЙК` | юл йөрү кагыйдәләре | `YYQ` |
-| `ЯАҖнә` | ябык акционерлык җәмгыяте | `YACnä` |
+| `ЯАЖ` | ябык акционерлык җәмгыяте, printed with final `Ж` | `YAJ` |
+| `ЯАҖ` | ябык акционерлык җәмгыяте | `YAC` |
 | `ЯККШӘ` | яшелчәчелек коммерциягә карамаган ширкәт әгъзасы | `YKQŞÄ` |
 | `ЯҮМР` | Яшел Үзән муниципаль районы | `YÜMR` |
 
