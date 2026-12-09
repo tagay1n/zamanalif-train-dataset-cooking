@@ -1479,6 +1479,18 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_reviewed_beryozov_names_and_endings(self) -> None:
+        for word, expected in {
+            "Березовая": "Beryozovaya",
+            "Березовый": "Beryozovıy",
+            "Березовские": "Beryozovskie",
+            "Березовскийдан": "Beryozovskiydan",
+            "Березовканы": "Beryozovkanı",
+            "Березово": "Berezovo",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_oryol_place_name_and_tatar_case_endings(self) -> None:
         for word, expected in {
             "Орел": "Oryol",
