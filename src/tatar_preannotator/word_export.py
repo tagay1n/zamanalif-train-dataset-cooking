@@ -2248,7 +2248,13 @@ NATIVE_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
 )
 
 
-NATIVE_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = NATIVE_HAMZA_PREFIX_REPLACEMENTS + (
+# Section 39(a) prints qiämät. The Academy dictionary records kinayä.
+REVIEWED_NATIVE_YA_PREFIXES = (
+    ("кыямәт", "qıyamät", "qiämät"),
+    ("киная", "kinaya", "kinayä"),
+)
+
+NATIVE_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = NATIVE_HAMZA_PREFIX_REPLACEMENTS + REVIEWED_NATIVE_YA_PREFIXES + (
     ("аек", "ayık", "ayıq"),
     ("беркай", "berkay", "berqay"),
     ("беркая", "berkaya", "berqaya"),
@@ -2284,7 +2290,6 @@ NATIVE_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = NATIVE_HAMZA_PREF
     ("игътибар", "iğtibar", "iğtibar"),
     ("каек", "qayık", "qayıq"),
     ("каракүл", "qaraqül", "qarakül"),
-    ("киная", "kinaya", "kinayä"),
     ("кыек", "qıyık", "qıyıq"),
     ("лаек", "layık", "layıq"),
     ("мыек", "mıyık", "mıyıq"),
@@ -2358,9 +2363,12 @@ NATIVE_FRAGMENT_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
 def _allows_native_lexical_replacement(
     word: str, rule: tuple[str, str, str],
 ) -> bool:
-    """Keep mixed-word vowels, while preserving verified hamza conventions."""
-    if (vowel_harmony_class(word) != "mixed_front_back"
-            or rule in NATIVE_HAMZA_PREFIX_REPLACEMENTS):
+    """Keep mixed-word vowels except in reviewed hamza and я spellings."""
+    if (
+        vowel_harmony_class(word) != "mixed_front_back"
+        or rule in NATIVE_HAMZA_PREFIX_REPLACEMENTS
+        or rule in REVIEWED_NATIVE_YA_PREFIXES
+    ):
         return True
     vowels = frozenset("aeiouäöüı")
     return (

@@ -1329,9 +1329,13 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_ya_stems_preserve_mixed_word_vowels(self) -> None:
         cases = [
-            ("киная", 'kinaya'),
-            ("кинаяле", 'kinayale'),
-            ("кинаяләп", "kinayaläp"),
+            ("киная", "kinayä"),
+            ("кинаяле", "kinayäle"),
+            ("кинаяләп", "kinayäläp"),
+            ("кинаяләрен", "kinayälären"),
+            ("кыямәт", "qiämät"),
+            ("Кыямәткә", "Qiämätkä"),
+            ("Кыямәттә", "Qiämättä"),
             ("кыяфәт", "qıyäfät"),
             ("кыяфәте", "qıyäfäte"),
             ("кыяфәтле", "qıyäfätle"),

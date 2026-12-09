@@ -151,6 +151,8 @@ A Russian loan stem can keep `ya` before a front-vowel Tatar suffix, as in `ст
 
 #### я in Arabic and Persian loans
 
+The dataset follows the printed spelling in §39(a) for `кыямәт → qiämät`, including `Кыямәткә → Qiämätkä`. For `киная` in the sense “allusion”, the Academy dictionary gives `kinayä` and `кинаяләп → kinayäläp`. Inflected forms retain that stem, as in `кинаяләр → kinayälär`. [Academy dictionary entries for ALLUDE and ALLUSION](tests/antat_gold_reference_cases.py#L3217)
+
 A front vowel without a glide in the Tatar reading gives `ä`. The draft gives general sound-based guidance (§§2, 20, 33, 39). Actual readings vary by family, as in `инкяр → inqär` and `сәяхәт → säyäxät`. Both `kä` and `qä` occur, depending on the consonant. The rest of the stem and its endings stay visible.
 
 | Pattern | Corpus examples |

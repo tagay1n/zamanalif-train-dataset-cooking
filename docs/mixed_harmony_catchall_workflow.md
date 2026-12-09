@@ -32,9 +32,10 @@ family members:
 - Keep written `а -> a` in reviewed mixed-vowel forms, including the
   `мәгариф`, `гаскәр`, `сәнгать`, and `җәмәгать` examples.
 - Retain reviewed `yä` choices in the `кыяфәт`, `җинаять`, `шикаять`,
-  `риваять`, `хыянәт`, `кыямәт`, and `җәмгыят` families. The latter retains
+  `риваять`, `хыянәт`, and `җәмгыят` families. The latter retains
   dotless `ı`: `cämğıyät`. These approvals coexist with the current automatic
   mixed-vowel policy; they do not authorize a blanket `я -> yä` replacement.
+- The кыямәт family follows §39(a) in `кыямәт → qiämät`. The киная family follows the Academy reading `киная → kinayä`.
 - Use reviewed `гаеп -> ğayep` and `гает -> ğayet` spellings without changing
   the general `ае -> ayı` rule used by words such as `аерым -> ayırım`.
 - Preserve compound components in `җидееллык -> cideyıllıq`,
