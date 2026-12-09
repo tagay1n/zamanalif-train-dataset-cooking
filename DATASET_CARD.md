@@ -173,7 +173,7 @@ The glide alone is sufficient for reviewed `рье` families such as `барье
 
 #### Reviewed hamza spellings
 
-Hamza is a glottal stop that can be difficult to hear in everyday speech. Cyrillic can represent it with `э`, `ь`, or `ъ`, which also serve other purposes. We use `ʼ` for reviewed stems supported by the draft (§35), historical attestations, or the original Arabic. Once established, the mark carries through inflections.
+Hamza is a glottal stop that can be difficult to hear in everyday speech. Cyrillic can represent it with `э`, `ь`, or `ъ`, which also serve other purposes. We use `ʼ` for reviewed stems supported by the draft (§35), historical attestations, or the original Arabic. Once established, the mark carries through inflections. The reviewed `мәсәләләрне → mäsʼälälärne` has the same “issues” stem as `мәсьәләләрне → mäsʼälälärne`, including when the source omits ь. Both members of `мөэмин-мөэминә → möʼmin-möʼminä` retain the hamza.
 
 | Family | Forms |
 |---|---|
