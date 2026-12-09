@@ -2209,6 +2209,13 @@ LOANS_WITH_LYQ_SUFFIX = frozenset({
 })
 
 
+# These short loan stems also take the Tatar dative -га.
+SHORT_LOAN_DATIVE_STEMS = frozenset({
+    "анна", "асср", "бюро", "вена", "газ", "дан", "еней", "июль", "м.", "мау",
+    "метр", "найм", "пеня", "раса", "эра", "юм", "юфен",
+})
+
+
 # Only these verified lexical prefixes identify hamza. Ordinary э/ь/ъ do not.
 # The loanword branch already preserves ь/ъ in the last four families.
 NATIVE_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
@@ -2461,6 +2468,8 @@ def _loanword_suffix_gk_conversion(char: str, word: str, index: int) -> str:
     if char == "г" and word == "тревога":
         # The final -га belongs to the Russian noun.
         return "g"
+    if suffix == "га" and prefix in SHORT_LOAN_DATIVE_STEMS:
+        return "ğ"
     if char == "г" and suffix in {
         "га",
         "гә",

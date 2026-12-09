@@ -63,7 +63,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "автохуҗалыкларны": {"avtoxucalıqlarnı"},
     "автохуҗалыкларның": {"avtoxucalıqlarnıñ"},
     "агач-кустарниковая": {"ağaç-kustarnikovaya"},
-    "агитаторларга-лекторларга": {"agitatorlarga-lektorlarğa"},
+    "агитаторларга-лекторларга": {"agitatorlarğa-lektorlarğa"},
     "агросәнагать": {"agrosänağat"},
     "агросәнәгать": {"agrosänäğat"},
     "агротехник-туфракны": {"agrotexnik-tufraqnı"},
@@ -951,7 +951,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "коноплев": {"Konoplyov"},
     "красноперов": {"Krasnopyorov"},
     "куеда": {"Kuyeda"},
-    "курганга": {"kurganga"},
+    "курганга": {"kurganğa"},
     "кхф": {"KHF"},
     "күз-яшъ": {"küz-yäş"},
     "мастерскоен": {"masterskoyın"},
@@ -1155,7 +1155,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "сентябрь-октябрь": {"sentäbr-oktäbr"},
     "февраль-октябрь": {"fevralʼ-oktäbr"},
     # Keep the written endings in these reviewed July forms.
-    "июльга": {"iyülga"},
+    "июльга": {"iyülğa"},
     "июльго": {"iyülgo"},
     "июлендәге152-фз": {"iyülendäge152-fz"},
     # Reviewed June forms use iyün and retain their written endings.
