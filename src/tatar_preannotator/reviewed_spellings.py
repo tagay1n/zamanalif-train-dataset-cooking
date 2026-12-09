@@ -2120,6 +2120,7 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_024356", 8, "Чертово"): {"Çortovo"},
     ("sent_026879", 8, "Чертово"): {"Çortovo"},
     ("sent_013883", 21, "ЕС"): {"YS"},
+    ("sent_024435", 1, "ЕС"): {"YS"},
     **{key: {target} for key, target in CONTEXTUAL_YO_READINGS.items()},
     # Undotted ё in Russian pronouns in these quotations.
     ("sent_003331", 14, "Все"): {"Vsyo"},

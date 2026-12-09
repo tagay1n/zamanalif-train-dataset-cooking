@@ -289,7 +289,7 @@ For an initialism formed from a Tatar phrase, each expanded word supplies its fi
 | `ГАЖ` | гавами акционерлык җәмгыяте, printed with final `Ж` | `ĞAJ` |
 | `ГАҖ` | гавами акционерлык җәмгыяте | `ĞAC` |
 | `ГТХКһәмЯКТИК` | emergency and fire-safety commission abbreviations joined by `һәм` | `ĞTXKhämYQTİK` |
-| `ЕС` | Европа Советы in the Congress of Local and Regional Authorities passage | `YS` |
+| `ЕС` | Европа Советы in the Congress of Local and Regional Authorities passage and Европа Союзы in the Russia–EU plenary title | `YS` |
 | `КҖП` | күптармаклы җитештерү предприятиесе | `KCP` |
 | `КИЭП` | Кабул итү эвакуация пункты | `QİEP` |
 | `ККК` | каты коммуналь калдыклар | `QKQ` |
