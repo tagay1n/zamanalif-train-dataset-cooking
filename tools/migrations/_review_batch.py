@@ -60,7 +60,7 @@ def add_word_reviews(path, reviewed_forms, *, origin):
     ))
 
 
-def store_word_reviews(path, reviewed_forms, *, contextual_reviews=()):
+def store_word_reviews(path, reviewed_forms, *, contextual_reviews=(), superseded_derivations=()):
     """Apply reviewed word spellings if each token and its previous review match."""
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as db, db:
         db.execute("begin immediate")
@@ -109,4 +109,13 @@ def store_word_reviews(path, reviewed_forms, *, contextual_reviews=()):
                 (origin, spelling, now, *key),
             )
             changed += 1
+        for word, source in superseded_derivations:
+            previous = db.execute(
+                "select source_word from reviewed_word_derivations where normalized_word=?", (word,)
+            ).fetchone()
+            if previous is None:
+                continue
+            if previous != (source,):
+                raise ValueError(f"Conflicting family derivation for {word}.")
+            db.execute("delete from reviewed_word_derivations where normalized_word=?", (word,))
         return changed

@@ -243,6 +243,7 @@ The abbreviated stem retains its case through suffixes, as in `КДУ → QDU` a
 | `ЕГИССО` | `YEGİSSO` | Russian administrative initialism with initial `YE` and dotted `İ`. |
 | `ЕГРИП` | `YEGRİP` | The same reading of Russian `Е` and `И`. |
 | `ЕлАЗ` | `YelAZ` | The dataset preserves written `Ел-` and uppercase `АЗ`. §89 gives `AlAZ` from *Alabuğa avtomobil zavodı*. |
+| `КПСС` | `KPSS` | The Russian initials of *Коммунистическая партия Советского Союза* retain `K` before a Tatar suffix. |
 | `ЮНЕСКО` | `YuNESKO` | Printed in §88. |
 | `ЮХИДИ` | `YuXİDİ` | Printed in §88 from *yul xäräkäte iminlege däwlät inspeksiäse*. |
 

@@ -231,8 +231,9 @@ TATAR_SPECIFIC_PART_LETTERS = frozenset("әөүҗңһ")
 
 # Borrowed components retain their stem consonants with Tatar endings (§§19, 30, 84).
 BORROWED_COMPOUND_STEMS = (
-    "актив", "бактери", "демократ", "держав", "дискусси", "капитализм",
-    "коммуникаци", "коммунист", "конференц", "коррекц", "күпфункци", "марксизм",
+    "актив", "бактери", "большев", "демагог", "демократ", "держав", "дискусси", "капитализм",
+    "иллюстр", "коммуникаци", "коммунист", "конференц", "коррекц", "кпсс",
+    "күпфункци", "марксизм", "меньшев",
     "словаки", "телевидени", "телекоммуникаци", "терапевт", "фабрик",
     "фестивал", "шовинизм", "шовинист", "штурмовик",
 )
@@ -2447,6 +2448,9 @@ def _loanword_conditional_char(char: str, word: str, index: int) -> str:
 def _loanword_suffix_gk_conversion(char: str, word: str, index: int) -> str:
     suffix = word[index:]
     prefix = word[:index]
+    if char == "г" and word == "тревога":
+        # The final -га belongs to the Russian noun.
+        return "g"
     if char == "г" and suffix in {
         "га",
         "гә",

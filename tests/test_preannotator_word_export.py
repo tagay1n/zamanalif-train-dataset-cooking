@@ -933,6 +933,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_loanword_stems_with_tatar_suffixes_use_suffix_gk(self) -> None:
         cases = [
+            ("тревога", "trevoga"),
             ("мониторингын", "monitoringın"),
             ("табиб-стоматологын", "tabib-stomatologın"),
             ("авторлыгын", "avtorlığın"),
@@ -962,6 +963,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_hyphenated_loanwords_guess_native_tatar_parts(self) -> None:
         cases = [
+            ("рәсем-иллюстрацияләре", "räsem-illyustratsiäläre"),
             ("активның-партия", "aktivnıñ-partiä"),
             ("мәгълүмати-телекоммуникацияләр", "mäğlümati-telekommunikatsiälär"),
             ("радио-телевидениедә", "radio-televideniedä"),
