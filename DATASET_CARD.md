@@ -269,7 +269,9 @@ For an initialism formed from a Tatar phrase, each expanded word supplies its fi
 | `КҖП` | күптармаклы җитештерү предприятиесе | `KCP` |
 | `КККны` | каты коммуналь калдыклар | `QKQnı` |
 | `КУУГ` | коммуникатив универсаль уку гамәлләре | `KUUĞ` |
-| `КФҮга` | күпфункцияле үзәк | `KFÜğa` |
+| `КФУ` | Казан федераль университеты | `QFU`, from `Qazan`, as in `КФУның → QFUnıñ`. |
+| `КФУ` | күпфункцияле үзәк, printed with final `У` | `KFU`, from `küp`, with `U` for the written `У`. |
+| `КФҮ` | күпфункцияле үзәк | `KFÜ`, as in `КФҮга → KFÜğa`. |
 | `КХР`, `КХРның` | Кытай Халык Республикасы | `QXR`, `QXRnıñ` |
 | `СЮКБОларда` | социаль юнәлешле коммерциячел булмаган оешмалар | `SYKBOlarda` |
 | `ТАКШ` | Төньяк Америка Кушма Штатлары, a historical abbreviation for the United States | `TAQŞ` |
