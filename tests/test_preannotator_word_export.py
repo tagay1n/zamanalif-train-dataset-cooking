@@ -1449,6 +1449,17 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_honour_stem_with_tatar_and_russian_endings(self) -> None:
+        for word, expected in {
+            "Почет": "Poçot",
+            "почетлы": "poçotlı",
+            "Почётлы": "Poçotlı",
+            "почетный": "poçotnıy",
+            "Почетного": "Poçotnogo",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_report_stem_with_written_endings(self) -> None:
         for word, expected in {
             "Отчет": "Otçot",

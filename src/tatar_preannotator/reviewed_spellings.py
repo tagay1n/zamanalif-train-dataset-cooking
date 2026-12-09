@@ -568,7 +568,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "поселка": {"posyolka"},
     "поселкасы": {"posyolkası"},
     "поселкы": {"posyolkı"},
-    "почетного": {"Poçyotnogo"},
+    "почетного": {"Poçotnogo"},
     "приведенная": {"privedyonnaya"},
     "приведенные": {"privedyonnıye"},
     "прическа": {"priçyoska"},
