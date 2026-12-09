@@ -15,6 +15,7 @@ from typing import TYPE_CHECKING, Any, Iterable
 
 from .family_spellings import family_member_zamanalif
 from .reviewed_yo import UNDOTTED_YO_READINGS
+from .russian_endings import reviewed_russian_ending
 from .loan_suffixes import REDUCED_LOAN_INFLECTIONS
 from .review_variants import (
     AnnotationVariant,
@@ -1091,6 +1092,7 @@ def convert_for_annotation(word: str, label: str) -> str:
         converted = _convert_known_label(word, label)
     converted = compact_stem_iya(word, converted)
     converted = UNDOTTED_YO_READINGS.get((word, converted), converted)
+    converted = reviewed_russian_ending(word, converted)
     if source_is_upper:
         converted = converted.upper()
     elif source_is_title and converted:
