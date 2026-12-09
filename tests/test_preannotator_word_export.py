@@ -933,6 +933,8 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_loanword_stems_with_tatar_suffixes_use_suffix_gk(self) -> None:
         cases = [
+            ("мониторингын", "monitoringın"),
+            ("табиб-стоматологын", "tabib-stomatologın"),
             ("авторлыгын", "avtorlığın"),
             ("комплектлылыгы", "komplektlılığı"),
             ("графлык", "graflıq"),

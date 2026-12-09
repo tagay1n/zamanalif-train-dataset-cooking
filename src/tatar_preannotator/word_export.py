@@ -2184,6 +2184,12 @@ LOANWORD_FINAL_KA_SUFFIX_STEMS = frozenset(
 )
 
 
+# In these reviewed loans the final г belongs to the stem before -ын (§§58–59).
+LOAN_STEMS_ENDING_IN_G = frozenset({
+    "диалог", "лизинг", "мониторинг", "монолог", "предлог", "рейтинг", "стоматолог", "тюрколог",
+})
+
+
 # Only these verified lexical prefixes identify hamza. Ordinary э/ь/ъ do not.
 # The loanword branch already preserves ь/ъ in the last four families.
 NATIVE_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
@@ -2440,6 +2446,8 @@ def _loanword_suffix_gk_conversion(char: str, word: str, index: int) -> str:
         "ләргә",
     } and len(prefix) >= 5:
         return "ğ" if suffix in {"га", "ларга"} else "g"
+    if suffix == "гын" and word[:index + 1] in LOAN_STEMS_ENDING_IN_G:
+        return "g"
     if char == "г" and suffix in {"ган", "гән", "гын", "ген"} and len(prefix) >= 5:
         return "ğ" if suffix in {"ган", "гын"} else "g"
     if char == "г" and suffix in {"гы", "ге"} and word.endswith(("лыгы", "леге")):

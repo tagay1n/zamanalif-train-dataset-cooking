@@ -54,11 +54,19 @@ def add_native_word_reviews(path, reviewed_forms):
 
 def add_word_reviews(path, reviewed_forms, *, origin):
     """Check the labeled source occurrence before inserting each word review."""
+    return store_word_reviews(path, (
+        (sample, index, source, origin, None, spelling)
+        for sample, index, source, spelling in reviewed_forms
+    ))
+
+
+def store_word_reviews(path, reviewed_forms):
+    """Apply reviewed word spellings if each token and its previous review match."""
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as db, db:
         db.execute("begin immediate")
         now = datetime.now(timezone.utc).isoformat()
-        added = 0
-        for sample, index, source, spelling in reviewed_forms:
+        changed = 0
+        for sample, index, source, origin, before, spelling in reviewed_forms:
             row = db.execute(
                 "select tokens_json from preannotation_state where sample_id=?", (sample,)
             ).fetchone()
@@ -70,12 +78,19 @@ def add_word_reviews(path, reviewed_forms, *, origin):
             existing = db.execute(
                 "select zamanalif_dsl, origin from reviewed_words where normalized_word=?", (word,)
             ).fetchone()
-            if existing is None:
+            if existing == (spelling, origin):
+                continue
+            if before is None and existing is None:
                 db.execute(
                     "insert into reviewed_words (normalized_word, zamanalif_dsl, origin, updated_at) "
                     "values (?, ?, ?, ?)", (word, spelling, origin, now),
                 )
-                added += 1
-            elif existing != (spelling, origin):
+            elif before is not None and existing == (before, origin):
+                db.execute(
+                    "update reviewed_words set zamanalif_dsl=?, updated_at=? where normalized_word=?",
+                    (spelling, now, word),
+                )
+            else:
                 raise ValueError(f"Conflicting word review for {word}.")
-        return added
+            changed += 1
+        return changed
