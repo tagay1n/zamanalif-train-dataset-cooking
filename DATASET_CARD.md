@@ -207,6 +207,8 @@ Many Tatar surnames were adapted to Russian spelling. Those forms can lose `ң`,
 
 The same Cyrillic surname can have different targets. The export has `Камаева → Qamayeva` for the writer Ильмира Камаева and `Камаева → Kamayeva` for Камаева Надежда Федоровна in an official listing. A Russian quotation or reproduced document can also support a Russian reading for the same person. In a bare list or a short mixed-language fragment, the established form is the default. Added Tatar suffixes preserve the resolved stem, as in `Галиевнең → Ğalievneñ`. An attested pronunciation or a verified parallel name can help resolve difficult cases.
 
+The dataset keeps `Камал → Qamal` for Галиәсгар Камал and the theater and streets named for him, including `Камалның → Qamalnıñ`. This is a deliberate departure from `Kamal` in §§19 and 84. Azatlıq uses `G. Qamal isemendäge teatr` for the same theater in Tatar Latin. [Azatlıq theater report](https://www.azatliq.org/a/821727.html)
+
 #### Other name conventions
 
 | Decision | Examples |
