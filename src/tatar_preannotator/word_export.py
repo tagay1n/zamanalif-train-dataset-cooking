@@ -1986,6 +1986,9 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("поселог", "посёлог"), "posyolog"),
         # The reviewed plural means miners. Bare Шахтер also occurs as a farm name.
         (("шахтерлар",), "şaxtyorlar"),
+        # Bare Волонтер also occurs in the name of a French association.
+        (("волонтерлар",), "volontyorlar"),
+        (("волонтерлык",), "volontyorlıq"),
         (("расчет", "расчёт"), "rasçot"),
         (("хозрасчет", "хозрасчёт"), "xozrasçot"),
         (("учет", "учёт"), "uçot"),
