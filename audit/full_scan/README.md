@@ -1,6 +1,6 @@
 # Full-corpus spelling audit
 
-The audit compared all 29,551 released pairs with the reference PDF, the dataset policy and parallel uses of each spelling. It indexed 1,217,072 occurrences. The review closed through Group 98. The later hyphen audit tracks its own open cases. [Dataset decisions](../../DATASET_CARD.md#deliberate-departures-from-the-reference) · [Hyphen review](../hyphen_components/README.md)
+The audit compared all 29,551 released pairs with the reference PDF, the dataset policy and parallel uses of each spelling. It indexed 1,217,072 occurrences. The review closed through Group 98. The later hyphen audit has a separate register of final decisions. [Dataset decisions](../../DATASET_CARD.md#deliberate-departures-from-the-reference) · [Hyphen review](../hyphen_components/README.md)
 
 ## Find the decision for a word
 

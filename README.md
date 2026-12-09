@@ -25,7 +25,7 @@ The manifest records the spelling policy, exported count, duplicates and skipped
 
 ## Inspect a spelling
 
-The full-corpus audit is closed. The separate hyphen register records applied changes and proposals still under discussion. Each finding identifies the sentence and its zero-based character offset. [Full audit index](audit/full_scan/README.md) · [Hyphen findings](audit/hyphen_components/README.md)
+The full-corpus audit is closed. The hyphen review is also closed. Its register records each applied change and confirmed spelling. Each finding identifies the sentence and its zero-based character offset. [Full audit index](audit/full_scan/README.md) · [Hyphen findings](audit/hyphen_components/README.md)
 
 To locate a form in the live database, build the search index and query either `cyrillic` or `zamanalif`. Rebuild the index after external database edits or a change of export policy.
 

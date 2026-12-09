@@ -90,7 +90,7 @@ The audit registers identify the sentence and source offset for individual decis
 <details>
 <summary>Stem vowels, loanword endings and source punctuation</summary>
 
-The target generally keeps source punctuation, whitespace, digits, and capitalization, including unusual joins such as `иде.Сөекле → ide.Söyekle` and internal hyphens such as `ок-тябрендәге → ok-täbrendäge`. Ordinary typos such as `коорупциягә → koorupsiägä` preserve realistic input noise. Clear artifacts that would teach an incorrect mapping were repaired or excluded.
+The target generally keeps source punctuation, whitespace, digits, and capitalization, including unusual joins such as `иде.Сөекле → ide.Söyekle` and internal hyphens such as `ок-тябрендәге → ok-täbrendäge`. Ordinary typos such as `коорупциягә → koorupsiägä` preserve realistic input noise. Clear artifacts that would teach an incorrect mapping were repaired or excluded. A printed break inside a word preserves its stem reading, as in `фи-дакарь → fi-dakär`. Syllables spoken separately in a breathing exercise give `ки-е-рен-ке-лек → ki-ye-ren-ke-lek`.
 
 | Feature | Convention and examples |
 |---|---|
@@ -351,6 +351,8 @@ The abbreviated stem retains its case through suffixes, as in `КДУ → QDU` a
 | `ЮХИДИ` | `YuXİDİ` | Printed in §88 from *yul xäräkäte iminlege däwlät inspeksiäse*. |
 
 For an initialism formed from a Tatar phrase, each expanded word supplies its first Latin letter. This gives one `Y` for a word beginning with `Е`, `Я`, or `Ю` when its Latin form starts with `y`. The expanded words also determine choices such as `k/q` and `g/ğ`. An initialism carried over in its Russian form uses Russian-loan letter mappings, including `Я → YA`, `Ю → YU`, and `Е → YE` where the Russian reading has the glide. Administrative identifiers follow the established forms below. For example, `КамгэсЗЯБ → KamgesZYAB` uses `YA` for the `Я` in *завод ячеистых бетонов*. [Naberezhnye Chelny business reporting](https://chelny-biz.ru/news/635324/)
+
+Two lecture announcements use `БИО-ЯМР → BİO-YAMR`. The Russian abbreviation stands for *ядерный магнитный резонанс*. [KFU laboratory](https://kpfu.ru/physics/struktura/kafedry/mrs/nmr/yadernyj-magnitnyj-rezonans-2834.html)
 
 | Tatar initialism | Expanded phrase | Latin form |
 |---|---|---|
@@ -909,6 +911,7 @@ The reviewed forms `ДАИның`, `КНИАТның`, `КРАЗлар`, `КХД
 | `ЮВЛ` | `YVL` |
 | `ЮИМ` | `YİM` |
 | `ЯКТИК` | `YQTİK` |
+| `ЯМР` | `YAMR` |
 | `ЯЭСБ` | `YÄESB` |
 | `военком` | `voyenkom` |
 | `военкомат` | `voyenkomat` |

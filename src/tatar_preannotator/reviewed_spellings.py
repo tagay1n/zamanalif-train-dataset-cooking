@@ -3,6 +3,17 @@
 from .reviewed_yo import CONTEXTUAL_YO_READINGS, UNDOTTED_YO_READINGS
 
 WORD_SPELLING_EXCEPTIONS = {
+    "артист-артисткаларыбызның": {"artist-artistkalarıbıznıñ"},
+    "идел-жаек": {"idel-jayıq"},
+    "кон-трольгә": {"kon-trolʼgä"},
+    "кә-газьләр": {"qä-ğazlär"},
+    "ноя-брендә": {"noyä-brendä"},
+    "профессор-преподавательләр": {"professor-prepodavatelʼlär"},
+    "рево-люциянең": {"revo-lyutsiäneñ"},
+    "респуб-ликакүләм": {"respub-likaküläm"},
+    "со-ветының": {"so-vetınıñ"},
+    "фи-дакарь": {"fi-dakär"},
+    "җәм-гыятьнең": {"cäm-ğıyätneñ"},
     "бакудагы": {"bakudağı"},
     "бомбардировщигын": {"bombardirovşçigın"},
     "бродяга": {"brodyaga"},
@@ -545,7 +556,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "чыгару-контейнерлардан": {"çığaru-konteynerlardan"},
     "чыгыш-докладларынкуллану": {"çığış-dokladlarınqullanu"},
     "шайкадагылар": {"şaykadağılar"},
-    "ширкать-кооперативлар": {"şirqat-kooperativlar"},
+    "ширкать-кооперативлар": {"şirkat-kooperativlar", "şirqat-kooperativlar"},
     "шкафтагы": {"şkaftağı"},
     "штукатур-буяучылардан": {"ştukatur-buyawçılardan"},
     "шәфкәтьле": {"şäfqätle"},
@@ -1022,7 +1033,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "сяб": {"SYB"},
     "сәнгатуллина": {"SÄNĞÄTULLİNA"},
     "таиф-нк": {"TAİF-NK"},
-    "таҗетдинов-рах-манкуловның": {"Tacetdinov-Rax-mankulovnıñ"},
+    "таҗетдинов-рах-манкуловның": {"tacetdinov-rax-manqulovnıñ", "Tacetdinov-Rax-mankulovnıñ"},
     "толстоегызның": {"Tolstoyıgıznıñ"},
     "умкга": {"UMKğa"},
     "университеты-каи": {"universitetı-QAİ"},
@@ -2095,6 +2106,17 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    ("sent_000018", 3, "лөгат-е"): {"löğat-e"},
+    ("sent_000018", 39, "лисан-е"): {"lisan-e"},
+    ("sent_000018", 40, "гарәби-е"): {"ğaräbi-e"},
+    ("sent_000567", 38, "ю-юк"): {"yu-yuq"},
+    ("sent_001327", 15, "Казан-Кавказ"): {"Qazan-Kavkaz"},
+    ("sent_002556", 28, "Уразаев-Кормаши"): {"Urazayev-Qormaşi"},
+    ("sent_004960", 17, "Казан-Кавказ"): {"Qazan-Kavkaz"},
+    ("sent_008324", 9, "90-е"): {"90-ye"},
+    ("sent_009271", 38, "ки-е-рен-ке-лек"): {"ki-ye-ren-ke-lek"},
+    ("sent_012754", 27, "Уразаев-Кормаши"): {"Urazayev-Qormaşi"},
+    ("sent_013773", 27, "ы-е"): {"ı-e"},
     ("sent_001148", 1, "КДЭУ"): {"QDEU"},
     ("sent_005066", 16, "ГӨКҺАӘДП"): {"ĞÖKHAÄDP"},
     ("sent_005331", 17, "Сәүбәнованың"): {"Säwbänovanıñ"},
