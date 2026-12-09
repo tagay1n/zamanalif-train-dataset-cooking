@@ -93,6 +93,7 @@ The target generally keeps source punctuation, whitespace, digits, and capitaliz
 | Russian `актёр` (“actor”) | The reading `aktyor` carries through Tatar endings and derivatives. Both `актерлары` and `актёрлары` give `aktyorları`, and `актерлык` gives `aktyorlıq`. |
 | Russian `контролёр` (“inspector”) | The stem in `контролер → kontrolyor` carries through Tatar endings, as in `контролердан → kontrolyordan` and `контролерларына → kontrolyorlarına`. |
 | Russian `призёр` (“prizewinner”) | In competition results, `призер` gives `prizyor`. The same stem appears in `бронза призеры → bronza prizyorı` and `призерларына → prizyorlarına`. |
+| Russian `путёвка` (“voucher” or “referral”) | The plural `путевкалар → putyovkalar` and the possessive `путевкасы → putyovkası` keep the stem in `путевка → putyovka`. |
 | Russian `ларёк` (“kiosk”) | Both `лареклар` and `ларёклар` give `laryoklar`. The same stem appears in `ларекны → laryoknı` and `лареклардагы → laryoklardağı`. |
 | Russian `козырёк` (“canopy”) | In descriptions of building entrances, `козырек` gives `kozıryok`. The same stem appears in `козырекларны → kozıryoklarnı` and `козырекларын → kozıryokların`. |
 | Russian `казённый` | The adjective gives `казенный → kazyonnıy`. Two parallel passages preserve their printed endings in `казенно-либераль → kazyonno-liberalʼ` and `казенный-либераль → kazyonnıy-liberalʼ`. |

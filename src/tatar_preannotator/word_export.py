@@ -2015,6 +2015,7 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("волонтерлык",), "volontyorlıq"),
         (("контролер", "контролёр"), "kontrolyor"),
         (("призер", "призёр"), "prizyor"),
+        (("путевка", "путёвка"), "putyovka"),
         (("ларек", "ларёк"), "laryok"),
         (("козырек", "козырёк"), "kozıryok"),
         (("партнер", "партнёр"), "partnyor"),
