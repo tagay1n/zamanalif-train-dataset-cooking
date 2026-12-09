@@ -2009,6 +2009,7 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         # Bare Волонтер also occurs in the name of a French association.
         (("волонтерлар",), "volontyorlar"),
         (("волонтерлык",), "volontyorlıq"),
+        (("контролер", "контролёр"), "kontrolyor"),
         (("партнер", "партнёр"), "partnyor"),
         (("расчет", "расчёт"), "rasçot"),
         (("хозрасчет", "хозрасчёт"), "xozrasçot"),
