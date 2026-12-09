@@ -1596,6 +1596,9 @@ class PreannotatorWordExportTests(unittest.TestCase):
             "Самолетлар": "Samolyotlar",
             "самолётларның": "samolyotlarnıñ",
             "пулеметчик": "pulemyotçik",
+            "минометларны": "minomyotlarnı",
+            "миномётчик": "minomyotçik",
+            "минометчыларга": "minomyotçılarğa",
             "пулемётлар": "pulemyotlar",
         }.items():
             for label in ("RL", "N"):

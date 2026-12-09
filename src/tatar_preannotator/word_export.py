@@ -2005,6 +2005,7 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("актер", "актёр"), "aktyor"),
         (("самолет", "самолёт"), "samolyot"),
         (("пулемет", "пулемёт"), "pulemyot"),
+        (("миномет", "миномёт"), "minomyot"),
         (("хрущев", "хрущёв"), "xruşçov"),
         (("елаур",), "yelaur"),
         (("бьярмия",), "byarmiä"),
