@@ -30,6 +30,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "мәндәрәҗ-е": {"mändäräc-e"},
     "ок-тябрендәге": {"ok-täbrendäge"},
     # Tatar initialisms use the Latin initials of the expanded Tatar words.
+    "бккшә": {"BKQŞÄ"},
     "гтхкһәмяктик": {"ĞTXKhämYQTİK"},
     "кҗп": {"KCP"},
     "киэп": {"QİEP"},

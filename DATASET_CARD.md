@@ -265,6 +265,9 @@ For an initialism formed from a Tatar phrase, each expanded word supplies its fi
 
 | Tatar initialism | Expanded phrase | Latin form |
 |---|---|---|
+| `БККШӘ` | `бакчачылык` supplies `B`. The paired `ЯККШӘ` supports the reading `коммерциягә карамаган ширкәт әгъзасы` for the shared initials. | `BKQŞÄ` |
+| `ГАЖ` | гавами акционерлык җәмгыяте, printed with final `Ж` | `ĞAJ` |
+| `ГАҖ` | гавами акционерлык җәмгыяте | `ĞAC` |
 | `ГТХКһәмЯКТИК` | emergency and fire-safety commission abbreviations joined by `һәм` | `ĞTXKhämYQTİK` |
 | `КҖП` | күптармаклы җитештерү предприятиесе | `KCP` |
 | `КИЭП` | Кабул итү эвакуация пункты | `QİEP` |
