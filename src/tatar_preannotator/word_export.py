@@ -1968,6 +1968,9 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         return "molodyoj"
     if word in ("молодежная", "молодежный", "молодежи"):
         word = word.replace("деж", "дёж")
+    # These Tatar endings attach to чертёж. Russian чертежи has unstressed е.
+    if word.startswith(("чертежлар", "чертежлы")):
+        word = word.replace("теж", "тёж", 1)
     if word in ("казенный", "казенно"):
         word = word.replace("зен", "зён")
     if word in ("зеленая", "зеленый"):
