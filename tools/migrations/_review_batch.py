@@ -43,3 +43,32 @@ def apply_review_changes(path, update_spelling, expected_sha256, *, update_evide
             if result.rowcount != 1:
                 raise ValueError("Could not locate the reviewed annotation.")
         return len(batch)
+
+
+def add_native_word_reviews(path, reviewed_forms):
+    """Store exact spellings after verifying each source token and its native label."""
+    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as db, db:
+        db.execute("begin immediate")
+        now = datetime.now(timezone.utc).isoformat()
+        added = 0
+        for sample, index, source, spelling in reviewed_forms:
+            row = db.execute(
+                "select tokens_json from preannotation_state where sample_id=?", (sample,)
+            ).fetchone()
+            tokens = json.loads(row[0]) if row else []
+            if index >= len(tokens) or (tokens[index].get("text"), tokens[index].get("label")) != (source, "N"):
+                raise ValueError(f"Expected {source} at {sample}, token {index}.")
+
+            word = source.lower()
+            existing = db.execute(
+                "select zamanalif_dsl, origin from reviewed_words where normalized_word=?", (word,)
+            ).fetchone()
+            if existing is None:
+                db.execute(
+                    "insert into reviewed_words (normalized_word, zamanalif_dsl, origin, updated_at) "
+                    "values (?, ?, 'N', ?)", (word, spelling, now),
+                )
+                added += 1
+            elif existing != (spelling, "N"):
+                raise ValueError(f"Conflicting word review for {word}.")
+        return added
