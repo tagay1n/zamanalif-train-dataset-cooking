@@ -2059,6 +2059,27 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Group 94 reviewed surname and patronymic endings.
+    ("sent_000429", 5, "Камилевич"): {"Qamileviç"},
+    ("sent_000429", 8, "Равилевна"): {"Rawilevna"},
+    ("sent_000793", 4, "Таҗетдин-Рахманкуловның"): {"Tacetdin-Raxmanqulovnıñ"},
+    ("sent_001392", 25, "Шәрәф-Акҗитовадан"): {"Şäräf-Aqcitovadan"},
+    ("sent_001633", 27, "Камилевна"): {"Qamilevna"},
+    ("sent_001633", 34, "Равилевна"): {"Rawilevna"},
+    ("sent_001691", 20, "Сули-ковичның"): {"Suli-koviçnıñ"},
+    ("sent_002887", 15, "Шинаси-Ибраһимовның"): {"Şinasi-İbrahimovnıñ"},
+    ("sent_003006", 23, "Вәлиева-Сөләйманованың"): {"Wälieva-Söläymanovanıñ"},
+    ("sent_003746", 21, "Бухаринның-Пятаковның"): {"Buxarinnıñ-Pyatakovnıñ"},
+    ("sent_004509", 34, "Туфан-Кусиновның"): {"Tufan-Qusinovnıñ"},
+    ("sent_004810", 2, "Камилевна"): {"Qamilevna"},
+    ("sent_004810", 18, "Равилевич"): {"Rawileviç"},
+    ("sent_005163", 6, "Шәрәф-Акҗитовага"): {"Şäräf-Aqcitovağa"},
+    ("sent_005163", 14, "Шәрәф-Сәгыйтованың"): {"Şäräf-Säğıytovanıñ"},
+    ("sent_006174", 6, "Моратовка"): {"Moratovqa"},
+    ("sent_009091", 6, "Гыйльфановлар"): {"Ğıylfanovlar"},
+    ("sent_017203", 1, "Казыйхановның"): {"Qazıyxanovnıñ"},
+    ("sent_017371", 6, "Моратовка"): {"Moratovqa"},
+    ("sent_017884", 14, "Ярми-Ярмөхәммәтовлардан"): {"Yärmi-Yärmöxämmätovlardan"},
     # Group 91 reviewed omitted ё readings.
     ("sent_004814", 26, "Шахтер"): {"Şaxtyor"},
     ("sent_012025", 32, "слет"): {"slyot"},
