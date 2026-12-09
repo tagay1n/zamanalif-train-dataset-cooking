@@ -1,0 +1,11 @@
+{
+  "sentences": 29551,
+  "source_soft_hyphens": 404,
+  "joined_expressions": 17778,
+  "component_occurrences": 35856,
+  "distinct_source_expressions": 9185,
+  "distinct_component_readings": 9870,
+  "distinct_source_components": 9844,
+  "release_sha256": "ff832274efa5e6f5a4788cd5f06fd5915519b3842ca9de556dec2e2fc5b76943",
+  "card_sha256": "fffa2a656800fa9ccc9ff2e781494997007a0f1bb876209b8cd79f154b12fdaf"
+}

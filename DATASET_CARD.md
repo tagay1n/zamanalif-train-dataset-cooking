@@ -255,6 +255,8 @@ For adapted loans, §37 gives `s` at the beginning or end of a word and after a 
 
 ### Names and places
 
+The Komi-Permyak river name keeps the same `v` in `Сылва → Sılva` and `Сылва-Ирень → Sılva-İrenʼ`. The Latin-script edition of a Tatar text uses `Sılva` when naming the two rivers together. [Tatar usage](https://speak.tatar/en/lit/tat/text/urta-uraldagy-tatar-atamalary-3/?a=latin) · [Study of river names in the Chusovaya basin](https://vidzanin.komikyv.com/linguistics/Permistica/Permistica-15_14.pdf#page=3)
+
 In Tatar passages the reviewed place names use `Баграж → Bağraj` and `Чепкас → Çepqas`, including in `Баграж-Никольский авылы`. Russian passages use g and k for the respective consonants. In the bilingual notice the Russian heading has `Багряж → Bagryaj`, while its Tatar address has `Баграж → Bağraj`. Two other Tatar addresses use the source variant `Багряж авылы → Bağryaj awılı`.
 
 #### Surnames in Tatar and Russian passages

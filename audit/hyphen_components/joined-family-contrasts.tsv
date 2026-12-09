@@ -1,0 +1,6 @@
+sentence_id	expression_offset	source_expression	target_expression	first_part	last_part	shared_source	current_prefix	other_prefix	comparison	comparison_target	count	comparison_id	comparison_offset
+sent_005229	82	Закавказьеда-Г	Zakavkazyeda-G	1	2	закавказьедаг	zakavkazyedag	zakavkazyedağ	закавказьедагы	zakavkazyedağı	2	sent_003250	28
+sent_008670	54	үтә-үтә	ütä-ütä	1	2	үтәү	ütäü	ütäw	үтәү	ütäw	435	sent_000149	375
+sent_010692	82	Закавказьеда-Г	Zakavkazyeda-G	1	2	закавказьедаг	zakavkazyedag	zakavkazyedağ	закавказьедагы	zakavkazyedağı	2	sent_003250	28
+sent_016188	42	Кай-шиның	Qay-şinıñ	1	2	кайши	qayşi	kayşi	кайши	kayşi	1	sent_011869	219
+sent_024246	237	кызы-Кече	qızı-Keçe	1	2	кызык	qızık	qızıq	кызыклы	qızıqlı	116	sent_000588	282
