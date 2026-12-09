@@ -38,4 +38,6 @@ From the repository root, run the two commands in order with the project environ
 .venv/bin/python audit/hyphen_components/families.py
 ```
 
-[Coverage and input hashes](coverage.json) identify the audited snapshot. [Component locations](components.tsv.gz) and [standalone comparisons](standalone.tsv.gz) index the release. [Evidence by component](evidence.tsv) records the first-pass comparisons and all 339 readings that triggered a diagnostic. The [family comparisons](family-contrasts.tsv), [exact rejoined comparisons](joined-word-checks.tsv.gz) and [inflected rejoined comparisons](joined-family-contrasts.tsv) record the second pass. These files can be regenerated independently of the manually reviewed occurrence register.
+[Coverage and input hashes](coverage.json) identify the audited snapshot. The [review register](review.tsv) preserves the findings and decisions. For the original comparison tables, see commit `b8021d2`.
+
+The commands above regenerate six local tables. The first pass writes `components.tsv.gz`, `standalone.tsv.gz` and `evidence.tsv`. The second writes `family-contrasts.tsv`, `joined-word-checks.tsv.gz` and `joined-family-contrasts.tsv`.
