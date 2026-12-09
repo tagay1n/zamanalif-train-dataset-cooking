@@ -227,7 +227,7 @@ For adapted loans, §37 gives `s` at the beginning or end of a word and after a 
 
 ### Names and places
 
-In Tatar passages the reviewed place names use `Баграж → Bağraj` and `Чепкас → Çepqas`, including in `Баграж-Никольский авылы`. Russian passages use g and k for the respective consonants. In the bilingual notice the Russian heading has `Багряж → Bagryaj`, while its Tatar address has `Баграж → Bağraj`.
+In Tatar passages the reviewed place names use `Баграж → Bağraj` and `Чепкас → Çepqas`, including in `Баграж-Никольский авылы`. Russian passages use g and k for the respective consonants. In the bilingual notice the Russian heading has `Багряж → Bagryaj`, while its Tatar address has `Баграж → Bağraj`. Two other Tatar addresses use the source variant `Багряж авылы → Bağryaj awılı`.
 
 #### Surnames in Tatar and Russian passages
 

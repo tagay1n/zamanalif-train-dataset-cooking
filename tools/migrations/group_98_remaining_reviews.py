@@ -69,9 +69,11 @@ CONTEXTUAL_REVIEWS = (
     ("sent_010629", 33, "тувадан", "U", None, "N", "Tuvadan"),
     ("sent_014394", 41, "страхованиеләүне", "RL", None, "RL", "straxovanieläwne"),
     ("sent_016746", 0, "баграж-никольский", "RL", None, "RL", "Bağraj-Nikolʼskiy"),
+    ("sent_018841", 8, "багряж", "N", None, "N", "Bağryaj"),
     ("sent_019953", 8, "баграж-никольский", "RL", None, "RL", "Bağraj-Nikolʼskiy"),
     ("sent_020541", 33, "кдпиның", "U", None, "N", "QDPİnıñ"),
     ("sent_024274", 23, "кдпи", "RL", None, "RL", "QDPİ"),
+    ("sent_025405", 8, "багряж", "RL", None, "N", "Bağryaj"),
 )
 
 
