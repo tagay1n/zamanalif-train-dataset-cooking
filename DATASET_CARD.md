@@ -222,6 +222,8 @@ The dataset keeps `Камал → Qamal` for Галиәсгар Камал and t
 
 For the writer Шәриф Камал, the dataset uses the same stem in `Камал → Qamal`, `Камалның → Qamalnıñ`, and the possessive `Камалы → Qamalı`. Azatlıq uses both `Şärif Qamal` and `Şärif Qamalnıñ`. The educator Зыя Камали also appears as `Qamali` in the dataset and in Tatar Latin usage. [Шәриф Камал in Azatlıq](https://www.azatliq.org/amp/810468.html) · [Зыя Камали in Azatlıq](https://www.azatliq.org/a/742311.html)
 
+For the Bashkir writer Ринат Камал, the dataset uses `Rinat Kamal` and `Rinat Kamalnıñ`. A Bashkir-language study spells his name `Ринат Камал` and `Ринат Камалдың`. Bashkir distinguishes `К` and `Ҡ`, which supports initial `K` for this writer. [Ufa university publication, p. 127](https://uust.ru/media/documents/digital-publications/2023/327.pdf#page=127)
+
 #### Other name conventions
 
 | Decision | Examples |
