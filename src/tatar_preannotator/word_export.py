@@ -1919,6 +1919,8 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
 
 
 def _convert_known_label(word: str, label: str) -> str:
+    if word == "зе-леная":
+        word = "зе-лёная"
     if word == "яп-яш":
         return "yäp-yäş"
     if word.startswith(("яп-яшь", "япь-яшь")):
@@ -1956,6 +1958,10 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         return "sçottağı"
     if word in ("зеленая", "зеленый"):
         word = word.replace("лен", "лён")
+    if word in ("озелененные", "озеленённые"):
+        return "ozelenyonnıye"
+    if word == "озелененных":
+        word = "озеленённых"
     if word in ("зеленые", "зелёные"):
         return "zelyonıye"
     if word in ("расчетные", "расчётные"):
