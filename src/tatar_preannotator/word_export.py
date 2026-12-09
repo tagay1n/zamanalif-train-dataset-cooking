@@ -1944,6 +1944,13 @@ def _convert_known_label(word: str, label: str) -> str:
 
 
 def _convert_known_label_without_hyphen(word: str, label: str) -> str:
+    # Russian derivatives such as счетовой need a separate stress decision.
+    if word.startswith(("счет", "субсчет")):
+        prefix, _, ending = word.partition("счет")
+        if not ending or ending.startswith(("лар", "та", "ны", "ы", "чик")) or ending == "ка":
+            word = prefix + "счёт" + ending
+    if word == "счёттагы":
+        return "sçottağı"
     if word in ("расчетные", "расчётные"):
         return "rasçotnıye"
     if word in REDUCED_LOAN_INFLECTIONS:
