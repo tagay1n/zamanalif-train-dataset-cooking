@@ -1,0 +1,913 @@
+pattern	source	current	occurrences	example
+§58 possible dative	авырлыкка	awırlıqqa	1	sent_011756
+§58 possible dative	агентлыкка	agentlıqqa	3	sent_006966
+§58 possible dative	азатлыкка	azatlıqqa	6	sent_012818
+§58 possible dative	азгынлыкка	azğınlıqqa	1	sent_004671
+§58 possible dative	азчылыкка	azçılıqqa	1	sent_028884
+§58 possible dative	азыкка	azıqqa	2	sent_002357
+§58 possible dative	аксакка	aqsaqqa	1	sent_023001
+§58 possible dative	аксыргакка	aqsırğaqqa	1	sent_017661
+§58 possible dative	активлыкка	aktivlıqqa	4	sent_010858
+§58 possible dative	актырнакка	aqtırnaqqa	2	sent_006505
+§58 possible dative	акылсызлыкка	aqılsızlıqqa	1	sent_005545
+§58 possible dative	алачыкка	alaçıqqa	1	sent_002457
+§58 possible dative	алганлыкка	alğanlıqqa	7	sent_000142
+§58 possible dative	алласызлыкка	allasızlıqqa	1	sent_011168
+§58 possible dative	алынганлыкка	alınğanlıqqa	1	sent_005884
+§58 possible dative	арзанракка	arzanraqqa	1	sent_019592
+§58 possible dative	артталыкка	arttalıqqa	2	sent_018465
+§58 possible dative	артыгракка	artığraqqa	2	sent_016134
+§58 possible dative	артыкка	artıqqa	6	sent_010041
+§58 possible dative	артыклыкка	artıqlıqqa	1	sent_002331
+§58 possible dative	асраулыкка	asrawlıqqa	1	sent_002347
+§58 possible dative	атмакка	atmaqqa	1	sent_007425
+§58 possible dative	атналыкка	atnalıqqa	1	sent_029104
+§58 possible dative	ачлыкка	açlıqqa	4	sent_007462
+§58 possible dative	аякка	ayaqqa	48	sent_000334
+§58 possible dative	байлыкка	baylıqqa	11	sent_002110
+§58 possible dative	байракка	bayraqqa	2	sent_015726
+§58 possible dative	байтакка	baytaqqa	1	sent_006079
+§58 possible dative	бакыйлыкка	baqıylıqqa	9	sent_000117
+§58 possible dative	балигълыкка	baliğlıqqa	1	sent_028795
+§58 possible dative	балчыкка	balçıqqa	3	sent_001495
+§58 possible dative	балыкка	balıqqa	3	sent_007362
+§58 possible dative	банкка	bankqa	6	sent_001591
+§58 possible dative	банкротлыкка	bankrotlıqqa	4	sent_007896
+§58 possible dative	бар­лыкка	barlıqqa	1	sent_013947
+§58 possible dative	барлыкка	barlıqqa	488	sent_000001
+§58 possible dative	басуашачылыкка	basuaşaçılıqqa	1	sent_015110
+§58 possible dative	баткаклыкка	batqaqlıqqa	1	sent_008378
+§58 possible dative	батырлыкка	batırlıqqa	5	sent_004998
+§58 possible dative	башакка	başaqqa	1	sent_014297
+§58 possible dative	башкалыкка	başqalıqqa	2	sent_003539
+§58 possible dative	башлыкка	başlıqqa	2	sent_009340
+§58 possible dative	бинахакка	binaxaqqa	1	sent_020804
+§58 possible dative	бланкка	blankqa	1	sent_007840
+§58 possible dative	блокка	blokqa	6	sent_001612
+§58 possible dative	боерыкка	boyırıqqa	7	sent_005990
+§58 possible dative	бозлавыкка	bozlawıqqa	11	sent_006734
+§58 possible dative	бозыклыкка	bozıqlıqqa	1	sent_018691
+§58 possible dative	боламыкка	bolamıqqa	1	sent_011784
+§58 possible dative	большевикка	bolşevikqa	1	sent_013998
+§58 possible dative	бракка	brakqa	4	sent_010272
+§58 possible dative	бранденбургка	brandenburgqa	3	sent_003092
+§58 possible dative	брянскка	bryanskqa	1	sent_009470
+§58 possible dative	булганлыкка	bulğanlıqqa	1	sent_009203
+§58 possible dative	булмаганлыкка	bulmağanlıqqa	1	sent_004947
+§58 possible dative	бушлыкка	buşlıqqa	2	sent_008015
+§58 possible dative	былчыракка	bılçıraqqa	1	sent_000707
+§58 possible dative	бюрократлыкка	byurokratlıqqa	2	sent_005413
+§58 possible dative	бөтенхалыкка	bötenxalıqqa	1	sent_002324
+§58 possible dative	ваемсызлыкка	wayımsızlıqqa	1	sent_010272
+§58 possible dative	варварлыкка	varvarlıqqa	1	sent_013592
+§58 possible dative	владивостокка	vladivostokqa	3	sent_001417
+§58 possible dative	вюртембергка	vyurtembergqa	2	sent_000257
+§58 possible dative	гакылсызлыкка	ğaqılsızlıqqa	1	sent_009195
+§58 possible dative	геройлыкка	geroylıqqa	1	sent_011528
+§58 possible dative	гомумхалыкка	ğomumxalıqqa	1	sent_002756
+§58 possible dative	гражданлыкка	grajdanlıqqa	1	sent_008094
+§58 possible dative	графикка	grafikqa	3	sent_017219
+§58 possible dative	гротескка	groteskqa	1	sent_002088
+§58 possible dative	гыйракка	ğıyraqqa	1	sent_007659
+§58 possible dative	даницгка	danitsgqa	1	sent_002480
+§58 possible dative	дезертирлыкка	dezertirlıqqa	1	sent_011967
+§58 possible dative	делутатлыкка	delutatlıqqa	1	sent_007019
+§58 possible dative	депутатлыкка	deputatlıqqa	44	sent_001548
+§58 possible dative	диалогка	dialogqa	10	sent_004377
+§58 possible dative	дискка	diskqa	2	sent_005865
+§58 possible dative	дисциплиналылыкка	dissiplinalılıqqa	1	sent_016191
+§58 possible dative	донорлыкка	donorlıqqa	1	sent_010564
+§58 possible dative	допингка	dopingqa	2	sent_004110
+§58 possible dative	дошманлыкка	doşmanlıqqa	3	sent_007001
+§58 possible dative	дурычмакка	durıçmaqqa	1	sent_000225
+§58 possible dative	дуслыкка	duslıqqa	3	sent_001768
+§58 possible dative	дөньялыкка	dönyalıqqa	1	sent_004456
+§58 possible dative	екатеринбургка	yekaterinburgqa	1	sent_011720
+§58 possible dative	еллыкка	yıllıqqa	1	sent_013838
+§58 possible dative	еракка	yıraqqa	15	sent_000075
+§58 possible dative	ераклыкка	yıraqlıqqa	4	sent_004020
+§58 possible dative	ермакка	yermakqa	1	sent_007671
+§58 possible dative	ерткычлыкка	yırtqıçlıqqa	1	sent_011524
+§58 possible dative	жаваплылыкка	jawaplılıqqa	1	sent_008976
+§58 possible dative	жаекка	jayıqqa	1	sent_006016
+§58 possible dative	законлылыкка	zakonlılıqqa	1	sent_010773
+§58 possible dative	законсызлыкка	zakonsızlıqqa	1	sent_012182
+§58 possible dative	залогка	zalogqa	10	sent_002592
+§58 possible dative	заправщикка	zapravşçikqa	2	sent_004030
+§58 possible dative	зоотехникка	zootexnikqa	1	sent_008697
+§58 possible dative	зурлыкка	zurlıqqa	3	sent_006164
+§58 possible dative	зәвыкка	zäwıqqa	1	sent_006935
+§58 possible dative	извозчикка	izvozçikqa	1	sent_011976
+§58 possible dative	илаһилыкка	ilahilıqqa	3	sent_002787
+§58 possible dative	имамлыкка	imamlıqqa	2	sent_006457
+§58 possible dative	иҗадилыкка	icadilıqqa	1	sent_006033
+§58 possible dative	иҗмагка	icmağqa	1	sent_004281
+§58 possible dative	йодрыкка	yodrıqqa	1	sent_000392
+§58 possible dative	йолдызлыкка	yoldızlıqqa	1	sent_005889
+§58 possible dative	йомгакка	yomğaqqa	1	sent_003679
+§58 possible dative	йоркка	yorkqa	4	sent_000208
+§58 possible dative	йортылыкка	yortılıqqa	1	sent_027745
+§58 possible dative	кагылгысызлыкка	qağılğısızlıqqa	2	sent_017015
+§58 possible dative	казначылыкка	kaznaçılıqqa	1	sent_024032
+§58 possible dative	кайынлыкка	qayınlıqqa	1	sent_000840
+§58 possible dative	калкулыкка	qalqulıqqa	5	sent_003005
+§58 possible dative	калучанлыкка	qaluçanlıqqa	1	sent_010241
+§58 possible dative	калынлыкка	qalınlıqqa	1	sent_024795
+§58 possible dative	камералылыкка	kameralılıqqa	1	sent_021988
+§58 possible dative	камышлыкка	qamışlıqqa	1	sent_009013
+§58 possible dative	кандидатлыкка	kandidatlıqqa	3	sent_002530
+§58 possible dative	капчыкка	qapçıqqa	5	sent_001719
+§58 possible dative	карангылыкка	qaranğılıqqa	1	sent_002923
+§58 possible dative	карчыкка	qarçıqqa	2	sent_003465
+§58 possible dative	каршылыкка	qarşılıqqa	13	sent_000136
+§58 possible dative	катлаулылыкка	qatlawlılıqqa	1	sent_004296
+§58 possible dative	каһарманлыкка	qaharmanlıqqa	1	sent_022251
+§58 possible dative	кенигсбергка	kyonigsbergqa	1	sent_002480
+§58 possible dative	кодагыйлыкка	qodağıylıqqa	1	sent_012336
+§58 possible dative	койрыкка	qoyrıqqa	1	sent_008721
+§58 possible dative	колакка	qolaqqa	8	sent_000863
+§58 possible dative	коллективлыкка	kollektivlıqqa	1	sent_026199
+§58 possible dative	коллыкка	qollıqqa	34	sent_001502
+§58 possible dative	колчакка	kolçakqa	3	sent_000845
+§58 possible dative	комлыкка	qomlıqqa	1	sent_001167
+§58 possible dative	компетентлыкка	kompetentlıqqa	1	sent_010773
+§58 possible dative	конкурентлыкка	konkurentlıqqa	7	sent_008663
+§58 possible dative	конкурентлылыкка	konkurentlılıqqa	2	sent_004737
+§58 possible dative	контрастлыкка	kontrastlıqqa	1	sent_007080
+§58 possible dative	контрреволюционлыкка	kontrrevolyutsionlıqqa	1	sent_016006
+§58 possible dative	кончакка	qonçaqqa	1	sent_001642
+§58 possible dative	кочмакка	qoçmaqqa	2	sent_000780
+§58 possible dative	кроликка	krolikqa	1	sent_024014
+§58 possible dative	крыжовникка	krıjovnikqa	1	sent_002077
+§58 possible dative	куакка	quaqqa	1	sent_021644
+§58 possible dative	кубокка	kubokqa	1	sent_015726
+§58 possible dative	кудугка	quduğqa	3	sent_000039
+§58 possible dative	кулакка	kulakqa	2	sent_016624
+§58 possible dative	кулъяулыкка	qulyawlıqqa	1	sent_007124
+§58 possible dative	кунакка	qunaqqa	19	sent_000779
+§58 possible dative	купшылыкка	qupşılıqqa	1	sent_009829
+§58 possible dative	куркынычлыракка	qurqınıçlıraqqa	1	sent_017175
+§58 possible dative	куркынычсызлыкка	qurqınıçsızlıqqa	1	sent_019949
+§58 possible dative	кустарьчылыкка	kustarʼçılıqqa	1	sent_011853
+§58 possible dative	кутлугка	qutluğqa	2	sent_000039
+§58 possible dative	куышлыкка	quışlıqqa	2	sent_001293
+§58 possible dative	кызлыкка	qızlıqqa	5	sent_013316
+§58 possible dative	кызчыкка	qızçıqqa	1	sent_001890
+§58 possible dative	кызыксынучанлыкка	qızıqsınuçanlıqqa	1	sent_013160
+§58 possible dative	кыйбатракка	qıybatraqqa	1	sent_024596
+§58 possible dative	кырыкка	qırıqqa	1	sent_009827
+§58 possible dative	кыскалыкка	qısqalıqqa	3	sent_011275
+§58 possible dative	кышлыкка	qışlıqqa	1	sent_014694
+§58 possible dative	кыюлыкка	qıyulıqqa	2	sent_013568
+§58 possible dative	көньякка	könyaqqa	18	sent_001277
+§58 possible dative	леонбергка	leonbergqa	1	sent_002349
+§58 possible dative	лидерлыкка	liderlıqqa	2	sent_007659
+§58 possible dative	лизингка	lizingqa	1	sent_011199
+§58 possible dative	ликвидаторлыкка	likvidatorlıqqa	4	sent_007131
+§58 possible dative	лозунгка	lozungqa	5	sent_002232
+§58 possible dative	лыгырдыкка	lığırdıqqa	1	sent_025399
+§58 possible dative	лыкка	lıqqa	2	sent_004678
+§58 possible dative	люксембургка	lyuksemburgqa	1	sent_000176
+§58 possible dative	мактанчыкка	maqtançıqqa	1	sent_005743
+§58 possible dative	мамыкка	mamıqqa	1	sent_004352
+§58 possible dative	мантыйкка	mantıyqqa	4	sent_000837
+§58 possible dative	матурлыкка	maturlıqqa	5	sent_001559
+§58 possible dative	меңьеллыкка	meñyıllıqqa	1	sent_024206
+§58 possible dative	министрлыкка	ministrlıqqa	28	sent_004332
+§58 possible dative	митингка	mitingqa	1	sent_012730
+§58 possible dative	монахлыкка	monaxlıqqa	1	sent_006767
+§58 possible dative	мошенникка	moşennikqa	1	sent_011524
+§58 possible dative	мракка	mraqqa	1	sent_006276
+§58 possible dative	мулласыманлыкка	mullasımanlıqqa	2	sent_005496
+§58 possible dative	мәйданчыкка	mäydançıqqa	2	sent_004331
+§58 possible dative	мәүзугка	mäwzuğqa	1	sent_018124
+§58 possible dative	мөселманлыкка	möselmanlıqqa	4	sent_001697
+§58 possible dative	наводчикка	navodçikqa	1	sent_014101
+§58 possible dative	наданлыкка	nadanlıqqa	1	sent_026902
+§58 possible dative	налогка	nalogqa	1	sent_005884
+§58 possible dative	намазлыкка	namazlıqqa	1	sent_013914
+§58 possible dative	намуслылыкка	namuslılıqqa	1	sent_001235
+§58 possible dative	намуссызлыкка	namussızlıqqa	1	sent_009017
+§58 possible dative	наркомзагка	narkomzagqa	2	sent_002390
+§58 possible dative	народниклыкка	narodniklıqqa	2	sent_011853
+§58 possible dative	нахакка	naxaqqa	2	sent_002172
+§58 possible dative	начарлыкка	naçarlıqqa	1	sent_017950
+§58 possible dative	начарракка	naçarraqqa	1	sent_017745
+§58 possible dative	образлылыкка	obrazlılıqqa	1	sent_001411
+§58 possible dative	объективлыкка	obyektivlıqqa	1	sent_010773
+§58 possible dative	оешканлыкка	oyışqanlıqqa	1	sent_002876
+§58 possible dative	озакка	ozaqqa	37	sent_001431
+§58 possible dative	озынлыкка	ozınlıqqa	2	sent_007898
+§58 possible dative	округка	okrugqa	8	sent_002538
+§58 possible dative	опекунлыкка	opekunlıqqa	1	sent_013406
+§58 possible dative	оренбургка	orenburgqa	3	sent_008415
+§58 possible dative	осталыкка	ostalıqqa	5	sent_007642
+§58 possible dative	отпускка	otpuskqa	5	sent_010277
+§58 possible dative	оттенокка	ottenokqa	1	sent_013760
+§58 possible dative	офыкка	ofıqqa	2	sent_003707
+§58 possible dative	очракка	oçraqqa	1	sent_006042
+§58 possible dative	оятсызлыкка	oyatsızlıqqa	2	sent_004832
+§58 possible dative	партнерлыкка	partnerlıqqa	1	sent_027764
+§58 possible dative	пассивлыкка	passivlıqqa	8	sent_001074
+§58 possible dative	патриотлыкка	patriotlıqqa	1	sent_017164
+§58 possible dative	патронникка	patronnikqa	1	sent_007546
+§58 possible dative	патшалыкка	patşalıqqa	2	sent_009722
+§58 possible dative	педагогка	pedagogqa	4	sent_006567
+§58 possible dative	петербургка	peterburgqa	6	sent_002560
+§58 possible dative	петрбургка	petrburgqa	1	sent_016626
+§58 possible dative	подписчикка	podpisçikqa	5	sent_001114
+§58 possible dative	полкка	polkqa	4	sent_000670
+§58 possible dative	полковникка	polkovnikqa	1	sent_009143
+§58 possible dative	популярлыкка	populyarlıqqa	1	sent_022746
+§58 possible dative	почмакка	poçmaqqa	8	sent_000051
+§58 possible dative	президентлыкка	prezidentlıqqa	1	sent_017531
+§58 possible dative	приемникка	priyomnikqa	1	sent_018049
+§58 possible dative	пычакка	pıçaqqa	1	sent_012466
+§58 possible dative	пычракка	pıçraqqa	4	sent_000624
+§58 possible dative	пычраклыкка	pıçraqlıqqa	1	sent_004044
+§58 possible dative	работникка	rabotnikqa	3	sent_011935
+§58 possible dative	райкка	raykqa	1	sent_005790
+§58 possible dative	рейхстагка	reyxstagqa	2	sent_000621
+§58 possible dative	ризасызлыкка	rizasızlıqqa	2	sent_002697
+§58 possible dative	ризыкка	rizıqqa	4	sent_000061
+§58 possible dative	ритмсызлыкка	ritmsızlıqqa	1	sent_029825
+§58 possible dative	ркка	rkka	3	sent_002587
+§58 possible dative	рокка	rokqa	1	sent_017211
+§58 possible dative	ростовщикка	rostovşçikqa	1	sent_008860
+§58 possible dative	сабакка	sabaqqa	1	sent_000983
+§58 possible dative	садыйкка	sadıyqqa	1	sent_011711
+§58 possible dative	сазлыкка	sazlıqqa	3	sent_010063
+§58 possible dative	сайлыкка	saylıqqa	1	sent_006634
+§58 possible dative	сакка	saqqa	2	sent_014645
+§58 possible dative	сарыкка	sarıqqa	4	sent_003430
+§58 possible dative	сарыкчылыкка	sarıqçılıqqa	1	sent_004814
+§58 possible dative	сафлыкка	saflıqqa	1	sent_002014
+§58 possible dative	сектантлыкка	sektantlıqqa	3	sent_005822
+§58 possible dative	семьялыкка	semyalıqqa	1	sent_002171
+§58 possible dative	скромныйлыкка	skromnıylıqqa	1	sent_020023
+§58 possible dative	соңлавыкка	soñlawıqqa	1	sent_004054
+§58 possible dative	срокка	srokqa	29	sent_000775
+§58 possible dative	станокка	stanokqa	5	sent_002226
+§58 possible dative	стерлингка	sterlingqa	1	sent_008628
+§58 possible dative	субботникка	subbotnikqa	1	sent_014991
+§58 possible dative	сузыкка	suzıqqa	3	sent_001583
+§58 possible dative	суфилыкка	sufilıqqa	1	sent_002283
+§58 possible dative	сызыкка	sızıqqa	9	sent_002102
+§58 possible dative	табигыйлыкка	tabiğıylıqqa	1	sent_006009
+§58 possible dative	тазалыкка	tazalıqqa	1	sent_007379
+§58 possible dative	тамаклыкка	tamaqlıqqa	1	sent_009017
+§58 possible dative	танкка	tankqa	14	sent_000158
+§58 possible dative	танылганлыкка	tanılğanlıqqa	1	sent_010414
+§58 possible dative	таркаулыкка	tarqawlıqqa	1	sent_004971
+§58 possible dative	тарлыкка	tarlıqqa	1	sent_011386
+§58 possible dative	тармакка	tarmaqqa	2	sent_015787
+§58 possible dative	тартыкка	tartıqqa	4	sent_001583
+§58 possible dative	татулыкка	tatulıqqa	3	sent_013613
+§58 possible dative	татфакка	tatfakqa	1	sent_006108
+§58 possible dative	террорчылыкка	terrorçılıqqa	21	sent_003382
+§58 possible dative	толерантлыкка	tolerantlıqqa	1	sent_009102
+§58 possible dative	толстойчылыкка	tolstoyçılıqqa	1	sent_029376
+§58 possible dative	тоньюкукка	tonyuquqqa	1	sent_000508
+§58 possible dative	торакка	toraqqa	11	sent_002772
+§58 possible dative	торгынлыкка	torğınlıqqa	3	sent_006091
+§58 possible dative	тормышчанлыкка	tormışçanlıqqa	1	sent_008182
+§58 possible dative	торучанлыкка	toruçanlıqqa	2	sent_003108
+§58 possible dative	тоткарлыкка	totqarlıqqa	1	sent_015421
+§58 possible dative	тотрыклылыкка	totrıqlılıqqa	2	sent_022516
+§58 possible dative	тотрыксызлыкка	totrıqsızlıqqa	1	sent_013877
+§58 possible dative	тугайлыкка	tuğaylıqqa	1	sent_011620
+§58 possible dative	туганлыкка	tuğanlıqqa	2	sent_012352
+§58 possible dative	тугрылыкка	tuğrılıqqa	1	sent_010726
+§58 possible dative	тугърылыкка	tuğrılıqqa	1	sent_015439
+§58 possible dative	тупикка	tupikqa	3	sent_000941
+§58 possible dative	турсыкка	tursıqqa	1	sent_005205
+§58 possible dative	туфракка	tufraqqa	19	sent_001530
+§58 possible dative	тыйнаклыкка	tıynaqlıqqa	1	sent_010726
+§58 possible dative	тыкрыкка	tıqrıqqa	2	sent_001537
+§58 possible dative	тынычлыкка	tınıçlıqqa	12	sent_001596
+§58 possible dative	тырышлыкка	tırışlıqqa	2	sent_003659
+§58 possible dative	тышлыкка	tışlıqqa	1	sent_015328
+§58 possible dative	тыюлыкка	tıyulıqqa	1	sent_012106
+§58 possible dative	тәкъвалыкка	täqwalıqqa	1	sent_018240
+§58 possible dative	тәмугка	tämuğqa	4	sent_000937
+§58 possible dative	тәүфыйкка	täüfıyqqa	1	sent_003301
+§58 possible dative	төньякка	tönyaqqa	9	sent_001138
+§58 possible dative	уенчыкка	uyınçıqqa	2	sent_007702
+§58 possible dative	уйсулыкка	uysulıqqa	1	sent_006780
+§58 possible dative	уллыкка	ullıqqa	12	sent_003920
+§58 possible dative	улыкка	ulıqqa	1	sent_018058
+§58 possible dative	унлыкка	unlıqqa	1	sent_014300
+§58 possible dative	уракка	uraqqa	1	sent_023940
+§58 possible dative	уртакка	urtaqqa	1	sent_005422
+§58 possible dative	уртаклыкка	urtaqlıqqa	1	sent_003528
+§58 possible dative	урындыкка	urındıqqa	4	sent_007656
+§58 possible dative	урынчылыкка	urınçılıqqa	1	sent_016043
+§58 possible dative	участокка	uçastokqa	2	sent_007919
+§58 possible dative	уяулыкка	uyawlıqqa	1	sent_010991
+§58 possible dative	уңышсызлыкка	uñışsızlıqqa	3	sent_007287
+§58 possible dative	фликка	flikqa	1	sent_016900
+§58 possible dative	хаклыкка	xaqlıqqa	3	sent_002437
+§58 possible dative	хаксызлыкка	xaqsızlıqqa	2	sent_002910
+§58 possible dative	халыкка	xalıqqa	299	sent_000461
+§58 possible dative	халыкчылыкка	xalıqçılıqqa	1	sent_009586
+§58 possible dative	характерсызлыкка	xaraktersızlıqqa	1	sent_027745
+§58 possible dative	хатынлыкка	xatınlıqqa	2	sent_018035
+§58 possible dative	хирургка	xirurgqa	1	sent_007215
+§58 possible dative	хисаплылыкка	xisaplılıqqa	4	sent_018737
+§58 possible dative	хокукка	xoquqqa	35	sent_004625
+§58 possible dative	христианлыкка	xristianlıqqa	3	sent_001550
+§58 possible dative	хулиганлыкка	xuliganlıqqa	1	sent_013907
+§58 possible dative	хурлыкка	xurlıqqa	6	sent_001697
+§58 possible dative	хуҗалыкка	xucalıqqa	16	sent_000004
+§58 possible dative	хуҗасызлыкка	xucasızlıqqa	2	sent_014665
+§58 possible dative	хәбәрдарлыкка	xäbärdarlıqqa	2	sent_005634
+§58 possible dative	чиновникка	çinovnikqa	2	sent_006251
+§58 possible dative	чиновниклыкка	çinovniklıqqa	1	sent_004846
+§58 possible dative	чисталыкка	çistalıqqa	2	sent_019351
+§58 possible dative	членлыкка	çlenlıqqa	9	sent_004193
+§58 possible dative	чыбыкка	çıbıqqa	1	sent_000431
+§58 possible dative	чыганакка	çığanaqqa	6	sent_002761
+§58 possible dative	чыганакчылыкка	çığanaqçılıqqa	1	sent_015284
+§58 possible dative	чынбарлыкка	çınbarlıqqa	19	sent_000662
+§58 possible dative	шакмакка	şaqmaqqa	1	sent_008549
+§58 possible dative	шатлыкка	şatlıqqa	2	sent_005540
+§58 possible dative	шашлыкка	şaşlıqqa	1	sent_006178
+§58 possible dative	шефлыкка	şeflıqqa	6	sent_001704
+§58 possible dative	школьникка	şkolʼnikqa	1	sent_009623
+§58 possible dative	штрейкбрехерлыкка	ştreykbrexerlıqqa	1	sent_024472
+§58 possible dative	штурмчылыкка	şturmçılıqqa	1	sent_003802
+§58 possible dative	шәрыкка	şärıqqa	2	sent_001138
+§58 possible dative	шәрыкчылыкка	şärıqçılıqqa	1	sent_026573
+§58 possible dative	эквивалентлыкка	ekvivalentlıqqa	1	sent_000046
+§58 possible dative	экстремистлыкка	ekstremistlıqqa	1	sent_001873
+§58 possible dative	эпиклыкка	epiklıqqa	1	sent_007389
+§58 possible dative	эшкуарлыкка	eşquarlıqqa	7	sent_005299
+§58 possible dative	югарылыкка	yuğarılıqqa	18	sent_003001
+§58 possible dative	юкка	yuqqa	285	sent_000093
+§58 possible dative	юклыкка	yuqlıqqa	1	sent_003820
+§58 possible dative	юмартлыкка	yumartlıqqa	1	sent_010726
+§58 possible dative	юртакка	yurtaqqa	1	sent_010171
+§58 possible dative	явызлыкка	yawızlıqqa	7	sent_000874
+§58 possible dative	ягулыкка	yağulıqqa	16	sent_007400
+§58 possible dative	язмачылыкка	yazmaçılıqqa	1	sent_012405
+§58 possible dative	якка	yaqqa	80	sent_000197
+§58 possible dative	яктылыкка	yaqtılıqqa	2	sent_007512
+§58 possible dative	ялгызлыкка	yalğızlıqqa	1	sent_022337
+§58 possible dative	ялкаулыкка	yalqawlıqqa	3	sent_004971
+§58 possible dative	яманлыкка	yamanlıqqa	2	sent_000738
+§58 possible dative	янтыкка	yantıqqa	2	sent_000580
+§58 possible dative	янчыкка	yançıqqa	1	sent_014098
+§58 possible dative	ярашлылыкка	yaraşlılıqqa	1	sent_026907
+§58 possible dative	ясалмалылыкка	yasalmalılıqqa	2	sent_006634
+§58 possible dative	яссылыкка	yassılıqqa	6	sent_009543
+§58 possible dative	ястыкка	yastıqqa	2	sent_001942
+§58 possible dative	яхшылыкка	yaxşılıqqa	3	sent_000738
+§58 possible dative	яңалыкка	yañalıqqa	10	sent_002416
+§58 possible dative	җаваплылыкка	cawaplılıqqa	26	sent_003273
+§58 possible dative	җаекка	cayıqqa	1	sent_009805
+§58 possible dative	җыентыкка	cıyıntıqqa	8	sent_002085
+§58 possible dative	җылысыешлыкка	cılısıyışlıqqa	1	sent_008287
+§58 possible dative	үкка	ükqa	1	sent_000745
+§58 possible dative	әгъзалыкка	äğzalıqqa	1	sent_012467
+§58 possible dative	әхлакка	äxlaqqa	3	sent_000811
+§58 possible dative	әхлаклылыкка	äxlaqlılıqqa	1	sent_001110
+§58 possible dative	әхлаксызлыкка	äxlaqsızlıqqa	1	sent_015912
+§58 possible dative	өчпочмакка	öçpoçmaqqa	1	sent_003570
+§58 possible dative	өчтомлыкка	öçtomlıqqa	1	sent_013125
+§65 possible repeated boundary consonant	абонементта	abonementta	1	sent_011027
+§65 possible repeated boundary consonant	абонементтан	abonementtan	1	sent_013551
+§65 possible repeated boundary consonant	августта	avgustta	37	sent_000651
+§65 possible repeated boundary consonant	августтагы	avgusttağı	2	sent_010199
+§65 possible repeated boundary consonant	августтан	avgusttan	6	sent_000877
+§65 possible repeated boundary consonant	авиатраспортта	aviatrasportta	1	sent_015333
+§65 possible repeated boundary consonant	автотранспортта	avtotransportta	2	sent_018163
+§65 possible repeated boundary consonant	авырттыра	awırttıra	1	sent_008690
+§65 possible repeated boundary consonant	агропаспортта	agropasportta	1	sent_015327
+§65 possible repeated boundary consonant	аерттырырга	ayırttırırğa	1	sent_009219
+§65 possible repeated boundary consonant	актта	aktta	11	sent_005483
+§65 possible repeated boundary consonant	акттагы	akttağı	1	sent_004943
+§65 possible repeated boundary consonant	акттан	akttan	1	sent_019159
+§65 possible repeated boundary consonant	алганннар	alğannnar	1	sent_023338
+§65 possible repeated boundary consonant	алдынннан	aldınnnan	1	sent_019578
+§65 possible repeated boundary consonant	алекссевск	alekssevsk	1	sent_023242
+§65 possible repeated boundary consonant	антикыйммәтләр	antiqıymmätlär	1	sent_001902
+§65 possible repeated boundary consonant	анттан	anttan	1	sent_014110
+§65 possible repeated boundary consonant	аргументт	argumentt	1	sent_020394
+§65 possible repeated boundary consonant	артта	artta	94	sent_000383
+§65 possible repeated boundary consonant	арттагыларның	arttağılarnıñ	1	sent_000776
+§65 possible repeated boundary consonant	артталыгы	arttalığı	5	sent_001006
+§65 possible repeated boundary consonant	артталыгын	arttalığın	1	sent_021656
+§65 possible repeated boundary consonant	артталык	arttalıq	1	sent_012936
+§65 possible repeated boundary consonant	артталыкка	arttalıqqa	2	sent_018465
+§65 possible repeated boundary consonant	артталыкларын	arttalıqların	1	sent_028251
+§65 possible repeated boundary consonant	артталыкны	arttalıqnı	2	sent_008926
+§65 possible repeated boundary consonant	артталыкның	arttalıqnıñ	3	sent_010746
+§65 possible repeated boundary consonant	артталыктан	arttalıqtan	1	sent_028407
+§65 possible repeated boundary consonant	арттан	arttan	1	sent_008267
+§65 possible repeated boundary consonant	арттарак	arttaraq	2	sent_007740
+§65 possible repeated boundary consonant	арттерапия	artterapiä	1	sent_018645
+§65 possible repeated boundary consonant	артты	arttı	23	sent_001326
+§65 possible repeated boundary consonant	арттылырга	arttılırğa	2	sent_003416
+§65 possible repeated boundary consonant	арттыра	arttıra	27	sent_003108
+§65 possible repeated boundary consonant	арттырабыз	arttırabız	1	sent_008818
+§65 possible repeated boundary consonant	арттыралар	arttıralar	4	sent_009521
+§65 possible repeated boundary consonant	арттырачак	arttıraçaq	4	sent_008122
+§65 possible repeated boundary consonant	арттырачакбыз	arttıraçaqbız	1	sent_012377
+§65 possible repeated boundary consonant	арттырган	arttırğan	10	sent_004750
+§65 possible repeated boundary consonant	арттырганда	arttırğanda	8	sent_007078
+§65 possible repeated boundary consonant	арттырганнан	arttırğannan	1	sent_024596
+§65 possible repeated boundary consonant	арттырганнар	arttırğannar	1	sent_024986
+§65 possible repeated boundary consonant	арттырды	arttırdı	6	sent_005604
+§65 possible repeated boundary consonant	арттырдылар	arttırdılar	6	sent_001688
+§65 possible repeated boundary consonant	арттырмай	arttırmay	1	sent_026493
+§65 possible repeated boundary consonant	арттырмаларны	arttırmalarnı	1	sent_001574
+§65 possible repeated boundary consonant	арттырмаска	arttırmasqa	1	sent_019081
+§65 possible repeated boundary consonant	арттырмыйча	arttırmıyça	3	sent_013123
+§65 possible repeated boundary consonant	арттырса	arttırsa	3	sent_006913
+§65 possible repeated boundary consonant	арттыру	arttıru	320	sent_000247
+§65 possible repeated boundary consonant	арттыруга	arttıruğa	85	sent_000069
+§65 possible repeated boundary consonant	арттыруда	arttıruda	19	sent_002141
+§65 possible repeated boundary consonant	арттырудагы	arttırudağı	1	sent_000913
+§65 possible repeated boundary consonant	арттырудан	arttırudan	7	sent_002122
+§65 possible repeated boundary consonant	арттырулар	arttırular	2	sent_019198
+§65 possible repeated boundary consonant	арттыруларга	arttırularğa	1	sent_021600
+§65 possible repeated boundary consonant	арттырулары	arttıruları	2	sent_014268
+§65 possible repeated boundary consonant	арттыруларын	arttıruların	1	sent_003885
+§65 possible repeated boundary consonant	арттыруны	arttırunı	18	sent_001895
+§65 possible repeated boundary consonant	арттыруның	arttırunıñ	6	sent_004015
+§65 possible repeated boundary consonant	арттырусыз	arttırusız	1	sent_014863
+§65 possible repeated boundary consonant	арттыручы	arttıruçı	5	sent_013320
+§65 possible repeated boundary consonant	арттыруы	arttıruı	3	sent_006347
+§65 possible repeated boundary consonant	арттырыйк	arttırıyq	1	sent_004259
+§65 possible repeated boundary consonant	арттырыла	arttırıla	4	sent_013881
+§65 possible repeated boundary consonant	арттырылган	arttırılğan	5	sent_008564
+§65 possible repeated boundary consonant	арттырылды	arttırıldı	1	sent_029092
+§65 possible repeated boundary consonant	арттырылуын	arttırıluın	1	sent_014890
+§65 possible repeated boundary consonant	арттырылыр	arttırılır	1	sent_017591
+§65 possible repeated boundary consonant	арттырылырга	arttırılırğa	4	sent_003310
+§65 possible repeated boundary consonant	арттырып	arttırıp	82	sent_000060
+§65 possible repeated boundary consonant	арттырыр	arttırır	4	sent_003270
+§65 possible repeated boundary consonant	арттырырбыз	arttırırbız	1	sent_021454
+§65 possible repeated boundary consonant	арттырырга	arttırırğa	74	sent_002000
+§65 possible repeated boundary consonant	аспектта	aspektta	7	sent_004195
+§65 possible repeated boundary consonant	аспекттан	aspekttan	1	sent_017922
+§65 possible repeated boundary consonant	аэропортта	aeroportta	1	sent_005951
+§65 possible repeated boundary consonant	банкка	bankqa	6	sent_001591
+§65 possible repeated boundary consonant	бассейннар	basseynnar	2	sent_007798
+§65 possible repeated boundary consonant	бассейннары	basseynnarı	3	sent_001215
+§65 possible repeated boundary consonant	бассейннарында	basseynnarında	1	sent_002568
+§65 possible repeated boundary consonant	бассейннарыннан	basseynnarınnan	1	sent_009979
+§65 possible repeated boundary consonant	башкорттыр	başqorttır	1	sent_008017
+§65 possible repeated boundary consonant	бгбб	bğbb	3	sent_001776
+§65 possible repeated boundary consonant	белгертте	belgertte	2	sent_002472
+§65 possible repeated boundary consonant	белгщннщн	belgşçnnşçn	1	sent_008923
+§65 possible repeated boundary consonant	бернштейннар	bernşteynnar	1	sent_003486
+§65 possible repeated boundary consonant	бернштейнның	bernşteynnıñ	1	sent_013302
+§65 possible repeated boundary consonant	бккшә	bkkşä	1	sent_003712
+§65 possible repeated boundary consonant	бланкка	blankqa	1	sent_007840
+§65 possible repeated boundary consonant	бресттан	bresttan	1	sent_003332
+§65 possible repeated boundary consonant	бриллианттай	brillianttay	1	sent_005728
+§65 possible repeated boundary consonant	брянскка	bryanskqa	1	sent_009470
+§65 possible repeated boundary consonant	будапештта	budapeştta	3	sent_001676
+§65 possible repeated boundary consonant	будапешттагы	budapeşttağı	1	sent_018156
+§65 possible repeated boundary consonant	будапешттан	budapeşttan	1	sent_001247
+§65 possible repeated boundary consonant	бухарестта	buxarestta	3	sent_007474
+§65 possible repeated boundary consonant	бүрттереп	bürtterep	2	sent_000061
+§65 possible repeated boundary consonant	бәдерттинов	bäderttinov	1	sent_003977
+§65 possible repeated boundary consonant	бәнддин	bänddin	1	sent_006883
+§65 possible repeated boundary consonant	вакыттта	waqıttta	1	sent_014463
+§65 possible repeated boundary consonant	валленштейнның	vallenşteynnıñ	1	sent_004081
+§65 possible repeated boundary consonant	вариантта	variantta	9	sent_001291
+§65 possible repeated boundary consonant	ватаннның	watannnıñ	1	sent_019259
+§65 possible repeated boundary consonant	вернның	vernnıñ	1	sent_001611
+§65 possible repeated boundary consonant	гарантта	garantta	1	sent_014906
+§65 possible repeated boundary consonant	гармматик	garmmatik	2	sent_004436
+§65 possible repeated boundary consonant	гиганттай	giganttay	1	sent_014556
+§65 possible repeated boundary consonant	гимннары	gimnnarı	2	sent_009513
+§65 possible repeated boundary consonant	гимнны	gimnnı	2	sent_000364
+§65 possible repeated boundary consonant	гиперссылка	giperssılka	1	sent_022518
+§65 possible repeated boundary consonant	гиперссылкалар	giperssılkalar	1	sent_016395
+§65 possible repeated boundary consonant	гиперссылкасы	giperssılkası	1	sent_005783
+§65 possible repeated boundary consonant	гкк	gkq	1	sent_000251
+§65 possible repeated boundary consonant	гнддан	gnddan	4	sent_001076
+§65 possible repeated boundary consonant	гогенцоллерннар	gogentsollernnar	1	sent_004913
+§65 possible repeated boundary consonant	горизонтта	gorizontta	2	sent_005537
+§65 possible repeated boundary consonant	гпп	gpp	3	sent_002294
+§65 possible repeated boundary consonant	гранттан	granttan	1	sent_006688
+§65 possible repeated boundary consonant	гротескка	groteskqa	1	sent_002088
+§65 possible repeated boundary consonant	грунтта	gruntta	2	sent_015213
+§65 possible repeated boundary consonant	гттөҗ	gttöc	1	sent_029130
+§65 possible repeated boundary consonant	гыйддәт	ğıyddät	1	sent_000025
+§65 possible repeated boundary consonant	гыйззатуллин	ğıyzzatullin	1	sent_021564
+§65 possible repeated boundary consonant	гыйззетдин	ğıyzzetdin	2	sent_003125
+§65 possible repeated boundary consonant	гыйззә	ğıyzzä	7	sent_002184
+§65 possible repeated boundary consonant	гыйззәт	ğıyzzät	8	sent_002242
+§65 possible repeated boundary consonant	гыйззәтбану	ğıyzzätbanu	1	sent_001090
+§65 possible repeated boundary consonant	гыйззәте	ğıyzzäte	1	sent_000844
+§65 possible repeated boundary consonant	гыйззәтеңездән	ğıyzzäteñezdän	1	sent_000509
+§65 possible repeated boundary consonant	гыйззәткә	ğıyzzätkä	1	sent_029688
+§65 possible repeated boundary consonant	гыйззәтле	ğıyzzätle	1	sent_009445
+§65 possible repeated boundary consonant	гыйззәтнең	ğıyzzätneñ	5	sent_000422
+§65 possible repeated boundary consonant	гыйззәтов	ğıyzzätov	2	sent_002596
+§65 possible repeated boundary consonant	гыйззәтулла	ğıyzzätulla	3	sent_005944
+§65 possible repeated boundary consonant	гыйззәтуллага	ğıyzzätullağa	1	sent_006499
+§65 possible repeated boundary consonant	гыйззәтуллин	ğıyzzätullin	25	sent_000004
+§65 possible repeated boundary consonant	гыйззәтуллина	ğıyzzätullina	19	sent_000219
+§65 possible repeated boundary consonant	гыйззәтуллинаның	ğıyzzätullinanıñ	2	sent_017674
+§65 possible repeated boundary consonant	гыйззәтуллинны	ğıyzzätullinnı	2	sent_009549
+§65 possible repeated boundary consonant	гыйззәтуллинның	ğıyzzätullinnıñ	1	sent_011768
+§65 possible repeated boundary consonant	гыйффәт	ğıyffät	6	sent_000175
+§65 possible repeated boundary consonant	гыйффәтне	ğıyffätne	1	sent_004580
+§65 possible repeated boundary consonant	гыйффәтнең	ğıyffätneñ	1	sent_018574
+§65 possible repeated boundary consonant	гәтмми	gätmmi	1	sent_021785
+§65 possible repeated boundary consonant	департаментта	departamentta	2	sent_007855
+§65 possible repeated boundary consonant	дербентта	derbentta	1	sent_019134
+§65 possible repeated boundary consonant	диалектта	dialektta	2	sent_002321
+§65 possible repeated boundary consonant	диктантта	diktantta	1	sent_005350
+§65 possible repeated boundary consonant	дискка	diskqa	2	sent_005865
+§65 possible repeated boundary consonant	документта	dokumentta	23	sent_000369
+§65 possible repeated boundary consonant	документтагы	dokumenttağı	6	sent_010273
+§65 possible repeated boundary consonant	документтан	dokumenttan	7	sent_004255
+§65 possible repeated boundary consonant	дүрттан	dürttan	1	sent_006054
+§65 possible repeated boundary consonant	дүрттән	dürttän	6	sent_002109
+§65 possible repeated boundary consonant	дәлиллләп	dälillläp	1	sent_012632
+§65 possible repeated boundary consonant	дәртлләр	därtllär	1	sent_003731
+§65 possible repeated boundary consonant	егрннан	egrnnan	9	sent_005431
+§65 possible repeated boundary consonant	жмми	jmmi	1	sent_010689
+§65 possible repeated boundary consonant	заездда	zayezdda	1	sent_000308
+§65 possible repeated boundary consonant	заманннарда	zamannnarda	1	sent_004275
+§65 possible repeated boundary consonant	зззтсчс	zzztsçs	1	sent_015166
+§65 possible repeated boundary consonant	златоустта	zlatoustta	1	sent_001880
+§65 possible repeated boundary consonant	зыйдд	zıydd	1	sent_003563
+§65 possible repeated boundary consonant	инструменттан	instrumenttan	1	sent_005608
+§65 possible repeated boundary consonant	инфаркттан	infarkttan	2	sent_001057
+§65 possible repeated boundary consonant	исертте	isertte	1	sent_011782
+§65 possible repeated boundary consonant	искәртте	iskärtte	13	sent_000642
+§65 possible repeated boundary consonant	иярттек	iärttek	1	sent_000318
+§65 possible repeated boundary consonant	йоркка	yorkqa	4	sent_000208
+§65 possible repeated boundary consonant	йортта	yortta	59	sent_000702
+§65 possible repeated boundary consonant	йорттагы	yorttağı	26	sent_000807
+§65 possible repeated boundary consonant	йорттан	yorttan	12	sent_002984
+§65 possible repeated boundary consonant	йорттирәләрен	yorttirälären	1	sent_016281
+§65 possible repeated boundary consonant	йөртте	yörtte	2	sent_005315
+§65 possible repeated boundary consonant	йөрттеләр	yörttelär	3	sent_003906
+§65 possible repeated boundary consonant	йөрттем	yörttem	1	sent_011976
+§65 possible repeated boundary consonant	йөрттермәк	yörttermäk	1	sent_006234
+§65 possible repeated boundary consonant	казтрансстрой	kaztransstroy	1	sent_005273
+§65 possible repeated boundary consonant	кайтты	qayttı	17	sent_002081
+§65 possible repeated boundary consonant	кайттык	qayttıq	3	sent_003867
+§65 possible repeated boundary consonant	кайттылар	qayttılar	6	sent_002473
+§65 possible repeated boundary consonant	кайттым	qayttım	4	sent_000567
+§65 possible repeated boundary consonant	кайттыңмы	qayttıñmı	1	sent_002037
+§65 possible repeated boundary consonant	капиталисттан	kapitalisttan	1	sent_011962
+§65 possible repeated boundary consonant	карлссон	karlsson	1	sent_006360
+§65 possible repeated boundary consonant	картайтты	qartayttı	1	sent_013713
+§65 possible repeated boundary consonant	каһарманннар	qaharmannnar	1	sent_012188
+§65 possible repeated boundary consonant	квестта	kvestta	2	sent_003967
+§65 possible repeated boundary consonant	кертте	kertte	18	sent_000789
+§65 possible repeated boundary consonant	керттеләр	kerttelär	29	sent_000647
+§65 possible repeated boundary consonant	керттем	kerttem	1	sent_009582
+§65 possible repeated boundary consonant	кечерәйттеләр	keçeräyttelär	1	sent_025255
+§65 possible repeated boundary consonant	китерттерде	kitertterde	1	sent_008341
+§65 possible repeated boundary consonant	киңәйтте	kiñäytte	4	sent_011106
+§65 possible repeated boundary consonant	киңәйттеләр	kiñäyttelär	1	sent_022779
+§65 possible repeated boundary consonant	ккк	kkk	8	sent_002719
+§65 possible repeated boundary consonant	кккны	qkqnı	1	sent_003119
+§65 possible repeated boundary consonant	комбайннан	kombaynnan	2	sent_003941
+§65 possible repeated boundary consonant	комбайннар	kombaynnar	10	sent_005941
+§65 possible repeated boundary consonant	комбайннарга	kombaynnarğa	4	sent_005004
+§65 possible repeated boundary consonant	комбайннардан	kombaynnardan	2	sent_005668
+§65 possible repeated boundary consonant	комбайннарны	kombaynnarnı	15	sent_000370
+§65 possible repeated boundary consonant	комбайннарның	kombaynnarnıñ	7	sent_002687
+§65 possible repeated boundary consonant	комбайннары	kombaynnarı	2	sent_006753
+§65 possible repeated boundary consonant	комбайннарын	kombaynnarın	5	sent_002599
+§65 possible repeated boundary consonant	комбайннарыннан	kombaynnarınnan	1	sent_027357
+§65 possible repeated boundary consonant	комбайннарының	kombaynnarınıñ	1	sent_019607
+§65 possible repeated boundary consonant	комбайнны	kombaynnı	1	sent_008221
+§65 possible repeated boundary consonant	комбайнның	kombaynnıñ	4	sent_019673
+§65 possible repeated boundary consonant	коминтернны	kominternnı	4	sent_001863
+§65 possible repeated boundary consonant	коминтернның	kominternnıñ	4	sent_000949
+§65 possible repeated boundary consonant	коммунистта	kommunistta	1	sent_007312
+§65 possible repeated boundary consonant	компонентта	komponentta	1	sent_011461
+§65 possible repeated boundary consonant	компоненттан	komponenttan	2	sent_004501
+§65 possible repeated boundary consonant	конвертта	konvertta	18	sent_004052
+§65 possible repeated boundary consonant	конверттан	konverttan	2	sent_004052
+§65 possible repeated boundary consonant	контактта	kontaktta	2	sent_004514
+§65 possible repeated boundary consonant	контекстта	kontekstta	5	sent_001958
+§65 possible repeated boundary consonant	контексттан	konteksttan	2	sent_007422
+§65 possible repeated boundary consonant	континентта	kontinentta	1	sent_021067
+§65 possible repeated boundary consonant	континенттагы	kontinenttağı	1	sent_023652
+§65 possible repeated boundary consonant	контрактта	kontraktta	7	sent_000834
+§65 possible repeated boundary consonant	контракттан	kontrakttan	1	sent_020383
+§65 possible repeated boundary consonant	контрразведка	kontrrazvedka	2	sent_002342
+§65 possible repeated boundary consonant	контрразведкасының	kontrrazvedkasınıñ	1	sent_023576
+§65 possible repeated boundary consonant	контрре	kontrre	1	sent_020616
+§65 possible repeated boundary consonant	контрреволюцион	kontrrevolyutsion	36	sent_000466
+§65 possible repeated boundary consonant	контрреволюционерлар	kontrrevolyutsionerlar	1	sent_023550
+§65 possible repeated boundary consonant	контрреволюционерларга	kontrrevolyutsionerlarğa	1	sent_013410
+§65 possible repeated boundary consonant	контрреволюционерлардан	kontrrevolyutsionerlardan	1	sent_012059
+§65 possible repeated boundary consonant	контрреволюционлыгы	kontrrevolyutsionlığı	1	sent_016006
+§65 possible repeated boundary consonant	контрреволюционлыгын	kontrrevolyutsionlığın	1	sent_011433
+§65 possible repeated boundary consonant	контрреволюционлыкка	kontrrevolyutsionlıqqa	1	sent_016006
+§65 possible repeated boundary consonant	контрреволюционной	kontrrevolyutsionnoy	1	sent_000181
+§65 possible repeated boundary consonant	контрреволюционную	kontrrevolyutsionnuyu	1	sent_000181
+§65 possible repeated boundary consonant	контрреволюция	kontrrevolyutsiä	8	sent_003783
+§65 possible repeated boundary consonant	контрреволюциягә	kontrrevolyutsiägä	6	sent_010955
+§65 possible repeated boundary consonant	контрреволюцияләре	kontrrevolyutsiäläre	1	sent_003928
+§65 possible repeated boundary consonant	контрреволюцияне	kontrrevolyutsiäne	6	sent_005170
+§65 possible repeated boundary consonant	контрреволюциянең	kontrrevolyutsiäneñ	7	sent_001896
+§65 possible repeated boundary consonant	контрреволюциясе	kontrrevolyutsiäse	3	sent_005581
+§65 possible repeated boundary consonant	контрреволюциясен	kontrrevolyutsiäsen	1	sent_026799
+§65 possible repeated boundary consonant	контрреволюциясенең	kontrrevolyutsiäseneñ	1	sent_018699
+§65 possible repeated boundary consonant	конфликттагы	konflikttağı	1	sent_014149
+§65 possible repeated boundary consonant	концерннарны	konsernnarnı	1	sent_001482
+§65 possible repeated boundary consonant	концерннарның	konsernnarnıñ	1	sent_001716
+§65 possible repeated boundary consonant	концерннары	konsernnarı	1	sent_004649
+§65 possible repeated boundary consonant	концерннарының	konsernnarınıñ	1	sent_019694
+§65 possible repeated boundary consonant	концернның	konsernnıñ	1	sent_027670
+§65 possible repeated boundary consonant	концертта	konsertta	3	sent_001013
+§65 possible repeated boundary consonant	котыртты	qotırttı	1	sent_016719
+§65 possible repeated boundary consonant	кпп	kpp	1	sent_011359
+§65 possible repeated boundary consonant	кпсс	kpss	219	sent_000758
+§65 possible repeated boundary consonant	кпсска	kpssqa	2	sent_002595
+§65 possible repeated boundary consonant	кпссның	kpssnıñ	71	sent_000216
+§65 possible repeated boundary consonant	кпссның	qpssnıñ	1	sent_025435
+§65 possible repeated boundary consonant	кришторффи	kriştorffi	1	sent_012280
+§65 possible repeated boundary consonant	кронштадттагы	kronştadttağı	1	sent_002566
+§65 possible repeated boundary consonant	кронштадттан	kronştadttan	1	sent_004379
+§65 possible repeated boundary consonant	кронштейннар	kronşteynnar	1	sent_001414
+§65 possible repeated boundary consonant	курортта	kurortta	3	sent_004699
+§65 possible repeated boundary consonant	кыйммә	qıymmä	1	sent_019007
+§65 possible repeated boundary consonant	кыйммәт	qıymmät	16	sent_000929
+§65 possible repeated boundary consonant	кыйммәтle	qıymmätle	1	sent_027433
+§65 possible repeated boundary consonant	кыйммәте	qıymmäte	32	sent_000682
+§65 possible repeated boundary consonant	кыйммәтен	qıymmäten	23	sent_003681
+§65 possible repeated boundary consonant	кыйммәтендәге	qıymmätendäge	1	sent_007212
+§65 possible repeated boundary consonant	кыйммәтене	qıymmätene	1	sent_002620
+§65 possible repeated boundary consonant	кыйммәтенең	qıymmäteneñ	2	sent_002663
+§65 possible repeated boundary consonant	кыйммәтеннән	qıymmätennän	2	sent_019007
+§65 possible repeated boundary consonant	кыйммәтенә	qıymmätenä	14	sent_001983
+§65 possible repeated boundary consonant	кыйммәти	qıymmäti	6	sent_006672
+§65 possible repeated boundary consonant	кыйммәткә	qıymmätkä	19	sent_000046
+§65 possible repeated boundary consonant	кыйммәткәрәк	qıymmätkäräk	1	sent_023377
+§65 possible repeated boundary consonant	кыйммәтле	qıymmätle	177	sent_000614
+§65 possible repeated boundary consonant	кыйммәтлеге	qıymmätlege	1	sent_008843
+§65 possible repeated boundary consonant	кыйммәтледер	qıymmätleder	1	sent_017912
+§65 possible repeated boundary consonant	кыйммәтлерәк	qıymmätleräk	1	sent_029458
+§65 possible repeated boundary consonant	кыйммәтлесе	qıymmätlese	1	sent_015935
+§65 possible repeated boundary consonant	кыйммәтлеседер	qıymmätleseder	1	sent_016596
+§65 possible repeated boundary consonant	кыйммәтләндерүгә	qıymmätländerügä	1	sent_008774
+§65 possible repeated boundary consonant	кыйммәтләр	qıymmätlär	29	sent_002360
+§65 possible repeated boundary consonant	кыйммәтләргә	qıymmätlärgä	25	sent_004544
+§65 possible repeated boundary consonant	кыйммәтләрдән	qıymmätlärdän	2	sent_000252
+§65 possible repeated boundary consonant	кыйммәтләре	qıymmätläre	21	sent_004470
+§65 possible repeated boundary consonant	кыйммәтләребезгә	qıymmätlärebezgä	1	sent_016604
+§65 possible repeated boundary consonant	кыйммәтләрен	qıymmätlären	19	sent_000630
+§65 possible repeated boundary consonant	кыйммәтләренең	qıymmätläreneñ	4	sent_007893
+§65 possible repeated boundary consonant	кыйммәтләреннән	qıymmätlärennän	1	sent_010553
+§65 possible repeated boundary consonant	кыйммәтләренә	qıymmätlärenä	9	sent_002049
+§65 possible repeated boundary consonant	кыйммәтләрне	qıymmätlärne	25	sent_000252
+§65 possible repeated boundary consonant	кыйммәтләрнең	qıymmätlärneñ	16	sent_000790
+§65 possible repeated boundary consonant	кыйммәтне	qıymmätne	4	sent_000477
+§65 possible repeated boundary consonant	кыйммәтнең	qıymmätneñ	8	sent_000477
+§65 possible repeated boundary consonant	кыйммәтрәк	qıymmäträk	1	sent_001177
+§65 possible repeated boundary consonant	кыйммәтчелеккә	qıymmätçelekkä	1	sent_007462
+§65 possible repeated boundary consonant	кыйсса	qıyssa	8	sent_000632
+§65 possible repeated boundary consonant	кыйссаи	qıyssai	12	sent_001177
+§65 possible repeated boundary consonant	кыйссалар	qıyssalar	2	sent_003497
+§65 possible repeated boundary consonant	кыйссаларның	qıyssalarnıñ	1	sent_019582
+§65 possible repeated boundary consonant	кыйссасел	qıyssasel	7	sent_000223
+§65 possible repeated boundary consonant	кыйссасы	qıyssası	5	sent_000468
+§65 possible repeated boundary consonant	кыйссасын	qıyssasın	1	sent_000059
+§65 possible repeated boundary consonant	кыйссел	qıyssel	1	sent_003464
+§65 possible repeated boundary consonant	кыйшайтты	qıyşayttı	1	sent_000669
+§65 possible repeated boundary consonant	кыскартты	qısqarttı	1	sent_010771
+§65 possible repeated boundary consonant	кыскарттылар	qısqarttılar	1	sent_025255
+§65 possible repeated boundary consonant	күбәйтте	kübäytte	1	sent_003563
+§65 possible repeated boundary consonant	күкерттән	kükerttän	1	sent_009579
+§65 possible repeated boundary consonant	күпмиллләтле	küpmilllätle	1	sent_023384
+§65 possible repeated boundary consonant	күңеллләребез	küñelllärebez	1	sent_004724
+§65 possible repeated boundary consonant	көчәйтте	köçäytte	3	sent_005841
+§65 possible repeated boundary consonant	көчәйттек	köçäyttek	1	sent_027211
+§65 possible repeated boundary consonant	көчәйттеләр	köçäyttelär	2	sent_015136
+§65 possible repeated boundary consonant	лгкк	lgkq	1	sent_000251
+§65 possible repeated boundary consonant	лейтенанттан	leytenanttan	1	sent_009143
+§65 possible repeated boundary consonant	листта	listta	1	sent_018079
+§65 possible repeated boundary consonant	листтан	listtan	1	sent_005426
+§65 possible repeated boundary consonant	лкк	lkq	1	sent_000251
+§65 possible repeated boundary consonant	люксембургга	lyuksemburgğa	1	sent_024821
+§65 possible repeated boundary consonant	максатынннан	maqsatınnnan	1	sent_022063
+§65 possible repeated boundary consonant	манифестта	manifestta	3	sent_009496
+§65 possible repeated boundary consonant	мантыйкка	mantıyqqa	4	sent_000837
+§65 possible repeated boundary consonant	марксисттан	marksisttan	1	sent_008181
+§65 possible repeated boundary consonant	мартта	martta	23	sent_000702
+§65 possible repeated boundary consonant	марттагы	marttagı	2	sent_004658
+§65 possible repeated boundary consonant	марттан	marttan	5	sent_003928
+§65 possible repeated boundary consonant	материалисттан	materialisttan	1	sent_008959
+§65 possible repeated boundary consonant	мббмунең	mbbmuneñ	1	sent_027265
+§65 possible repeated boundary consonant	мббу	mbbu	3	sent_007268
+§65 possible repeated boundary consonant	мбгббу	mbğbbu	8	sent_000485
+§65 possible repeated boundary consonant	мбмббу	mbmbbu	1	sent_019180
+§65 possible repeated boundary consonant	мггвсинең	mggvsineñ	1	sent_009471
+§65 possible repeated boundary consonant	медиафайллар	mediafayllar	2	sent_001730
+§65 possible repeated boundary consonant	металллы	metalllı	1	sent_001003
+§65 possible repeated boundary consonant	моментта	momentta	16	sent_001282
+§65 possible repeated boundary consonant	моменттан	momenttan	2	sent_009502
+§65 possible repeated boundary consonant	мотоцикллар	motosikllar	1	sent_000804
+§65 possible repeated boundary consonant	мстт	mstt	2	sent_008360
+§65 possible repeated boundary consonant	мәгълүматттан	mäğlümatttan	2	sent_010101
+§65 possible repeated boundary consonant	мәттәкыйннәргә	mättäqıynnärgä	1	sent_004338
+§65 possible repeated boundary consonant	мөстәкыйллеген	möstäqıyllegen	1	sent_025454
+§65 possible repeated boundary consonant	мөхәмммәд	möxämmmäd	1	sent_016619
+§65 possible repeated boundary consonant	нпп	npp	1	sent_009549
+§65 possible repeated boundary consonant	нтте	ntte	1	sent_025543
+§65 possible repeated boundary consonant	объектта	obyektta	10	sent_000096
+§65 possible repeated boundary consonant	объекттагы	obyekttağı	2	sent_001927
+§65 possible repeated boundary consonant	объекттан	obyekttan	2	sent_016094
+§65 possible repeated boundary consonant	объекттларын	obyekttların	1	sent_017307
+§65 possible repeated boundary consonant	отпускка	otpuskqa	5	sent_010277
+§65 possible repeated boundary consonant	пазллар	pazllar	1	sent_005096
+§65 possible repeated boundary consonant	пакттан	pakttan	1	sent_025621
+§65 possible repeated boundary consonant	парламентаризммы	parlamentarizmmı	1	sent_016120
+§65 possible repeated boundary consonant	парламентта	parlamentta	6	sent_003924
+§65 possible repeated boundary consonant	парламенттагы	parlamenttağı	1	sent_009128
+§65 possible repeated boundary consonant	парламенттан	parlamenttan	1	sent_022347
+§65 possible repeated boundary consonant	подпункттны	podpunkttnı	1	sent_028816
+§65 possible repeated boundary consonant	поездда	poyezdda	4	sent_002017
+§65 possible repeated boundary consonant	полкка	polkqa	4	sent_000670
+§65 possible repeated boundary consonant	портта	portta	1	sent_026685
+§65 possible repeated boundary consonant	постта	postta	3	sent_007418
+§65 possible repeated boundary consonant	посттравматик	posttravmatik	1	sent_011712
+§65 possible repeated boundary consonant	ппп	ppp	1	sent_007790
+§65 possible repeated boundary consonant	предпарламентта	predparlamentta	1	sent_014100
+§65 possible repeated boundary consonant	проектта	proektta	12	sent_002938
+§65 possible repeated boundary consonant	проекттагы	proekttağı	3	sent_002464
+§65 possible repeated boundary consonant	проекттан	proekttan	2	sent_009235
+§65 possible repeated boundary consonant	проценттан	protsenttan	35	sent_000239
+§65 possible repeated boundary consonant	прригация	prrigatsiä	1	sent_020082
+§65 possible repeated boundary consonant	пуктта	puktta	1	sent_016436
+§65 possible repeated boundary consonant	пунктта	punktta	44	sent_001442
+§65 possible repeated boundary consonant	пункттан	punkttan	9	sent_011466
+§65 possible repeated boundary consonant	райкка	raykqa	1	sent_005790
+§65 possible repeated boundary consonant	регламентта	reglamentta	13	sent_007159
+§65 possible repeated boundary consonant	регламенттагы	reglamenttağı	4	sent_016688
+§65 possible repeated boundary consonant	регламентташтыручы	reglamenttaştıruçı	1	sent_024313
+§65 possible repeated boundary consonant	рейнның	reynnıñ	1	sent_013799
+§65 possible repeated boundary consonant	ремонтта	remontta	1	sent_005713
+§65 possible repeated boundary consonant	ркк	rkk	3	sent_018661
+§65 possible repeated boundary consonant	ркка	rkka	3	sent_002587
+§65 possible repeated boundary consonant	рфпп	rfpp	1	sent_023739
+§65 possible repeated boundary consonant	сагайтты	sağayttı	1	sent_004531
+§65 possible repeated boundary consonant	садыйкка	sadıyqqa	1	sent_011711
+§65 possible repeated boundary consonant	сайтта	saytta	14	sent_010113
+§65 possible repeated boundary consonant	сайттагы	sayttağı	1	sent_025439
+§65 possible repeated boundary consonant	сзз	szz	2	sent_012127
+§65 possible repeated boundary consonant	сззны	szznı	1	sent_026106
+§65 possible repeated boundary consonant	соңгартты	soñğarttı	1	sent_020444
+§65 possible repeated boundary consonant	спиртта	spirtta	1	sent_001048
+§65 possible repeated boundary consonant	спортта	sportta	2	sent_021665
+§65 possible repeated boundary consonant	ссср	sssr	854	sent_000222
+§65 possible repeated boundary consonant	сссрга	sssrğa	3	sent_018156
+§65 possible repeated boundary consonant	сссрда	sssrda	22	sent_002844
+§65 possible repeated boundary consonant	сссрдагы	sssrdağı	15	sent_000746
+§65 possible repeated boundary consonant	сссрдан	sssrdan	3	sent_001970
+§65 possible repeated boundary consonant	сссрны	sssrnı	1	sent_007572
+§65 possible repeated boundary consonant	сссрның	sssrnıñ	49	sent_004025
+§65 possible repeated boundary consonant	студенттан	studenttan	1	sent_009580
+§65 possible repeated boundary consonant	субъекттан	subyekttan	3	sent_007639
+§65 possible repeated boundary consonant	сффһмби	sffhmbi	1	sent_002960
+§65 possible repeated boundary consonant	съездда	syezdda	25	sent_000824
+§65 possible repeated boundary consonant	съезддагы	syezddağı	3	sent_012630
+§65 possible repeated boundary consonant	съезддан	syezddan	7	sent_003950
+§65 possible repeated boundary consonant	сыйддикътан	sıyddiqtan	1	sent_006789
+§65 possible repeated boundary consonant	сөртте	sörtte	1	sent_004755
+§65 possible repeated boundary consonant	табигыйннар	tabiğıynnar	1	sent_012689
+§65 possible repeated boundary consonant	тазартты	tazarttı	1	sent_007599
+§65 possible repeated boundary consonant	таксттагы	taksttağı	1	sent_010264
+§65 possible repeated boundary consonant	танкка	tankqa	14	sent_000158
+§65 possible repeated boundary consonant	тартты	tarttı	12	sent_002918
+§65 possible repeated boundary consonant	тарттык	tarttıq	3	sent_005518
+§65 possible repeated boundary consonant	тарттылар	tarttılar	4	sent_005208
+§65 possible repeated boundary consonant	тарттым	tarttım	2	sent_013887
+§65 possible repeated boundary consonant	тарттырдылар	tarttırdılar	1	sent_001925
+§65 possible repeated boundary consonant	тарттыруга	tarttıruğa	1	sent_025352
+§65 possible repeated boundary consonant	тарттырылган	tarttırılğan	2	sent_002634
+§65 possible repeated boundary consonant	тарттырып	tarttırıp	2	sent_005418
+§65 possible repeated boundary consonant	тарттырыр	tarttırır	1	sent_018582
+§65 possible repeated boundary consonant	тарттырырга	tarttırırğa	2	sent_000769
+§65 possible repeated boundary consonant	ташкентта	taşkentta	7	sent_000364
+§65 possible repeated boundary consonant	ташкенттагы	taşkenttağı	2	sent_001252
+§65 possible repeated boundary consonant	ташкенттан	taşkenttan	2	sent_008302
+§65 possible repeated boundary consonant	текстта	tekstta	20	sent_001474
+§65 possible repeated boundary consonant	тексттагы	teksttağı	11	sent_004974
+§65 possible repeated boundary consonant	тексттан	teksttan	23	sent_001828
+§65 possible repeated boundary consonant	теллләрдә	telllärdä	1	sent_010119
+§65 possible repeated boundary consonant	теллләрен	telllären	1	sent_028517
+§65 possible repeated boundary consonant	тестта	testta	2	sent_022478
+§65 possible repeated boundary consonant	тикшерттем	tikşerttem	1	sent_008794
+§65 possible repeated boundary consonant	тирәнәйтте	tiränäytte	2	sent_011566
+§65 possible repeated boundary consonant	тирәнәйттеләр	tiränäyttelär	1	sent_024614
+§65 possible repeated boundary consonant	тмпп	tmpp	1	sent_023571
+§65 possible repeated boundary consonant	транспортта	transportta	8	sent_004487
+§65 possible repeated boundary consonant	транспорттагы	transporttağı	3	sent_003086
+§65 possible repeated boundary consonant	транспорттан	transporttan	2	sent_008801
+§65 possible repeated boundary consonant	турайтты	turayttı	1	sent_001256
+§65 possible repeated boundary consonant	тыйбб	tıybb	1	sent_005773
+§65 possible repeated boundary consonant	тыйббия	tıybbiä	1	sent_000438
+§65 possible repeated boundary consonant	тәбигыйннардан	täbiğıynnardan	2	sent_001370
+§65 possible repeated boundary consonant	тәүфыйкка	täüfıyqqa	1	sent_003301
+§65 possible repeated boundary consonant	төртте	törtte	3	sent_000969
+§65 possible repeated boundary consonant	төрттеләр	törttelär	3	sent_004826
+§65 possible repeated boundary consonant	төрттереп	törtterep	2	sent_003692
+§65 possible repeated boundary consonant	төшерттерде	töşertterde	1	sent_002509
+§65 possible repeated boundary consonant	угббм	uğbbm	1	sent_011830
+§65 possible repeated boundary consonant	урамннарга	uramnnarğa	1	sent_025743
+§65 possible repeated boundary consonant	утыртты	utırttı	1	sent_003634
+§65 possible repeated boundary consonant	утырттылар	utırttılar	1	sent_005208
+§65 possible repeated boundary consonant	файллар	fayllar	1	sent_004459
+§65 possible repeated boundary consonant	файлларның	fayllarnıñ	1	sent_023279
+§65 possible repeated boundary consonant	фактта	faktta	66	sent_000261
+§65 possible repeated boundary consonant	факттагы	fakttagı	36	sent_000496
+§65 possible repeated boundary consonant	фббп	fbbp	1	sent_010704
+§65 possible repeated boundary consonant	фдббс	fdbbs	6	sent_004931
+§65 possible repeated boundary consonant	фдббсның	fdbbsnıñ	2	sent_000649
+§65 possible repeated boundary consonant	фонддан	fonddan	1	sent_029081
+§65 possible repeated boundary consonant	фонтейнның	fonteynnıñ	2	sent_001133
+§65 possible repeated boundary consonant	фронтта	frontta	24	sent_002810
+§65 possible repeated boundary consonant	фронттагы	fronttağı	5	sent_003148
+§65 possible repeated boundary consonant	фронттагыларның	fronttagılarnıñ	1	sent_026239
+§65 possible repeated boundary consonant	фронттагыча	fronttağıça	1	sent_018279
+§65 possible repeated boundary consonant	фронттан	fronttan	8	sent_002146
+§65 possible repeated boundary consonant	фронтташ	fronttaş	1	sent_007322
+§65 possible repeated boundary consonant	фронттовикларның	fronttoviklarnıñ	1	sent_008449
+§65 possible repeated boundary consonant	фәкыйррәк	fäqıyrräk	2	sent_006291
+§65 possible repeated boundary consonant	хмм	xmm	1	sent_021737
+§65 possible repeated boundary consonant	холллардан	xolllardan	2	sent_001499
+§65 possible repeated boundary consonant	циклларны	sikllarnı	1	sent_003046
+§65 possible repeated boundary consonant	цикллары	siklları	5	sent_001885
+§65 possible repeated boundary consonant	циклларын	siklların	1	sent_022345
+§65 possible repeated boundary consonant	цикллы	sikllı	2	sent_002440
+§65 possible repeated boundary consonant	цикллылык	sikllılıq	2	sent_008178
+§65 possible repeated boundary consonant	циклынннан	siklınnnan	1	sent_011177
+§65 possible repeated boundary consonant	чиертте	çiertte	1	sent_001492
+§65 possible repeated boundary consonant	чирттерде	çirtterde	1	sent_005046
+§65 possible repeated boundary consonant	чистарттылар	çistarttılar	1	sent_001925
+§65 possible repeated boundary consonant	шартта	şartta	1	sent_007191
+§65 possible repeated boundary consonant	шарттыр	şarttır	2	sent_006742
+§65 possible repeated boundary consonant	шомартты	şomarttı	2	sent_002509
+§65 possible repeated boundary consonant	шомырттай	şomırttay	1	sent_010606
+§65 possible repeated boundary consonant	шәңкәйтте	şäñkäytte	1	sent_003402
+§65 possible repeated boundary consonant	эвангарддык	evangarddıq	1	sent_003534
+§65 possible repeated boundary consonant	экодиктантта	ekodiktantta	1	sent_009175
+§65 possible repeated boundary consonant	экстерннар	eksternnar	3	sent_010836
+§65 possible repeated boundary consonant	экстернның	eksternnıñ	2	sent_019508
+§65 possible repeated boundary consonant	элементтан	elementtan	1	sent_012610
+§65 possible repeated boundary consonant	эффектта	effektta	3	sent_002332
+§65 possible repeated boundary consonant	эшкәртте	eşkärtte	1	sent_004909
+§65 possible repeated boundary consonant	эшкәрттеләр	eşkärttelär	1	sent_010258
+§65 possible repeated boundary consonant	эшләнггән	eşlänggän	1	sent_003617
+§65 possible repeated boundary consonant	югалтты	yuğalttı	8	sent_000766
+§65 possible repeated boundary consonant	югалттык	yuğalttıq	1	sent_024616
+§65 possible repeated boundary consonant	югалттылар	yuğalttılar	8	sent_000835
+§65 possible repeated boundary consonant	югалттым	yuğalttım	1	sent_007756
+§65 possible repeated boundary consonant	югалттырмау	yuğalttırmaw	1	sent_007125
+§65 possible repeated boundary consonant	юнәлтте	yünältte	8	sent_001000
+§65 possible repeated boundary consonant	юнәлттегез	yünälttegez	1	sent_007582
+§65 possible repeated boundary consonant	юнәлттек	yünälttek	2	sent_012479
+§65 possible repeated boundary consonant	юнәлттеләр	yünälttelär	1	sent_013307
+§65 possible repeated boundary consonant	юнәлттем	yünälttem	1	sent_005322
+§65 possible repeated boundary consonant	юнәлттерүче	yünältterüçe	1	sent_020972
+§65 possible repeated boundary consonant	яктырттыгыз	yaqtırttığız	1	sent_011690
+§65 possible repeated boundary consonant	якынайтты	yaqınayttı	3	sent_002593
+§65 possible repeated boundary consonant	ялллаучы	yalllawçı	1	sent_009665
+§65 possible repeated boundary consonant	янгынннан	yanğınnnan	1	sent_024727
+§65 possible repeated boundary consonant	яхшыртты	yaxşırttı	1	sent_010997
+§65 possible repeated boundary consonant	яхшырттык	yaxşırttıq	2	sent_004875
+§65 possible repeated boundary consonant	яхшырттылар	yaxşırttılar	2	sent_008224
+§65 possible repeated boundary consonant	яңартты	yañarttı	1	sent_017857
+§65 possible repeated boundary consonant	яңарттылар	yañarttılar	2	sent_001212
+§65 possible repeated boundary consonant	імссе	ımcce	1	sent_002320
+§65 possible repeated boundary consonant	җиңеләйтте	ciñeläytte	3	sent_004043
+§65 possible repeated boundary consonant	қайтты	qayttı	1	sent_005439
+§65 possible repeated boundary consonant	қыйммәтле	qıymmätle	1	sent_009649
+§65 possible repeated boundary consonant	үзгәрттар	üzgärttar	1	sent_018116
+§65 possible repeated boundary consonant	үзгәртте	üzgärtte	3	sent_006507
+§65 possible repeated boundary consonant	үзгөртте	üzgörtte	1	sent_002277
+§65 possible repeated boundary consonant	үзкыйммәт	üzqıymmät	2	sent_011745
+§65 possible repeated boundary consonant	үзкыйммәте	üzqıymmäte	7	sent_008780
+§65 possible repeated boundary consonant	үзкыйммәтен	üzqıymmäten	32	sent_000790
+§65 possible repeated boundary consonant	үзкыйммәтеннән	üzqıymmätennän	5	sent_002828
+§65 possible repeated boundary consonant	үзкыйммәткә	üzqıymmätkä	1	sent_002828
+§65 possible repeated boundary consonant	үзкыйммәтне	üzqıymmätne	3	sent_005713
+§65 possible repeated boundary consonant	әдәбияттта	ädäbiyattta	1	sent_002161
+§65 possible repeated boundary consonant	әйтте	äytte	70	sent_000503
+§65 possible repeated boundary consonant	әйттек	äyttek	2	sent_002152
+§65 possible repeated boundary consonant	әйттеләр	äyttelär	11	sent_003182
+§65 possible repeated boundary consonant	әйттем	äyttem	6	sent_000567
+§65 possible repeated boundary consonant	әйттемме	äyttemme	1	sent_000567
+§65 possible repeated boundary consonant	әйттергән	äyttergän	1	sent_004090
+§65 possible repeated boundary consonant	әйттергәндә	äyttergändä	2	sent_001590
+§65 possible repeated boundary consonant	әйттерергә	äytterergä	2	sent_017596
+§65 possible repeated boundary consonant	әйттерү	äytterü	1	sent_009584
+§65 possible repeated boundary consonant	әйттерә	äytterä	2	sent_009882
+§65 possible repeated boundary consonant	өйррәтү	öyrrätü	1	sent_028690

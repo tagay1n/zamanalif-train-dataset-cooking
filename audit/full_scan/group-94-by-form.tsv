@@ -1,0 +1,41 @@
+topic	source	current	proposal	occurrences	sentence_ids
+Patronymic	Азатович	Azatowiç	Azatoviç	1	sent_006431
+Patronymic	Азатовна	Azatowna	Azatovna	1	sent_000429
+Patronymic	Илгизовна	İlgizowna	İlgizovna	1	sent_001633
+Patronymic	Камилевич	Qamilewiç	Qamileviç	1	sent_000429
+Patronymic	Камилевна	Qamilewna	Qamilevna	2	sent_001633, sent_004810
+Patronymic	Маратович	Maratowiç	Maratoviç	1	sent_000429
+Patronymic	Маратовна	Maratowna	Maratovna	3	sent_000429, sent_000429, sent_006431
+Patronymic	Равилевич	Rawilewiç	Rawileviç	1	sent_004810
+Patronymic	Равилевна	Rawilewna	Rawilevna	2	sent_000429, sent_001633
+Patronymic	Ринатович	Rinatowiç	Rinatoviç	1	sent_001633
+Patronymic	Рәшитович	Räşitowiç	Räşitoviç	1	sent_009672
+Patronymic	Рәшитовна	Räşitowna	Räşitovna	2	sent_000485, sent_004810
+Patronymic	Саматовна	Samatowna	Samatovna	2	sent_000429, sent_000485
+Patronymic	Фәритович	Färitowiç	Färitoviç	2	sent_004810, sent_006431
+Patronymic	Фәритовна	Färitowna	Färitovna	1	sent_000429
+Patronymic	Шамилевна	Şamilewna	Şamilevna	1	sent_001633
+Surname	Абязовның	Abyazownıñ	Abyazovnıñ	1	sent_011952
+Surname	Арслановның	Arslanownıñ	Arslanovnıñ	1	sent_010260
+Surname	Ахматованың	Axmatowanıñ	Axmatovanıñ	1	sent_011552
+Surname	Ахуновны	Axunownı	Axunovnı	1	sent_021185
+Surname	Борһановларның	Borhanowlarnıñ	Borhanovlarnıñ	1	sent_002179
+Surname	Бухаринның-Пятаковның	Buxarinnıñ-Pyataqownıñ	Buxarinnıñ-Pyatakovnıñ	1	sent_003746
+Surname	Вәлиева-Сөләйманованың	Wälieva-Söläymanowanıñ	Wälieva-Söläymanovanıñ	1	sent_003006
+Surname	Гыйльфановлар	Ğıylfanowlar	Ğıylfanovlar	1	sent_009091
+Surname	Жаббаровның	Jabbarownıñ	Jabbarovnıñ	1	sent_016662
+Surname	Казыйхановның	Qazıyxanownıñ	Qazıyxanovnıñ	1	sent_017203
+Surname	Мансуровның	Mansurownıñ	Mansurovnıñ	2	sent_009552, sent_020855
+Surname	Моратовка	Moratowqa	Moratovqa	2	sent_006174, sent_017371
+Surname	Р.Даутовның	R.Dautownıñ	R.Dautovnıñ	1	sent_016327
+Surname	Сули-ковичның	Suli-qowiçnıñ	Suli-koviçnıñ	1	sent_001691
+Surname	Сөләймановалар	Söläymanowalar	Söläymanovalar	1	sent_004674
+Surname	Табовның	Tabownıñ	Tabovnıñ	1	sent_002926
+Surname	Таҗетдин-Рахманкуловның	Tacetdin-Raxmanqulownıñ	Tacetdin-Raxmanqulovnıñ	1	sent_000793
+Surname	Туфан-Кусиновның	Tufan-Qusinownıñ	Tufan-Qusinovnıñ	1	sent_004509
+Surname	Шинаси-Ибраһимовның	Şinasi-İbrahimownıñ	Şinasi-İbrahimovnıñ	1	sent_002887
+Surname	Шәрәф-Акҗитовага	Şäräf-Aqcitowağa	Şäräf-Aqcitovağa	1	sent_005163
+Surname	Шәрәф-Акҗитовадан	Şäräf-Aqcitowadan	Şäräf-Aqcitovadan	1	sent_001392
+Surname	Шәрәф-Сәгыйтованың	Şäräf-Säğıytowanıñ	Şäräf-Säğıytovanıñ	1	sent_005163
+Surname	Юнысовның	Yunısownıñ	Yunısovnıñ	5	sent_001599, sent_004696, sent_008113, sent_008113, sent_010926
+Surname	Ярми-Ярмөхәммәтовлардан	Yärmi-Yärmöxämmätowlardan	Yärmi-Yärmöxämmätovlardan	1	sent_017884

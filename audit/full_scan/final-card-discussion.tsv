@@ -1,0 +1,86 @@
+decision	staged_source	verified_base_spelling	source_example	sentence_id	offset	context	note
+Exclude ordinary word or false boundary	АК		АК	sent_005050	9	Шунда ул АК биянең колынын җуйган урында җиргә ятып ауна	See the printed context.
+Exclude ordinary word or false boundary	АН		АНЫҢ	sent_012789	24	$y=\sqrt{x}$ ФУНКЦИЯСЕ, АНЫҢ ҮЗЛЕКЛӘРЕ ҺӘМ ГРАФИГЫ 7 нче сыйныфта без $y 	See the printed context.
+Lexicalized abbreviation	ВУЗ	VUZ	ВУЗ	sent_006134	336	ү модельләрен, шул исәптән «Мәктәп-ВУЗ» интеграциясе шартларында презентацияләү (та	Base and casing as printed.
+Base already illustrated inside a longer form	ГТХК	ĞTXK	ГТХК	sent_004453	86	у буенча муниципаль берәмлекләрнең ГТХКһәмЯКТИК комиссияләре, оператив төркемнәр гам	Base and casing as printed.
+Lexicalized abbreviation	Главк	Glavk	Главк	sent_007827	96	әүдә оешмаларының катнашлыгы белән Главк тарафыннан раслана, ә тегелгән эшләмәләрнең 	Base and casing as printed.
+Institution or identifier	ДАИ	DAİ	ДАИның	sent_000886	238	, Түбән Кама ГЭСы администрациясе, ДАИның администрациясе һәм гаражлары, КамПИның ике 	Observed base in a longer source form.
+Lexicalized abbreviation	ДЗОТ	DZOT	ДЗОТ	sent_010673	269	м офицерларын кырып ташладылар, 17 ДЗОТ ны, 15 землянканы һәм 2 күзәтү пунктын җимер	Base and casing as printed.
+Lexicalized abbreviation	ЗАГС	ZAGS	ЗАГС	sent_001436	288	ындагы Гражданлык актларын теркәү (ЗАГС) идарәсе башлыгы Эльмира Зарипова, Мәскәүдә 	Base and casing as printed.
+Institution or identifier	КНИАТ	KNİAT	КНИАТның	sent_000558	0	КНИАТның резидентлары булып «Казанский Гипронииавиапр	Observed base in a longer source form.
+Lexicalized abbreviation	КОЛХОЗ	KOLXOZ	КОЛХОЗ	sent_002637	49	аны башлаудан элек авыл советлары, КОЛХОЗ правлениеләре һәм дәүләт кредитына һәм саклы	Base and casing as printed.
+Lexicalized abbreviation	КОМСОМОЛ	KOMSOMOL	КОМСОМОЛ	sent_008837	56	да-Лабинский орлыкчылык совхозының КОМСОМОЛ оешмасы секретаре Тамара Меркулова, Тбилиси 	Base and casing as printed.
+Institution or identifier	КРАЗ	KRAZ	КРАЗлар	sent_000573	216	белән янәшә гыйфрит куәтле МАЗлар, КРАЗлар, КамАЗлар үкереп бара; тимер-бетон стеналар,	Observed base in a longer source form.
+Institution or identifier	КХДР	KXDR	КХДРның	sent_023540	21	Делегация составында КХДРның Түбән Новгородтагы Мактаулы консулы, «Нижнег	Observed base in a longer source form.
+Lexicalized abbreviation	Колхоз	Kolxoz	Колхоз	sent_000494	0	Колхоз авылының атаклы кешеләренең - Житомир өлкәсе	Base and casing as printed.
+Lexicalized abbreviation	Комсомол	Komsomol	Комсомол	sent_000313	213	 – Гостев урамы – Батенчук урамы – Комсомол яр буе урамы – Гидротөзүчеләр урамы – Муса Җ	Base and casing as printed.
+Printed shortening	Мед	Med	Мед	sent_014900	102	ли: Җаваплылыгы чикләнгән «АК БАРС-Мед» иминият компаниясе» җәмгыяте, Җаваплылыгы ч	Base and casing as printed.
+Lexicalized abbreviation	НЭП	NEP	НЭП	sent_017268	64	ездында сөйләгән йомгаклау сүзендә НЭП ның ике яклылыгын һәм пролетариат диктатурас	Base and casing as printed.
+Lexicalized abbreviation	Нарком	Narkom	Нарком	sent_006441	0	Нарком, Исхакның күзенә керергә теләгән сукыр чебен	Base and casing as printed.
+Lexicalized abbreviation	Обком	Obkom	Обком	sent_010093	47	өйләүләрне еш ишетергә туры килә: «Обком һәм Совет Министровның специальный постановл	Base and casing as printed.
+Lexicalized abbreviation	Партком	Partkom	Партком	sent_002875	0	Партком бюросы партоешма секретарьларын һәм колхоз п	Base and casing as printed.
+Lexicalized abbreviation	Профсоюз	Profsoyuz	Профсоюз	sent_002061	213	торган сәүдәгәр Крупенников йорты, Профсоюз урамындагы Перцов йорты, Рәхмәтуллин урамынд	Base and casing as printed.
+Lexicalized abbreviation	Райком	Raykom	Райком	sent_012883	0	Райком бюросының күп тапкырлар кисәтүенә карамастан	Base and casing as printed.
+Printed shortening with source punctuation	Ред	Red.	Ред	sent_002984	0	Ред.* читкә чыгармаска», «йорт килере белән ризы	Base and casing as printed.
+Institution or identifier	СВО	SVO	СВОда	sent_028202	223	елларда бөтен ил халкы белән бергә СВОда катнашучыларга, Донбасста яшәүчеләргә гумани	Observed base in a longer source form.
+Base already illustrated inside a longer form	СЮКБО	SYKBO	СЮКБОларда	sent_015719	265	раммасын гамәлгә ашыру кысаларында СЮКБОларда эшкә өйрәтү, консалтинг һәм җитәкчелек итү	Observed base in a longer source form.
+Lexicalized abbreviation	Сельпо	Selʼpo	Сельпо	sent_009948	0	Сельпо хезмәткәрләрен эшкә алу һәм эштән бушату пра	Base and casing as printed.
+Lexicalized abbreviation	Совхоз	Sovxoz	Совхоз	sent_002059	130	н исемендәге тыкрык, Лагерная ур., Совхоз ур., 60 яшь Октябрь СНТ, Автомобилист ДНТ, В	Base and casing as printed.
+Institution or identifier	ЭСС	ESS	ЭСС	sent_020087	158	ылган» статуслы талон рәвешендә ТР ЭСС ЕГИСТа, мөрәҗәгать итүченең сайланган датага	Base and casing as printed.
+Base already illustrated inside a longer form	ЮВЛ	YVL	ЮВЛдан	sent_005692	78	се (Магистральная – Киндери 110 кВ ЮВЛдан Компрессорная-2 ПС 110 кВ алу)» төбәк әһәмия	Observed base in a longer source form.
+Base already illustrated inside a longer form	ЯКТИК	YQTİK	ЯКТИК	sent_004453	93	а муниципаль берәмлекләрнең ГТХКһәмЯКТИК комиссияләре, оператив төркемнәр гамәлләре к	Base and casing as printed.
+Use the attested punctuated form or longer component	акад		акад	sent_018848	62	Фәннәр академиясе вице-президенты, акад. В.В.Козлов, Россия Мәгариф академиясе прези	See the printed context.
+Punctuated short form	акад.	akad.	акад.	sent_018848	62	Фәннәр академиясе вице-президенты, акад. В.В.Козлов, Россия Мәгариф академиясе презид	Base and casing as printed.
+Punctuated short form	б. э.	b. e.	б. э.	sent_006575	227	ктый зур уңышлары Евдокс Книдский (б. э. кадәр якынча 408—355 еллар) тарафыннан керте	Base and casing as printed.
+Punctuated short form	б.э.к.	b.e.k.	б.э.к.	sent_005178	75	на караганда, Урта һәм Алгы Азиядә б.э.к. өченче меңьеллыкларда ук ар/ир, ас/уе, сак/с	Base and casing as printed.
+Lexicalized abbreviation	военком	voyenkom	военком	sent_000475	263	ордовия хәрби комиссары полковник (военком Мордовии полковник) Александр Тихомиров, Ель	Base and casing as printed.
+Lexicalized abbreviation	военкомат	voyenkomat	военкоматка	sent_004422	232	алга таба агыла, ирләрен, аталарын военкоматка таба озата баручы хатын-кыз, бала-чага төрке	Observed base in a longer source form.
+Lexicalized abbreviation	вуз	vuz	вуз	sent_004768	290	ион фильмнар төшерелде, мәктәп һәм вуз дәреслекләренә кертелде.	Base and casing as printed.
+Lexicalized abbreviation	главк	glavk	главклары	sent_028048	127	кә башкарма комитетларына советлар-главклары, товарлары буенча планнарны үтәүдәге кимчеле	Observed base in a longer source form.
+Lexicalized abbreviation	дзот	dzot	дзотын	sent_001125	198	ән артык складларын, 100 дән артык дзотын һәм блиндажын, 101 арбасын, 44 кухнясын, 10 	Observed base in a longer source form.
+Use the attested punctuated form or longer component	доц		доц	sent_003293	114	тендә ономастик берәмлекләр» (җит. доц. Р.Ш. Шаһиев), Л. Юсупова «Әсма, яки Гамәл в	See the printed context.
+Punctuated short form	доц.	dots.	доц.	sent_003293	114	тендә ономастик берәмлекләр» (җит. доц. Р.Ш. Шаһиев), Л. Юсупова «Әсма, яки Гамәл вә	Base and casing as printed.
+Lexicalized abbreviation	завхоз	zavxoz	завхоз	sent_000243	65	ан – колхоз рәисе, Камаев Жамали – завхоз, Камаев Җәмгыйтдин, Харисов Нәҗип – бригадир	Base and casing as printed.
+Lexicalized abbreviation	загс	zags	загс	sent_002174	151	гәрәбә, бәрәңке – бәрәңге, закыс — загс, көнҗәлә – гөнҗәлә) яки яңгыраулаштыру (тугу	Base and casing as printed.
+Lexicalized abbreviation	исполком	ispolkom	исполком	sent_013892	292	шен җанландырырга, сессияләрне һәм исполком утырышларын регуляр рәвештә үткәрергә, хезмә	Base and casing as printed.
+Lexicalized abbreviation	колхоз	kolxoz	колхоз	sent_000146	302	ел Сергеевич - Горбунов исемендәге колхоз колхозчыларыннан.	Base and casing as printed.
+Lexicalized abbreviation	комбриг	kombrig	комбриг	sent_001030	206	 Монголия Халык Республикасы Герое комбриг Гонгор, Монголия интеллигенциясе вәкилләре, 	Base and casing as printed.
+Lexicalized abbreviation	комсомол	komsomol	комсомол	sent_000479	235	лар төзәтү заводы, Главвторцветмет комсомол оешмаларының, төсле металл сыныкларын жыю эш	Base and casing as printed.
+Printed shortening	мед	med	мед	sent_021739	287	к саклау учреждениесенең паллиатив мед бригадаларының машина йөртүчеләренә интенсив	Base and casing as printed.
+Lexicalized abbreviation	нарком	narkom	наркомнарына	sent_004031	125	тларына, наркомземнәргә, совхозлар наркомнарына, әзерләүләр наркоматына, крайисполкомнарга, 	Observed base in a longer source form.
+Lexicalized abbreviation	наркомат	narkomat	наркомат	sent_008265	183	расход тотылды Шуның аркасында без наркомат тарафыннан расланган план буенча 105 авыл со	Base and casing as printed.
+Lexicalized abbreviation	нэп	nep	нэп	sent_012609	15	Ләкин ул, без «нэп рельсларында хуҗалыкның социалистик элементл	Base and casing as printed.
+Lexicalized abbreviation	обком	obkom	обкомнарга	sent_013936	111	 Үзәк Комитетларына, крайкомнарга, обкомнарга, окружкомнарга, шәһәркомнарга һәм райкомнарг	Observed base in a longer source form.
+Printed shortening	обл	obl	обл	sent_000001	186	кәсе Камчатск крае ясау, Читинская обл+Агинский бурятский а.о. Забайкальск крае яса	Base and casing as printed.
+Lexicalized abbreviation	партком	partkom	партком	sent_000269	30	К. Маркс исемендәге колхозның партком секретаре А. С. Рыжов, Р. Люксембург исеменд	Base and casing as printed.
+Lexicalized abbreviation	парторг	partorg	парторг	sent_018899	36	олхозда икенче кеше булып саналган парторг янына да кереп чыктым, түгәрәк чырайлы ир ко	Base and casing as printed.
+Use the attested punctuated form or longer component	пос		пос	sent_004084	189	Биектау районы, Коркачык т.юл.рзд. пос. Республика программаларын гамәлгә ашыру кыс	See the printed context.
+Punctuated short form	пос.	pos.	пос.	sent_004084	189	Биектау районы, Коркачык т.юл.рзд. пос. Республика программаларын гамәлгә ашыру кыса	Base and casing as printed.
+Use the attested punctuated form or longer component	проф		проф	sent_001447	18	Уку китапларында, проф. Афанасьев, Соловьева һәм Шапошников тарафын	See the printed context.
+Punctuated short form	проф.	prof.	проф.	sent_001447	18	Уку китапларында, проф. Афанасьев, Соловьева һәм Шапошников тарафынн	Base and casing as printed.
+Lexicalized abbreviation	профсоюз	profsoyuz	профсоюз	sent_000247	29	2015-2016 нчы уку елында КФУ профсоюз оешмасы кадрлар потенциалын үстерүгә юнәлтел	Base and casing as printed.
+Lexicalized abbreviation	райком	raykom	райком	sent_003483	18	Кызганычка каршы, райком секретарьлары арасында шундый кешеләр бар әл	Base and casing as printed.
+Use the attested punctuated form or longer component	ред		ред	sent_000649	331	одержания общего образования»/ под ред. В.В. Козлова, А.М. Кондакова.	See the printed context.
+Punctuated short form	ред.	red.	ред.	sent_000649	331	одержания общего образования»/ под ред. В.В. Козлова, А.М. Кондакова.	Base and casing as printed.
+Use the attested punctuated form or longer component	сагв		сагв	sent_006555	358	 Ислам ул Аллаһ һәм Аның рәсүленә (сагв.) шартсыз итәгать ул.	See the printed context.
+Lexicalized abbreviation	сельпо	selʼpo	сельпо	sent_004873	19	Ревизия комиссиясе сельпо правлениесе эшендә хыянәт итүләр тапса, реви	Base and casing as printed.
+Lexicalized abbreviation	сельсовет	selʼsovet	сельсовет	sent_002562	291	килгән местком, партком, горсовет, сельсовет һ.б сүзләре еш кулланыла.	Base and casing as printed.
+Lexicalized abbreviation	совхоз	sovxoz	совхоз	sent_000177	226	бәракша кызы Ильясова - Буа колхоз-совхоз производство идарәсенең Фрунзе исемендәге ко	Base and casing as printed.
+Punctuated short form	т. п.	t. p.	т. п.	sent_004442	228	а комитет ТР бюджеты 3.1.4 Мамалай т. п. янында Олы Мишә елгасы юлын турайту эшләре Б	Base and casing as printed.
+Punctuated short form	т.п.	t.p.	т.п.	sent_015376	349	Башкарма комитеты), Местечко Раифа т.п., Центральная урамы, 7.	Base and casing as printed.
+Use the attested punctuated form or longer component	табл		табл	sent_014573	232	ү бәясенә кабатлана (18 нче расчет табл.), чөнки комбайнчыларның хезмәтенә түләү шул	See the printed context.
+Punctuated short form	табл.	tabl.	табл.	sent_014573	232	ү бәясенә кабатлана (18 нче расчет табл.), чөнки комбайнчыларның хезмәтенә түләү шула	Base and casing as printed.
+Exclude ordinary word or false boundary	тех		тех	sent_000530	54	 не может существовать в стране до тех пор, пока не уничтожена свобода прессы, подо	See the printed context.
+Use the attested punctuated form or longer component	экз		экз	sent_027091	290	рты бинасында) Капиталь ремонт мең экз.	See the printed context.
+Punctuated short form	экз.	ekz.	экз.	sent_027091	290	рты бинасында) Капиталь ремонт мең экз.	Base and casing as printed.
+Punctuated short form	һ. б	h. b	һ. б	sent_008191	165	тәпләре, Буа, Саба урта мәктәпләре һ. б) Лаврова, Салихова, Апакова, Сәйфуллина, Мак	Base and casing as printed.
+Punctuated short form	һ. б.	h. b.	һ. б.	sent_000034	247	; вредитель корткыч (бөҗәк, җәнлек һ. б.); мучнистость ончыллык; самоходный үзйөрешле	Base and casing as printed.
+Punctuated short form	һ. б. ш.	h. b. ş.	һ. б. ш.	sent_000481	117	люциягә каршы көч булу роле һ. б., һ. б. ш. турындагы мәсьәләләр буенча большевиклар бел	Base and casing as printed.
+Punctuated short form	һ.б	h.b	һ.б	sent_002562	301	тком, партком, горсовет, сельсовет һ.б сүзләре еш кулланыла.	Base and casing as printed.
+Punctuated short form	һ.б.	h.b.	һ.б.	sent_000030	374	, Гүзәл Закирова, Миләүшә Гафурова һ.б. катнашты.	Base and casing as printed.
+Punctuated short form	һ.б. ш.	h.b. ş.	һ.б. ш.	sent_021982	311	" агитаторларның бурычлары турында"" һ.б. ш."	Base and casing as printed.
+Punctuated short form	һ.б.ш.	h.b.ş.	һ.б.ш.	sent_003549	338	писать с мелом, подметать с метлой һ.б.ш.	Base and casing as printed.
+Punctuated short form	һ. б.	h. b.	һ. б.	sent_008490	125	еләр», «Җәдитләргә казылган чокыр» һ. б.), төрмәдәге башбаштаклык, патша администраци	Base and casing as printed.
+Punctuated short form	һ.  б.	h.  b.	һ.  б.	sent_005091	167	леге яки берәр төстә булып күренүе һ.  б. Гомумән, һәрбер объективка яки окулярга теге	Base and casing as printed.
+Lexicalized abbreviation	местком	mestkom	местком	sent_002562	263	 Тагын да бу чорда барлыкка килгән местком, партком, горсовет, сельсовет һ.б 	Comparison found in the same list.
+Lexicalized abbreviation	горсовет	gorsovet	горсовет	sent_002562	281	 барлыкка килгән местком, партком, горсовет, сельсовет һ.б сүзләре еш кулланыл	Comparison found in the same list.

@@ -1,0 +1,481 @@
+card_line	cyrillic	card_Latin	matches	other_targets	example_match	example_other
+57	ә	ä	1548	0	sent_000054	
+57	ө	ö	9	0	sent_003204	
+57	ү	ü	12	0	sent_000556	
+57	җ	c	19	0	sent_000728	
+57	ң	ñ	4	0	sent_001675	
+57	һ	h	1322	0	sent_000030	
+57	х	x	332	0	sent_000440	
+57	ж	j	49	0	sent_000106	
+57	ч	ç	20	0	sent_001865	
+57	ш	ş	311	0	sent_000208	
+57	щ	şç	2	0	sent_004163	
+57	И	İ	873	4	sent_000026	sent_002257
+57	Ы	I	61	0	sent_000898	
+58	күл	kül	65	0	sent_000715	
+58	кул	qul	317	0	sent_000132	
+58	вак	waq	278	0	sent_000248	
+58	егет	yeget	93	0	sent_000422	
+58	ел	yıl	1198	0	sent_000054	
+58	ямь	yäm	12	0	sent_003976	
+58	юл	yul	1065	5	sent_000042	sent_007771
+59	ие	ie	1	0	sent_009313	
+59	ия	iä	528	0	sent_000046	
+60	цирк	sirk	4	0	sent_001887	
+60	абзацын	abzasın	75	0	sent_002901	
+60	станция	stansiä	9	0	sent_000262	
+60	позиция	pozitsiä	6	0	sent_004158	
+69	иде.Сөекле	ide.Söyekle	1	0	sent_001078	
+69	ок-тябрендәге	ok-täbrendäge	1	0	sent_029551	
+69	коорупциягә	koorupsiägä	2	0	sent_010704	
+73	2нче	2nçe	23	0	sent_000141	
+73	2-нче	2-nçe	2	0	sent_007247	
+73	2 нче	2 nçe	216	0	sent_000043	
+73	съездда	syezdda	25	0	sent_000824	
+73	поездда	poyezdda	4	0	sent_002017	
+73	металл	metall	58	0	sent_000166	
+73	металллы	metalllı	1	0	sent_001003	
+74	музыка	muzıka	121	0	sent_000467	
+74	кагыйдә	qağıydä	45	0	sent_000689	
+74	шагыйрь	şağıyr	175	0	sent_000140	
+74	иҗтимагый	ictimağıy	723	0	sent_000058	
+74	мөстәкыйльлек	möstäqıyllek	13	0	sent_001612	
+74	үзидарә	üzidarä	427	0	sent_002050	
+74	үзидәрә	üzidärä	2	0	sent_014617	
+74	сәламәт	sälamät	69	0	sent_000550	
+74	гамәлгә	ğamälgä	1390	0	sent_000054	
+75	апрель	aprel	52	0	sent_000954	
+75	июнь	iyün	44	0	sent_000760	
+75	июль	iyül	47	0	sent_000356	
+75	сентябрь	sentäbr	33	0	sent_000054	
+75	октябрь	oktäbr	44	194	sent_001072	sent_001040
+75	декабрь	dekäbr	47	0	sent_000599	
+75	гыйнвар	ğiynwar	17	0	sent_000486	
+75	октябрендә	oktäbrendä	32	0	sent_002155	
+75	ноябрь-декабрь	noyäbr-dekäbr	1	0	sent_010572	
+75	Октябрь урамы	Oktyabrʼ uramı	7	0	sent_007334	
+75	ноября	noyabrya	1	0	sent_006376	
+76	концертка	konsertqa	2	0	sent_001159	
+76	судка	sudqa	69	0	sent_001391	
+76	банкка	bankqa	6	0	sent_001591	
+76	заявка	zayavka	25	0	sent_003555	
+76	-лау	-law	0	0		
+76	-лык	-lıq	4	0	sent_012133	
+76	-ныкы	-nıqı	0	0		
+76	дәвалау	däwalaw	80	0	sent_000355	
+76	диспетчерлык	dispetçerlıq	16	0	sent_002600	
+76	станокларныкыннан	stanoklarnıqınnan	1	0	sent_005585	
+80	күл	kül	65	0	sent_000715	
+80	кул	qul	317	0	sent_000132	
+80	вак	waq	278	0	sent_000248	
+80	вагон	vagon	21	0	sent_001513	
+80	тәкъдим	täqdim	655	0	sent_000093	
+80	акгвардияче	aqgvardiäçe	8	0	sent_001363	
+80	кызылармеец	qızılarmeyes	11	0	sent_007075	
+80	мунълау	muñlaw	1	0	sent_000508	
+81	товар	tovar	93	0	sent_000534	
+81	тауар	tawar	0	0		
+81	әүвәл	äüwäl	42	0	sent_000577	
+81	мөрәүвәт	möräüwät	1	0	sent_002131	
+81	мөнәүвәр	mönäüwär	1	0	sent_001920	
+81	әүс	äws	1	0	sent_000488	
+81	кәүсәдә	käwsädä	6	0	sent_003117	
+81	Фирдәүс	Firdäws	1	0	sent_003806	
+81	Фирдәвес	Firdäwes	15	0	sent_000182	
+81	Фирдавус	Firdawus	1	0	sent_003806	
+81	Зәук	Zäwq	2	0	sent_005739	
+81	саксаул	saqsaul	1	0	sent_003225	
+81	сауты	sawtı	1	0	sent_001996	
+82	үзидарә	üzidarä	427	0	sent_002050	
+82	үзидәрә	üzidärä	2	0	sent_014617	
+82	кәгазьләрдә	qäğäzlärdä	2	0	sent_007945	
+82	фигыле	fiğele	4	0	sent_000732	
+82	шигырьләр	şiğerlär	56	0	sent_001490	
+82	мәшгульлек	mäşğüllek	15	0	sent_000550	
+82	Қәгазь	Qäğäz	1	0	sent_008843	
+82	курганнар	qurğannar	1	0	sent_005583	
+90	белем	belem	1088	0	sent_000048	
+90	егет	yeget	93	0	sent_000422	
+90	ел	yıl	1198	0	sent_000054	
+90	шофёр	şofyor	1	0	sent_003334	
+90	зачет	zaçyot	6	0	sent_001997	
+90	актер	aktyor	3	0	sent_000274	
+90	заем	zayom	67	0	sent_000142	
+90	приемник	priyomnik	2	0	sent_000982	
+90	тяжелые	tyajyolıye	1	0	sent_000916	
+91	тиеш	tieş	1324	0	sent_000131	
+91	заданиегә	zadaniegä	1	0	sent_009399	
+91	Вәлиевнең	Wälievneñ	6	0	sent_007026	
+91	бийер	biyer	1	0	sent_002321	
+91	проявление	proyavleniye	1	0	sent_001461	
+91	описанием	opisaniyem	1	1	sent_003999	sent_021188
+92	проект	proekt	281	0	sent_000418	
+92	проекция	proeksiä	1	0	sent_002287	
+92	траекториясен	traektoriäsen	3	0	sent_004470	
+92	проектируемых	proektiruyemıx	1	0	sent_007277	
+92	поезд	poyezd	10	0	sent_000380	
+98	Россия	Rossiä	2250	0	sent_000001	
+98	академиясе	akademiäse	110	0	sent_000220	
+98	орфография	orfografiä	24	0	sent_001025	
+98	әүлияләрнең	äwliälärneñ	2	0	sent_002819	
+98	әүлийә	äwliyä	1	0	sent_002252	
+99	сельского поселения	selʼskogo poseleniya	21	0	sent_001382	
+99	бүлмәләр (помещения)	bülmälär (pomeşçeniya)	3	0	sent_010101	
+99	преданиям	predaniyam	1	0	sent_006421	
+99	Поселения буенча	Poseleniä buyınça	1	0	sent_001677	
+100	ияк	iäk	2	0	sent_003411	
+100	әдәбият	ädäbiyat	356	0	sent_000083	
+100	нәшрият	näşriät	31	0	sent_000012	
+100	мәдәният	mädäniät	414	0	sent_000196	
+100	предприятие	predpriätie	91	0	sent_000603	
+100	мияу-мияу	miaw-miaw	1	0	sent_004260	
+100	бадиян	badian	3	0	sent_001233	
+100	Һәфтияк	Häftiak	3	0	sent_003243	
+101	макияж	makiyaj	2	0	sent_009041	
+101	Свияжски	Sviyajski	2	0	sent_001697	
+101	приямкалар	priyamkalar	2	0	sent_000496	
+101	биядик	biyadik	1	0	sent_000565	
+103	я	ya	3	214	sent_007593	sent_000181
+103	й	y	64	0	sent_000829	
+103	Крайняя	Kraynyaya	2	0	sent_002538	
+103	гуляй	gulyay	1	0	sent_005412	
+105	идея	ideya	85	0	sent_000038	
+105	идеяләр	ideyalär	24	0	sent_001757	
+105	өяз	öyäz	10	0	sent_000932	
+105	өязендәге	öyäzendäge	6	0	sent_002789	
+105	хыянәт	xıyänät	57	0	sent_001768	
+105	хыянәтчеләрнең	xıyänätçelärneñ	1	0	sent_000300	
+105	ямь	yäm	12	0	sent_003976	
+105	ямьсез	yämsez	20	0	sent_000521	
+105	ящик	yaşçik	3	0	sent_000981	
+105	ящиклар	yaşçiklar	1	0	sent_013190	
+107	җинаять	cinayät	114	0	sent_000775	
+107	җинаятенә	cinayätenä	2	0	sent_004187	
+107	вазгыять	wazğıyät	13	0	sent_002438	
+107	вәзгыять	wäzğıyät	21	0	sent_002600	
+109	статья	statya	41	0	sent_003856	
+109	статьяләренә	statyalärenä	3	0	sent_010246	
+109	крестьян	krestyan	150	0	sent_000209	
+109	крестьяненең	krestyaneneñ	1	0	sent_006988	
+113	инкяр	inqär	11	0	sent_000255	
+113	сәяхәт	säyäxät	27	0	sent_000326	
+117	кя	qä	0	0		
+117	кяфер	qäfer	12	0	sent_000179	
+117	кяферлек	qäferlek	1	0	sent_001902	
+117	әфкярыны	äfqärını	1	0	sent_000438	
+117	кярханәләрен	qärxanälären	1	0	sent_002845	
+117	маликянә	maliqänä	1	0	sent_000288	
+117	имкян	imqän	1	0	sent_002438	
+117	никях	niqäx	4	0	sent_000191	
+117	Закятның	Zaqätnıñ	1	0	sent_012979	
+117	зәкятне	zäqätne	1	0	sent_029093	
+117	кямил	qämil	1	0	sent_011009	
+117	кяһин	qähin	1	0	sent_001330	
+117	кяшки	qäşki	1	0	sent_000965	
+117	кәфер	käfer	2	0	sent_003002	
+118	кя	kä	0	0		
+118	кяне	käne	1	0	sent_002131	
+118	мәкян	mäkän	1	0	sent_000844	
+118	кятиб	kätib	2	0	sent_006611	
+118	сәркятиб	särkätib	1	0	sent_024118	
+118	Микяил	Mikäil	1	0	sent_001668	
+118	шөрәкясе	şöräkäse	1	0	sent_003211	
+118	сәнгатькяр	sänğatkär	1	0	sent_007996	
+118	фидакарь	fidakär	52	0	sent_000198	
+118	ядкяр	yädkär	3	0	sent_003905	
+118	пәрһизкяр	pärhizkär	1	0	sent_002488	
+119	ля	lä	0	3		sent_000844
+119	Тәгаля	Täğalä	1	0	sent_001225	
+119	ислях	isläx	2	0	sent_001836	
+119	хиляф	xiläf	1	0	sent_008253	
+119	Киляб	Kiläb	2	0	sent_000188	
+119	истикъляль	istiqläl	1	0	sent_023532	
+119	Һилял	Hiläl	1	0	sent_000878	
+119	иэтиляф	iʼtiläf	1	0	sent_002261	
+119	лязим	läzim	5	0	sent_002493	
+119	ляземлеге	läzemlege	1	0	sent_000089	
+119	имля	imlä	4	0	sent_002109	
+119	Әбел-Галя	Äbel-Ğalä	1	0	sent_012840	
+119	голяма	ğoläma	2	0	sent_000272	
+119	Игълям	İğläm	2	0	sent_000762	
+119	хәляс	xäläs	1	0	sent_002437	
+119	мөляеманә	möläyemanä	1	0	sent_012828	
+120	лля	llä	0	0		
+120	вәссәллям	wässälläm	1	0	sent_000509	
+120	фәлляхы	fälläxı	1	0	sent_001067	
+120	Миллят	Millät	1	0	sent_003391	
+120	Хәлляж	Xälläj	1	0	sent_006267	
+120	әл-Хәлляҗгә	äl-Xälläcgä	1	0	sent_007945	
+121	мөкяләмә	möqälämä	1	0	sent_000018	
+121	сягать	säğat	1	0	sent_011155	
+121	иминят	iminät	1	0	sent_029320	
+121	сәляхиятләре	säläxiätläre	1	0	sent_002121	
+121	рәүҗият	räwciät	1	0	sent_000047	
+121	хөкүмәтгяһларың	xökümätğählarıñ	1	0	sent_000288	
+121	Нязиф	Näzif	1	0	sent_011233	
+123	бәлягате	bäläğate	1	0	sent_004226	
+123	бәлагать	bälağat	1	0	sent_003205	
+123	калямне	kalämne	1	0	sent_000517	
+123	кәляме	käläme	2	0	sent_000369	
+123	салят	salät	2	0	sent_008106	
+123	әс-салят	äs-salät	2	0	sent_008106	
+127	Польша	Polʼşa	57	0	sent_000049	
+127	Ольга	Olʼga	24	0	sent_000096	
+127	Севастопольдә	Sevastopolʼdä	4	0	sent_000470	
+127	автомобиль	avtomobilʼ	288	0	sent_000172	
+127	Чэнь	Çenʼ	1	0	sent_001726	
+127	Шаньдун	Şanʼdun	1	0	sent_015600	
+129	Марьино	Maryino	4	0	sent_001494	
+129	семьи	semyi	5	0	sent_005434	
+129	компьютер	kompyuter	81	0	sent_002161	
+129	пьеса	pyesa	13	0	sent_000808	
+129	интервью	intervyu	18	0	sent_000148	
+129	тьютор	tyutor	1	0	sent_029210	
+129	ателье	atelye	1	0	sent_014119	
+129	премьер	premyer	70	0	sent_000452	
+129	семья	semya	28	0	sent_001340	
+129	Илья	İlya	16	0	sent_000017	
+129	Ильинка	İlyinka	1	0	sent_004948	
+129	Соловьёв	Solovyov	1	0	sent_001603	
+129	Нью-Йорк	Nyu-York	12	0	sent_000491	
+129	Поволжье	Povoljye	3	0	sent_001461	
+129	Поволжья	Povoljya	1	0	sent_005632	
+129	Козьмодемьянск	Kozʼmodemyansk	4	0	sent_000534	
+129	д'Артаньян	d'Artanyan	3	0	sent_007549	
+129	EMSD'та	EMSD'ta	1	0	sent_028358	
+129	об'ектларын	obyektların	1	0	sent_004752	
+131	рельеф	relʼyef	3	0	sent_002651	
+131	модельер	modelʼyer	3	0	sent_003006	
+131	бильярд	bilʼyard	2	0	sent_002084	
+131	трельяжи	trelʼyaji	1	0	sent_011657	
+131	эскадрильялары	eskadrilʼyaları	1	0	sent_029801	
+133	батальон	batalʼyon	3	0	sent_007541	
+133	павильон	pavilʼyon	6	0	sent_011274	
+133	почтальон	poçtalʼyon	2	0	sent_011408	
+133	гильотинада	gilʼyotinada	1	0	sent_005757	
+133	компаньоны	kompanʼyonı	2	0	sent_001373	
+135	барьер	baryer	1	0	sent_000592	
+135	карьера	karyera	7	0	sent_000887	
+135	курьер	kuryer	5	0	sent_002560	
+135	интерьерын	interyerın	1	0	sent_002001	
+135	варенье	varenye	2	0	sent_007800	
+135	жалованье	jalovanye	2	0	sent_005153	
+135	шифоньер	şifonyer	1	0	sent_008176	
+135	судья	sudya	21	0	sent_001237	
+135	дьяконнар	dyakonnar	1	0	sent_001628	
+135	счастье	sçastye	1	0	sent_002385	
+135	листья	listya	1	0	sent_002245	
+135	статья	statya	41	0	sent_003856	
+143	җөрьәт	cörʼät	3	0	sent_004975	
+143	иэтиляф	iʼtiläf	1	0	sent_002261	
+143	маэмай	maʼmay	0	0		
+143	мәсьәлә	mäsʼälä	149	0	sent_000536	
+143	мәсьүл	mäsʼül	1	0	sent_002438	
+143	мөэмин	möʼmin	19	0	sent_001003	
+143	тәэкид	täʼkid	2	0	sent_002745	
+143	тәэсир	täʼsir	95	0	sent_000258	
+143	тәэсис	täʼsis	2	0	sent_000089	
+144	тәэмин	täʼmin	1838	0	sent_000166	
+144	гәэмин	gäʼmin	1	0	sent_016286	
+144	теэмин	teʼmin	2	0	sent_006086	
+144	тээмин	teʼmin	2	0	sent_005025	
+144	төэмин	töʼmin	2	0	sent_002277	
+144	тәэ-мин	täʼ-min	1	0	sent_017353	
+144	тәэ	täʼ	2	0	sent_004637	
+145	мәсьә-ләдә	mäsʼä-lädä	1	0	sent_026558	
+145	мәсьәлсенә	mäsʼälsenä	1	0	sent_005911	
+145	масьолалере	masʼolalere	1	0	sent_000244	
+145	мосьоләләрен	mosʼolälären	1	0	sent_010644	
+145	мосьэлэлэрен	mosʼeleleren	1	0	sent_000640	
+146	мөәллиф	möʼällif	2	0	sent_000398	
+146	мөәллифләре	möʼällifläre	1	0	sent_003242	
+146	мөәллифләренең	möʼällifläreneñ	1	0	sent_003242	
+146	мөэллифнең	möʼellifneñ	1	0	sent_005396	
+147	мәэзүн	mäʼzün	2	0	sent_001210	
+147	маэзун	maʼzun	1	0	sent_003684	
+147	мәэмүрләрендән	mäʼmürlärendän	1	0	sent_008319	
+147	мээмүриятләрендә	meʼmüriätlärendä	1	0	sent_003162	
+147	мөәссир	möʼässir	2	0	sent_001230	
+147	тәэссорат	täʼssorat	1	0	sent_002492	
+147	маэөз	maʼöz	1	0	sent_003604	
+147	фәридатилгыйшәэи	färidatilğıyşäʼi	1	0	sent_000304	
+147	Миръател-әхлак	Mirʼatel-äxlaq	1	0	sent_015688	
+148	Мәэмүн	Mäʼmün	2	0	sent_006002	
+148	Луэйи	Luʼeyi	1	0	sent_001967	
+148	Әбу Люьлюьә	Äbu Lyuʼlyuʼä	1	0	sent_004766	
+148	Яэҗүҗ	Yäʼcüc	1	0	sent_003497	
+148	Мәэҗүҗ	Mäʼcüc	1	0	sent_003497	
+148	Коръән	Qorʼän	109	0	sent_000318	
+148	Куръән	Qurʼän	1	0	sent_001579	
+148	Көрьән	Qörʼän	3	0	sent_004569	
+149	әсʻәлүкә	äsʼälükä	1	0	sent_000565	
+149	җәләʻә	cäläʼä	1	0	sent_000565	
+149	зәәъикат	zääʼiqat	1	0	sent_001389	
+149	ләһүәлбәләъүл	lähüälbäläʼül	1	0	sent_000944	
+151	Көрән	Qörʼän	1	9	sent_004569	sent_000338
+151	көрән	körän	9	1	sent_000338	sent_004569
+151	Яҗүҗ	Yäcüc	1	0	sent_000503	
+151	Мәҗүҗ	Mäcüc	1	0	sent_000503	
+151	кальга	qalğa	1	0	sent_008291	
+159	цирк	sirk	4	0	sent_001887	
+159	станция	stansiä	9	0	sent_000262	
+159	позиция	pozitsiä	6	0	sent_004158	
+159	абзацын	abzasın	75	0	sent_002901	
+159	концентрация	konsentratsiä	1	0	sent_012844	
+159	цинк	sink	1	0	sent_014985	
+159	оцинкланган	osinklanğan	1	0	sent_004742	
+159	бәя (цена)	bäyä (sena)	1	0	sent_004455	
+159	плацдарм	plasdarm	5	0	sent_000505	
+159	полицмейстер	polismeyster	1	0	sent_000908	
+159	целтәр	tseltär	1	0	sent_005476	
+160	спецвагон	spetsvagon	1	0	sent_007024	
+160	концлагерь	konslagerʼ	3	0	sent_006690	
+160	блиц-сорауларга	blits-sorawlarğa	1	0	sent_000588	
+161	пицца	pitsa	0	0		
+161	Ниццада	Nitsada	1	0	sent_000038	
+161	Гоцци	Gotsi	3	0	sent_001292	
+161	инвестицция	investitsiä	1	0	sent_012589	
+161	дисциплина	dissiplina	29	0	sent_000644	
+161	сценарий	senariy	12	0	sent_000017	
+162	Спецстрой	Spetsstroy	4	0	sent_000060	
+162	Монолитспецсервис	Monolitspetsservis	1	0	sent_000166	
+162	Бельцский	Belʼtsskiy	1	0	sent_002209	
+163	Цветаев	Tsvetayev	2	0	sent_000750	
+163	Казанцев	Kazantsev	1	0	sent_024530	
+163	Ямал-Ненец	Yamal-Nenets	2	0	sent_003851	
+163	Хюнтцигер	Xyuntsiger	1	0	sent_020976	
+163	Кратц	Krats	1	0	sent_000113	
+163	Франция	Fransiä	110	0	sent_000066	
+163	Герц	Gers	3	0	sent_004455	
+163	герц	gers	3	0	sent_004455	
+171	Камаева	Qamayeva	1	1	sent_000276	sent_008380
+171	Камаева	Kamayeva	1	1	sent_008380	sent_000276
+171	Галиевнең	Ğalievneñ	3	0	sent_001360	
+177	Кави	Qawi	11	0	sent_001015	
+177	Егоров	Yegorov	19	0	sent_000978	
+177	Гилязев	Gilyazev	1	0	sent_000152	
+177	Гилязовага	Gilyazovağa	1	0	sent_011026	
+177	Гыйләҗевнең	Ğıyläcevneñ	15	0	sent_000397	
+178	Илдар	İldar	54	0	sent_000350	
+178	Ильдар	İldar	2	0	sent_000655	
+178	Гыйльфанович	Ğıylfanoviç	1	0	sent_003200	
+178	Абульханов	Abulxanov	1	0	sent_000070	
+179	Ильская	İlskaya	1	0	sent_000591	
+179	Болгарский	Bolgarskiy	1	0	sent_001045	
+179	Болгарская	Bolgarskaya	3	0	sent_001045	
+179	Болгарскаяга	Bolgarskayağa	1	0	sent_001900	
+179	Шамильский	Şamilskiy	2	0	sent_001045	
+179	Шамильскийның	Şamilskiynıñ	2	0	sent_004798	
+180	Касимский ханлыгы	Kasimskiy xanlığı	2	0	sent_013707	
+181	Ольга	Olʼga	24	0	sent_000096	
+181	Василь	Vasilʼ	2	0	sent_003956	
+181	Гильман	Gilʼman	1	0	sent_004591	
+181	Марсель	Marselʼ	4	41	sent_000327	sent_000030
+181	Рафаэль	Rafaelʼ	2	22	sent_007832	sent_000501
+182	Голль	Goll	5	0	sent_003453	
+182	Роальд Сәгъдиев	Roald Säğdiev	2	0	sent_009864	
+182	Эйзенхауэр	Eisenhower	7	0	sent_001012	
+182	Кямал	Kemal	1	0	sent_009657	
+182	Альта	Alta	3	0	sent_005471	
+182	Ркаил	Rkail	6	0	sent_000219	
+182	Хива	Xiva	4	0	sent_004838	
+182	Азертюрк	Azertürk	1	0	sent_010558	
+182	Алявия	Aläviya	0	0		
+182	Бьярмия	Biarmia	0	0		
+182	Бьярмланд	Bjarmaland	1	0	sent_010399	
+183	Яушевлар	Yawşevlar	4	0	sent_001862	
+183	Рәүф	Räüf	8	0	sent_000789	
+183	Гаптерәүф	Ğapteräüf	1	0	sent_004287	
+183	Гатаулла	Ğataulla	7	0	sent_000004	
+183	Гатауллин	Ğataullin	11	0	sent_001249	
+183	Вәдим	Vädim	1	0	sent_007038	
+183	Вадим	Vadim	10	0	sent_002857	
+184	Гафият	Ğafiät	5	0	sent_003148	
+184	Бахтияр	Baxtiär	1	0	sent_015095	
+184	Бәхтияр	Bäxtiär	6	0	sent_000175	
+184	Нияз	Niaz	12	0	sent_000462	
+184	Рияз	Riaz	4	0	sent_001350	
+184	Даниял	Daniyäl	1	0	sent_003591	
+184	Данияр	Daniyar	2	0	sent_006277	
+184	Кемиярви	Kemiyarvi	1	0	sent_029346	
+185	Томск	Tomsk	9	0	sent_000687	
+185	Томскида	Tomskida	1	0	sent_001172	
+185	Цыбулевка	Tsıbulyovka	1	0	sent_000133	
+185	Демидовка	Demidovka	1	1	sent_000133	sent_005372
+185	Козинцевка	Kozintsevqa	1	0	sent_005357	
+186	Нокса	Noksa	1	0	sent_026238	
+186	Елаур	Yılaur	4	0	sent_014225	
+186	Колосау	Kolosaw	1	0	sent_001176	
+186	Колосовка	Kolosovka	1	0	sent_000286	
+186	Крым	Qırım	2	0	sent_000001	
+186	СТАРЫЙ КРЫМНЫ	STARIY KRIMNI	1	0	sent_006344	
+188	казаклар	qazaqlar	1	16	sent_017238	sent_000510
+188	казаклар	kazaklar	16	1	sent_000510	sent_017238
+188	Казаклар	Kazaklar	16	1	sent_000510	sent_017238
+188	калмык	qalmıq	5	0	sent_000080	
+188	калмыклар	qalmıqlar	2	0	sent_007135	
+188	Калмыкия	Kalmıkiä	2	0	sent_001130	
+188	Калмыков	Kalmıkov	2	0	sent_000435	
+192	Киҫәкбикә	Kisäkbikä	1	0	sent_000906	
+192	Ял пурнӑҫӗ	Yal purnase	1	0	sent_001688	
+192	Юряпян-Ярви	Yuryapyan-Yarvi	1	0	sent_000003	
+192	ЯЮРЯПЯЯН-ЯРВИ	YAYURYAPYAYAN-YARVİ	1	0	sent_000367	
+196	КДУ	QDU	7	0	sent_004165	
+196	КДУның	QDUnıñ	1	0	sent_014550	
+196	КАИ	QAİ	6	2	sent_003822	sent_015859
+196	КАИ	KAİ	1	7	sent_023924	sent_003822
+196	ЮНЕСКОның	UNESCOnıñ	6	0	sent_002387	
+196	ЕлАЗ	ElAZ	1	0	sent_001428	
+198	Я	YA	3	214	sent_007593	sent_000181
+198	Ю	YU	4	72	sent_000567	sent_000008
+198	Е	YE	1	219	sent_003204	sent_000018
+198	КамгэсЗЯБ	KamgesZYAB	3	0	sent_000060	
+221	ю.к.к.	y.k.k.	1	0	sent_013251	
+221	а/ю	a/y	1	0	sent_028053	
+221	Ю	Y	72	4	sent_000008	sent_000567
+225	Е	E	15	205	sent_000018	sent_000018
+225	ЕГИССО	EGISSO	7	0	sent_015414	
+225	ЕГИСТ	EGIST	0	0		
+225	ЕГРИП	EGRIP	3	0	sent_013499	
+225	ЕГРН	EGRN	6	0	sent_003712	
+225	ЕГРП	EGRP	3	0	sent_003034	
+225	ЕГРЮЛ	EGRUL	5	0	sent_010895	
+225	ЕПГУ	EPGU	6	0	sent_002439	
+225	ЕГИСТа	EGISTa	1	0	sent_020087	
+225	ЕГРИПка	EGRIPqa	5	0	sent_002719	
+226	Ц	TS	3	7	sent_002616	sent_000871
+226	МФЦ	MFTS	17	0	sent_005035	
+226	ТЭЦ	TETS	13	0	sent_000882	
+226	ЦК	TSK	0	0		
+226	ЦКС	TSKS	1	0	sent_000196	
+226	ЦВР	TSVR	1	0	sent_003738	
+226	ВЦИК	VTSİK	2	0	sent_002068	
+226	ЦНИИгеолнеруд	TSNİİgeolnerud	1	0	sent_009156	
+226	ТатЦИК	TatTSİK	1	0	sent_017518	
+226	ЦОДны	TSODnı	1	0	sent_009837	
+226	МФЦга	MFTSğa	4	0	sent_008657	
+226	ЦКлары	TSKları	1	0	sent_019955	
+226	Ц20	Ts20	1	0	sent_001132	
+227	ВЦСПС	VTSSPS	20	0	sent_001055	
+227	ВЦСПСның	VTSSPSnıñ	4	0	sent_001567	
+227	ЦСУ	TSSU	2	0	sent_008141	
+227	КЦСР	KTSSR	2	0	sent_011128	
+227	ЦСКА	TSSKA	1	0	sent_000491	
+227	НТЦ	NTTS	1	0	sent_000692	
+228	150 ц	150 s	1	0	sent_000871	
+228	50 Гц	50 Gs	2	0	sent_001123	
+228	ц/б	s/b	2	0	sent_001965	
+228	цена	sena	1	0	sent_004455	
+228	Сбц	Sbs	1	0	sent_009906	
+228	РЦ	RS	2	0	sent_021134	
+229	37 °С	37 °C	1	0	sent_001450	
+229	ХХ	XX	128	0	sent_000411	
+229	ХІХ	XIX	23	0	sent_000632	
+229	ХΙХ	XIX	1	0	sent_024805	
+233	с.г.в.	s.ğ.w.	20	0	sent_000562	
+233	с. г. в.	s. ğ. w.	5	0	sent_001465	
+233	сгв	sğw	9	0	sent_000914	
+233	с.г.с.	s.ğ.s.	3	0	sent_000503	
+233	сагв.	sağw.	1	0	sent_006555	
+233	(с.г.в.)нең	(s.ğ.w.)neñ	1	0	sent_006552	
+233	г.с.	ğ.s.	8	3	sent_000503	sent_013492

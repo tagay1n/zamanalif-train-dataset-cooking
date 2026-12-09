@@ -1,0 +1,31 @@
+original_file	original_rows	coverage
+abbreviation-bases.tsv	472	Indexed by original row in group-98-secondary-forms.tsv.gz
+abbreviation-inventory.tsv	4382	Indexed by original row in group-98-secondary-forms.tsv.gz
+abbreviation-occurrences.tsv.gz	49567	Occurrence or window starts in group-98-supplement.tsv.gz (40008 distinct locations)
+attested-stem-comparisons.tsv	376	Indexed by original row in group-98-secondary-forms.tsv.gz
+boundary-candidates.tsv	912	Indexed by original row in group-98-secondary-forms.tsv.gz
+calendar-examples.tsv	966	Occurrence or window starts in group-98-supplement.tsv.gz (966 distinct locations)
+card-examples.tsv	480	Indexed by original row in group-98-secondary-forms.tsv.gz
+card-other-occurrences.tsv.gz	1248	Occurrence or window starts in group-98-supplement.tsv.gz (828 distinct locations)
+comparison-occurrences.tsv.gz	71488	Occurrence dispositions in group-98-reconciliation.tsv.gz
+family-coverage.tsv	1	Aggregate measurement for family screens
+findings.tsv.gz	9019	Occurrence dispositions in group-98-reconciliation.tsv.gz
+glide-comparisons.tsv	170	Indexed by original row in group-98-secondary-forms.tsv.gz
+glide-lexical-leads.tsv	116	Indexed by original row in group-98-secondary-forms.tsv.gz
+letter-checks.tsv	440	Indexed by original row in group-98-secondary-forms.tsv.gz
+letter-coverage.tsv	3	Aggregate measurement for letter screens
+lexical-alignments.tsv.gz	201	Indexed by original row in group-98-secondary-forms.tsv.gz
+matching-context.tsv	110	Occurrence or window starts in group-98-supplement.tsv.gz (222 distinct locations)
+origin-trace.tsv	819	Occurrence or window starts in group-98-supplement.tsv.gz (813 distinct locations)
+pdf-printed-examples.tsv	1870	Indexed by original row in group-98-secondary-forms.tsv.gz
+person-settlement-recheck.tsv	47	Prior contextual decisions included in location histories
+references.tsv	9189	Indexed by original row in group-98-secondary-forms.tsv.gz
+review-by-form.tsv	1968	Grouping of the primary findings
+same-form.tsv	225	Indexed by original row in group-98-secondary-forms.tsv.gz
+second-pass-sample.tsv	30	Documented contextual sample; see second-pass.md
+separating-sign-occurrences.tsv.gz	5454	Occurrence or window starts in group-98-supplement.tsv.gz (5454 distinct locations)
+stem-variants.tsv	1326	Indexed by original row in group-98-secondary-forms.tsv.gz
+suffix-comparisons.tsv	186	Indexed by original row in group-98-secondary-forms.tsv.gz
+totals.tsv	48	Counts of primary findings
+undotted-yo-coverage.tsv	771	Indexed by original row in group-98-secondary-forms.tsv.gz
+yo-lexicon.tsv	1024	Indexed by original row in group-98-secondary-forms.tsv.gz

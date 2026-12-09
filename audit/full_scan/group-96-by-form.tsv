@@ -1,0 +1,34 @@
+decision	topic	source	current	proposal	occurrences	sentence_ids
+keep current	Russian institutional name	Собрание	Sobranie	Sobraniye	6	sent_004728, sent_004728, sent_006217, sent_009485, sent_012643, sent_023703
+keep current	Russian institutional name	собрание	sobranie	sobraniye	6	sent_001399, sent_002202, sent_015378, sent_020037, sent_024778, sent_026992
+keep current	Russian phrase or quotation	Формирование	Formirovanie	Formirovaniye	1	sent_000828
+keep current	Russian phrase or quotation	образование	obrazovanie	obrazovaniye	1	sent_003373
+keep current	Russian phrase or quotation	обретение	obretenie	obreteniye	1	sent_001597
+keep current	Russian phrase or quotation	объяснение	obyasnenie	obyasneniye	1	sent_000560
+keep current	Russian phrase or quotation	отделение	otdelenie	otdeleniye	1	sent_004183
+keep current	Russian phrase or quotation	отправлением	otpravleniem	otpravleniyem	1	sent_016903
+keep current	Russian phrase or quotation	ощущение	oşçuşçenie	oşçuşçeniye	1	sent_000916
+keep current	Russian phrase or quotation	перерождение	pererojdenie	pererojdeniye	1	sent_003013
+keep current	Russian phrase or quotation	содержание	soderjanie	soderjaniye	1	sent_010550
+keep current	Russian phrase or quotation	управление	upravlenie	upravleniye	1	sent_011379
+keep current	Russian term in a bilingual explanation	Подсознание	Podsoznanie	Podsoznaniye	1	sent_009247
+keep current	Russian term in a bilingual explanation	высказывание	vıskazıvanie	vıskazıvaniye	1	sent_013505
+keep current	Russian term in a bilingual explanation	значение	znaçenie	znaçeniye	1	sent_018921
+keep current	Russian term in a bilingual explanation	изложение	izlojenie	izlojeniye	2	sent_000307, sent_002138
+keep current	Russian term in a bilingual explanation	исключение	isklyuçenie	isklyuçeniye	1	sent_001474
+keep current	Russian term in a bilingual explanation	источниковедение	istoçnikovedenie	istoçnikovedeniye	1	sent_000229
+keep current	Russian term in a bilingual explanation	мировоззрение	mirovozzrenie	mirovozzreniye	2	sent_002865, sent_008253
+keep current	Russian term in a bilingual explanation	наклонение	naklonenie	nakloneniye	1	sent_011716
+keep current	Russian term in a bilingual explanation	наслоение	nasloyenie	nasloyeniye	2	sent_004938, sent_014488
+keep current	Russian term in a bilingual explanation	оборудование	oborudovanie	oborudovaniye	1	sent_029890
+keep current	Russian term in a bilingual explanation	окисление	okislenie	okisleniye	1	sent_007011
+keep current	Russian term in a bilingual explanation	подражание	podrajanie	podrajaniye	1	sent_001474
+keep current	Russian term in a bilingual explanation	поселение	poselenie	poseleniye	1	sent_000229
+keep current	Russian term in a bilingual explanation	правление	pravlenie	pravleniye	2	sent_000307, sent_002138
+keep current	Russian term in a bilingual explanation	представление	predstavlenie	predstavleniye	1	sent_000031
+keep current	Russian term in a bilingual explanation	примыкание	primıkanie	primıkaniye	1	sent_005217
+keep current	Russian term in a bilingual explanation	самосознание	samosoznanie	samosoznaniye	1	sent_000031
+keep current	Russian term in a bilingual explanation	сбережение	sberejenie	sberejeniye	1	sent_027199
+keep current	Russian term in a bilingual explanation	смешение	smeşenie	smeşeniye	1	sent_001474
+keep current	Russian term in a bilingual explanation	соглосование	soglosovanie	soglosovaniye	1	sent_005217
+keep current	Russian term in a bilingual explanation	управление	upravlenie	upravleniye	1	sent_005217

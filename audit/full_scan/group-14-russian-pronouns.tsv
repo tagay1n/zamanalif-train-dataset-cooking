@@ -1,0 +1,9 @@
+status	sentence_id	source_offset	source	current	proposal	context	reading
+already correct	sent_001200	52	все	vse	vse	Когда все дома	plural, everyone is at home
+proposed	sent_003331	121	Все	Vse	Vsyo	Все это было бы смешно	neuter singular, all this would be funny
+proposed	sent_004096	111	ее	yeye	yeyo	словно бы ее ничего не касалось	her, the object of касалось
+already correct	sent_004277	154	все	vse	vse	Почти все татарские литераторы	plural, almost all Tatar writers
+already correct	sent_008784	213	все	vse	vse	Пока все дома	plural, everyone is at home
+already correct	sent_008784	290	все	vse	vse	Когда все дома	plural, everyone is at home
+proposed	sent_012128	121	Все	Vse	Vsyo	Все это было бы смешно	neuter singular, all this would be funny
+already correct	sent_012515	52	все	vse	vse	Когда все дома	plural, everyone is at home

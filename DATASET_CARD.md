@@ -38,17 +38,15 @@ This record shows the source spacing inside the parentheses and the Latin forms 
 }
 ```
 
-The released file is a single collection. It has no predefined validation or test split. Its records come from **15,222 source documents**. Document IDs were used during construction and are absent from the released schema.
-
 ## Dataset creation
 
 1. **Source and selection.** The input was Tatar text extracted from EPUB and PDF documents into Markdown. Sampling favored sentences with letters that require contextual decisions or words with mixed vowel harmony. It filtered obvious extraction artifacts and limited the contribution of individual documents. [Upstream dataset](https://huggingface.co/datasets/yasalma/tt-structured-content)
 2. **Annotation.** Gemini supplied sentence and token pre-annotations. Rule-based conversion handled determinate forms. Human review focused on ambiguous word forms and specific occurrences in context, with reviewed spellings shared across compatible inflections where the stem and suffix behavior allowed it.
-3. **Export and checks.** The exporter checked word alignment, permitted characters and spellings, capitalization, punctuation, whitespace, and digits. Of the 29,884 annotated sentences, it excluded 327 marked as non-Tatar and removed six exact duplicate pairs. All 29,557 sentences marked as Tatar had resolved targets at export.
+3. **Export and checks.** The exporter checked word alignment, permitted characters and spellings, capitalization, punctuation, whitespace, and digits.
 
 ## Privacy protection
 
-We protected private details in **180 of 29,551 pairs** by replacing names, addresses, and contact details or generalizing identifying context. Replacement emails use `example.invalid`. Randomized phone and fax numbers may belong to others and should not be used.
+We protected private details by replacing names, addresses, and contact details or generalizing identifying context. Replacement emails use `example.invalid`. Randomized phone and fax numbers may belong to others and should not be used.
 
 ## Conversion rules at a glance
 
@@ -59,12 +57,34 @@ The reference is Tatarstan’s law No. 2352 of 15 September 1999, together with 
 | Basic letter correspondences | `ә → ä`, `ө → ö`, `ү → ü`, `җ → c`, `ң → ñ`, `һ → h`, `х → x`, `ж → j`, `ч → ç`, `ш → ş`, and `щ → şç`. Uppercase `И → İ` and `Ы → I` appear together in `ГИРЕВКАНЫ → GİREVKANI`. Two adjacent capital И give two dotted letters in `ВНИИДАД → VNİİDAD`. |
 | Sound and context | `к`, `г`, and `в` can give `k/q`, `g/ğ`, and `v/w`, as in `күл → kül`, `кул → qul`, and `вак → waq`. Context also determines vowels and glides in words such as `егет → yeget`, `ел → yıl`, `ямь → yäm`, and `юл → yul`. |
 | Stems and endings | The target usually keeps the stem reading through inflection and converts the Tatar suffix separately. Written `ый` stays `ıy`. Compact `ие → ie` and stem-final `ия → iä` are common in Tatar usage, with context-specific readings in Russian passages and established families. |
-| Borrowed spellings | Adapted loans generally use `s` for `ц` at a stem edge or after a consonant, and `ts` between vowels. Names, initialisms, and compounds may follow different readings. A recognizable Russian `ё` can give `yo` even when the source prints `е`. A borrowed `в` keeps `v` inside a compound, as in `радио-телевидениедә → radio-televideniedä` (§§30, 86). |
+| Borrowed spellings | In adapted loans, `ц` generally becomes `s` at the start of a stem (`цирк → sirk`), at the end of a stem even before a vowel suffix (`абзацын → abzasın`), or after a consonant (`станция → stansiä`). Between vowels within the stem, `ц` generally becomes `ts` (`позиция → pozitsiä`). Names, initialisms, and compounds may follow different readings. A recognizable Russian `ё` can give `yo` even when the source prints `е`. A borrowed `в` keeps `v` inside a compound, as in `радио-телевидениедә → radio-televideniedä` (§§30, 86). |
 | Apostrophes and layout | The modifier-letter apostrophe `ʼ` represents reviewed hamza or consonant softness. A separating sign can be represented by the glide alone. Source punctuation, spacing, digits, and case generally carry through. |
 
-## Annotation decisions and exceptions
+## Deliberate departures from the reference
 
-Russian, Arabic, and Persian loans were a recurring challenge. Cyrillic does not always distinguish the consonants, glides, and historical sounds needed for the Latin target. A Russian quotation can justify a different spelling from the same word in Tatar prose. The examples below show how spelling evidence, context, and recognizability informed the annotation.
+| Case | Dataset decision |
+|---|---|
+| Written vowels | The draft gives `qäğäz`, `fiğel`, `şiğer` and `mäşğül`. We keep the printed vowels in `кәгазь → qäğaz`, `фигыль → fiğıl`, `шигырь → şiğır` and `мәшгуль → mäşğul`. The same choice gives `сәнгать → sänğat` (§81 prints `sänğät`). |
+| Soft signs | §80 prints `Kreml`. We keep final `ль` visible in `Кремль → Kremlʼ`. We use the glide alone in `статья → statya` (the law prints `stat’ya`) and `судья → sudya` (§35 marks softness after back vowels). |
+| Names and places | §§19 and 84 use `Kamal` for Галиәсгар Камал. His surname and the theater named for him use the attested Tatar `Qamal`. We preserve the printed ending in `Томск → Tomsk` (§62 gives `Tomski`) and the recognizable `ts` in `Ямал-Ненец → Yamal-Nenets` (§80 gives `Nenes`). |
+| Abbreviations | §89 gives `AlAZ` from the expanded name. We preserve the printed letters in `ЕлАЗ → YelAZ`. §67 prescribes a back-vowel suffix for initialisms. We retain the written front vowel in `ҮЯВдә → ÜYVdä`. |
+
+We also preserve printed word boundaries, hyphens and short-form punctuation. For example, §91 gives `h.b.`, while the printed form `һ. б → h. b` keeps its space and missing final period. Page-level line breaking (§§92–98) is outside the scope of sentence pairs.
+
+## Decisions the reference leaves open
+
+| Case | How we chose the spelling |
+|---|---|
+| Two rules meet | §40 prints `mart(ta)` and `avgust(ta)`. We extend that doubling to other month endings, as in `марттан → marttan`. Ordinary loanwords follow §65 in `фактта → fakta`. |
+| A stem has competing readings | We keep written vowels through inflection, as in `гамь → ğam` and `гамьсезлек → ğamsezlek`. The Academy also records `ğämsezlek`. For `музеен → muzeyen`, we carry the vowel of `музее → muzeye` into the accusative. |
+| Meaning or language changes the reading | A field implement gives `маркерлар → markyorlar`, while coloured pens give `markerlar`. Tatar prose gives `Багряж авылы → Bağryaj awılı`. The Russian address gives `Багряж → Bagryaj`. |
+| Missing sound or letter | We use a dotted parallel or an identified referent to recover omitted `ё`, as in `поселок → posyolok`. We mark hamza in reviewed stems with lexical or historical evidence, as in `сөаль → söʼal`. |
+| Initials depend on the expansion | `КФУ → QFU` names the university in Kazan. `КФУ → KFU` names a multifunctional centre. When the source leaves an expansion uncertain, the index records the observed spelling, as in `КМР → QMR`. |
+
+The decision log gives the evidence for individual cases. The review registers identify the sentence and the occurrence within it. [Decision log](docs/dataset_audit_review.md) · [Review registers](audit/full_scan/resume.md)
+
+<details>
+<summary>Detailed conversion rules, spellings and evidence</summary>
 
 ### Written form and suffixes
 
@@ -79,6 +99,8 @@ The target generally keeps source punctuation, whitespace, digits, and capitaliz
 | Months | Calendar stems follow §40, as in `апрель → aprel`, `июнь → iyün`, `июль → iyül`, `сентябрь → sentäbr`, `октябрь → oktäbr`, and `декабрь → dekäbr`. January follows §40 in `гыйнвар → ğinwar` and `гыйнварына → ğinwarına`. The dated variant `гинварында → ğinwarında` shares that reading. The shortened `гыйнврыннан → ğinwrınnan` preserves the missing `а`. The written `январ-` stem keeps `yanvar-`, as in `январь → yanvarʼ` and `январендагыча → yanvarendağıça`. Endings and separators carry through in `октябрендә → oktäbrendä` and `ноябрь-декабрь → noyäbr-dekäbr`. Names and Russian date forms keep their stems, as in `Октябрь урамы → Oktyabrʼ uramı` and `ноября → noyabrya`. |
 | Tatar suffixes on borrowed stems | Borrowed stems keep their reading when a Tatar suffix is attached. In compounds, `социал-демократиянең → sotsial-demokratiäneñ` keeps the `k` of `demokrat-` (§84). In `уку-консультация → uqu-konsulʼtatsiä`, the Tatar component keeps the `q` of `uqu` (§20). Before `-ын`, `мониторингын → monitoringın` and `диалогын → dialogın` keep the final `g` of the borrowed stem. The Tatar suffix `-лык → -lıq` has `ğ` before a vowel ending, as in `агентлыгы → agentlığı` (§83) and `министрлыгының → ministrlığınıñ` (§20). The reviewed verbal and locative endings also keep `ğ` in `формалаштырганда → formalaştırğanda` and `пландагыдан → plandağıdan`. The reviewed loans ending in `k` or `g` take `-ka` under §58, as in `банкка → bankka`, `танкка → tankka`, and `диалогка → dialogka`. Other stems take `-qa` in `концертка → konsertqa` and `судка → sudqa`. The written dative `-га` gives `-ğa` in `метрга → metrğa`, `газга → gazğa`, and `МАУга → MAUğa`. Both reviewed occurrences of `конкурсантка → konkursantqa` use the Tatar dative of `konkursant`. Russian lexical `-ка` keeps `ka`, as in `заявка → zayavka`. The Tatar suffixes `-лау → -law`, `-лык → -lıq`, and `-ныкы → -nıqı` give `дәвалау → däwalaw`, `диспетчерлык → dispetçerlıq`, and `станокларныкыннан → stanoklarnıqınnan`. |
 
+The ending in `объективка` depends on the sentence. A lens taking a dative gives `объективка → obyektivqa`. The document name `белешмә-объективка` retains Russian `-ka`. We reduce a repeated consonant under §65 only at an identified stem–suffix boundary. The printed `аргументт → argumentt` retains both consonants.
+
 #### Consonants, glides, and established stems
 
 The reviewed `гамь` family retains the written а in `гамь → ğam` and `гамьсезлек → ğamsezlek`. Sections 2 and 39 describe pronunciation and harmony in loans. The guide gives no example for this stem. The Academy dictionary records `ğämsez` and `ğämsezlek`. [Academy dictionary examples](tests/antat_gold_reference_cases.py#L1625)
@@ -90,9 +112,15 @@ The reviewed spellings carry the stem consonant through printed variants in `и�
 - **Stems across inflections.** We generally preserve the vowels written in each Cyrillic stem. Restoring vowel harmony would require annotators to choose a pronunciation where the spelling alone leaves room for judgment. Preserving the written vowels also keeps variants such as `үзидарә → üzidarä` and `үзидәрә → üzidärä` distinct through inflection. The same policy gives `кәгазьләрдә → qäğazlärdä`, `фигыле → fiğıle`, `шигырьләр → şiğırlär`, and `мәшгульлек → mäşğullek`. The paper-word variants follow their own written vowels in `Қәгазь → Qäğaz`, `кагаз → qağaz`, and `кагәздә → qağäzdä`. Context can also distinguish stems. Burial mounds give `курганнар → qurğannar`. The agricultural term for a silage mound and the Russian city use the stem `kurgan-`. [Tatarstan Academy study, pp. 41–43](https://ft.antat.ru/uploads/185485693b167a3fec-%D0%A1%D0%B0%D1%84%D0%B0%D1%80%D0%BE%D0%B2_2.pdf#page=42) · [Agricultural handbook, p. 97](https://knc.ru/tatniva/wp-content/uploads/sites/5/2024/10/500-%D0%B0%D0%B3%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%B8%D1%82%D0%BE%D0%B3.pdf#page=97)
 - **Printed stems with `k`.** The guide spells four stems with `k` in `камзул → kamzul` (§§1, 19), `карават → karawat` (§41), `кораб → korab` (§10), and `якшәмбе → yäkşämbe` (§91). The ship noun keeps that consonant in `кораблар → korablar`. The verb in `планнар корабыз → plannar qorabız` keeps `q`.
 
+Each part of a compound keeps its own reading. The Tatar road word gives `юл-төзелеш → yul-tözeleş`. Borrowed components keep their consonants and softness in `фитнес-акцияләр → fitnes-aksiälär` and `орден-медальләр → orden-medalʼlär`. In `участогын → uçastogın` and `механигын → mexanigın`, the written г belongs to the loan stem. The Tatar suffix in `министрлыгының → ministrlığınıñ` has ğ.
+
+The wartime rank `фюрер → fyurer` follows §33’s Russian-loan reading of ю after a soft consonant. The three ranks listed together retain `fyurer` through the ending, as in `бригаден-фюрерларның → brigaden-fyurerlarnıñ`. In the Tatar word `юнь → yün`, the passage itself gives the pronunciation `йүн`.
+
 ### е, ё, ия, and я
 
 #### е and ё
+
+The verb “to cry” gives `елаучыны → yılawçını`. The stem of `егет → yeget` retains `ye` even after a hyphen in `иде-егеттә → ide-yegettä`. The Russian surname `Ярцева → Yartseva` takes `Ya`.
 
 The initial glide of `Европа → Yevropa` also appears inside the reviewed compounds `һинд-европа → hind-yevropa` and `гомумевропа → ğomumyevropa`.
 
@@ -246,7 +274,7 @@ For the Bashkir writer Ринат Камал, the dataset uses `Rinat Kamal` and
 | Decision | Examples |
 |---|---|
 | Recognize established forms | `Кави → Qawi` and `Егоров → Yegorov`. Examples of the Russified form include `Гилязев → Gilyazev` and `Гилязовага → Gilyazovağa`. The Tatar form appears in `Гыйләҗевнең → Ğıyläcevneñ`. |
-| Omit the Russian softness mark in Tatar personal names | A non-separating `ь` in a Russian spelling of a Tatar given name, surname, or patronymic does not add a sound in the Tatar reading. Use the same rule in Tatar and Russian passages, as in `Илдар / Ильдар → İldar`, `Гыйльфанович → Ğıylfanoviç`, and `Абульханов → Abulxanov`. Keep the source spelling and apply the separate glide and hamza rules where they are relevant. |
+| Omit the Russian softness mark in Tatar personal names | A non-separating `ь` in a Russian spelling of a Tatar given name, surname, or patronymic does not add a sound in the Tatar reading. Use the same rule in Tatar and Russian passages, as in `Илдар / Ильдар → İldar`, `Гыйльфанович → Ğıylfanoviç`, and `Абульханов → Abulxanov`. We preserved the original Cyrillic spelling and used the dataset’s glide and hamza conventions where either sound occurs. |
 | Use the established reading of stage names | `Ильская → İlskaya` reflects the association with Tatar `ил` that Фатыйма describes in her memoir. The established theatre names `Болгарский → Bolgarskiy` and `Болгарская → Bolgarskaya` keep `g` in Tatar prose. Carry the stage name through Tatar suffixes, as in `Болгарскаяга → Bolgarskayağa` and `Шамильский → Şamilskiy`, `Шамильскийның → Şamilskiynıñ`. [Фатыйма Ильская’s memoir](https://kitaphane.tatarstan.ru/tat/ilskaya/st1.htm) · [Tatar theatre encyclopedia](https://tatarica.org/tat/razdely/kultura/iskusstvo/teatr/personalii/bolgarskaya-glsem) |
 | Preserve the wording of a historical title | Хөсәен Фәезханов’s manuscript title `Касимский ханлыгы → Kasimskiy xanlığı` keeps `k` in its Russian adjective. In the Tatar village list pairing `Касим Итяев` with `Касимов авылы`, the shared stem gives `Qasim` and `Qasimov`. [Manuscript description](https://kazanutlary.ru/j-archive/journal-materials/2002-3/tarikh-bitlren-aktarganda) |
 | Resolve soft signs in shared personal names from context | §35 explains softness after back vowels in Russian loans, as in `Ольга → Olʼga`. Shared names with front vowels are harder to resolve. The same Cyrillic spelling can have different readings, and a Tatar passage can still leave the reading unclear. Use the established Tatar reading where the context supports it, as in `Marsel` for `Марсель Галиев`. Use `Marselʼ` for `Марсель Кашен` and preserve the reviewed spellings `Василь → Vasilʼ` and `Гильман → Gilʼman`. When the reading remains uncertain, preserve the written distinction, as in `Марсель → Marselʼ` for the beekeeper identified only by his first name and `Рафаэль → Rafaelʼ` for the historian Степанов. |
@@ -259,9 +287,18 @@ For the Bashkir writer Ринат Камал, the dataset uses `Rinat Kamal` and
 
 Ethnonyms can also depend on context. Use `казаклар → qazaqlar` for Kazakhs and `казаклар → kazaklar` for Cossacks. The place name gives `Казаклар → Kazaklar`. Use `калмык → qalmıq` and `калмыклар → qalmıqlar` for the Tatar ethnonym, with `k` in the Russian forms `Калмыкия → Kalmıkiä` and `Калмыков → Kalmıkov`. [Tatar explanatory dictionary](https://speak.tatar/en/dict/tat-tat/qazak/) · [Tatarica on the Don Cossacks](https://tatarica.org/tat/razdely/istoriya/srednie-veka/znachimye-sobytiya/1670-1671-ellardagy-krstiyannr-kuzgalyshy)
 
+The Tatar ethnonym has ğ in `татар-монголлар → tatar-monğollar`. The country name has g in `Бурят-Монголиянең → Buryat-Mongoliäneñ`. This distinction follows usage in the corpus. The same attention to the referent preserves g in the economist’s surname `Туган-Барановский → Tugan-Baranovskiy`.
+
+For the gemstone, the Academy gives `якут → yakut`, as in `җәүһәр-якутлардан → cäwhär-yakutlardan`. The geographer Yāqūt al-Ḥamawī gives `Якут әл-Хәмәви → Yaqut äl-Xämäwi`. [Academy dictionary, RUBY](tests/antat_gold_reference_cases.py#L8689) · [Library of Congress](https://www.loc.gov/item/2021666167/)
+
 #### Names and titles from other languages
 
 Neighboring Cyrillic alphabets and older newspaper transcriptions sometimes use letters or spellings unfamiliar in Tatar. The target uses Zamanalif spellings guided by the identifiable name, as in Bashkir `Киҫәкбикә → Kisäkbikä` and the Chuvash newspaper title `Ял пурнӑҫӗ → Yal purnase`. Distinct historical transcriptions can remain visible, as in `Юряпян-Ярви → Yuryapyan-Yarvi` and `ЯЮРЯПЯЯН-ЯРВИ → YAYURYAPYAYAN-YARVİ`.
+
+</details>
+
+<details>
+<summary>Abbreviations, units and symbols in context</summary>
 
 ### Abbreviations, units, and symbols
 
@@ -296,6 +333,7 @@ For an initialism formed from a Tatar phrase, each expanded word supplies its fi
 | `БККШӘ` | `бакчачылык` supplies `B`. The paired `ЯККШӘ` supports the reading `коммерциягә карамаган ширкәт әгъзасы` for the shared initials. | `BKQŞÄ` |
 | `ГАЖ` | гавами акционерлык җәмгыяте, printed with final `Ж` | `ĞAJ` |
 | `ГАҖ` | гавами акционерлык җәмгыяте | `ĞAC` |
+| `ГӨКҺАӘДП` | The first word, `гомер`, supplies Ğ. The target retains the printed Ә even though the corresponding word in the passage is `мөһим`. | `ĞÖKHAÄDP` |
 | `ГТХКһәмЯКТИК` | emergency and fire-safety commission abbreviations joined by `һәм` | `ĞTXKhämYQTİK` |
 | `ЕС` | Европа Советы in the Congress of Local and Regional Authorities passage and Европа Союзы in the Russia–EU plenary title | `YS` |
 | `КҖП` | күптармаклы җитештерү предприятиесе | `KCP` |
@@ -357,6 +395,8 @@ The reviewed passages preserve the periods and spacing of each form. In the edit
 #### Islamic honorifics
 
 These forms preserve the written spacing, dots, and parentheses. The blessing for Muhammad appears as `с.г.в. → s.ğ.w.`, `с. г. в. → s. ğ. w.`, `сгв → sğw`, `с.г.с. → s.ğ.s.`, and `сагв. → sağw.`. Both `с.г.в.с.` and `с.г.у.с.` give `s.ğ.w.s.`. Tatar endings stay outside parentheses, as in `(с.г.в.)нең → (s.ğ.w.)neñ`. The ligature `ﷺ` is preserved, and `г.с. → ğ.s.` abbreviates `галәйһиссәләм` (“peace be upon him”). [Миллият сүзлеге](https://kazanutlary.ru/images/uploads/ckeditor/pdf/5f1dc303af351_2004_5.pdf#page=173)
+
+</details>
 
 <details>
 <summary>Alphabetical index of suffix-free abbreviation spellings</summary>

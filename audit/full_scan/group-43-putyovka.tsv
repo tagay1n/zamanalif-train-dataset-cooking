@@ -1,0 +1,9 @@
+status	sentence_id	source_offset	source	current	proposal	context
+proposed	sent_003341	211	путевкасы	putevkası	putyovkası	ВЛКСМ райкомына биргән гаризаларында комсомол путевкасы бирүне сорап мөрәҗәгать итәләр.
+already correct	sent_004462	279	путевкага	putyovkağa	putyovkağa	әби белән колхоз идарәсе биргән путевкага Кырымга ял итәргә барулары һәм
+proposed	sent_005627	308	путевкалар	putevkalar	putyovkalar	ял йортларына һәм санаторийларга түләүсез путевкалар бирелә.
+already correct	sent_005833	134	путевка	putyovka	putyovka	дигән исем һәм ял йортына путевка, ә ел дәвамында 900 баш
+proposed	sent_005888	74	путевкасы	putevkası	putyovkası	әле бәйрәм алдыннан гына комсомол путевкасы белән фермага килүче Н. Хоснуллинага,
+already correct	sent_014052	148	путевка	putyovka	putyovka	дигән исем һәм ял йортына путевка, ә кимендә 75 гектар мәйданның
+already correct	sent_015498	234	путевкаларны	putyovkalarnı	putyovkalarnı	файдаланырга, санаторийларга һәм ял йортларына путевкаларны дөрес бүлүне тәэмин итәргә, дәвалау,
+proposed	sent_015739	320	путевкалар	putevkalar	putyovkalar	бүләкләр (бер өйлек агач, баян, путевкалар) һ.б. дәлилли.

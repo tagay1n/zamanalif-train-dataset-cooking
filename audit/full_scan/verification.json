@@ -1,0 +1,16 @@
+{
+  "inputs_sha256": {
+    "training.jsonl": "c5251c94d38d9bb7a0466e670f0a9ac6aed2f82b6423daae72e97a51757d9a0d",
+    "zamanalif.sqlite": "745cfd7636357d610da802c80ef86509425333c997d879f737cb0615adf76f6f",
+    "training.jsonl.manifest.json": "c01b683b5a0e6ae14ab6805d8b9fb5dcf796da238d97f4f9fe26af854ff533ab"
+  },
+  "verified": {
+    "released_pairs": 29551,
+    "indexed_occurrences": 1217072,
+    "agreed_occurrences": 2390,
+    "agreed_sentences": 1979,
+    "separating_sign_occurrences": 5454,
+    "comparison_occurrences": 71488,
+    "abbreviation_occurrences": 49567
+  }
+}

@@ -1,0 +1,772 @@
+source	current	letter_index	dictionary_candidate	occurrences	status	evidence	example	offset	example_context
+аксеновның	aksenovnıñ	3	aksyonovnıñ	1	dictionary lead only	ru_RU аксёнов	sent_000892	179	кән, ни әйтсәң дә, ул «дөнья кешесе») Аксеновның 2001 йыл 11 сентябрь вакыйгаларына (Н
+актерларның	akterlarnıñ	3	aktyorlarnıñ	1	proposal in review	dotted corpus stem актёрлар / dotted corpus stem актёр / ru_RU актёр	sent_013701	86	андыру, хәрәкәтләргә бай дәртле ритм, актерларның хискә бирелеп уйнавы, музыкаль бизәле
+актерлары	akterları	3	aktyorları	3	proposal in review	dotted corpus form / ru_RU актёр	sent_007710	165	ң атказанган һәм танылган артистлары, актерлары, композиторлары, укытучылары, шагыйрь
+актерлык	akterlıq	3	aktyorlıq	4	proposal in review	dotted corpus stem актёр / ru_RU актёр	sent_000274	78	абораториясенә бүленеп төзелгән иде: «Актерлык осталыгы, практик режиссура һәм компо
+актеры	akterı	3	aktyorı	3	proposal in review	ru_RU актёры	sent_003966	79	 иҗади җитәкче, сеңелем Пермьдә театр актеры белгечлегенә укый, шуңа күрә тормышым
+акушер	akuşer	4	akuşor	8	proposal in review	ru_RU акушёр	sent_005282	171	ном сәламәтлек саклау учреждениесенең акушер физиология бүлеге мөдире, табибы акуш
+акушерканы	akuşerkanı	4	akuşorkanı	1	proposal in review	ru_RU акушёр	sent_006791	191	 чыкмасын дип, Ибраһим Галиев, карчык-акушерканы алдалап һәм аны җинаятькә гайрәтләнде
+акушерлар	akuşerlar	4	akuşorlar	1	proposal in review	ru_RU акушёр	sent_012212	15	Казан фельдшер-акушерлар мәктәбендә татар теле укытучысы Ф. Фа
+акушерлык	akuşerlıq	4	akuşorlıq	23	proposal in review	ru_RU акушёр	sent_002250	299	у учреждениесенең «Хәсәншәех фельдшер-акушерлык пункты» Мөселманнарның җирле дини оеш
+алена	alena	2	alyona	4	proposal in review	ru_RU алёна	sent_001691	220	ули-ковичның институт бетергән гашыйк Алена берлән качып китәдер, ди.
+алешаның	aleşanıñ	2	alyoşanıñ	1	dictionary lead only	ru_RU алёша	sent_004599	223	рдә дә әллә ничә тапкыр йөргән кебек, Алешаның әбисе бүлмәсендәге бизәкле обойлар да
+алешин	aleşin	2	alyoşin	1	dictionary lead only	ru_RU алёш	sent_014700	275	әрби часть башлыгы, полковник Алексей Алешин имзаладылар.
+артем	artem	3	artyom	10	proposal in review	ru_RU артём	sent_000554	151	Кондрашин, «Ворошиловуголь» трестының Артем исемендәге 10 номерлы шахта крепильщи
+артемов	artemov	3	artyomov	1	proposal in review	ru_RU артёмов	sent_022503	231	дәүләт чит телләр пединститутында В.А.Артемов лабораториясендә башкара.
+артемович	artemoviç	3	artyomoviç	1	proposal in review	ru_RU артёмович	sent_000896	253	""" колхозы оешмасыннан, Бушуев Николай Артемович- „Победа"" колхозы коммунистлар оешмас"
+бевин	bevin	1	byovin	1	dictionary lead only	dotted corpus stem бёв	sent_000746	103	ден, хезмәт һәм милли хезмәт министры Бевин, производство министры лорд Бивербрук
+белен	belen	3	belyon	14	dictionary lead only	ru_RU белён	sent_003472	57	нең төп принциплары (грамматик теория белен сөйләм практикасының берлеге принцибы
+березада	berezada	3	beryozada	1	dictionary lead only	ru_RU берёза	sent_008965	125	литик тоткыннар өчен амнистия, Картуз-Березада концлагерьны бетерергә, социаль-хуҗал
+березин	berezin	3	beryozin	1	dictionary lead only	ru_RU берёз	sent_007601	301	булган заводтан алып, директоры иптәш Березин булган заводка тапшырырга.
+березина	berezina	3	beryozina	3	dictionary lead only	ru_RU берёз	sent_003153	0	БЕРЕЗИНА елгасының түбәнге агымы районында без
+березиннар	berezinnar	3	beryozinnar	1	dictionary lead only	ru_RU берёз	sent_004770	215	Костылецкийлар, ориенталист Казимбәк, Березиннар белән дуслашуы, татарлар яшәгән җирлә
+березовая	berezovaya	3	beryozovaya	2	proposal in review	ru_RU берёзовая	sent_000801	192	ллары, Ивановский бистәсе, Балахчино, Березовая Грива, Лебедино авылларыннан кала, ал
+березовканы	berezovkanı	3	beryozovkanı	1	proposal in review	ru_RU берёзовка	sent_020718	227	сильевканы, Парныны, Шевченковскийны, Березовканы һәм тимер юл станциясе Лекаревканы ал
+березовый	berezovıy	3	beryozovıy	1	proposal in review	ru_RU берёзовый	sent_003793	281	ская ур., Прикамская ур., Совхоз ур., Березовый ур., Кленовый пер., Лиственный ур., М
+беремлекнең	beremlekneñ	3	beryomlekneñ	1	dictionary lead only	ru_RU берём	sent_019788	237	җирле үзидаре органнарына, муниципаль беремлекнең сайлау комиссиясене, Россия Федерация
+бобер	bober	3	bobyor	1	proposal in review	ru_RU бобёр	sent_002535	98	ярында плацдармны киңәйтүдә, шулай ук Бобер, Квейс елгаларын кичкәндә барган сугы
+боевка	boyevka	2	boyovka	1	dictionary lead only	ru_RU боёв	sent_000763	280	БЕДКА, ВОРОБЬЕВКА, АЛМАЗОВО, ВЕРХНАЯЯ БОЕВКА, ХМЕЛЕВАЯ бар (Кромыдан 19 киломтер т
+боевые	boyevıye	2	boyovıye	2	dictionary lead only	ru_RU боёв	sent_000420	221	(орден Отечественной войны, медаль за боевые заслуги, медаль за отвагу, медаль за 
+боек	boyıq	2	boyoq	4	dictionary lead only	ru_RU боёк	sent_008436	301	үз өлешләрен керткән кешеләр турында; Боек Ватан сугышы геройлары, ветераннары һ
+бронетранспортер	bronetransporter	14	bronetransportyor	2	proposal in review	ru_RU бронетранспортёр	sent_008317	160	 орудие, 373 пулемет, 120 миномет, 52 бронетранспортер, 684 автомашина, сугыш йөкләре төялгә
+бронетранспортерлар	bronetransporterlar	14	bronetransportyorlar	1	proposal in review	ru_RU бронетранспортёр	sent_009426	214	м автомашиналар төялгән 26 платформа, бронетранспортерлар һәм тягачлар төялгән 9 платформа һәм 
+бронетранспортерны	bronetransporternı	14	bronetransportyornı	1	proposal in review	ru_RU бронетранспортёр	sent_007247	156	75 танкны һәм үзйөрешле орудиене, 170 бронетранспортерны, 1.000 орудиене, 2.000 пулеметны, 10 
+бруцеллез	brutsellez	7	brutsellyoz	3	proposal in review	ru_RU бруцеллёз	sent_001636	149	масы территориясендә, аның терлекләре бруцеллез чирле булуы нәтиҗәсендә иминлексезлег
+бубенда	bubenda	3	bubyonda	1	dictionary lead only	ru_RU бубён	sent_009309	281	провизацияләргә өйрәтү.Муз.уен коралы-бубенда ритмик хәрәкәтләр башкару
+валуев	valuyev	4	valuyov	2	dictionary lead only	ru_RU валуёв	sent_004935	73	ты, бокс буенча спорт мастеры Николай Валуев, халыкара класслы спорт мастеры, Росс
+введение	vvedeniye	4	vvedyoniye	2	dictionary lead only	ru_RU введён	sent_016004	213	а (ф. 72) саклана һәм галим бу хакта «Введение в булгаро-татарскую эпиграфику» дигән
+введении	vvedenii	4	vvedyonii	1	dictionary lead only	ru_RU введён	sent_000054	207	атның 1828 елның 21 сентябрь Указы «О введении в употребление метрических книг по Ор
+вели	veli	1	vyoli	2	dictionary lead only	ru_RU вёл	sent_002252	14	«Хаджи Бекташ Вели и суфийское братство бекташийа» хезмә
+велика	velıka	1		2	dictionary lead only	ru_RU вёл	sent_001387	183	пунктны, шул исәптән ДЕБРЕЦЕН, ПЕРЕШ, ВЕЛИКА һәм МАЛА ТОРОНЯ, БОРША, СЕНТ-ПЕТЕР, Б
+велкалар	velkalar	1	vyolkalar	1	dictionary lead only	ru_RU вёл	sent_008589	263	үлән орлыкларын да тазарта торган яңа велкалар, көлтә бавын үзе кисеп һәм аны бараба
+веретена	veretena	5	veretyona	1	proposal in review	ru_RU веретёна	sent_004639	59	еевич 1897 елда «Гадание, посредством веретена у крещёных татар Уфимской губернии» д
+веретенной	veretennoy	5	veretyonnoy	1	proposal in review	ru_RU веретённой	sent_027252	153	затворны керосин белән юарга яки сыек веретенной май белән майларга һәм затворны берни
+верстканы	verstkanı	1	vyorstkanı	1	proposal in review	ru_RU вёрстка	sent_000485	263	le.invalid Әхмәтова Гөлназ Самат кызы Верстканы башка программада (мәсәлән, Publisher
+весьегонск	vesyegonsk	4	vesyogonsk	1	dictionary lead only	ru_RU весьёгонск	sent_006448	219	күчкән урыныңны карап, үз-үзеңә: «Юк, Весьегонск төрмәсе чистарак иде, анда ичмаса куз
+весьегонскига	vesyegonskiğa	4	vesyogonskiğa	1	dictionary lead only	ru_RU весьёгонск	sent_006448	107	дип яза, ә андагы суд тагын: ниндидер Весьегонскига җибәрергә ди, син шулай төрмәдән-төрм
+вишневый	vişnevıy	4	vişnyovıy	1	proposal in review	ru_RU вишнёвый	sent_000273	198	ступление и наказание», А.П.Чеховның «Вишневый сад», Г. Камалның «Банкрот», «Буранда
+включенные	vklyuçyonnıye	5	vklyuçonnıye	1	proposal in review	ru_RU включённые	sent_016352	160	оектлары смета бәясе артык 500,0 сум, включенные программага капитал салулар җирлеге, 
+влечет	vleçyot	4	vleçot	1	proposal in review	ru_RU влечёт	sent_013040	270	тоту индивидуумов, - дип, ахыр чиктә, влечет артыннан үзгәрешләр нигезләре эшчәнле
+возмущение	vozmuşçenie	6	vozmuşçonie	1	dictionary lead only	ru_RU возмущён	sent_004323	283	- Кояшны күзәтү хезмәте, яки патруле, возмущение хәрәкәт бозылу, пертурбация һ. б.
+вознаграждение	voznagrajdenie	10	voznagrajdyonie	9	dictionary lead only	ru_RU вознаграждён	sent_003952	214	шыруның барышы, - уполномоченныйларга вознаграждение түләнү һ. б.) турында мөдиргә һәм баш
+вознаграждениеләр	voznagrajdenielär	10	voznagrajdyonielär	2	dictionary lead only	ru_RU вознаграждён	sent_001686	218	апшыруның барышы, уполномоченныйларга вознаграждениеләр түләнү һ. б. ш.) турында мөдиргә һәм 
+вознаграждениене	voznagrajdeniene	10	voznagrajdyoniene	5	dictionary lead only	ru_RU вознаграждён	sent_006856	40	әк саклык кассалары налог агентларына вознаграждениене һәрбер налог агентының заем буенча ра
+вознаграждениенең	voznagrajdenieneñ	10	voznagrajdyonieneñ	1	dictionary lead only	ru_RU вознаграждён	sent_026148	267	р. күрәләр, заем уполномоченныйларына вознаграждениенең үз вакытында һәм тулысынча түләнүен т
+вознесен	voznesen	4	voznyosen	1	dictionary lead only	ru_RU вознёс	sent_003479	70	ика-далар һәм урам сугышлары, Иваново-Вознесен-скида ун меңнәрчә эшчеләрнең котылгыс
+вознесен	voznesen	6	voznesyon	1	dictionary lead only	ru_RU вознесён	sent_003479	70	ика-далар һәм урам сугышлары, Иваново-Вознесен-скида ун меңнәрчә эшчеләрнең котылгыс
+вознесение	voznesenie	4	voznyosenie	1	dictionary lead only	ru_RU вознёс	sent_002780	121	7 «Волга» автоюлына кадәрге участокта Вознесение трактының икенче этабын төзү, шулай у
+вознесение	voznesenie	6	voznesyonie	1	dictionary lead only	ru_RU вознесён	sent_002780	121	7 «Волга» автоюлына кадәрге участокта Вознесение трактының икенче этабын төзү, шулай у
+возрождение	vozrojdeniye	7	vozrojdyoniye	1	dictionary lead only	ru_RU возрождён	sent_005026	57	чыккан «Наша Заря» һәм мартта чыккан «Возрождение» мәсьәләне бөтенләй башка төстә куйга
+волонтер	volonter	6	volontyor	1	proposal in review	dotted corpus form / ru_RU волонтёр	sent_023046	63	әтү хәрәкәте ветераннарының «Комбатан Волонтер» ассоциациясе Ә. Г. Үтәшевны, сугыш е
+волонтерлар	volonterlar	6	volontyorlar	16	proposal in review	dotted corpus stem волонтёр / ru_RU волонтёр	sent_001034	210	обәйдуллинага, Ангелина Дашкинага һәм волонтерлар хәрәкәте координаторы Евгения Ельцова
+волонтерларга	volonterlarğa	6	volontyorlarğa	3	proposal in review	dotted corpus stem волонтёр / ru_RU волонтёр	sent_008128	99	 тиз пешүче ашлар, боткалар әзерләүче волонтерларга яшелчәләр җыеп, аны Геннадий Егорович
+волонтерлардан	volonterlardan	6	volontyorlardan	1	proposal in review	dotted corpus stem волонтёр / ru_RU волонтёр	sent_006335	30	Парламент башлыгы сүзләренчә, волонтерлардан, журналистлардан, Уеннарны уздыруда к
+волонтерларны	volonterlarnı	6	volontyorlarnı	2	proposal in review	dotted corpus stem волонтёр / ru_RU волонтёр	sent_011230	92	еген оештыручыны ирекле ярдәмчеләрне (волонтерларны) җәлеп итүгә ихтыяҗ булу турында хәбә
+волонтерларның	volonterlarnıñ	6	volontyorlarnıñ	1	proposal in review	dotted corpus stem волонтёр / ru_RU волонтёр	sent_014461	79	әм күрсәтү буенча берничә чара күрү – волонтерларның исәбен алу һәм бүләкләү системасын бу
+волонтерлары	volonterları	6	volontyorları	2	proposal in review	dotted corpus stem волонтёр / ru_RU волонтёр	sent_010061	22	Апрель аенда гимназия волонтерлары тыл ветераннарына “1941-1945 еллардаг
+волонтерларын	volonterların	6	volontyorların	1	proposal in review	dotted corpus stem волонтёр / ru_RU волонтёр	sent_008027	114	ь күңелләр» төбәк үзәге көмеш яшьтәге волонтерларын җәлеп итә, волонтёр-медиклар өлкән ке
+волонтерлык	volonterlıq	6	volontyorlıq	20	proposal in review	dotted corpus stem волонтёр / ru_RU волонтёр	sent_001034	36	Илона Анатольевна Салават шәһәренең волонтерлык хәрәкәтенең нәтиҗәле эшен билгеләп үт
+вперед	vpered	4	vperyod	7	proposal in review	ru_RU вперёд	sent_003280	16	"В. И. Ленинның „Вперед"" газетасында басылып чыккан мәкаләләр"
+впередчыларның	vperedçılarnıñ	4	vperyodçılarnıñ	6	proposal in review	ru_RU вперёд	sent_000500	79	шсыз чыкканнан соң, голосчыларның һәм впередчыларның фракцияләре (фракцияләрне) кушуны өзг
+времена	vremena	2	vryomena	1	dictionary lead only	ru_RU врём	sent_000812	280	ь, возникшая в XII-XIV веках, а не во времена Киевской Руси.
+времени	vremeni	2	vryomeni	2	dictionary lead only	ru_RU врём	sent_004277	200	рские литераторы И интеллектуалы того времени, проживавшие B Казани, сотрудничали в
+времени	vremeni	4	vremyoni	2	dictionary lead only	ru_RU времён	sent_004277	200	рские литераторы И интеллектуалы того времени, проживавшие B Казани, сотрудничали в
+все	vse	2	vsyo	7	proposal in review	ru_RU всё	sent_001200	52	еканалында Тимур Кизяков белән “Когда все дома” программасы белән хезмәттәшлек 
+галерка	galerka	3	galyorka	1	proposal in review	ru_RU галёрка	sent_001555	81	уначарский), Ольминский (Александров, Галерка), Шварц-Орловский (Воровский), Олин (
+гете	gete	1	gyote	2	dictionary lead only	dotted corpus form	sent_005461	8	Дөньяга Гете һәм Лессингны, Гейне һәм Бетховенны, 
+гетенең	geteneñ	1	gyoteneñ	1	dictionary lead only	dotted corpus stem гёте	sent_001618	0	Гетенең, Гейненең, Лессингның, Горькийның, Ро
+гетеның	getenıñ	1	gyotenıñ	2	dictionary lead only	dotted corpus stem гёте	sent_001250	242	"мбәр""е, Монтескьеның ""Фарсы хатлары"", Гетеның ""Көнбатыш-Көнчыгыш диваны"", Г. Гейне "
+гимнастерка	gimnasterka	7	gimnastyorka	4	proposal in review	ru_RU гимнастёрка	sent_000623	171	 кайтып керде, өс-башы да хәйран ару, гимнастерка белән чалбары уңып, җиң очлары, балак
+гимнастеркалы	gimnasterkalı	7	gimnastyorkalı	1	proposal in review	ru_RU гимнастёрка	sent_013386	229	кыйналганганлыктан, йөзе яралы, канлы гимнастеркалы, иске яулык бөркәнгән кызның капма-ка
+горбачев	gorbaçyov	6	gorbaçov	2	proposal in review	dotted corpus form / ru_RU горбачёв	sent_002649	264	енү институтының төп фәнни хезмәткәре Горбачев Борис Федоровичка; вафатыннан соң, те
+гравер	graver	4	gravyor	3	proposal in review	ru_RU гравёр	sent_007538	289	атлары булган полиграфик һәм штемпель-гравер предприятиеләре тарафыннан гына гамәл
+грачев	graçyov	4	graçov	2	proposal in review	dotted corpus form	sent_004949	120	 да, аларның Татарстандагы иярченнәре Грачев-Штаниннар да, «демократлар» тәлинкәсе
+гребен	greben	2	gryoben	1	dictionary lead only	ru_RU грёб	sent_000838	218	им тимер юл станцияләрен — ТОМАСДОРФ, ГРЕБЕН, МИХЕЛАУ, ПОППЕЛЬВИТЦ, БЕРГДОРФ, ШЕНА
+гребенка	grebyonka	2	gryobyonka	2	dictionary lead only	ru_RU грёб	sent_000235	249	он үзәкләрен һәм тимер юл станцияләре ГРЕБЕНКА, ПИРЯТИН, ЛОХВИЦА, СУЛА, ГАДЯЧ, ЗЕНЬК
+далеко	daleko	3	dalyoko	1	dictionary lead only	ru_RU далёко	sent_003526	122	рый (от центральных городов /в/ очень далеко расположенной деревне Адрас симфония 
+дирижер	dirijer	5	dirijor	8	proposal in review	ru_RU дирижёр	sent_000810	135	торы, Васильев Владимир Михайловичка, дирижер, Сөнгатуллина Зилә Даяновнага, Бигиче
+дирижерлык	dirijerlıq	5	dirijorlıq	1	proposal in review	ru_RU дирижёр	sent_001329	77	 чит илдә, немец дусларның оркестрына дирижерлык иткәндә, аларга шушыларны сөйләдем һә
+дирижеры	dirijerı	5	dirijorı	3	proposal in review	ru_RU дирижёры	sent_002470	218	халык артисты Раилә Гарипова, оркестр дирижеры, Татарстанның халык артисты Рәшит Мос
+донесениеләр	donesenielär	3	donyosenielär	2	dictionary lead only	ru_RU донёс	sent_015103	97	"чы „Ак китап""та иглан ителгән хатлар, донесениеләр, телеграммалар СССР га каршы һөҗүм хә"
+ее	yeye	1	yeyo	1	proposal in review	ru_RU её	sent_004096	111	релгән: «Она вела себя так, словно бы ее ничего не касалось, вроде бы ничто в 
+ежи	yeji	0	yoji	4	dictionary lead only	ru_RU ёж	sent_000443	153	се), Варашава советы членнары: доктор Ежи Альбрехт, инженер Ежи Грабовский, кап
+ежин	yejin	0	yojin	1	dictionary lead only	ru_RU ёж	sent_011377	128	лгән Улан Татар полкы командиры В. В. Ежин, полковниклар Палиев һәм Велезников, 
+жен	jen	1	jon	1	dictionary lead only	ru_RU жён	sent_000580	241	 очын янтыкка кысыбрак тотмаган» өчен жен ачуларым чыгып, кемнәрнедер эт итеп с
+женлек	jenlek	1	jonlek	1	dictionary lead only	ru_RU жён	sent_029855	332	ң утырыш залында: ТР, Мамадыш районы, Женлек совхозы авылы, Ленин ур., 5 адресы бу
+жернова	jernova	1	jornova	1	dictionary lead only	ru_RU жёрнова	sent_003831	71	 (1983; рус теленә тәрҗемәсе «Зерно и жернова», М., 1991), «Олы юлның тузаны» (1989
+жонглерлык	jonglerlıq	5	jonglyorlıq	1	proposal in review	ru_RU жонглёр	sent_011524	89	еләмәсә, моның кебек төшенчәләр белән жонглерлык итүе мөмкин түгел, чөнки ерткычларның
+заведениеләренең	zavedenieläreneñ	5	zavedyonieläreneñ	1	dictionary lead only	ru_RU заведён	sent_022817	148	 — чагыштырмача эрерәк промышленность заведениеләренең) тулы исемлеген басып чыгару безнең ә
+заведениеләрне	zavedenielärne	5	zavedyonielärne	1	dictionary lead only	ru_RU заведён	sent_022817	46	абрика һәм заводларның (ягъни — нинди заведениеләрне эре дип хисапларга икәнлеген төрлечә 
+заклепкалары	zaklepkaları	4	zaklyopkaları	1	proposal in review	ru_RU заклёпка	sent_000982	96	ланып каерылган урыннар юкмы һәм аның заклепкалары бушамаганмы; дискларның тоташтыргыч в
+заключение	zaklyuçenie	6	zaklyuçonie	3	dictionary lead only	ru_RU заключён	sent_010106	79	арары гражданин гаризасы буенча әлеге заключение судка бирелгән булса, чакыру комиссия
+заключениеләре	zaklyuçenieläre	6	zaklyuçonieläre	1	dictionary lead only	ru_RU заключён	sent_017689	167	әгәннәре, суд-медицина экспертларының заключениеләре, оккупантларның үзләренең Қызыл Армия
+заключениесе	zaklyuçeniese	6	zaklyuçoniese	2	dictionary lead only	ru_RU заключён	sent_010106	23	Әгәр чакыру комиссиясе заключениесе яки карары гражданин гаризасы буенча 
+закрепленное	zakreplennoye	7	zakreplyonnoye	1	dictionary lead only	ru_RU закреплённое	sent_008582	102	чреждениенең движимое милек туа: — бу закрепленное милек имзаланганнан соң кабул итү-тап
+заметкадан	zametkadan	3	zamyotkadan	1	dictionary lead only	ru_RU замётка	sent_023684	254	""" стена газетасында урнаштырылган бер заметкадан өзек китерәбез."
+заметкалар	zametkalar	3	zamyotkalar	5	dictionary lead only	ru_RU замётка	sent_011232	213	оссия съезды делегатлары киңәшмәсендә заметкалар», «Төркстанда РКП(б) ның бурычлары ту
+заметкалардан	zametkalardan	3	zamyotkalardan	1	dictionary lead only	ru_RU замётка	sent_020277	37	Күбесенчә редколлегия членнары язган заметкалардан гына төзелә торган стена газетасы кор
+заметкаларны	zametkalarnı	3	zamyotkalarnı	2	dictionary lead only	ru_RU замётка	sent_012495	260	"ның эшен оештыру һәм аның эчтәлеге“, „Заметкаларны ничек язарга"", „Заметкаларны ничек тө"
+заметкаларның	zametkalarnıñ	3	zamyotkalarnıñ	2	dictionary lead only	ru_RU замётка	sent_013285	99	кән чакта черновикларның һәм һәртөрле заметкаларның яндырылмавы бәлки чүп белән бергә себ
+заметкалары	zametkaları	3	zamyotkaları	1	dictionary lead only	ru_RU замётка	sent_009649	59	»да басылган түбәндәге мәкаләләре һәм заметкалары керә: «Нәрсәдән башларга?», «Яңа бәре
+заметкаларында	zametkalarında	3	zamyotkalarında	2	dictionary lead only	ru_RU замётка	sent_008089	156	беседаларында, «Электрлаштыру турында заметкаларында» Ленин электрлаштыруның социализмның 
+заметканы	zametkanı	3	zamyotkanı	2	dictionary lead only	ru_RU замётка	sent_006170	290	рсәтелгән «бүлеккә генә» карый торган заметканы цитата итеп китерә...
+заозерная	zaozernaya	4	zaozyornaya	2	dictionary lead only	ru_RU заозёрная	sent_011331	58	дә 16 сәгать 00 минутка Киекле авылы, Заозерная урамы, 5 адресы буенча урнашкан йорт 
+запрещено	zapreşçeno	6	zapreşçono	1	other finding on this form	ru_RU запрещёно	sent_003757	213	ителмәгән коену урыннарында «Купаться запрещено», «Су коену тыела» язулы аншлаглар ур
+зачет	zaçyot	3	zaçot	6	proposal in review	ru_RU зачёт	sent_001997	101	нең) гамәлгә ашыру өчен кире кайтару (зачет) излишне түләнгән яки излишне взыскан
+зачетка	zaçyotqa	3	zaçotqa	1	proposal in review	ru_RU зачётка	sent_009580	0	Зачетка яки имтиханга әзерләнгән һәм сорауга 
+зачетларга	zaçetlarğa	3	zaçotlarğa	1	proposal in review	ru_RU зачёт	sent_010335	283	 эшчәнлегегезне шактый җиңеләйтер һәм зачетларга, имтиханнарга уңышлы хәзерләнергә бул
+зачетны	zaçetnı	3	zaçotnı	8	proposal in review	ru_RU зачёт	sent_008928	98	а түләүләр суммаларын кире кайтаруны (зачетны) гамәлгә ашыру өчен, шулай ук мондый 
+защелканың	zaşçelkanıñ	3	zaşçolkanıñ	1	proposal in review	ru_RU защёлка	sent_002107	72	тотып, сул кулга алырга, уң кул белән защелканың гайкасын 3-4 оборотка тикле кире боры
+зевсына	zevsına	1	zyovsına	1	dictionary lead only	ru_RU зёв	sent_003619	140	 Цио дип исемләнеп, димәк, грекларның Зевсына, латинча Диу-питер урынына, Юпитерга 
+зеленая	zelenaya	3	zelyonaya	20	proposal in review	dotted corpus form / ru_RU зелёная	sent_003793	192	лы территориясе өлешләре (Лесная ур., Зеленая ур., Лагерная ур., Кече Совхоз ур., П
+зеленые	zelenıyı	3	zelyonıyı	1	proposal in review	ru_RU зелёные	sent_002245	78	евушки-вдовы», «Ирләр елый», «Опадают зеленые листья», «Яшел килеш яфрак коела», «А
+зеленый	zelenıy	3	zelyonıy	2	proposal in review	dotted corpus form / ru_RU зелёный	sent_023189	335	ипаль районының мәгълүмат сайтында ( «Зеленый Дол» һәм «Яшен Үзән» басмаларында урн
+землей	zemley	4	zemlyoy	1	dictionary lead only	ru_RU землёй	sent_000932	83	«ЗАПИСКА из дела О ПРАВАХ НА ВЛАДЕНИЕ ЗЕМЛЕЙ башкирами и тептярями в Елабужском и 
+знаменка	znamenka	4	znamyonka	2	dictionary lead only	ru_RU знамён	sent_008317	0	ЗНАМЕНКА шәһәрен һәм тимер юл станциясен алган
+идем	idem	2	idyom	105	dictionary lead only	ru_RU идём	sent_000347	324	башка бик күп кешеләрне дә әйтеп үтәр идем.
+идеме	ideme	2	idyome	8	dictionary lead only	ru_RU идём	sent_003512	231	ң берәр кураторы утыра дип шикләнәләр идеме; дәресне бүлеп, еш кына: «Извините, В
+идемени	idemeni	2	idyomeni	1	dictionary lead only	ru_RU идём	sent_003860	301	номаркаларда җил белән куышып яшәрләр идемени?
+извещенным	izveşçyonnım	5	izveşçonnım	2	proposal in review	ru_RU извещённым	sent_000261	297	, ул милләте аларны фактта алу санала извещенным (получившим тиешле хатлар, корреспонд
+извлечении	izvleçenii	6	izvleçonii	2	dictionary lead only	ru_RU извлечён	sent_006139	96	ть итүче очракта турында гариза белән извлечении останков (праха) умершего бирелергә т
+измельчение	izmelʼçenie	7	izmelʼçonie	1	dictionary lead only	ru_RU измельчён	sent_007822	278	еп бирү, перекристаллизация, киптерү, измельчение.
+имени	imeni	2	imyoni	2	dictionary lead only	ru_RU имён	sent_001108	59	иятының 2 нче типографиясе (элеккеге «Имени Камиля Якуба») производствога квалифи
+имение	imenie	2	imyonie	1	dictionary lead only	ru_RU имён	sent_005141	5	Алар имение тирәсендә, әле моннан берничә минутла
+имениегә	imeniegä	2	imyoniegä	1	dictionary lead only	ru_RU имён	sent_010011	85	крестьяны, - Бельтовның кем һәм нинди имениегә хуҗа икәнен яхшы белгәнгә, аны генера
+имениеләре	imenieläre	2	imyonieläre	1	dictionary lead only	ru_RU имён	sent_023703	8	Алпавыт имениеләре, шулай ук барлык удел, монастырь, чир
+имениеләрендә	imenielärendä	2	imyonielärendä	1	dictionary lead only	ru_RU имён	sent_006048	34	Троекуровның бөтен эше үзенең зур имениеләрендә йөрүдән, озаклап-озаклап эчү мәҗлеслә
+имениесенә	imeniesenä	2	imyoniesenä	1	dictionary lead only	ru_RU имён	sent_013429	214	дызына һәм нәселдән килгән 3000 җанлы имениесенә хөрмәт итеп, князь Верейскийны ул бер
+исключение	isklyuçenie	6	isklyuçonie	1	dictionary lead only	ru_RU исключён	sent_001474	295	цияләү, чигенте – кагыйдәдән чыгарма (исключение) һ.б. Андый сүзләр вокабула итеп алын
+истерикага	isterikağa	3	istyorikağa	1	dictionary lead only	ru_RU истёр	sent_027415	186	упас һәм реакцион милләтчелек рухында истерикага бирелеп кычкыра, — бу, имеш, «милли п
+казенно	kazenno	3	kazyonno	1	proposal in review	ru_RU казённо	sent_019746	139	хшылык идеяләре» һ. б. турындагы буш, казенно-либераль, профессорларча шомартылган 
+казенный	kazennıy	3	kazyonnıy	4	proposal in review	ru_RU казённый	sent_006960	109	ре белән, билгеләнгән нормалар буенча казенный хәрби кием бирелә, ә призывникларның 
+кеч	keç	1	kyoç	3	dictionary lead only	dotted corpus form	sent_003955	220	, әмма зинһар исерткеч эчмәгез, исерт-кеч исә баланың холкы вә сәламәтлеге бозы
+кече	keçe	1	kyoçe	424	dictionary lead only	dotted corpus stem кёч	sent_000111	346	, Чокрый, Кадыйрбирде, Олуг Мөхәммәд, Кече Әхмәд һәм, ниһаять, Сәед Әхмәд килә.
+кечелекне	keçelekne	1	kyoçelekne	1	dictionary lead only	dotted corpus stem кёч	sent_011995	176	деләр, алар вәкарь белән генә, олылык-кечелекне беркадәр искә алып, урыннарына утырды
+кечеләргә	keçelärgä	1	kyoçelärgä	2	dictionary lead only	dotted corpus stem кёч	sent_009659	65	ып, тормыш яратып, олыларны олы итеп, кечеләргә юл күрсәтеп, әллә ничә буыннан килгән
+кечеләрне	keçelärne	1	kyoçelärne	1	dictionary lead only	dotted corpus stem кёч	sent_023235	273	ар җәмгыяте формашуына, олыларны олы, кечеләрне кече итмәүче буын үсеп килүенә китерд
+кечен	keçen	1	kyoçen	1	dictionary lead only	dotted corpus stem кёч	sent_029264	369	 гыйнварындагы 1 номерлы карарының үз кечен югалтуын танырга.
+кечесе	keçese	1	kyoçese	1	dictionary lead only	dotted corpus stem кёч	sent_001033	210	, кыюлык һ.б. сыйфатлар хан улларының кечесе Тәгингә башта - Юханы (зинаны, фәхешл
+кечесенә	keçesenä	1	kyoçesenä	1	dictionary lead only	dotted corpus stem кёч	sent_002771	172	ләргә - бар ир-ат һәм хатын-кызларга, кечесенә һәм өлкәненә, гает алды көнендә, бәйр
+кечкә	keçkä	1	kyoçkä	1	dictionary lead only	dotted corpus stem кёч	sent_029407	274	әсе буларак бирелгән документ; юридик кечкә ия булган, техник хатаның булуын таны
+кечләр	keçlär	1	kyoçlär	2	dictionary lead only	dotted corpus stem кёч	sent_001150	123	әкчә- ләрне сигез төркемчәгә (көчәйт -кечләр, чикләүчеләр, сорау бел -дерүчеләр, я
+кечләре	keçläre	1	kyoçläre	1	dictionary lead only	dotted corpus stem кёч	sent_018575	177	тор түгел” һәм “гомер озынлыгы күрсәт-кечләре дә җан башына кулланган алкоголь күлә
+кечләрен	keçlären	1	kyoçlären	2	dictionary lead only	dotted corpus stem кёч	sent_006294	183	ич Хрущевның доклады һәм СССР Кораллы Кечләрен яңадан шактый кимету турындагы Закон 
+кечне	keçne	1	kyoçne	1	dictionary lead only	dotted corpus stem кёч	sent_026026	198	мәс өчен, капитализмның яңа ижтимагый кечне — иске эксплуатация режимы белән берн
+кинорежиссер	kinorejisser	10	kinorejissyor	2	proposal in review	ru_RU кинорежиссёр	sent_006173	134	л Кәримов, рәссам Ирина Колмогорцева, кинорежиссер Илдар Матуров, дин белгече Харис Сали
+кинорежиссеры	kinorejisserı	10	kinorejissyorı	1	proposal in review	ru_RU кинорежиссёры	sent_001842	193	новның катнашуы, аның ярдәмчесе татар кинорежиссеры Каюм Поздняков булуы, төп рольләрне Г
+кишинев	kişinev	5	kişinyov	9	proposal in review	ru_RU кишинёв	sent_000400	286	рнополь, Станислав, Черновцы, Бельцы, Кишинев, Одесса шәһәрләрен һәм район үзәкләре
+клевета	kleveta	2	klyoveta	1	dictionary lead only	ru_RU клёве	sent_016946	285	путаты иде допущены ачык оскорбления, клевета яки башка хокук бозулар өчен җаваплыл
+козырек	kozırek	5	kozıryok	1	proposal in review	ru_RU козырёк	sent_006599	120	керү урыннары өстендә мәгълүмат белән козырек рәвешендә урнаштырылган тышкы реклама
+козырекларны	kozıreklarnı	5	kozıryoklarnı	3	proposal in review	ru_RU козырёк	sent_001746	155	пканы, шул исәптән керү ишекләрен һәм козырекларны, балкон һәм көймә коймаларын, түбә һә
+козырекларын	kozırekların	5	kozıryokların	1	proposal in review	ru_RU козырёк	sent_019954	94	арның, шул исәптән керү ишекләрен һәм козырекларын, балкон һәм көймә коймаларын, түбәләр
+колесах	kolesax	3	kolyosax	1	dictionary lead only	dotted corpus form / ru_RU колёсах	sent_000449	139	ишү станогының бер өлеше), «турусы на колесах» (крепостьларны камау өчен күчереп йө
+колесников	kolesnikov	3	kolyosnikov	13	dictionary lead only	ru_RU колёсников	sent_000611	255	птәш Заһиров), М. Горький исемендәге (Колесников, Болтаков иптәшләр), Киров исемендәге
+комбайнерларына	kombaynerlarına	7	kombaynyorlarına	1	proposal in review	ru_RU комбайнёр	sent_010126	148	, сезгә, Советлар Союзының барлык МТС комбайнерларына һәм комбайнчыларына, авыл хуҗалыгы бе
+комбайнеры	kombaynerı	7	kombaynyorı	3	proposal in review	ru_RU комбайнёры	sent_001845	50	бышев районы «Красный пахарь» колхозы комбайнеры, «Урак һәм Чүкеч» алтын медале белән 
+контролердан	kontrolerdan	7	kontrolyordan	1	proposal in review	ru_RU контролёр	sent_001255	8	Кассир, контролердан откан яки погашение тиражына чыккан о
+контролерлар	kontrolerlar	7	kontrolyorlar	7	proposal in review	ru_RU контролёр	sent_004324	213	 складларда һәм учреждениеләрдә өлкән контролерлар һәм контролерлар; б) хәрби округларда
+контролерларны	kontrolerlarnı	7	kontrolyorlarnı	2	proposal in review	ru_RU контролёр	sent_011607	182	Советы тарафыннан расланалар, ә өлкән контролерларны һәм өлкән ревизорларны, контролерларн
+контролерлары	kontrolerları	7	kontrolyorları	2	proposal in review	ru_RU контролёр	sent_005479	187	 Қамитеты карарының, үтәлешенә дәүләт контролерлары булу сыйфатында үз хокукларыннан файд
+контролерларына	kontrolerlarına	7	kontrolyorlarına	2	proposal in review	ru_RU контролёр	sent_016525	116	ерларына һәм авыл саклык кассаларының контролерларына вознаграждение район (үзәк) саклык ка
+копен	qopen	3	qopyon	1	dictionary lead only	ru_RU копён	sent_005010	64	 Олы урамга таба хатын-кызлар йөгереш-копен күргәч һәм янә дә ишек төпләрендә бал
+костерның	qosternıñ	4	qostyornıñ	1	proposal in review	ru_RU костёр	sent_003560	125	"әре“, „Гаргантюа һәм Пантагруэль"", де-Костерның „Тиль Үленшпигель “е, Шеллинең „Азат "
+кулем	kulem	3	kulyom	1	dictionary lead only	ru_RU кулём	sent_010342	97	тәшләр партия карарларын уточен масса-кулем чараларының бөтен бер комплексын үткә
+лареклар	lareklar	3	laryoklar	3	proposal in review	dotted corpus form / ru_RU ларёк	sent_000964	69	едприятиеләрен, палаткалар, киосклар, лареклар, кече базарлар, павильоннар, җәйге ка
+лареклардагы	lareklardağı	3	laryoklardağı	1	proposal in review	dotted corpus stem ларёклар / ru_RU ларёк	sent_013237	138	 системалы рәвештә өзелә, магазин һәм лареклардагы товарларның ассортименты чиксез тар, 
+ларекларның	lareklarnıñ	3	laryoklarnıñ	1	proposal in review	dotted corpus stem ларёклар / ru_RU ларёк	sent_013237	36	Шуның нәтиҗәсендә магазиннарның һәм ларекларның күп өлеше бик начар эшлиләр, товар әй
+ларекны	lareknı	3	laryoknı	1	proposal in review	ru_RU ларёк	sent_002008	113	аклар сата торган эреле-ваклы берничә ларекны, гөмбәзе сүтелеп түбәсе тигезләп ябыл
+левен	leven	1	lyoven	3	dictionary lead only	ru_RU лёвен	sent_000838	107	лары барышында, ОЛАУ, БРИГ, ГРОТТКАУ, ЛЕВЕН, ШУРГАСТ шәһәрләрен һәм район үзәкләр
+левкина	levkina	1	lyovkina	1	dictionary lead only	ru_RU лёвки	sent_005747	96	ярыш билгесе астында комсомолецлардан Левкина (сабын кайнату заводы укладчицасы), м
+леге	lege	1	lyoge	3	dictionary lead only	ru_RU лёг	sent_006667	27	Мәсәлән, Русия әсире төрек-леге; милләтебезне җимерелүенә каршы фидак
+леген	legen	1	lyogen	1	dictionary lead only	ru_RU лёг	sent_005080	134	телен аңлап белергә ярдәм итәргә тиеш»леген әйтә һәм: «Шәкертнең аңында туган тел
+легенда	legenda	1	lyogenda	5	dictionary lead only	ru_RU лёг	sent_004682	96	и временных лет» елъязмасын — «Черная легенда» дип атаса, аның фикерен куәтләп, Рус
+легендага	legendağa	1	lyogendağa	3	dictionary lead only	ru_RU лёг	sent_008674	221	рь һәм кечерәк кенә гәүдәсе белән зур легендага әйләнеп, күңелләребездә, хатирәләребе
+легендалар	legendalar	1	lyogendalar	11	dictionary lead only	ru_RU лёг	sent_002374	29	Авылларыбызда әкият, риваять-легендалар сөйләүче, көйләп мөнәжәтләр әйтүче, б
+легендаларга	legendalarğa	1	lyogendalarğa	3	dictionary lead only	ru_RU лёг	sent_001789	98	 Фадлан сәяхәтнамәләренә, риваять һәм легендаларга таянса, урыс кенәзлекләренең яшәү һәм
+легендаларда	legendalarda	1	lyogendalarda	1	dictionary lead only	ru_RU лёг	sent_024222	24	Халык арасында таралган легендаларда мишәр диалекты вәкил­ләре үзләрен Ука
+легендаларны	legendalarnı	1	lyogendalarnı	3	dictionary lead only	ru_RU лёг	sent_005477	273	нче яктан, аның «Адәм-Хава» турындагы легендаларны «гыйсъян» юлында хәрәкәтләндереп куюы
+легендаларның	legendalarnıñ	1	lyogendalarnıñ	1	dictionary lead only	ru_RU лёг	sent_007072	252	белән Мәскәүгә кушылу турындагы ялган легендаларның берсенең тагын бер кат сабын куыгы ик
+легендалары	legendaları	1	lyogendaları	5	dictionary lead only	ru_RU лёг	sent_007488	230	әй итеп иҗат ителгән риваять, дастан, легендалары h.б. күп төрле иҗат җимешләре киләчәк
+легендаларында	legendalarında	1	lyogendalarında	1	dictionary lead only	ru_RU лёг	sent_024401	68	ар күрсәтүенчә, татар халкының кайбер легендаларында Сөембикә дә Казанны урыслардан яклауд
+легенданы	legendanı	1	lyogendanı	2	dictionary lead only	ru_RU лёг	sent_000910	109	чыгып тайганчы, миңа кактус турындагы легенданы ишетергә дә, Моцартның Жиденче, Бетхо
+легендә	legendä	1	lyogendä	1	dictionary lead only	ru_RU лёг	sent_011223	28	Ул, татар халык көйләре җир-легендә музыка сәнгатенең закон-нарын, яңа ад
+легенә	legenä	1	lyogenä	1	dictionary lead only	ru_RU лёг	sent_025292	303	ларны дөрес юлда тәрбияләү өчен кирәк»легенә басым ясый [9, б. 280 ].
+легин	legin	1	lyogin	3	dictionary lead only	ru_RU лёг	sent_005333	94	ехановларга, Потресовларга (Шейдеман, Легин, Давидларга һәм Ко сенә) каршы гына т
+легиннар	leginnar	1	lyoginnar	3	dictionary lead only	ru_RU лёг	sent_000190	67	ң пролетариаты Шейдеманнар, Давидлар, Легиннар, Самбалар, Ренодельләр, Гендерсоннар,
+легинның	leginnıñ	1	lyoginnıñ	1	dictionary lead only	ru_RU лёг	sent_007063	46	әдә, үзеннән-үзе билгеле, Зюдекумның, Легинның, Шейдеманның һәм Конец, Германия соци
+легинчы	leginçı	1	lyoginçı	1	dictionary lead only	ru_RU лёг	sent_004101	46	еренчә, социал-шовинист, соглашатель, легинчы, контр-революцион, сары профсоюзларда
+легкими	legkimi	1	lyogkimi	1	proposal in review	ru_RU лёгкими	sent_000916	186	әм күркәм итә (и самые тяжелые минуты легкими и прелестными делает).
+леди	ledi	1	lyodi	1	dictionary lead only	ru_RU лёд	sent_001396	135	ниха һәм В. Шекспирның «Макбет»ындагы леди Макбет рольләренең һәрберсендә ул чын
+лендә	lendä	1	lyondä	1	dictionary lead only	ru_RU лён	sent_017327	248	, «Сүзнең күпмәгънәлелеге», «Татар те-лендә омонимия күренеше», «Татар телендә ан
+ленин	lenin	1	lyonin	488	dictionary lead only	dotted corpus form / ru_RU лён	sent_000075	91	" курантлары"", „Өченче патетика"" кебек Ленин турындагы трилогиясе, композитор Соло"
+ленина	lenina	1	lyonina	6	dictionary lead only	ru_RU лёни	sent_000626	118	"ллина һәм Екатерина Клочкова („Память Ленина"" һәм „Путь к коммунизму"" колхозлары),"
+ленинга	leninğa	1	lyoninğa	2	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_009181	12	Дискуссияне Ленинга һәм ҮКның ленинчыл күпчелегенә каршы 
+ленинда	leninda	1	lyoninda	2	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_007224	290	оештыручылык даһалыгы болар барысы да Ленинда гәүдәләнделәр.
+лениндә	lenindä	1	lyonindä	1	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_011714	238	ссаларның иҗад көчләренә ышану, В. И. Лениндә менә шундый гүзәл сыйфатлар тупланган
+лениннең	leninneñ	1	lyoninneñ	16	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_000361	95	"бах“, „Анти-Дюринг"" исемле әсәрләрен, Лениннең „Марксизмның өч төп чыганагы турында"""
+ленинны	leninnı	1	lyoninnı	10	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_001454	40	ек рус милләте дөньяга Плехановны һәм Ленинны, Белинскийны һәм Чернышевскийны, Пушк
+ленинның	leninnıñ	1	lyoninnıñ	80	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_000176	3	Н. Ленинның Роза Люксембургка җавабы» дигән мәкал
+ленинче	leninçe	1	lyoninçe	4	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_012303	92	ссары сыйфатында Сез Совет дәүләтенең Ленинче - Сталинчы тышкы политикасын турылыкл
+ленинчеләр	leninçelär	1	lyoninçelär	1	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_001775	21	„Нак менә, Ленин һәм ленинчеләр марксизм теориясен алга җибәргәнгә кү
+ленинчы	leninçı	1	lyoninçı	13	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_002735	211	ова, Маргарита — болар барысы да «Яшь ленинчы» газетасының актив хәбәрчеләре.
+ленинчылар	leninçılar	1	lyoninçılar	4	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_011512	154	 бу резолюцияне яклап тавыш биргәндә, ленинчылар булмаганнар; я бу резолюция — ленинчы
+ленинчыларны	leninçılarnı	1	lyoninçılarnı	1	dictionary lead only	dotted corpus stem лёнин / ru_RU лён	sent_003616	242	ткерләүдә; беренче планга чын һәм нык ленинчыларны куеп, ленинчы линиядән уңга һәм «сулг
+ленни	lenni	1	lyonni	1	dictionary lead only	ru_RU лён	sent_006012	216	рләүне арттыру эшендәге уңышлари өчен Ленни ордены белән буләкләнделәр.
+лента	lenta	1	lyonta	4	dictionary lead only	ru_RU лён	sent_002827	212	чәчкәндә дөрес шакмаклы итеп чәчелсә, лента төсендә чәчкәндә дөрес лента итеп чәч
+лентага	lentağa	1	lyontağa	1	dictionary lead only	ru_RU лён	sent_007697	56	ы *кимограф* (һава дулкыннарын махсус лентага язып бара), *осциллограф* (аваз тирбә
+лепехин	lepexin	3	lepyoxin	1	dictionary lead only	ru_RU лепёх	sent_013490	244	 иткән галимнәрнең (П.С. Паллас, И.И. Лепехин) юл язмаларында шулай ук татар этноге
+лепешкина	lepeşkina	3	lepyoşkina	1	dictionary lead only	ru_RU лепёшки	sent_006261	201	я членнары: Ильин Николай Сафронович, Лепешкина Елена Васильевна, Шәрәпова Һаҗәр Габе
+лет	let	1	lyot	11	dictionary lead only	ru_RU лёт	sent_000076	278	го дизайна», «Хәтер яктысы = Минувших лет святая память», «Китап яңгыры = Детст
+лета	leta	1	lyota	1	dictionary lead only	ru_RU лёта	sent_007149	242	килүен җиткерә; елгадагы ялгыз көймә, Лета елгасындагы Харон көймәсе күк, соңгы 
+летчик	letçik	1	lyotçik	1	proposal in review	ru_RU лётчик	sent_001055	148	рополит Николай, тарихчы Е. В. Тарле, летчик В. С. Гризодубова, ВЦСПС секретаре Н.
+летчиклар	letçiklar	1	lyotçiklar	1	proposal in review	ru_RU лётчик	sent_006865	173	енит кораллардан атучы стрелоклардан, летчиклар-истребигельләрдән командалар, шәһәрлә
+летчикларга	letçiklarğa	1	lyotçiklarğa	1	proposal in review	ru_RU лётчик	sent_001904	237	рына, артиллеристларга, танкистларга, летчикларга, морякларга һәм разведчикларга.
+лешне	leşne	1	lyoşne	1	dictionary lead only	ru_RU лёш	sent_028971	93	ргә кирәк), промышленностьны һәм төзе-лешне идарә итүдә республикаларның хокуклар
+маневр	manevr	3	manyovr	5	proposal in review	ru_RU манёвр	sent_003631	266	 бригадасы хәрби күнеккәнлек һәм оста маневр ясау буенча югары үрнәкләр күрсәттелә
+маневрда	manevrda	3	manyovrda	1	proposal in review	ru_RU манёвр	sent_005120	202	әргә куеп тасвирлаган «Хикмәтуллинның маневрда күргәннәре» исемле повестен һәм «Аяк»
+маневрлар	manevrlar	3	manyovrlar	2	proposal in review	ru_RU манёвр	sent_003484	273	иянең хәрби командованиесе Ютландиядә маневрлар үткәрергә карар кылган.
+маневрларның	manevrlarnıñ	3	manyovrlarnıñ	1	proposal in review	ru_RU манёвр	sent_011643	67	ре совет командованиесеннән стратегик маневрларның киң колачлы булуын, оператив-тактик о
+маневрларын	manevrların	3	manyovrların	1	proposal in review	ru_RU манёвр	sent_020450	285	длар җибәреп торды, сыйнфый дошманның маневрларын алдан күреп, аңа җимергеч, үлем ударл
+маневрлы	manevrlı	3	manyovrlı	1	proposal in review	ru_RU манёвр	sent_015355	234	ар һәм техник таләпләргә җавап бирүче маневрлы Фондның торак урынын бирергә.
+маневрның	manevrnıñ	3	manyovrnıñ	1	proposal in review	ru_RU манёвр	sent_011497	191	ция белән бергәләп эш итеп, тиз арада маневрның башка төрләренә үсеп әверелде һәм кот
+маневры	manevrı	3	manyovrı	3	proposal in review	dotted corpus form / ru_RU манёвры	sent_011910	83	лергиен һәм пехотаның омтылышлы тенге маневры нәтиҗәсендә дошманның каршылык күрсәт
+маневрын	manevrın	3	manyovrın	1	proposal in review	ru_RU манёвр	sent_012596	195	исциплина, Суворовның «һәр сугышчы уз маневрын белергә тиеш» дигән иске кагыйдәсенә 
+маркерлар	markerlar	4	markyorlar	2	dictionary lead only	ru_RU маркёр	sent_007929	245	чәчү-утырту өчен кирәк кадәр сцеплар, маркерлар һәм трактор агрегатлары эше өчен кирә
+матрена	matrena	4	matryona	1	dictionary lead only	ru_RU матрёна	sent_001124	56	һәм Анастасия Захаровна Мишаниннарны, Матрена Ивановна Ломайкинаны, Анна Савельевна
+мед	med	1	myod	5	other finding on this form	ru_RU мёд	sent_014900	102	 эшли: Җаваплылыгы чикләнгән «АК БАРС-Мед» иминият компаниясе» җәмгыяте, Җавапл
+медале	medale	1	myodale	82	dictionary lead only	ru_RU мёда	sent_000088	167	"анская Звезда” ордены һәм “За отвагу"" медале кавалеры офицер- танкист Гильфанов Му"
+медаленә	medalenä	1	myodalenä	3	dictionary lead only	ru_RU мёда	sent_001708	112	ачество управления” дигән INSAM Алтын медаленә (удостоен Почетного диплома и Золотой
+медали	medali	1	myodali	1	dictionary lead only	ru_RU мёда	sent_001708	159	"(удостоен Почетного диплома и Золотой медали INSAM ""За качество управления"" Высшег"
+медииина	mediiina	1	myodiiina	1	dictionary lead only	ru_RU мёд	sent_002225	162	ишенче буынындагы оныгы, Казан дәүләт медииина институты доиенты, Һади Максудиның он
+мелита	melita	1	myolita	2	dictionary lead only	ru_RU мёл	sent_004621	161	е генераль директоры Виктор Дьячков, “Мелита” оешмасы җитәкчесе Рәис Гомәров, “Зен
+мелла	mella	1	myolla	35	dictionary lead only	ru_RU мёл	sent_001325	15	Шәкертләреннән мелла Хөснетдин әт-Түнтәринең: “Безнең як к
+меллалары	mellaları	1	myollaları	1	dictionary lead only	ru_RU мёл	sent_003107	160	ине Габделкәрим әл-Мәрҗани, Оры авылы меллалары Хөсәен бине Габделкәрим бине Ярмөхәмм
+мелласы	mellası	1	myollası	1	dictionary lead only	ru_RU мёл	sent_003107	278	 Габделкәрим, Җанык Шашысы (Яңа Шашы) мелласы Мөхсин бине Биккол бине Ибраһим һәм б
+мер	mer	1	myor	1	dictionary lead only	ru_RU мёр	sent_002941	7	Шул го мер эчендә чишмә күпме фай да ки терә, кү
+мере	mere	1	myore	1	dictionary lead only	ru_RU мёр	sent_009052	380	илгеләнмәгән булса в течение года (по мере необходимости)
+мери	meri	1	myori	1	dictionary lead only	ru_RU мёр	sent_008455	216	 идарәсенең җаваплы секретаре Леннарт Мери сонгы очрашуыбыз (1985) вакытында:
+метлах	metlax	1	myotlax	3	dictionary lead only	ru_RU мётлах	sent_001921	185	муникацияләре территориясендә чикмән, метлах плиткасы, шома яки ялтыратылган плитә
+метчик	metçik	1	myotçik	4	dictionary lead only	ru_RU мётчик	sent_003012	0	Метчик белән сыр ясаганда, түбәндәге җитешсе
+мещерское	meşçerskoye	3	meşçorskoye	1	dictionary lead only	ru_RU мещёрское	sent_010631	164	ктлардан КРИВЦОВО, БОРЩЕВКА, КОНЕВКА, МЕЩЕРСКОЕ, РАДОМИР, АЛЕКСАНДРОВКА, ДУБРАВА, КУР
+миномет	minomet	5	minomyot	20	proposal in review	ru_RU миномёт	sent_000158	173	8 нче гвардияче Кременчуг-Адександрия миномет полкын, 110 нчы гвардияче Александрия
+минометлар	minometlar	5	minomyotlar	3	proposal in review	ru_RU миномёт	sent_001510	172	диесе һәм самоход орудиеләр, күп кенә минометлар һәм кул кораллары, бер бронепоезд, 7 
+минометларны	minometlarnı	5	minomyotlarnı	5	proposal in review	ru_RU миномёт	sent_002948	125	рудиеләрне, самолетларны, пушкаларны, минометларны, пулеметларны, миналарны, снарядларны
+минометны	minometnı	5	minomyotnı	1	proposal in review	ru_RU миномёт	sent_012353	154	я һәм 15 миномет батареясын, 10 аерым минометны һәм 30 пулемет точкасын бастырдылар һ
+минометчик	minometçik	5	minomyotçik	1	proposal in review	ru_RU миномётчик	sent_001685	182	ват Кәримов белән, гвардия лейтенанты минометчик Геннадий Гобәйдуллин белән, артиллери
+минометчиклар	minometçiklar	5	minomyotçiklar	2	proposal in review	ru_RU миномётчик	sent_002144	72	аннан соң, унтугыз яшьлек лейтенантны минометчиклар взводы командиры итеп билгелиләр, 194
+минометчикларның	minometçiklarnıñ	5	minomyotçiklarnıñ	1	proposal in review	ru_RU миномётчик	sent_007736	201	ың, шул исәптән артиллеристларның һәм минометчикларның, танкистларның һәм очучыларның тиңдәш
+минометчиклары	minometçikları	5	minomyotçikları	1	proposal in review	ru_RU миномётчик	sent_004356	58	зуллин, наводчигы Абдул Фәтхуллин һәм минометчиклары-Тамбов егете Николай Позняков, Егор И
+минометчикларының	minometçiklarınıñ	5	minomyotçiklarınıñ	3	proposal in review	ru_RU миномётчик	sent_001457	133	арының, аның артиллеристларының, аның минометчикларының, аның танкистларының, аның очучыларын
+минометчыларга	minometçılarğa	5	minomyotçılarğa	1	proposal in review	ru_RU миномёт	sent_004174	35	Барлык сугышчыларга-пехотачыларга, минометчыларга, артиллеристларга, танкистларга, очуч
+минометы	minometı	5	minomyotı	1	proposal in review	ru_RU миномёты	sent_007541	161	лган: „Русларның хикмәтле пушкасы һәм минометы безгә каршы бик көчле канонада алып б
+минометын	minometın	5	minomyotın	6	proposal in review	ru_RU миномёт	sent_003120	170	 тубын, 6 зенит пулеметы ноктасын, 20 минометын, 200 гә якын солдатын һәм офицерын бе
+молодежи	molodeji	5	molodyoji	2	proposal in review	ru_RU молодёжи	sent_005480	172	 өчен йөри башлаганнар: биләм гуляние молодежи, ә узган гасыр уртасында без-дельное 
+молодежная	molodejnaya	5	molodyojnaya	14	proposal in review	ru_RU молодёжная	sent_002538	202	ортан ахырына, Интернациональная ур., Молодежная ур., Сиреневая ур., Солнечная ур., Та
+молодежный	molodejnıy	5	molodyojnıy	1	proposal in review	ru_RU молодёжный	sent_001026	293	 «Эколого-биологический», «Детский», «Молодежный» һәм «Китапханәчеләр трамвае = Библио
+монтеры	monterı	4	montyorı	1	dictionary lead only	ru_RU монтёры	sent_025022	291	плуатацияләү буенча 4 разрядлы электр монтеры Зарипов Айрат Рәшит улын Татарстан Ре
+мощеное	moşçenoyı	3	moşçonoyı	1	dictionary lead only	ru_RU мощёное	sent_000763	205	яши торган зур пунктлардан КЛЕМЕНОВО, МОЩЕНОЕ, КРАСНЫЕ ЯБИНКИ, БАБИКОВА, ЛЕБЕДКА, В
+мсье	msye	3	msyo	1	dictionary lead only	ru_RU мсьё	sent_005519	296	дылар, аннары, телефоннан чылтыратып, мсье Жак белән сөйләшеп алдылар, тегесе, ү
+мушкетер	muşketer	6	muşketyor	2	proposal in review	ru_RU мушкетёр	sent_002350	118	з «Сабуров Максим Николай улы», ягъни мушкетер-солдат-матрос Мәргән, аяусыз язмышына
+наклонение	naklonenie	6	naklonyonie	1	dictionary lead only	ru_RU наклонён	sent_011716	19	Сөйләүче төркемчә (наклонение) белән эш-хәлнең чынбарлыкка мөнәсәбә
+населенный	naselennıy	5	naselyonnıy	1	dictionary lead only	ru_RU населённый	sent_002465	210	АРАТКА, МИХАЛЯНЫ, ВЕКЕЛЬ, КАШОВ, БОЛь населенный пунктларын һәм ЧЕРНА НАД ТИССОЙ тимер
+населенных	naselennıx	5	naselyonnıx	1	dictionary lead only	ru_RU населённых	sent_003999	141	5 елда Казанда басылып чыккан «Список населенных мест Казанского уезда с кратким описа
+наслоение	nasloyenie	5	nasloyonie	2	dictionary lead only	ru_RU наслоён	sent_004938	306	 идеалистик һәм дини-этик кабыкларын (наслоение) алып ташладылар.
+начетчиклары	naçetçikları	3	naçotçikları	1	dictionary lead only	ru_RU начётчик	sent_019714	248	олюциядән чумадан курыккандай куркучы начетчиклары бик теләп биргән аеруча әһәмиятләрен 
+небом	nebom	1	nyobom	1	dictionary lead only	ru_RU нёбом	sent_002145	260	ор Бякин «Тот, кто с детства дружит с небом.
+нем	nem	1	nyom	3	dictionary lead only	ru_RU нём	sent_016077	37	Кукуруз чөчүлекләрен карауны оештыру нем силос траншеялары төзүнең барышы туры
+немен	nemen	1	nyomen	1	dictionary lead only	ru_RU нём	sent_025755	67	 Армиябезнең данлыклы һәм халкыбызның немен фашист илбасарларга каршы героик көрә
+обретение	obretenie	5	obretyonie	1	dictionary lead only	ru_RU обретён	sent_001597	209	рец) Гурий һәм Варсонофийны искә алу (обретение святых мощей) көне Казан губернасында
+объединение	obyedineniye	7	obyedinyoniye	1	dictionary lead only	ru_RU объединён	sent_007217	181	"нер, ә шул ук өлкәнең Талица районы, „Объединение"" артелендә гектардан 540 центнер яшел"
+объединенное	obyedinennoyı	7	obyedinyonnoyı	1	dictionary lead only	ru_RU объединённое	sent_011379	32	Берләшкән дәүләт сәяси идарәсе (Объединенное государственное политическое управлен
+объяснение	obyasnenie	6	obyasnyonie	1	dictionary lead only	ru_RU объяснён	sent_000560	241	омная одежда), давыллы аңлашу (бурное объяснение), бәхетле сәләт (счастливая способнос
+озеленение	ozeleneniye	6	ozelenyoniye	1	dictionary lead only	ru_RU озеленён	sent_016551	127	н дип тану турында «Благоустройство и озеленение» муниципаль унитар предприятиесенең к
+озелененные	ozelenennıyı	6	ozelenyonnıyı	1	dictionary lead only	ru_RU озеленённые	sent_005347	0	Озелененные территория - территория, аларда урнаш
+озелененных	ozelenennıx	6	ozelenyonnıx	1	dictionary lead only	ru_RU озеленённых	sent_008086	41	мышка ашырганда эшмәкәрлек эшчәнлеген озелененных территорияләрдә һәм яшел массивах фай
+озер	ozer	2	ozyor	1	proposal in review	ru_RU озёр	sent_007285	12	Қайберәүләр озер лозунгларга иллюстрацияләр язып, чин-
+озерная	ozernaya	2	ozyornaya	5	proposal in review	ru_RU озёрная	sent_003824	261	ына кадәр квартал; автомобиль юлыннан Озерная урамына кадәр җәяүле юлы; Озерная ура
+озерный	ozernıy	2	ozyornıy	1	proposal in review	ru_RU озёрный	sent_005909	58	айонындагы Семиозерка авыл җирлегенең Озерный торак пунктында күлне чистарту буенча
+окисление	okislenie	5	okislyonie	1	dictionary lead only	ru_RU окислён	sent_007011	250	шлыгы, һавадагы азотны оксидлаштырып (окисление) азотлы ашламалар һәм шартлаткыч матд
+определенные	opredelennıyı	7	opredelyonnıyı	1	dictionary lead only	ru_RU определённые	sent_005835	178	евне Каменке государственные служилые определенные к корабельный работе татары перешедши
+орел	orel	2	oryol	33	proposal in review	ru_RU орёл	sent_000913	43	а икенче урыннарны алган Псков, Тула, Орел, Горький, Тамбов, Воронеж, Пенза өлкә
+орелга	orelga	2	oryolga	5	proposal in review	ru_RU орёл	sent_002144	139	ы итеп билгелиләр, 1943 елның июлендә Орелга һәм Белгородка ыргылып китүче немец «
+орелдан	oreldan	2	oryoldan	3	proposal in review	ru_RU орёл	sent_000763	61	әге һәм тимер юл станциясе НАРЫШКИНО (Орелдан 20 километр көнбатыштарак), тимер юл 
+освобождение	osvobojdeniye	8	osvobojdyoniye	5	dictionary lead only	ru_RU освобождён	sent_000606	35	Либераль буржуазия вывескасы (яки «Освобождение союзы» программасы), вывескага лаек б
+освобождениечеләр	osvobojdenieçelär	8	osvobojdyonieçelär	1	dictionary lead only	ru_RU освобождён	sent_001128	23	Парвус, буталып бетеп, освобождениечеләр белән («демократлар белән») формаль к
+освобождениечеләргә	osvobojdenieçelärgä	8	osvobojdyonieçelärgä	2	dictionary lead only	ru_RU освобождён	sent_001128	240	пләр нигезендә, социал-демократларның освобождениечеләргә булышлык күрсәтүе турында сөйләүгә ка
+освобождениечеләрен	osvobojdenieçelären	8	osvobojdyonieçelären	1	dictionary lead only	ru_RU освобождён	sent_008675	88	Рейн газетасы»нда Франкфурт либераль «освобождениечеләрен» аяусыз сарказмнар белән шуның өчен ч
+освобождениечеләрнең	osvobojdenieçelärneñ	8	osvobojdyonieçelärneñ	1	dictionary lead only	ru_RU освобождён	sent_017447	225	рган көлке таләпләр һәм шартлар белән освобождениечеләрнең революцион дәртен кабартып, тиргә бат
+остер	oster	3	ostyor	1	dictionary lead only	ru_RU остёр	sent_008673	174	"дуңгыз ите алалар, ә Чернигов өлкәсе, Остер районы, „Перше Травня"" авыл хуҗалыгы "
+отделение	otdelenie	5	otdelyonie	3	dictionary lead only	ru_RU отделён	sent_003753	218	ны әзерләп куярга, 1 нче январьга ике отделение командирын чаңгычылар итеп әзерләргә,
+отделениеләреннән	otdelenielärennän	5	otdelyonielärennän	1	dictionary lead only	ru_RU отделён	sent_015600	160	кән вакытта, беренче саклык бригадасы отделениеләреннән берсенең кече командиры Ма Дюнь-дзе д
+отделении	otdelenii	5	otdelyonii	1	dictionary lead only	ru_RU отделён	sent_004595	62	а РСФСР Халык комиссарлары советы «Об отделении церкви от государства и школы от церк
+отеле	otele	2	otyole	1	dictionary lead only	ru_RU отёле	sent_002659	292	лкыннарын бергә колачладык, «Сәрәмәй» отеле ханәләрендә һәм ачык террасасында чәй
+отнесены	otnesenı	3	otnyosenı	1	dictionary lead only	ru_RU отнёс	sent_007499	237	дагы, әгәр федераль законнар һәм алар отнесены белешмәләрдән, составляющим дәүләт һә
+отнесены	otnesenı	5	otnesyonı	1	dictionary lead only	ru_RU отнесёны	sent_007499	237	дагы, әгәр федераль законнар һәм алар отнесены белешмәләрдән, составляющим дәүләт һә
+оттер	otter	3	ottyor	1	dictionary lead only	ru_RU оттёр	sent_000153	51	ия миссиясе киңәшчесе барон К. Г. фон Оттер, Болгария миссиясе киңәшчесе пан И. К
+отчет	otçet	3	otçot	43	proposal in review	dotted corpus form / ru_RU отчёт	sent_000644	209	үздө мод чешмалары алдында өледән-өле отчет бирөлөр; КПССның барлык членнары өчен
+отчетка	otçyotqa	3	otçotqa	1	proposal in review	dotted corpus form / ru_RU отчёт	sent_026095	239	ми, буржуазия һәрбер «ялланган колны» отчетка тартырга, аның доходларын һәм расходл
+отчетлар	otçetlar	3	otçotlar	5	proposal in review	dotted corpus form / ru_RU отчёт	sent_009303	158	әк тә казнага поставкалар буенча тулы отчетлар бирдерүдә, Советларның шундый ук конт
+отчетларга	otçetlarğa	3	otçotlarğa	1	proposal in review	dotted corpus stem отчётлар / dotted corpus stem отчёт / ru_RU отчёт	sent_025657	190	з вакытында эшкәртүен күзәтергә тиеш; отчетларга кул куйганда председатель аңа кертелг
+отчетлардан	otçetlardan	3	otçotlardan	1	proposal in review	dotted corpus stem отчётлар / dotted corpus stem отчёт / ru_RU отчёт	sent_010364	137	ның сентябрендә үткәрергә һәм аларда, отчетлардан, җитәкче партия органнарын сайлаудан 
+отчетларны	otçetlarnı	3	otçotlarnı	5	proposal in review	dotted corpus stem отчётлар / dotted corpus stem отчёт / ru_RU отчёт	sent_004633	337	теты... бөтен эшләрне, суммаларны һәм отчетларны үзенә үзләштерүне ярый торган эш итеп
+отчетларның	otçetlarnıñ	3	otçotlarnıñ	1	proposal in review	dotted corpus stem отчётлар / dotted corpus stem отчёт / ru_RU отчёт	sent_020157	281	 программаларны гамәлгә ашыру турында отчетларның тулылыгына һәм дөреслегенә, шул исәпт
+отчетлары	otçetları	3	otçotları	2	proposal in review	dotted corpus form / ru_RU отчёт	sent_005602	142	 идарәсенең һәм ревизия комиссиясенең отчетлары, центросоюзның 1958 елның 1 январена 
+отчетларын	otçetların	3	otçotların	3	proposal in review	dotted corpus form / ru_RU отчёт	sent_015445	101	ының эшен тирәнтен өйрәнергә, аларның отчетларын тыңларга, союзның эчке юлга салуда, м
+отчетларында	otçetlarında	3	otçotlarında	1	proposal in review	dotted corpus stem отчётларын / dotted corpus stem отчётлар / dotted corpus stem отчёт / ru_RU отчёт	sent_027658	93	 елгы ярышларның йомгаклары турындагы отчетларында звеноларның әһәмиятенә түбәндәгечә бә
+отчетларының	otçetlarınıñ	3	otçotlarınıñ	1	proposal in review	dotted corpus stem отчётлары / dotted corpus stem отчётлар / dotted corpus stem отчёт / ru_RU отчёт	sent_008029	241	н торгызылды, артефактлар казу эшләре отчетларының мәгълүматлары буенча урнаштырылды.
+отчетны	otçetnı	3	otçotnı	4	proposal in review	dotted corpus form / ru_RU отчёт	sent_010205	3	Бу отчетны тикшерү иикадәр киң күләмдә үткәрелсә
+отчетның	otçetnıñ	3	otçotnıñ	2	proposal in review	dotted corpus stem отчёт / ru_RU отчёт	sent_007976	277	 һәм членлык взнослары керү турындагы отчетның дөрес бирелүен кимендә кварталга бер 
+отчетта	otçetta	3	otçotta	4	proposal in review	dotted corpus stem отчёт / ru_RU отчёт	sent_004345	0	Отчетта түбәндәгеләр күрсәтелә: а) подписчикл
+отчеттан	otçettan	3	otçottan	1	proposal in review	dotted corpus stem отчёт / ru_RU отчёт	sent_011600	0	Отчеттан без, шулай ук, Москва өязе җәмгыятене
+отчеты	otçetı	3	otçotı	2	proposal in review	dotted corpus form / ru_RU отчёты	sent_001595	39	Генуя конференциясендәге делегациянең отчеты буенча БҮБҚ карары проекты»нда Совет 
+отчетын	otçetın	3	otçotın	6	proposal in review	dotted corpus stem отчёт / ru_RU отчёт	sent_012712	210	урында билгеләнгән форма буенча аванс отчетыН тапшырырга һәм командировкага китәр а
+отчетында	otçetında	3	otçotında	4	proposal in review	dotted corpus stem отчёт / ru_RU отчёт	sent_004633	63	ия съездына Үзәк Башкарма Комитетының отчетында Свердлов эштәге кыенлыклар турында, Б
+отчетының	otçetınıñ	3	otçotınıñ	2	proposal in review	dotted corpus stem отчёты / ru_RU отчёты	sent_005995	220	асы яхшыртылды һәм китапханәнең еллык отчетының типовой формасы төшереп калдырылды.
+ощущение	oşçuşçenie	4	oşçuşçonie	1	dictionary lead only	ru_RU ощущён	sent_000916	60	 күрәм дип хис итү (а будущее видеть, ощущение, что видишь это: «это вижу, говоря, ч
+падеж	padej	3	padyoj	1	other finding on this form	ru_RU падёж	sent_002036	54	ендәге сколько алмашлыгы именительный падеж һәм винительный падеждагы исемнәрнең 
+падеждагы	padejdağı	3	padyojdağı	1	dictionary lead only	ru_RU падёж	sent_002036	76	гы именительный падеж һәм винительный падеждагы исемнәрнең төрләнешенә тәэсир итә, ка
+падежларда	padejlarda	3	padyojlarda	1	dictionary lead only	ru_RU падёж	sent_002036	128	нәрнең төрләнешенә тәэсир итә, калган падежларда исем белән яраша; — тартым алмашлыкла
+падежның	padejnıñ	3	padyojnıñ	1	dictionary lead only	ru_RU падёж	sent_003549	133	 белдергән сүзтезмәләрдә творительный падежның кайсы очракта предлог белән, кайсысын
+партнер	partner	5	partnyor	4	proposal in review	ru_RU партнёр	sent_001505	229	онфиденциальлек турында йөкләмә алган партнер оешмаларына тапшыру максатыннан, аның
+партнерлар	partnerlar	5	partnyorlar	5	proposal in review	ru_RU партнёр	sent_005683	301	ар өчен рәхмәт хатлары, оештыручылар, партнерлар, элемтә мәгълүматы.
+партнерлары	partnerları	5	partnyorları	5	proposal in review	ru_RU партнёр	sent_002630	220	ан күрүче авантюрист Черчилль Америка партнерлары белән берлектә башлап җибәргән интерв
+партнерларының	partnerlarınıñ	5	partnyorlarınıñ	1	proposal in review	ru_RU партнёр	sent_019325	267	шлек турында килешүләр төзелгән (Фонд партнерларының тулы исемлеге www.garfodrt.u сайтында
+партнерлык	partnerlıq	5	partnyorlıq	17	proposal in review	dotted corpus form / ru_RU партнёр	sent_001665	85	тицион үсеш агентлыгының дәүләт-шәхси партнерлык үсеше бүлеге башлыгы Сергей Головин, 
+партнерлыкка	partnerlıqqa	5	partnyorlıqqa	1	proposal in review	dotted corpus stem партнёрлык / ru_RU партнёр	sent_027764	169	органнары белән мөнәсәбәтләре социаль партнерлыкка һәм хезмәт мөнәсәбәтләрендәге якларны
+партнерлыкны	partnerlıqnı	5	partnyorlıqnı	2	proposal in review	dotted corpus stem партнёрлык / ru_RU партнёр	sent_007956	341	 вакытлы хезмәттәшлекне һәм стратегик партнерлыкны ныгытуга аерым игътибар бирелә.
+партнерлыкның	partnerlıqnıñ	5	partnyorlıqnıñ	1	proposal in review	dotted corpus stem партнёрлык / ru_RU партнёр	sent_013757	34	Татарстан Республикасында социаль партнерлыкның хокукый нигезен Татарстан Республикас
+партнерлыкта	partnerlıqta	5	partnyorlıqta	2	proposal in review	dotted corpus stem партнёрлык / ru_RU партнёр	sent_010431	118	 югары технологияле компанияләр белән партнерлыкта алдынгы инженерлык мәктәпләрен төзү һ
+партнерны	partnernı	5	partnyornı	1	proposal in review	ru_RU партнёр	sent_020817	233	әшлекне оештыруга һәм гамәлгә ашыру - партнерны тыңлый һәм аңлый белү - иптәшеңнең үз
+партнерның	partnernıñ	5	partnyornıñ	1	proposal in review	ru_RU партнёр	sent_020420	276	атлар исемлеген билгели торган гавами партнерның язма формасындагы ризалыгы белән генә
+парфенов	parfenov	4	parfyonov	1	dictionary lead only	ru_RU парфёнов	sent_002726	108	штә 300-350 процентка җиткереп үтәүче Парфенов, ике фрезерный станокка хезмәт күрсәт
+пекин	pekin	1	pyokin	3	dictionary lead only	ru_RU пёк	sent_000220	271	мынь) һәм Цинхуа университеты (Кытай, Пекин) профессоры, Кытай фәннәр академиясе 
+пер	per	1	pyor	4	dictionary lead only	ru_RU пёр	sent_003793	305	, Совхоз ур., Березовый ур., Кленовый пер., Лиственный ур., Мәктәп ур.).
+переплетчиклар	perepletçiklar	6	pereplyotçiklar	2	dictionary lead only	ru_RU переплётчик	sent_001108	145	ле эшчеләр: печатниклар, наборщиклар, переплетчиклар, корректорлар, хисапчылар, кассирлар,
+перерождение	pererojdenie	8	pererojdyonie	1	dictionary lead only	ru_RU перерождён	sent_003013	158	очек) һәм бавырны май каплау (жировое перерождение печени) күренешләренә һәм шулай ук ка
+перерождениесе	pererojdeniese	8	pererojdyoniese	1	dictionary lead only	ru_RU перерождён	sent_002267	217	җиткерү мөмкин түгел, Совет властенең перерождениесе котылгысыз, капитализмга кире кайту б
+песи	pesi	1	pyosi	5	dictionary lead only	ru_RU пёс	sent_000271	51	одан отып алган көйне кабатлап йөрүче песи(“Мырауҗан”), кузгатып җибәрүгә үзләре
+песие	pesie	1	pyosie	1	dictionary lead only	ru_RU пёс	sent_006423	30	«Юкә алкалары», «Болыт», «Тал песие», «Кояшым», «Уйныйм җил белән», «Баба
+песиләр	pesilär	1	pyosilär	2	dictionary lead only	ru_RU пёс	sent_001024	186	танчык Чыпчык белән тыйнак Сыерчык», «Песиләр һәм Күселәр», «Чуар тавык», «Бал Корт
+песиләргә	pesilärgä	1	pyosilärgä	1	dictionary lead only	ru_RU пёс	sent_014455	83	ан да кош-кортларны кырырга керешкән, песиләргә, көчекләргә, этләргә, кәҗә, сарык бәт
+песиләрне	pesilärne	1	pyosilärne	1	dictionary lead only	ru_RU пёс	sent_005541	192	нең алма урлашырга керүе, авылдагы эт-песиләрне үтертеп бетерү һ.б.) каршы көрәшүе ыш
+песинең	pesineñ	1	pyosineñ	1	dictionary lead only	ru_RU пёс	sent_002276	123	п яткан яшь түшәм такталарын санарга, песинең яна бусагада койрык болгап берәрсенең
+петр	petr	1	pyotr	34	proposal in review	dotted corpus form / ru_RU пётр	sent_000534	204	базарында – Кече Алат авылы крестьяны Петр Никифоров Карасевта һәм Олы Әтнәдән С
+петрны	petrnı	1	pyotrnı	1	proposal in review	dotted corpus stem пётр / ru_RU пётр	sent_001725	346	у шарты белән килешү төзи һәм Беренче Петрны үлем камалышыннан чыгарып җибәрә.
+петрның	petrnıñ	1	pyotrnıñ	1	proposal in review	dotted corpus stem пётр / ru_RU пётр	sent_003859	87	лтын бөркет; бөркет башларында - Бөек Петрның тарихи 3 коронасы (баш өстендә - ике 
+печенга	peçenğa	3	peçonğa	1	dictionary lead only	ru_RU печён	sent_002197	126	иясен тәмамладылар, шуның нәтиҗәсендә Печенга (Петсамо) өлкәсен немец-фашист басқын
+печени	peçeni	3	peçoni	1	dictionary lead only	ru_RU печён	sent_003013	171	ырны май каплау (жировое перерождение печени) күренешләренә һәм шулай ук кан китү 
+планер	planer	4	planyor	1	dictionary lead only	ru_RU планёр	sent_008691	63	тларын ату спортын, самолет, парашют, планер, диңгез һәм су, радио сөючәнлек, авто
+планерны	planernı	4	planyornı	1	dictionary lead only	ru_RU планёр	sent_005846	179	; винтовканы», пулеметны, мотоциклны, планерны, парашют эшен һәм хәрби яктан әһәмият
+планерчылар	planerçılar	4	planyorçılar	1	dictionary lead only	ru_RU планёр	sent_013075	247	р, радистлар, очучылар, парашютчылар, планерчылар, су моторчылары, модельчеләр хәзерләү
+планерчыларның	planerçılarnıñ	4	planyorçılarnıñ	1	dictionary lead only	ru_RU планёр	sent_003426	137	м совет спортчыларының — очучыларның, планерчыларның, парашютчыларның, автомобильчеләрнең,
+платежу	plateju	4	platyoju	1	proposal in review	ru_RU платёжу	sent_000478	382	лым кодексының (пенялар буенча тиешле платежу)
+пленка	plenka	2	plyonka	1	proposal in review	ru_RU плёнка	sent_012571	116	аеруча игътибар бирергә, янмый торган пленка җитештерүне арттырырга һәм бишьеллык 
+пленкаларны	plenkalarnı	2	plyonkalarnı	1	proposal in review	ru_RU плёнка	sent_012571	168	рүне арттырырга һәм бишьеллык ахырына пленкаларны тулысынча шундый нигездә җитештерүгә 
+повлечет	povleçyot	6	povleçot	1	proposal in review	ru_RU повлечёт	sent_003150	241	әргә бүтән оплачиваемую эшен, әгәр бу повлечет артыннан конфликт мәнфәгатьләрен һәм 
+повреждение	povrejdenie	7	povrejdyonie	1	dictionary lead only	ru_RU повреждён	sent_005719	245	шкалар гамәлләр, сәләтле повлечь өчен повреждение яки уничтожение Яшел үсенте.
+подразделение	podrazdelenie	9	podrazdelyonie	4	dictionary lead only	ru_RU подразделён	sent_005484	199	змәте вазыйфалары) ия булган структур подразделение җитәкчесе үткәрелгән тест, рефератны 
+подразделениегә	podrazdeleniegä	9	podrazdelyoniegä	1	dictionary lead only	ru_RU подразделён	sent_012340	184	анның күренүе турында кыр каравылына (подразделениегә) кисәтү ясау өчен һәм пост линиясе аш
+подразделениедән	podrazdeleniedän	9	podrazdelyoniedän	1	dictionary lead only	ru_RU подразделён	sent_012340	32	Сакчы пост кыр каравылыннан яки подразделениедән куела; ул часовойдан һәм подчасоктан 
+подразделениеләр	podrazdelenielär	9	podrazdelyonielär	2	dictionary lead only	ru_RU подразделён	sent_008584	68	ртипнең 10 пункты нигезендә, структур подразделениеләр тарафыннан тапшырылган мәгълүматлар б
+подразделениеләре	podrazdelenieläre	9	podrazdelyonieläre	2	dictionary lead only	ru_RU подразделён	sent_009664	252	н, шул исәптән Министрлыкның структур подразделениеләре, ведомство карамагындагы оешмалар җит
+подразделениеләренә	podrazdelenielärenä	9	podrazdelyonielärenä	1	dictionary lead only	ru_RU подразделён	sent_018918	82	ия иҗтимагый федерацияләрнең структур подразделениеләренә (региональ бүлекчәләренә) республика 
+подразделениеләрне	podrazdelenielärne	9	podrazdelyonielärne	1	dictionary lead only	ru_RU подразделён	sent_014994	295	дәүләт чигендә заставаларны һәм башка подразделениеләрне ныгыттылар.
+подразделениеләрнең	podrazdelenielärneñ	9	podrazdelyonielärneñ	1	dictionary lead only	ru_RU подразделён	sent_020120	198	еждениеләренең комиссрларын, шулай ук подразделениеләрнең политрукларын хәзерге хезмәтләреннән 
+подразделениенең	podrazdelenieneñ	9	podrazdelyonieneñ	1	dictionary lead only	ru_RU подразделён	sent_010572	248	ыннарында үзләренә ышанып тапшырылган подразделениенең шәхси составын сугышчан көч буларак с
+подразделениесе	podrazdeleniese	9	podrazdelyoniese	4	dictionary lead only	ru_RU подразделён	sent_006168	200	гиональ бүлекчәсе яисә бүтән структур подразделениесе) кандидатлары исемлеге составында сай
+подтеклар	podteklar	4	podtyoklar	3	dictionary lead only	ru_RU подтёк	sent_007250	135	ары өслегенең зарарлануы (пычрануы) : подтеклар, ефәк буяулар, ярыклар булу, штукатур
+подъемный	podyemnıy	4	podyomnıy	1	proposal in review	ru_RU подъёмный	sent_007024	143	ир шары, воздушный флот – һава флоты, подъемный кран – күтәрү краны, литейный цех – к
+подъему	podyemu	4	podyomu	1	proposal in review	ru_RU подъёму	sent_008235	308	ка әйтелешен һәм күтәрелеш буенча (по подъему) рус телендәге б авазыннан таррак бул
+пойдет	poydet	4	poydyot	1	dictionary lead only	ru_RU пойдёт	sent_002491	312	н кебек, “Ладно, на маленькую троечку пойдет”, - диде.
+понесенные	ponesennıyı	3	ponyosennıyı	1	dictionary lead only	ru_RU понёс	sent_011872	327	го сәүдә объекты түгел компенсируются понесенные чыгымнар.
+понесенные	ponesennıyı	5	ponesyonnıyı	1	dictionary lead only	ru_RU понесённые	sent_011872	327	го сәүдә объекты түгел компенсируются понесенные чыгымнар.
+поселение	poselenie	5	poselyonie	3	dictionary lead only	ru_RU поселён	sent_000229	110	ые), кул чуклары (кисти рук), җирлек (поселение), җаваплау (ответить), дәүләтчелек (г
+поселение	poseleniye	5	poselyoniye	8	dictionary lead only	ru_RU поселён	sent_007924	86	айонының «Нижнеураспугинское сельское поселение» муниципаль берәмлеге бюджетында 2023
+поселениенең	poselenieneñ	5	poselyonieneñ	1	dictionary lead only	ru_RU поселён	sent_028224	61	на әлеге йөкләмәләрнең төрләре буенча Поселениенең бурыч йөкләмәләре күләме турында, ала
+поселениесе	poseleniese	5	poselyoniese	1	dictionary lead only	ru_RU поселён	sent_021431	215	"бликасы Зеленодол муниципаль районы "" поселениесе. халыкның һәм гражданнар милкенен Зур"
+поселогы	poselogı	3	posyologı	79	proposal in review	dotted corpus form	sent_002059	52	ы чикләренә Васильево шәһәр тибындагы поселогы,Яшьләр микрорайоны Александр Чуркин и
+поселогында	poselogında	3	posyologında	13	proposal in review	dotted corpus form	sent_005400	194	" “Айнур”, Серов шәһәрендә һәм Буланаш поселогында ""Таң йолдызы"", Каменск-Уральскийда “Д"
+поселогының	poselogınıñ	3	posyologınıñ	2	proposal in review	dotted corpus stem посёлогы	sent_001390	289	һәм интернатлы махсус мәктәп, коттедж поселогының эчке челтәрләре һәм юллары (2015 елны
+поселок	poselok	3	posyolok	22	proposal in review	dotted corpus form / ru_RU посёлок	sent_004518	236	лаулар буенча 13 сайлау округында һәм поселок Советларына сайлаулар буенча 1 сайлау
+поселоклар	poseloklar	3	posyoloklar	2	proposal in review	dotted corpus stem посёлок / ru_RU посёлок	sent_014033	172	ма ул аларны безнең хәзерге шәһәрләр, поселоклар һәм авыллар тормышының конкрет мотивл
+поселокларга	poseloklarğa	3	posyoloklarğa	1	proposal in review	dotted corpus stem посёлок / ru_RU посёлок	sent_000337	220	а, тыкрыкларга, утарларга, авылларга, поселокларга, шәһәрләргә, районнарга, өлкәләргә, р
+поселокларда	poseloklarda	3	posyoloklarda	6	proposal in review	dotted corpus form / ru_RU посёлок	sent_002494	80	, 9 ноябрьда чыгарган „Шәһәрләрдә һәм поселокларда азык һәм промышленность товарлары бел
+поселокларның	poseloklarnıñ	3	posyoloklarnıñ	1	proposal in review	dotted corpus form / ru_RU посёлок	sent_011277	296	атрларны, музейларны, шәһәрләрнең һәм поселокларның коммуналь хуҗалыгын җимергәннәр.
+поселоклары	poselokları	3	posyolokları	5	proposal in review	dotted corpus stem посёлок / ru_RU посёлок	sent_000282	105	ре керә: Карамалы Тау шәһәр тибындагы поселоклары һәм аңа якын территорияләр, Олы Ходяш
+поселокларындагы	poseloklarındağı	3	posyoloklarındağı	1	proposal in review	dotted corpus stem посёлок / ru_RU посёлок	sent_019158	128	 шартлар тудыру максаты белән эшчеләр поселокларындагы, район үзәкләрендәге һәм авыл җирләре
+поселокның	poseloknıñ	3	posyoloknıñ	1	proposal in review	dotted corpus stem посёлок / ru_RU посёлок	sent_020581	203	мәт авыл җирлеге Нариманов исемендәге поселокның Урман урамындагы йортларда яшәүчеләр 
+поселокта	poselokta	3	posyolokta	1	proposal in review	dotted corpus stem посёлок / ru_RU посёлок	sent_011968	0	Поселокта эш таба алмый йөрүчеләр арасында да «
+почет	poçet	3	poçot	31	proposal in review	ru_RU почёт	sent_000328	149	"лауреаты Александр Васильевич Зотов, ""Почет Билгесе"" ордены иясе Әхәт Дәүләтович "
+почетлы	poçetlı	3	poçotlı	9	proposal in review	dotted corpus form / ru_RU почёт	sent_000419	13	Фестивальнең почетлы кунаклары арасында язучылар Курт Барт
+почетного	poçyotnogo	3	poçotnogo	1	proposal in review	ru_RU почётного	sent_001708	131	" дигән INSAM Алтын медаленә (удостоен Почетного диплома и Золотой медали INSAM ""За ка"
+почетный	poçetnıy	3	poçotnıy	6	proposal in review	ru_RU почётный	sent_001599	90	гы күрелде: «Бу Кәляме шәриф Казанның почетный гражданин первый гильдии сәүдәгәр Габ
+премии	premii	2	pryomii	1	dictionary lead only	ru_RU прём	sent_022356	91	әндә очраган «лауреат Государственной премии» тезмәсен «Дәүләт бүләге иясе» дип би
+преображение	preobrajenie	8	preobrajonie	1	dictionary lead only	ru_RU преображён	sent_002185	127	ан һәм Казан Кремлендә урнашкан Спасо-Преображение монастыре архимандриты Варсонофий ата
+преодолении	preodolenii	7	preodolyonii	2	dictionary lead only	ru_RU преодолён	sent_017719	299	орталында. ярдәм күрсәтү инвалидларга преодолении киртәләрне, комачаулаучы аларга хезмә
+пресечениеләрнең	preseçenielärneñ	6	preseçonielärneñ	2	dictionary lead only	ru_RU пресечён	sent_002578	100	ы яратучылар, «усмотрениеләрнең» һәм «пресечениеләрнең» авторлары, карак интендантлар, карак
+прет	pret	2	pryot	1	dictionary lead only	ru_RU прёт	sent_005954	195	ова) «Милли киемнәр», «Фантазийная», «Прет-а порте» номинацияләрендә эксклюзив к
+привезли	privezli	4	privyozli	1	dictionary lead only	ru_RU привёз	sent_002754	275	новка болай ди: — Какое чудо вы к нам привезли!.
+привлечение	privleçeniye	7	privleçoniye	1	dictionary lead only	ru_RU привлечён	sent_002527	119	убликакүләм “Многоликая энергетика”, “Привлечение внимания к проблемам спорта в районны
+призер	prizer	4	prizyor	7	proposal in review	ru_RU призёр	sent_005657	110	еспублика олимпиадаларында җиңүче һәм призер булган укучылары, соңгы 4 ел эчендә р
+призерлар	prizerlar	4	prizyorlar	6	proposal in review	ru_RU призёр	sent_000101	0	Призерлар – 10нчылар арасында Спас районы Кичүч
+призерларга	prizerlarğa	4	prizyorlarğa	1	proposal in review	ru_RU призёр	sent_021452	153	еспублика конкурсында җиңүчеләргә һәм призерларга грантлар түләү өчен Татарстан Республ
+призерларны	prizerlarnı	4	prizyorlarnı	2	proposal in review	ru_RU призёр	sent_005393	35	Комиссия конкурста җиңүчеләрне һәм призерларны ачыклый һәм түбәндәге саннарда һәм кү
+призерлары	prizerları	4	prizyorları	4	proposal in review	ru_RU призёр	sent_013403	255	ышлар һәм олимпиадалар җиңүчеләре һәм призерлары булган укучылар һәм тәрбияләнүчеләр б
+призерларына	prizerlarına	4	prizyorlarına	1	proposal in review	ru_RU призёр	sent_002976	208	ләүгә иң күбе 28,5 мең сум; — Конкурс призерларына – иң күбе 477,77 мең сум, шул исәптән
+призеры	prizerı	4	prizyorı	3	proposal in review	ru_RU призёры	sent_000265	93	президенты, Олимпия уеннарының бронза призеры, өч тапкыр дөнья чемпионы Виктор Майг
+принесет	prineset	6	prinesyot	1	dictionary lead only	ru_RU принесёт	sent_000403	256	тибы төшкән ручка, Е.А.Ямбургның «Что принесет учителю новый профессиональный станда
+принуждение	prinujdeniye	7	prinujdyoniye	1	dictionary lead only	ru_RU принуждён	sent_006635	85	 (сөйләм предметы), «лишь опираясь на принуждение и используя особый аппарат принуждени
+приозерная	priozernaya	5	priozyornaya	1	proposal in review	ru_RU приозёрная	sent_018192	102	авыл жирлеге» муниципаль берәмлегенең Приозерная авыл торак пункты территориясендә яшә
+присоединение	prisoyedineniye	9	prisoyedinyoniye	1	dictionary lead only	ru_RU присоединён	sent_005632	178	ясе белән танылу алган С.Х Алишевның «Присоединение Среднего Поволжья к русскому государс
+причем	priçem	4	priçom	1	dictionary lead only	ru_RU причём	sent_016672	92	анию мусульман над адом (мифический); причем он воображается тоньше волоска, остре
+прическа	priçyoska	4	priçoska	1	proposal in review	ru_RU причёска	sent_010588	169	-үзеңне карау кагыйдәләре, макияж һәм прическа, милли мода, җыр һәм бию, сөйләм куль
+прическалар	priçyoskalar	4	priçoskalar	1	proposal in review	ru_RU причёска	sent_006149	23	Күбесе чәчләренә матур прическалар ясап, матур күлмәкләр киеп, үзләре бе
+пробуждение	probujdenie	7	probujdyonie	1	dictionary lead only	ru_RU пробуждён	sent_020852	89	районы Петровка Завод авыл җирлегенең Пробуждение авылы территориясендә І төркем инвали
+прожектерлык	projekterlıq	7	projektyorlıq	1	dictionary lead only	ru_RU прожектёр	sent_022952	265	 гомуми мәсьәләләре», «Народникларның прожектерлык үрнәкләре» һ. б.
+просвещение	prosveşçeniye	7	prosveşçoniye	1	dictionary lead only	ru_RU просвещён	sent_018848	140	ясе президенты, акад. Н.Д.Никандров, «Просвещение» нәшрияты генераль директоры, Россия 
+пугачев	pugaçyov	5	pugaçov	21	proposal in review	dotted corpus form	sent_003202	77	нең атасыннан риваять кыладыр (Бикбау Пугачев заманында 15 яшендә икән): Пугачев Ла
+пугачевның	pugaçyovnıñ	5	pugaçovnıñ	1	proposal in review	dotted corpus stem пугачёв	sent_004902	31	Казан янындагы яулар барышында Пугачевның күренекле ярдәмчеләреннән берсе Иван 
+пулемет	pulemet	5	pulemyot	26	proposal in review	ru_RU пулемёт	sent_001061	101	офицерларын, күзәтчеләрен, орудие һәм пулемет расчетларын (бигрәк тә фланкировать и
+пулеметлар	pulemetlar	5	pulemyotlar	8	proposal in review	ru_RU пулемёт	sent_003290	243	ыннан урланган өр-яңа винтовкалар һәм пулеметлар «Августовская передовица» язмасыннан 
+пулеметларга	pulemetlarğa	5	pulemyotlarğa	1	proposal in review	ru_RU пулемёт	sent_006453	250	рга һәм самолетларга, снарядларга һәм пулеметларга әвереләчәген хезмәт ияләренең иң киң 
+пулеметлардан	pulemetlardan	5	pulemyotlardan	1	proposal in review	ru_RU пулемёт	sent_002279	55	арда авыл буйлап йөрделәр һәм халыкка пулеметлардан аттылар: Шул көнне Анастасия Жгун һәм
+пулеметларны	pulemetlarnı	5	pulemyotlarnı	5	proposal in review	ru_RU пулемёт	sent_002948	139	молетларны, пушкаларны, минометларны, пулеметларны, миналарны, снарядларны, винтовкаларн
+пулеметларның	pulemetlarnıñ	5	pulemyotlarnıñ	1	proposal in review	ru_RU пулемёт	sent_001061	166	 тә фланкировать итүче һәм кинжальный пулеметларның расчетларын), тукталган танкларның эк
+пулеметлары	pulemetları	5	pulemyotları	1	proposal in review	ru_RU пулемёт	sent_009241	213	автоматчигы үтерелде һәм станоклы ике пулеметлары юк ителде: Сугышлар дәвам итә.
+пулеметны	pulemetnı	5	pulemyotnı	11	proposal in review	ru_RU пулемёт	sent_000184	36	Затыльникны борып алу өчен пистолет-пулеметны сул кул белән приклад шейкасыннан тот
+пулеметның	pulemetnıñ	5	pulemyotnıñ	2	proposal in review	ru_RU пулемёт	sent_022513	192	һәм игътибар белән карамау аркасында, пулеметның механизмнарында аларның нормаль эшләү
+пулеметтан	pulemettan	5	pulemyottan	1	proposal in review	ru_RU пулемёт	sent_005436	194	өшерде, политрук урынбасары Базавиков пулеметтан атып, немецларның бер истребителен бә
+пулеметчик	pulemetçik	5	pulemyotçik	1	proposal in review	ru_RU пулемётчик	sent_003623	93	нт Курышев 30 гитлерчыны атып үтерде, пулеметчик Афанасий Ермаков соңгы сугышларның бе
+пулеметчиклар	pulemetçiklar	5	pulemyotçiklar	1	proposal in review	ru_RU пулемётчик	sent_000917	162	е специальностьлары буенча (атучылар, пулеметчиклар, атта йөрүчеләр, хезмәт этләре өйрәтү
+пулеметчы	pulemetçı	5	pulemyotçı	1	proposal in review	ru_RU пулемёт	sent_004192	101	сов, башня укчысы сержант Носиков һәм пулеметчы сержант Писарев составындагы танк эки
+пулеметчылар	pulemetçılar	5	pulemyotçılar	1	proposal in review	ru_RU пулемёт	sent_003693	133	, танкчылар Гафиятуллин һәм Садыйков, пулеметчылар Гайнетдинов, Шәйхетдинов, разведчикла
+пулеметчыларының	pulemetçılarınıñ	5	pulemyotçılarınıñ	3	proposal in review	ru_RU пулемёт	sent_001457	85	л Армиянең, аның сугышчыларының, аның пулеметчыларының, аның артиллеристларының, аның миноме
+пулеметы	pulemetı	5	pulemyotı	6	proposal in review	ru_RU пулемёты	sent_003120	148	, 4 бронемашинасын, 15 тубын, 6 зенит пулеметы ноктасын, 20 минометын, 200 гә якын с
+пулеметын	pulemetın	5	pulemyotın	9	proposal in review	ru_RU пулемёт	sent_000505	313	 ала, һәм дошманның берничә тубын һәм пулеметын, ике төркем сугышчысын юк итеп, яулап
+путевкалар	putevkalar	3	putyovkalar	2	proposal in review	ru_RU путёвка	sent_005627	308	ортларына һәм санаторийларга түләүсез путевкалар бирелә.
+путевкасы	putevkası	3	putyovkası	2	proposal in review	ru_RU путёвка	sent_003341	211	йкомына биргән гаризаларында комсомол путевкасы бирүне сорап мөрәҗәгать итәләр.
+разметкаларны	razmetkalarnı	4	razmyotkalarnı	2	dictionary lead only	ru_RU размётка	sent_014965	15	Юл билгеләрен, разметкаларны, светофорларны, юл киртәләрен һәм юнә
+размещенные	razmeşçennıyı	6	razmeşçonnıyı	1	dictionary lead only	ru_RU размещённые	sent_008802	130	ълүматларны тиешле үзгәрешләр кертелә размещенные рәсми сайтында мәгълүматлар турында к
+разрешении	razreşenii	6	razreşonii	1	dictionary lead only	ru_RU разрешён	sent_020427	278	 Аксубай муниципаль районының турында разрешении бу вырубку яшеллек муниципаль берәмле
+расчет	rasçet	4	rasçot	35	proposal in review	dotted corpus form / ru_RU расчёт	sent_000142	296	нлыкка подписчикларның имзасы куелган расчет квитанцияләре кабул ителүен язып бара
+расчетлар	rasçetlar	4	rasçotlar	14	proposal in review	dotted corpus form / ru_RU расчёт	sent_003546	41	м буенча барлык подписчиқлар белән дә расчетлар төгәлләнгәннән соң, ләкин 1950 нче ел
+расчетларны	rasçetlarnı	4	rasçotlarnı	7	proposal in review	dotted corpus form / ru_RU расчёт	sent_003952	38	Үзәк саклык кассасының баш бухгалтеры расчетларны чагыштырып тикшергән вакытта, налог а
+расчетларның	rasçetlarnıñ	4	rasçotlarnıñ	3	proposal in review	dotted corpus stem расчётлар / dotted corpus stem расчёт / ru_RU расчёт	sent_000786	239	арга бүлеп түләүче подписчиклар белән расчетларның дөреслеген һәм акча түләнгән облигаци
+расчетлары	rasçetları	4	rasçotları	3	proposal in review	dotted corpus form / ru_RU расчёт	sent_006856	92	не һәрбер налог агентының заем буенча расчетлары тәмамлангач түлиләр; заем буенча расч
+расчетларын	rasçetların	4	rasçotların	2	proposal in review	dotted corpus stem расчётлар / dotted corpus stem расчёт / ru_RU расчёт	sent_001061	109	рын, күзәтчеләрен, орудие һәм пулемет расчетларын (бигрәк тә фланкировать итүче һәм кин
+расчетные	rasçetnıyı	4	rasçotnıyı	3	proposal in review	ru_RU расчётные	sent_002547	49	ъектлары җирлекнең җирле әһәмияттәге, расчетные күрсәткечләр минимально допустимого д
+расчетның	rasçetnıñ	4	rasçotnıñ	1	proposal in review	dotted corpus stem расчёт / ru_RU расчёт	sent_001255	213	шулай ук контролер тарафыннан ясалган расчетның дөреслеген һәм облигация янындагы куп
+расчеты	rasçetı	4	rasçotı	4	proposal in review	ru_RU расчёты	sent_001821	133	ист-комсомолец Слободенюк орудиесенең расчеты, сугышта укчы ротаны яклап, дошманның
+ребенок	rebenok	3	rebyonok	3	proposal in review	ru_RU ребёнок	sent_001200	280	ерүгә һәм ятим балаларны «У вас будет ребенок» рубрикасына видеога төшерүне оештыру
+ревда	revda	1	ryovda	1	dictionary lead only	ru_RU рёв	sent_016365	167	 Түбән Тагил, Серов, Каменск-Уральск, Ревда шәһәрләрендәге автобаза һәм башка күп
+режиссер	rejisser	6	rejissyor	38	proposal in review	dotted corpus form / ru_RU режиссёр	sent_000017	0	Режиссер Илья Петрович Копалинга, режиссер Ири
+режиссерлар	rejisserlar	6	rejissyorlar	3	proposal in review	dotted corpus stem режиссёр / ru_RU режиссёр	sent_000456	241	әсимова һәм Р.Зариповларның, шулай ук режиссерлар, артистларның фикер-карашлары, бәямөн
+режиссерларның	rejisserlarnıñ	6	rejissyorlarnıñ	1	proposal in review	dotted corpus stem режиссёр / ru_RU режиссёр	sent_017738	194	ләү һәм бүген иҗат итеп килүче кайбер режиссерларның эшчәнлеге, эзләнү юнәлешләре турында 
+режиссерлары	rejisserları	6	rejissyorları	4	proposal in review	dotted corpus stem режиссёр / ru_RU режиссёр	sent_004654	121	ка метражлы фильмнар фестивале, Тавыш режиссерлары фестивале, Кечкенә шәһәрләр киносы эт
+режиссерларыннан	rejisserlarınnan	6	rejissyorlarınnan	1	proposal in review	dotted corpus stem режиссёр / ru_RU режиссёр	sent_019286	291	рерлек осталыкка күтәрә, алардан (рус режиссерларыннан) өйрәнүне максат итә.
+режиссерларының	rejisserlarınıñ	6	rejissyorlarınıñ	1	proposal in review	dotted corpus stem режиссёр / ru_RU режиссёр	sent_027100	29	Анда Татарстан Республика-сы режиссерларының иҗаты беренче мәртәбә милли театрның 
+режиссеры	rejisserı	6	rejissyorı	9	proposal in review	ru_RU режиссёры	sent_004608	258	ы өчен бик зур эшләр башкаруын, театр режиссеры Марсель Сәлимҗанов белән берлектә бик
+резонерлык	rezonerlıq	5	rezonyorlıq	1	dictionary lead only	ru_RU резонёр	sent_017115	129	еволюцион инициативадан артка чигенә, резонерлык итә һәм иске сагызны чәйни, курка, бе
+репортер	reporter	6	reportyor	1	proposal in review	ru_RU репортёр	sent_020486	115	ен хосусый бер генә кешегә тапшырмый, репортер сыйфатындарак, берничә кешегә тапшыры
+репортерлары	reporterları	6	reportyorları	1	proposal in review	ru_RU репортёр	sent_003197	202	 Әхмәд Нуби, Люксор мэриясенең чит ил репортерлары үзәге директоры Али Бәдәви, Мисыр Тур
+репьевка	repyevka	4	repyovka	4	dictionary lead only	ru_RU репьёв	sent_009342	136	атарстан Республикасы, Кайбыч районы, Репьевка поселогы, Урман урамы, 9 нче йорт адр
+решение	reşeniye	3	reşoniye	7	dictionary lead only	ru_RU решён	sent_014491	80	РАЙОНЫ КОСТЕНЕЕВО АВЫЛ ЖИРЛЕГЕ СОВЕТЫ РЕШЕНИЕ с.Костенеево КАРАР № 23 «18» марта 20
+решениегә	reşeniegä	3	reşoniegä	1	dictionary lead only	ru_RU решён	sent_025005	262	һәм 2021 елларның планлы чорына әлеге Решениегә 6 нчы кушымта нигезендә.
+рождение	rojdeniye	4	rojdyoniye	1	dictionary lead only	ru_RU рождён	sent_014041	164	 галим чагыштыру өчен Державинның «На рождение в Севере порфирородного отрока» шигыр
+сальмонеллез	salʼmonellez	10	salʼmonellyoz	2	proposal in review	ru_RU сальмонеллёз	sent_004514	0	Сальмонеллез чыккан урыннарда беренчел эпидемиягә 
+самолет	samolet	5	samolyot	16	proposal in review	ru_RU самолёт	sent_000185	220	 булдылар, Кариб диңгезендә 6 кешелек самолет эзсез югалды, Саранскида бортында хок
+самолетлар	samoletlar	5	samolyotlar	25	proposal in review	dotted corpus form / ru_RU самолёт	sent_000014	349	рынбасарына — яңа конструкцияле хәрби самолетлар төзегәннәре өчен.
+самолетларга	samoletlarğa	5	samolyotlarğa	1	proposal in review	dotted corpus stem самолётлар / ru_RU самолёт	sent_006453	220	 өчен җыелган металлның танкларга һәм самолетларга, снарядларга һәм пулеметларга әверелә
+самолетларны	samoletlarnı	5	samolyotlarnı	8	proposal in review	dotted corpus stem самолётлар / ru_RU самолёт	sent_002948	99	сы да фронтка танкларны, орудиеләрне, самолетларны, пушкаларны, минометларны, пулеметлар
+самолетларның	samoletlarnıñ	5	samolyotlarnıñ	7	proposal in review	dotted corpus form / ru_RU самолёт	sent_003036	177	педициянең җитәкчесе иптәш Папанинны, самолетларның батыр экипажларын, полярникларны, мор
+самолетлары	samoletları	5	samolyotları	10	proposal in review	dotted corpus stem самолётлар / ru_RU самолёт	sent_001405	61	лотының белдерүенә караганда, Эстония самолетлары Таллин порты һәм анда торучы Совет хә
+самолетларын	samoletların	5	samolyotların	6	proposal in review	dotted corpus stem самолётлар / ru_RU самолёт	sent_000835	274	минецларын, 13 су асты көймәләрен, 29 самолетларын һәм 15 транспорт карабларын югалттыла
+самолетларына	samoletlarına	5	samolyotlarına	2	proposal in review	dotted corpus stem самолётлар / ru_RU самолёт	sent_002003	264	әтнең көчнең чынбарлыкның сублиминаль самолетларына төшәчәген һәм бер тапкыр үзгәрергә ти
+самолетларыннан	samoletlarınnan	5	samolyotlarınnan	3	proposal in review	dotted corpus stem самолётлар / ru_RU самолёт	sent_005829	291	ь, Каунас һәм башка шәһәрләребезне үз самолетларыннан бомбага тоттылар, ике йөздән артык ке
+самолетларының	samoletlarınıñ	5	samolyotlarınıñ	3	proposal in review	dotted corpus stem самолётлар / ru_RU самолёт	sent_006317	26	Румыния нотасында Румыния самолетларының Совет чиге буйлап очу фактлары күрсәт
+самолеттан	samolettan	5	samolyottan	2	proposal in review	ru_RU самолёт	sent_000465	7	Аннары самолеттан экспедициянең башка членнары — икенче
+самолеты	samoletı	5	samolyotı	5	proposal in review	ru_RU самолёты	sent_001405	241	"тан, 2 нче февральдә Таллинда Эстония самолеты булып чыккан „Бристоль Бульдог"" типын"
+самолетын	samoletın	5	samolyotın	4	proposal in review	ru_RU самолёт	sent_005436	140	 взводы, уты белән, «Мессершмитт-109» самолетын атып төшерде, политрук урынбасары Баз
+самолетының	samoletınıñ	5	samolyotınıñ	4	proposal in review	ru_RU самолёты	sent_006564	279	ың өске катлауларын тикшергән Америка самолетының бозуы турында бара, дип белдерде.
+сапер	saper	3	sapyor	2	proposal in review	ru_RU сапёр	sent_000605	382	ерлык батальонына, 140 нчы инженерлык-сапер батальонына.
+саперларга	saperlarğa	3	sapyorlarğa	2	proposal in review	ru_RU сапёр	sent_000864	99	ристларга, танкистларга, очучы-ларга, саперларга, элемтәчеләргә, кавалеристларга - үзл
+саперлары	saperları	3	sapyorları	2	proposal in review	ru_RU сапёр	sent_001426	319	р-гаскәрләр генерал-майоры КОЛЕСНИКОВ саперлары батырлык күрсәттеләр.
+сбережение	sberejenie	6	sberejonie	1	dictionary lead only	ru_RU сбережён	sent_027199	89	 хезмәт доходларына һәм саклыкларына (сбережение), торак йортына һәм йорттагы ярдәмче 
+се	se	1	syo	32	dictionary lead only	ru_RU сё	sent_000190	184	"нтинглар, Биссолатилар һәм аларның Ко се кебек „социалистларны"" күргәндә җирән"
+седан	sedan	1	syodan	1	dictionary lead only	ru_RU сё	sent_000066	322	 булындыклары, Хасыйле, һәр берендә - Седан мөхарәбәсенә гаид рәсемнәр күрсәтелме
+секта	sekta	1	syokta	1	dictionary lead only	ru_RU сёк	sent_007883	179	ация һәм кланнарга (якташлык, община, секта, цех-гильдияләр һәм башка берләшмәләр
+секталар	sektalar	1	syoktalar	1	dictionary lead only	ru_RU сёк	sent_009545	167	 өчен байрак та, сугышчылар да бирүче секталар прогрессив буржуазия өчен дә төп сугы
+секталарга	sektalarğa	1	syoktalarğa	2	dictionary lead only	ru_RU сёк	sent_003702	215	үзләрен реализацияләргә омтылып төрле секталарга, шикле оешмаларга керергә мәҗбүр итә,
+секталары	sektaları	1	syoktaları	1	dictionary lead only	ru_RU сёк	sent_009545	95	апмакаршы буларак, нак әнә протестант секталары, Стюартларга каршы көрәш өчен байрак 
+сектасының	sektasınıñ	1	syoktasınıñ	1	dictionary lead only	ru_RU сёк	sent_004930	80	амастан, бөтен программа лассальчеләр сектасының дәүләткә чын күңелдән ышануы белән як
+сел	sel	1	syol	1	dictionary lead only	ru_RU сёл	sent_001981	270	ора Какофония башлана Хатын шул көйгә сел-кенә-селкенә чәчен рәтли Тәмәке кабыз
+села	sela	1	syola	1	dictionary lead only	ru_RU сёла	sent_010196	229	лекләр» («Археологические памятники у села Рождествено».
+селен	selen	1	syolen	1	dictionary lead only	ru_RU сёл	sent_000362	360	емчәсе элементлары (кислород, күкерт, селен һәм теллур) белән таныштыгыз.
+селтәнә	seltänä	1	syoltänä	1	dictionary lead only	ru_RU сёл	sent_010708	346	ылычын кыныннан тартып алып, диюләргә селтәнә башлады.
+селәгәе	selägäye	1	syolägäye	1	dictionary lead only	ru_RU сё	sent_000839	380	зләре яшьләнеп, авызыннан берөзлексез селәгәе акты.
+семга	semga	1	syomga	1	proposal in review	ru_RU сёмга	sent_025287	130	ан алып 3,2 км төньяк-көнчыгышка таба Семга елгасы буйлап уза, алга таба 2,1 км к
+семе	seme	1	syome	1	dictionary lead only	ru_RU сём	sent_006999	193	күл), чоңгыл (вакытлыча ясалган күл), семе (сазлык күл), чүгет (сазлык күл), су 
+семен	semen	1	syomen	7	other finding on this form	ru_RU сём	sent_000896	108	"еда"" колхозы колхозчыларыннан, Иончев Семен Илларионович - „Победа"" колхозы комму"
+семен	semen	3	semyon	7	proposal in review	ru_RU семён	sent_000896	108	"еда"" колхозы колхозчыларыннан, Иончев Семен Илларионович - „Победа"" колхозы комму"
+семена	semena	1	syomena	1	other finding on this form	ru_RU сём	sent_008689	99	"ллина („Яңа юл""), Л. Румянцева һәм Т. Семена (Мичурин исемендәге), Н.Левина (Калин"
+семена	semena	3	semyona	1	proposal in review	ru_RU семёна	sent_008689	99	"ллина („Яңа юл""), Л. Румянцева һәм Т. Семена (Мичурин исемендәге), Н.Левина (Калин"
+семи	semi	1	syomi	1	dictionary lead only	ru_RU сём	sent_000112	342	Асылган җиде кеше хикәяте» (Повесть о семи повешенных) дигән хикәяләрен күрсәтер
+семинар	seminar	1	syominar	17	dictionary lead only	ru_RU сём	sent_001086	0	Семинар Франция делегациясе - икътисад фәннәр
+семинарга	seminarğa	1	syominarğa	1	dictionary lead only	ru_RU сём	sent_025078	267	 Лениногорск һәм Чаллы районнарындагы семинарга китәләр.
+семинарда	seminarda	1	syominarda	9	dictionary lead only	ru_RU сём	sent_005329	0	Семинарда республиканың атказанган терлекчесе, 
+семинарлар	seminarlar	1	syominarlar	31	dictionary lead only	ru_RU сём	sent_003961	217	иясе үзәге) БИО-ЯМР БУЕНЧА ЛЕКЦИЯ ҺӘМ СЕМИНАРЛАР ҮТКӘРӘ.
+семинарларда	seminarlarda	1	syominarlarda	14	dictionary lead only	ru_RU сём	sent_005994	26	Соңгы берничә айда безнең семинарларда „Иптәш Н. С. Хрущевның АКШка визиты й
+семинарларлар	seminarlarlar	1	syominarlarlar	1	dictionary lead only	ru_RU сём	sent_019675	250	ары ярминкәләр, ЭШ бирүчеләр көннәре, семинарларлар, тренинглар һ.б.) кысаларында эшкә пе
+семинарларның	seminarlarnıñ	1	syominarlarnıñ	1	dictionary lead only	ru_RU сём	sent_014761	139	ына политмәктәпләрнең, түгәрәкләрнең, семинарларның җитәкчеләрен сайлап алу һәм хәзерләү 
+семинарлары	seminarları	1	syominarları	5	dictionary lead only	ru_RU сём	sent_006517	268	"ирү мәктәбендә"" ""Патриот Көне"" өйрәтү семинарлары үткәрү."
+семинарларында	seminarlarında	1	syominarlarında	3	dictionary lead only	ru_RU сём	sent_010121	103	е мәктәпләрендә уздырылган республика семинарларында катнаша, шәһәр һәм район семинарларын
+семинарларының	seminarlarınıñ	1	syominarlarınıñ	1	dictionary lead only	ru_RU сём	sent_004222	196	тларның партия комитетлары каршындагы семинарларының һәм курсларының эшен яхшырту чаралары
+семинарны	seminarnı	1	syominarnı	1	dictionary lead only	ru_RU сём	sent_006619	0	Семинарны ачып, Дәүләт Советындагы КПРФ фракция
+семинары	seminarı	1	syominarı	5	dictionary lead only	ru_RU сём	sent_004714	285	игән китапханә хезмәткәрләренең төбәк семинары булып үтте.
+семинарын	seminarın	1	syominarın	2	dictionary lead only	ru_RU сём	sent_011730	218	тәнкыйте” дигән темаларга һәркайсы үз семинарын тәкъдим итәргә җыена.
+семинарында	seminarında	1	syominarında	3	dictionary lead only	ru_RU сём	sent_000642	298	по недопущению чрезвычайных ситуаций» семинарында катнашу кирәклеген искәртте.
+семинарының	seminarınıñ	1	syominarınıñ	1	dictionary lead only	ru_RU сём	sent_004409	235	сенә багышланган Россия-Кытай икеяклы семинарының икенче секциясе булып узды.
+семинга	seminğa	1	syominğa	1	dictionary lead only	ru_RU сём	sent_020321	229	околовка, оператор Алексей Георгиевич Семинга — «Советлар Латвиясе» кино-картинасы 
+сенең	seneñ	1	syoneñ	3	dictionary lead only	ru_RU сё	sent_009725	323	илде, аның белән бергәләп, йокы бүлмә-сенең түренә, ефәк чыбылдык астындагы биек 
+сенә	senä	1	syonä	8	dictionary lead only	ru_RU сё	sent_000577	356	"мәсәлән, а-ба укытыр, әмма әүвәл әлиф сенә бәсендә кирәк""."
+сережа	sereja	3	seryoja	1	dictionary lead only	ru_RU серёжа	sent_005406	56	ьевск районы колхозчыларының балалары Сережа Бойков, Боря Морозов, Ваня Синельщико
+синен	sinen	3	sinyon	1	dictionary lead only	ru_RU синён	sent_015609	107	бу максат - илдәге барлык кызларны да синен кебек бар яктан да гүзәл булырлык хәл
+склепка	sklepqa	3	sklyopqa	1	dictionary lead only	ru_RU склёпка	sent_001563	246	дләрен) күмү юлы белән (кабергә күмү, склепка) яки мәетнең яндырган көлен сакланаты
+слет	slet	2	slyot	1	proposal in review	ru_RU слёт	sent_012025	242	шрият комбинаты» генераль директоры — слет кунагыбыз Әдип Бари улы Мадияровка, а
+слетлар	sletlar	2	slyotlar	2	proposal in review	ru_RU слёт	sent_000522	20	Акцияләр, форумнар, слетлар, фестивальләр, флешмоблар, массакүләм
+слетлары	sletları	2	slyotları	1	proposal in review	ru_RU слёт	sent_016703	171	чараларда катнашты: — авыл яшьләренең слетлары һәм форумнары, аларда 14 яшьтән 35 яш
+слетларын	sletların	2	slyotların	1	proposal in review	ru_RU слёт	sent_018147	114	, түгәрәкләр эшен оештыру һәм аларның слетларын үткәрү Татарстан Республикасы Яшьләр 
+слетын	sletın	2	slyotın	1	proposal in review	ru_RU слёт	sent_021980	137	отик иҗтимагый хәрәкәтенең республика слетын үткәрү Татарстан Республикасы Яшьләр 
+слетында	sletında	2	slyotında	2	proposal in review	dotted corpus form / ru_RU слёт	sent_013775	11	Без, район слетында катнашучылар, авыл хезмәтчелләрен ком
+сметанин	smetanin	2	smyotanin	3	dictionary lead only	ru_RU смётан	sent_000365	242	ы Мацуока һәм Япониядәге совет илчесе Сметанин нейтралитет турындаты Япония-Совет па
+сметанина	smetanina	2	smyotanina	1	dictionary lead only	ru_RU смётан	sent_011572	83	актикалау эше буенча җаваплы зат А.А. Сметанина әлеге боерыкны Татарстан Республикасы
+смолен	smolen	4	smolyon	1	dictionary lead only	ru_RU смолён	sent_019688	92	ган хатында шуны хәбәр итте: немецлар Смолен-скидагы берничә кешене пленга алып, а
+снаряжение	snaryajenie	6	snaryajonie	1	dictionary lead only	ru_RU снаряжён	sent_004560	135	армияне сугыш кирәкяраклары һәм хәрби снаряжение белән генә түгел, бәлки зык продуктла
+снаряжениене	snaryajeniene	6	snaryajoniene	2	dictionary lead only	ru_RU снаряжён	sent_001985	225	 тонна сугыш припасын һәм башка төрле снаряжениене мең километр җиргә илтергә, яисә, ниһ
+соединение	soyedinenie	6	soyedinyonie	1	dictionary lead only	ru_RU соединён	sent_008553	80	ан гаскәрләрнең часть командирларына, соединение командирларына һәм учреждение начальн
+соединениеләре	soyedinenieläre	6	soyedinyonieläre	1	dictionary lead only	ru_RU соединён	sent_013076	186	ырлыгы һәм каһарманлыгы өчен партизан соединениеләре командованиесе Н. Н. Попудренкога Лен
+соединениеләрнең	soyedinenielärneñ	6	soyedinyonielärneñ	1	dictionary lead only	ru_RU соединён	sent_009830	219	 төгәллеккә ирешергә, частьларның һәм соединениеләрнең үзара ярдәмләшүен камилләштерергә, га
+соленоены	solenoyenı	3	solyonoyenı	1	dictionary lead only	ru_RU солёное	sent_016968	200	 Днепропетровск өлкәсенең район үзәге СОЛЕНОЕНЫ, шулай ук халык яши торган 30 дан арт
+сохранение	soxraneniye	6	soxranyoniye	1	dictionary lead only	ru_RU сохранён	sent_005098	49	енная программа Республики Татарстан «Сохранение, изучение и развитие языков РТ и друг
+сочинение	soçinenie	5	soçinyonie	14	dictionary lead only	ru_RU сочинён	sent_003267	87	фронтында җиңүенә 70 ел тулу уңаеннан сочинение язарга тәкьдим итүе мине чиксез шатла
+сочинениегә	soçineniegä	5	soçinyoniegä	1	dictionary lead only	ru_RU сочинён	sent_012704	15	План нигезендә сочинениегә материал туплау, аны билгеле бер эзле
+сочинениедә	soçineniedä	5	soçinyoniedä	1	dictionary lead only	ru_RU сочинён	sent_021972	32	Беренче эпиграф тәкъдим ителгән сочинениедә Г.Бәширов иҗаты,аның “Туган ягым-яшел
+сочинениеләр	soçinenielär	5	soçinyonielär	6	dictionary lead only	ru_RU сочинён	sent_008532	27	Милиция көненә багышланган сочинениеләр конкурсында 11 сыйныф укучысы Кәримов
+сочинениеләрен	soçinenielären	5	soçinyonielären	1	dictionary lead only	ru_RU сочинён	sent_019105	200	астан, үзенең мәктәптә укыганда язган сочинениеләрен камильләштерергә тырышуы белән укытуч
+сочинениенең	soçinenieneñ	5	soçinyonieneñ	1	dictionary lead only	ru_RU сочинён	sent_014992	102	не кертеп, укучылар сочинение язалар, сочинениенең темасын үзләре куялар: саф һава, ирке
+спасение	spaseniye	4	spasyoniye	2	dictionary lead only	ru_RU спасён	sent_014900	160	ясе» җәмгыяте, Җаваплылыгы чикләнгән «Спасение» медицина иминияте җәмгыяте» җәмгыяте
+спек	spek	2	spyok	1	dictionary lead only	ru_RU спёк	sent_010721	236	ибар иткән иҗат портретлары, шулай ук спек-такль-премьераларга рецензияләр күрен
+стажерларга	stajerlarğa	4	stajorlarğa	1	proposal in review	ru_RU стажёр	sent_003949	223	ирантларга, ординаторларга, ассистент-стажерларга дәүләт стипендиясен билгеләү һәм түлә
+стажерның	stajernıñ	4	stajornıñ	2	proposal in review	ru_RU стажёр	sent_007780	198	искрет характерда булуын исәпкә алып, стажерның профильле эшчәнлеге спецификасы белән
+степадагы	stepadağı	2	styopadağı	1	dictionary lead only	ru_RU стёпа	sent_002707	36	Менә бу офицерлар ашханәсе залы да, степадагы менә бу дурт флаг та - сугышчан хезмә
+строен	stroyen	4	stroyon	15	dictionary lead only	ru_RU строён	sent_006148	257	 хәйлә, хыянәт иске сыйныфсыз ыруглык строен кимерәләр һәм аны егылуга китерәләр.
+строена	stroyena	4	stroyona	8	dictionary lead only	ru_RU строёна	sent_006015	291	хыянәт итүчеләрне, сатлыкларны, совет строена дошманлык карашында булган кешеләрне 
+строенда	stroyenda	4	stroyonda	2	dictionary lead only	ru_RU строён	sent_024897	155	угышының барышы совет халкында, совет строенда нинди зур көчләр яшеренгәнен күрсәтте
+строеннан	stroyennan	4	stroyonnan	2	dictionary lead only	ru_RU строён	sent_025749	188	 Социализм иҗтимагый тормышның шундый строеннан гыйбарәт ки, бу строй җитештерү корал
+суфлерлык	suflerlıq	4	suflyorlıq	1	proposal in review	ru_RU суфлёр	sent_017811	248	в рольләрнең сүзләрен күчереп алу һәм суфлерлык эшен алып баралар.
+счет	sçet	2	sçot	25	proposal in review	dotted corpus form / ru_RU счёт	sent_000430	304	 күчерү юлы белән керә торган лицевой счет карточкасында «Операция» графасына «№
+счет	sçyot	2	sçot	2	proposal in review	dotted corpus form / ru_RU счёт	sent_017668	202	аклау өчен сыек азот сатып алган өчен счет-фактура, товар-транспорт накладнаясы,
+счетлар	sçetlar	2	sçotlar	20	proposal in review	dotted corpus form / ru_RU счёт	sent_006950	97	 кассада булган акча санала, агымдагы счетлар һәм капитал салулар счеты тикшерелә, 
+счетларга	sçetlarğa	2	sçotlarğa	4	proposal in review	dotted corpus form / ru_RU счёт	sent_003234	275	алары; чеклар, поручениеләр, агымдагы счетларга акча кертү турындагы белдерүләр; банк
+счетларда	sçetlarda	2	sçotlarda	8	proposal in review	dotted corpus stem счётлар / dotted corpus stem счёт / ru_RU счёт	sent_005450	215	ң бәясен «икеләтү», активларны тиешле счетларда чагылдырмау һәм дөрес чагылдырмау нәт
+счетлардагы	sçetlardağı	2	sçotlardağı	2	proposal in review	dotted corpus stem счётлар / dotted corpus stem счёт / ru_RU счёт	sent_019984	78	улай суммасын, эш хакы буенча лицевой счетлардагы яки взносларны исәпкә алу өчен булган
+счетларны	sçetlarnı	2	sçotlarnı	2	proposal in review	dotted corpus form / ru_RU счёт	sent_010827	140	затның кредит оешмасындагы счетындагы счетларны ябуга, алуга, күчерүгә, акчаларны тот
+счетларның	sçetlarnıñ	2	sçotlarnıñ	3	proposal in review	dotted corpus form / ru_RU счёт	sent_006792	0	Счетларның дебетында чыккан төп производство сре
+счетлары	sçetları	2	sçotları	4	proposal in review	dotted corpus form / ru_RU счёт	sent_003234	160	р ведомосте; әйбер сатучы оешмаларның счетлары; акча түләү өчен квитанцияләр; отчет 
+счетларын	sçetların	2	sçotların	4	proposal in review	dotted corpus form / ru_RU счёт	sent_017439	298	ә ашыру һәм чагылдыру өчен казначылык счетларын ачып гамәлгә ашырыла.
+счетларына	sçetlarına	2	sçotlarına	13	proposal in review	dotted corpus stem счётлары / dotted corpus stem счётлар / dotted corpus stem счёт / ru_RU счёт	sent_001317	267	рны акцептсыз күчерү буенча Принципал счетларына таләп куярга тиеш, ләкин йөкләмәләрне
+счетларында	sçetlarında	2	sçotlarında	5	proposal in review	dotted corpus stem счётларын / dotted corpus stem счётлар / dotted corpus stem счёт / ru_RU счёт	sent_008343	197	 органы, казначылык счетларының шәхси счетларында 3231 номерлы «Жирле бюджетлар акчалар
+счетларындагы	sçetlarındağı	2	sçotlarındağı	1	proposal in review	dotted corpus stem счётларын / dotted corpus stem счётлар / dotted corpus stem счёт / ru_RU счёт	sent_010846	129	 кенәгәдәге һәм түләүчеләрнең лицевой счетларындагы суммалар арасында аерма килеп чыкса, 
+счетларыннан	sçetlarınnan	2	sçotlarınnan	3	proposal in review	dotted corpus stem счётларын / dotted corpus stem счётлар / dotted corpus stem счёт / ru_RU счёт	sent_004598	165	ләүгә күчерү өчен принципалның барлык счетларыннан акцепт төшереп калдыруга хәл итү прин
+счетларының	sçetlarınıñ	2	sçotlarınıñ	1	proposal in review	dotted corpus stem счётлары / dotted corpus stem счётлар / dotted corpus stem счёт / ru_RU счёт	sent_008343	179	йонның ачык финанс органы, казначылык счетларының шәхси счетларында 3231 номерлы «Жирле
+счетны	sçetnı	2	sçotnı	10	proposal in review	dotted corpus stem счёт / ru_RU счёт	sent_004510	145	ы булган кредит оешмасының счетындагы счетны ябуга, кредит ошмасында булган акчала
+счетның	sçetnıñ	2	sçotnıñ	16	proposal in review	dotted corpus stem счёт / ru_RU счёт	sent_000142	8	Лицевой счетның бу копиясенә налог агенты, уполномоче
+счетта	sçetta	2	sçotta	15	proposal in review	dotted corpus stem счёт / ru_RU счёт	sent_001591	214	 боерыгыннан башка счеттагы акчаларны счетта счетта булган акчаларны счетта берсүз
+счеттагы	sçettagı	2	sçottagı	3	proposal in review	dotted corpus form / ru_RU счёт	sent_001591	195	бсидия алучыга аның боерыгыннан башка счеттагы акчаларны счетта счетта булган акчала
+счеттан	sçettan	2	sçottan	3	proposal in review	dotted corpus stem счёт / ru_RU счёт	sent_000430	353	касында «Операция» графасына «№ ..... счеттан күчерелде» дип керем операциясен яза.
+счетчик	sçetçik	2	sçotçik	1	proposal in review	ru_RU счётчик	sent_017416	185	Печищи авыл җирлеге Советы утырышында счетчик итеп 6 нчы Печищи сайлау округы буенч
+счетчиклар	sçetçiklar	2	sçotçiklar	4	proposal in review	ru_RU счётчик	sent_002548	288	изоляцияләгән үткәргечләр, таймерлар, счетчиклар, автоматлар, бушаткычлар сатып алу да
+счеты	sçetı	2	sçotı	13	proposal in review	ru_RU счёты	sent_006240	87	ы учреждениесе исеме, БИК, Исәп-хисап счеты, Татарстан Республикасы Финанс минист
+счетын	sçetın	2	sçotın	3	proposal in review	dotted corpus stem счёт / ru_RU счёт	sent_010972	91	 белән тәэмин ителмәве аркасында банк счетын ачуга һәм аннан файдалануга мөмкинлег
+счетына	sçetına	2	sçotına	13	proposal in review	ru_RU счёты	sent_007280	380	ә оператор тарафыннан вәкаләтле орган счетына күчерелә.
+счетында	sçetında	2	sçotında	12	proposal in review	dotted corpus stem счёт / ru_RU счёт	sent_003840	200	ден.средства - кассада һәм исәп-хисап счетында акча (балансның 1250 нче юлы); тек.об
+счетындагы	sçetındağı	2	sçotındağı	9	proposal in review	dotted corpus stem счёт / ru_RU счёт	sent_004510	134	лган затныкы булган кредит оешмасының счетындагы счетны ябуга, кредит ошмасында булган
+счетыннан	sçetınnan	2	sçotınnan	6	proposal in review	dotted corpus stem счёт / ru_RU счёт	sent_003974	156	чылык департаментында ачылган лицевой счетыннан акчаларның Идарәләрнең Татарстан Респ
+счетының	sçetınıñ	2	sçotınıñ	5	proposal in review	ru_RU счёты	sent_004708	241	 җавап, мәсәлән: беркайчан да үз банк счетының /карта номерын һәм PIN-кодны хәбәр ит
+съемный	syemnıy	2	syomnıy	1	dictionary lead only	ru_RU съёмный	sent_000538	4	Язу съемный носитель мәгълүмат яки юнәлештә экзем
+тек	tek	1	tyok	4	dictionary lead only	ru_RU тёк	sent_003840	240	етында акча (балансның 1250 нче юлы); тек.обязательства -хисап датасыннан соң 1
+текләренә	teklärenä	1	tyoklärenä	1	dictionary lead only	ru_RU тёк	sent_002497	231	еакция компонентларының термохимик үз текләренә һәм конверсияне зу -райту юнәлешендә 
+тер	ter	1	tyor	4	dictionary lead only	ru_RU тёр	sent_012116	90	һәм непрограммным юнәлеш), теркемнәре тер чыгымнарны категорияләренә, подраздел
+тергә	tergä	1	tyorgä	1	dictionary lead only	ru_RU тёр	sent_004861	65	ин, аркасын пич-фронтында, Карел муе- тергә куеп, кышкы сезон-нында фин ак гварди
+тере	tere	1	tyore	67	dictionary lead only	ru_RU тёр	sent_000870	366	 булып бу һәйкәлләргә һәр бәйрәм саен тере чәчәкләр,веноклар куелыр.
+терелә	terelä	1	tyorelä	1	dictionary lead only	ru_RU тёр	sent_029790	135	 яңа редакция кулына күчте, ул яңадан терелә башлады булса кирәк, журнал элеккегә 
+тереләтә	terelätä	1	tyorelätä	1	dictionary lead only	ru_RU тёр	sent_003019	311	ып, биек тау өйдерткәч, әтиләре белән тереләтә күмәргә җыенганда, кызлар аккошларга 
+терки	terki	1	tyorki	19	dictionary lead only	ru_RU тёрки	sent_000442	127	ур-бай~- Чанбай ^Кортбай (байтак кына терки халыклар антропонимиясендә *корт^курт
+теркиләр	terkilär	1	tyorkilär	4	dictionary lead only	ru_RU тёрки	sent_015413	297	җәләрен һәм (яки) кул кую кәгазьләрен теркиләр.
+теркәле	terkäle	1	tyorkäle	1	dictionary lead only	ru_RU тёр	sent_014502	368	сәтелгән Шакир Әхмәтжан улы Әхтәмовны теркәле.
+теркәлә	terkälä	1	tyorkälä	42	dictionary lead only	ru_RU тёр	sent_002621	362	 2 см (битләрнең нумерациясе мәҗбүри) теркәлә (реферат, эссе, инша һ.б.).
+теркәләләр	terkälälär	1	tyorkälälär	2	dictionary lead only	ru_RU тёр	sent_007961	24	Түбәндәгеләрне (карарга теркәләләр) расларга: «Идел киңлекләре» төбәк әһ
+теркәләргә	terkälärgä	1	tyorkälärgä	1	dictionary lead only	ru_RU тёр	sent_019119	154	 — Гариза бирүче билгеләнгән тәртиптә теркәләргә, гамәлдәге Нигезләмәнең 2.3 пункты ни
+терле	terle	1	tyorle	1	dictionary lead only	ru_RU тёр	sent_021091	108	да тынычлык сноче барлык халыкларның, терле милләтләрдәге, төрле политик карашлар
+терлек	terlek	1	tyorlek	92	dictionary lead only	ru_RU тёр	sent_000451	8	б) әгәр терлек бәхетсезлеккә очрап һәм аңар һичшиксе
+терлеккә	terlekkä	1	tyorlekkä	1	dictionary lead only	ru_RU тёр	sent_012573	306	Кагыйдә буларак, барлык тупас азыклар терлеккә алдан эшкәртелеп (турап һәм пешекләп)
+терлекләр	terleklär	1	tyorleklär	56	dictionary lead only	ru_RU тёр	sent_000451	291	 аны тергезергә мөмкин булмау сәбәпле терлекләр ветеринария врачы яки ветеринария фел
+терлекләргә	terleklärgä	1	tyorleklärgä	15	dictionary lead only	ru_RU тёр	sent_001645	0	Терлекләргә зооветеринария ярдәме күрсәтүне яхшыр
+терлекләрдәге	terleklärdäge	1	tyorleklärdäge	1	dictionary lead only	ru_RU тёр	sent_016954	141	 файдалы белемнәрдән, аеруча, мөгезле терлекләрдәге чума авыруын булдырмау, күбәләк корты
+терлекләрдән	terleklärdän	1	tyorleklärdän	4	dictionary lead only	ru_RU тёр	sent_004918	126	ләмнәре, фермаларга терлекләр туплау, терлекләрдән продукт алуны арттыру заданиеләре, те
+терлекләре	terlekläre	1	tyorlekläre	12	dictionary lead only	ru_RU тёр	sent_001636	138	ызчылык фермасы территориясендә, аның терлекләре бруцеллез чирле булуы нәтиҗәсендә ими
+терлекләрен	terleklären	1	tyorleklären	12	dictionary lead only	ru_RU тёр	sent_006312	200	 итмәгәннәр генә түгел, бәлки җәмагат терлекләрен әрәм-шәрәм итүгә (сатуга һәм суюга) ю
+терлекләренең	terlekläreneñ	1	tyorlekläreneñ	3	dictionary lead only	ru_RU тёр	sent_001577	200	е авиаконструктор С. А. Лавочкин, сөт терлекләренең югары продукт бирә торган яхшы токымн
+терлекләрне	terleklärne	1	tyorleklärne	45	dictionary lead only	ru_RU тёр	sent_001515	0	Терлекләрне кышлатуга хәзерлектәге кимчелекләрне 
+терлекләрнең	terleklärneñ	1	tyorleklärneñ	27	dictionary lead only	ru_RU тёр	sent_002357	0	Терлекләрнең калькуляцияләнә торган группаларына а
+терлекне	terlekne	1	tyorlekne	2	dictionary lead only	ru_RU тёр	sent_014764	261	, терлекнең нинди токымнары барлыгын, терлекне ничек карыйлар, дуңгыз абзарлары һәм 
+терлекнең	terlekneñ	1	tyorlekneñ	5	dictionary lead only	ru_RU тёр	sent_008543	226	 көтүдәге һәм симертүдәге мөгезле эре терлекнең авырлыгы көн саен 700 800 граммга арт
+терлектән	terlektän	1	tyorlektän	2	dictionary lead only	ru_RU тёр	sent_000451	217	уенча суелса, в) авыру булу аркасында терлектән киләчәктә файдаланырга һәм аны тергез
+терлекче	terlekçe	1	tyorlekçe	5	dictionary lead only	ru_RU тёр	sent_002721	138	веносы җитәкчесе Рафаэль Габделхаков, терлекче Вәрәкыя Гарипова, СССР Югары Советы д
+терлекчегә	terlekçegä	1	tyorlekçegä	1	dictionary lead only	ru_RU тёр	sent_005833	273	ртымын кимендә 400 граммга) җиткергән терлекчегә „Производство идарәсенең дуңгыз карау
+терлекчелек	terlekçelek	1	tyorlekçelek	112	dictionary lead only	ru_RU тёр	sent_000290	108	дәмендә ясалган исемнәр белән бирелә: терлекчелек фермасы (животноводческая ферма), дуң
+терлекчелеккә	terlekçelekkä	1	tyorlekçelekkä	2	dictionary lead only	ru_RU тёр	sent_007223	337	 яхшырак файдалануны, игенчелеккә һәм терлекчелеккә прогрессив алымнар кертүне күздә тота
+терлекчелекне	terlekçelekne	1	tyorlekçelekne	24	dictionary lead only	ru_RU тёр	sent_004202	140	рга һәм совхозларга якындагы ике елда терлекчелекне индустриаль юлга күчерүдә, барлык фер
+терлекчелекнең	terlekçelekneñ	1	tyorlekçelekneñ	19	dictionary lead only	ru_RU тёр	sent_003657	86	"кебек"" зур урынга, ит кенотүгел бәлки терлекчелекнең бөтен төр продуктларын хәзерләү эшенә"
+терлекчелекта	terlekçelekta	1	tyorlekçelekta	1	dictionary lead only	ru_RU тёр	sent_006101	190	ук 24 коммунистны һәм 35 комсомолецны терлекчелекта даими эшләү өчен сыер савучылар, терл
+терлекчелектә	terlekçelektä	1	tyorlekçelektä	7	dictionary lead only	ru_RU тёр	sent_004886	230	кимендә 10 митлиард потка җиткерү һәм терлекчелектә төп продуктлар җитештерүне ике тапкыр
+терлекчелектән	terlekçelektän	1	tyorlekçelektän	7	dictionary lead only	ru_RU тёр	sent_005485	84	 авыл хуҗалыгы культуралары уңышы һәм терлекчелектән продукт алу планнарын арттырып үтәгән
+терлекчеләр	terlekçelär	1	tyorlekçelär	8	dictionary lead only	ru_RU тёр	sent_008185	19	Һәм, әлбәттә инде, терлекчеләр, механизаторлар арасында агитмасса эш
+терлекчеләргә	terlekçelärgä	1	tyorlekçelärgä	3	dictionary lead only	ru_RU тёр	sent_003000	220	ан саен, рәшәткәләр эчкәрәк күчерела, Терлекчеләргә, шулай итеп, азыкны ташып торырга тур
+терлекчеләрдә	terlekçelärdä	1	tyorlekçelärdä	1	dictionary lead only	ru_RU тёр	sent_011265	246	күрсәтте, Агитаторның мондый беседасы Терлекчеләрдә зур тәэсир калдырды.
+терлекчеләре	terlekçeläre	1	tyorlekçeläre	5	dictionary lead only	ru_RU тёр	sent_001030	301	водство ударниклары һәм илнең иң яхшы терлекчеләре бар.
+терлекчеләрен	terlekçelären	1	tyorlekçelären	1	dictionary lead only	ru_RU тёр	sent_009714	49	у алдынгысы Д. В. Гузин өлкәнең башка терлекчеләрен социалистик ярышка чакырды, аларны ар
+терлекчеләренең	terlekçeläreneñ	1	tyorlekçeläreneñ	2	dictionary lead only	ru_RU тёр	sent_007997	48	рдә Дәүләкиның МТСы зонасы колхозлары терлекчеләренең, авыл хуҗалык белгечләренең вам колхо
+терлекчеләрне	terlekçelärne	1	tyorlekçelärne	1	dictionary lead only	ru_RU тёр	sent_025681	160	ренче беседа сайлаулар турында булыр, терлекчеләрне депутатлыкка кандидатлар белән танышт
+терлекчеләрнең	terlekçelärneñ	1	tyorlekçelärneñ	4	dictionary lead only	ru_RU тёр	sent_001645	56	еринария ярдәме күрсәтүне яхшыртырга, терлекчеләрнең зоотехника курсында укуларын үрнәк тө
+терлекчесе	terlekçese	1	tyorlekçese	2	dictionary lead only	ru_RU тёр	sent_005329	35	Семинарда республиканың атказанган терлекчесе, «Октябрь» колхозының алдынгы савымчы
+терлы	terlı	1	tyorlı	1	dictionary lead only	ru_RU тёр	sent_021913	51	родниклык өчен түбәндәгеләрнең харак- терлы булуын искә төшерә: 《 - Рус тормышыны
+терләре	terläre	1	tyorläre	2	dictionary lead only	ru_RU тёр	sent_012007	128	ларында агачлар үссә, саклауның башка терләре булмаганда, 0,9 м һәм аннан да күбрәк
+тесле	tesle	1	tyosle	2	dictionary lead only	ru_RU тёс	sent_005476	208	пәрдә инде ул // целтәр дә була башка тесле матириалдан // клинкурдан нидән йасаг
+тестә	testä	1	tyostä	3	dictionary lead only	ru_RU тёс	sent_003143	149	ы» ида аңлатылган омтылышларын кискен тестә гасилиләр һәм Якын Көнчыгыш падарена 
+теше	teşe	1	tyoşe	5	dictionary lead only	ru_RU тёше	sent_000295	162	ннәр, балык җилеме, балык мае, мамонт теше, шәм, юка күн эшләү өчен кәҗә тиресе,
+тешелек	teşelek	1	tyoşelek	1	dictionary lead only	ru_RU тёше	sent_001804	92	әккәр һәм мөәннәс, ягъни «ирлек» һәм «тешелек», янәсе, «хатын-кызлык» категорияләре
+теши	teşi	1	tyoşi	1	dictionary lead only	ru_RU тёши	sent_000230	208	"Ата-анасы ачыг алымла йесэ, оглы-кызы теши камар"" /Ата-ана әче алма ашаса, улы-к"
+транспортер	transporter	9	transportyor	1	proposal in review	ru_RU транспортёр	sent_002436	122	 туралган массаны автомашинага бирүче транспортер планкаларының берничәсен яңага алышты
+транспортерлар	transporterlar	9	transportyorlar	1	proposal in review	ru_RU транспортёр	sent_014676	312	(краннар, электрокарлар, күтәргечләр, транспортерлар) белән тәэмин итәргә.
+тренажер	trenajer	6	trenajor	1	proposal in review	ru_RU тренажёр	sent_013873	223	нә ярашлы рәвештә: универсаль, спорт, тренажер, хореография заллары, йөзү бассейннар
+тренажерлар	trenajerlar	6	trenajorlar	4	proposal in review	ru_RU тренажёр	sent_003548	34	Махсус физкультура снарядлары һәм тренажерлар рәвешендәге спорт җиһазлары заводта җ
+тренажерлары	trenajerları	6	trenajorları	1	proposal in review	ru_RU тренажёр	sent_001041	34	Махсус физкультура снарядлары һәм тренажерлары рәвешендә спорт җиһазлары заводта җит
+тренажерының	trenajerınıñ	6	trenajorınıñ	1	proposal in review	ru_RU тренажёры	sent_023719	268	ган акчасы түләнгән 13 профориентация тренажерының китерелеп җиткерелмәвен ачыклаган.
+трети	treti	2	tryoti	1	dictionary lead only	ru_RU трёт	sent_000984	180	ы XIX в. и татарских прозаиков первой трети XX в.)» монографик хезмәтендә төрле ч
+туберкулез	tuberkulez	8	tuberkulyoz	8	proposal in review	ru_RU туберкулёз	sent_000408	83	ре бик күп төрле булуы исбат ителгән: туберкулез ревматизмы, падагра ревматизмы, гонор
+туберкулезга	tuberkulezğa	8	tuberkulyozğa	1	proposal in review	ru_RU туберкулёз	sent_008597	68	тлек саклау министрлыгының Республика туберкулезга каршы клиник диспансеры» ДАССУ се оза
+туберкулездан	tuberkulezdan	8	tuberkulyozdan	1	proposal in review	ru_RU туберкулёз	sent_002708	312	буенча чагылдырыла.»; «01 2 01 00000 «Туберкулездан интегүче сырхауларга медицина ярдәмен
+туберкулезны	tuberkuleznı	8	tuberkulyoznı	1	proposal in review	ru_RU туберкулёз	sent_000514	0	Туберкулезны дәвалау һәм булдырмауның бөтен катлау
+тяжелые	tyajyolıye	3	tyajolıye	1	proposal in review	ru_RU тяжёлые	sent_000916	171	арны да җиңел һәм күркәм итә (и самые тяжелые минуты легкими и прелестными делает).
+укреплениене	ukrepleniene	6	ukreplyoniene	1	dictionary lead only	ru_RU укреплён	sent_002452	127	айон үзәкләре Александровканы, Ейское Укреплениене, Камышеватскаяны, халык яши торган зу
+употребление	upotrebleniye	8	upotreblyoniye	1	dictionary lead only	ru_RU употреблён	sent_000054	218	елның 21 сентябрь Указы «О введении в употребление метрических книг по Оренбургскому дух
+утер	uter	2	utyor	1	dictionary lead only	ru_RU утёр	sent_002044	172	торган чит ил галимнәреннән Ханс-Йорк Утер (Германия), Леонардас Саука (Литва), 
+уточненных	utoçnennıx	5	utoçnyonnıx	2	dictionary lead only	ru_RU уточнённых	sent_008802	78	вазыйфага (муниципаль хезмәткәрләргә) уточненных мәгълүматларны тиешле үзгәрешләр керт
+ученые	uçenıyı	2	uçonıyı	1	proposal in review	ru_RU учёные	sent_013092	290	утта чыгып килгән «Гыйльми язмалар» («Ученые записки») басмасының җаваплы сәркатиб
+ученый	uçenıy	2	uçonıy	1	proposal in review	ru_RU учёный	sent_018238	165	ади (простой), эш (деловой), гыйльми (ученый) төргә бүлеп карарга мөмкин булуын те
+учет	uçet	2	uçot	41	proposal in review	dotted corpus form / ru_RU учёт	sent_000115	284	ВЛКСМ членнарының һәм кандидатларының учет кнәгәсенә яки персональ учет карточка
+учетка	uçyotqa	2	uçotqa	35	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_002875	106	 казып алынган шикәр чөгендерен дөрес учетка алу һәм саклауны тәэмин итүне, хәзерл
+учетны	uçetnı	2	uçotnı	2	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_003988	200	"ек җирләрне урында карап язу урынына „учетны"" авыл советы канцеляриясендә утырып к"
+учетның	uçetnıñ	2	uçotnıñ	1	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_011072	154	мадан зур резерв булдыру һәм беренчел учетның канәгатьләнмәслек куелуы өчен Каратун
+учетта	uçetta	2	uçotta	3	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_007232	301	ленлык взносларының түләнүен тикшерү, учетта тәртип кертү-болар бар да поручениелә
+учеттан	uçettan	2	uçottan	6	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_000115	61	ешмасында ВЛКСМ членын яки кандидатын учеттан төшерү шул башлангыч оешма секретаре 
+учетчик	uçetçik	2	uçotçik	2	proposal in review	ru_RU учётчик	sent_000722	97	адирларына һәм аларның ярдәмчеләренә, учетчик-заправщикларга һәм комбайнчыларның яр
+учетчиклар	uçetçiklar	2	uçotçiklar	3	proposal in review	ru_RU учётчик	sent_003988	118	әлләр булды; мәсәлән, кайбер намуссыз учетчиклар хуҗалыкларны йөреп чыгу һәм чәчүлек җ
+учетчикларның	uçetçiklarnıñ	2	uçotçiklarnıñ	1	proposal in review	ru_RU учётчик	sent_020552	105	графаларында трактор бригадирларының, учетчикларның һәм машина-трактор паркына хезмәт күр
+учетчысы	uçetçısı	2	uçotçısı	1	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_002167	258	"„Россия"" колхозының Ямбухтино фермасы учетчысы Н. Мочалова иптәшләрне мактап телгә а"
+учеты	uçetı	2	uçotı	15	proposal in review	dotted corpus form / ru_RU учёт	sent_004978	268	ып, расланды һәм РСФСР Халык Хуҗалыгы Учеты Идарәсе тарафыннан яхшы табылды.
+учетын	uçetın	2	uçotın	4	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_003988	33	Үткән елларны чәчү мәйданнарының учетын алган вакытта бөтенләй гафу ителмәсле
+учетына	uçetına	2	uçotına	2	proposal in review	dotted corpus stem учёты / dotted corpus stem учёт / ru_RU учёт	sent_013920	270	рга дәүләт теркәве узарга һәм кадастр учетына бастырылырга тиеш.
+учетындагы	uçetındağı	2	uçotındağı	1	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_019984	197	ведомостьлардагы язуларны бухгалтерия учетындагы мәгълүматларга чагыштырып карау юлы б
+учетыннан	uçetınnan	2	uçotınnan	1	proposal in review	dotted corpus stem учёт / ru_RU учёт	sent_026461	141	һәм дәүләт контроленнән, күзәтүеннән, учетыннан һәртөрле турыдан-туры яки читләтеп, а
+учетының	uçetınıñ	2	uçotınıñ	7	proposal in review	dotted corpus form / ru_RU учёт	sent_009381	216	"„сельпо правлениесе“, „халык хуҗалыгы учетының район инспектурасы"" һ. б. Ялгыз хужал"
+учрежден	uçrejden	6	uçrejdyon	1	dictionary lead only	ru_RU учреждён	sent_015082	342	реннән» сүзеннән соң «һәм автономияле учрежден
+учреждение	uçrejdenie	6	uçrejdyonie	115	dictionary lead only	ru_RU учреждён	sent_001284	176	таплары тасвирлана; татар телен төрле учреждение һәм Халык комиссариатларында, кантонн
+учреждение	uçrejdeniye	6	uçrejdyoniye	3	dictionary lead only	ru_RU учреждён	sent_001539	67	— рус телендә: муниципальное казенное учреждение «Управление записи актов гражданского
+учреждениегә	uçrejdeniegä	6	uçrejdyoniegä	23	dictionary lead only	ru_RU учреждён	sent_000850	47	вет массовый көтепханәләре бюрократик учреждениегә әверелә алмый һәм әверелергә тиеш тә 
+учреждениеда	uçrejdenieda	6	uçrejdyonieda	1	dictionary lead only	ru_RU учреждён	sent_006514	120	черергә омтылуы иде, партиянең мондый учреждениеда катнашуы бөтен карталарны чуалтырга м
+учреждениедә	uçrejdeniedä	6	uçrejdyoniedä	15	dictionary lead only	ru_RU учреждён	sent_002689	28	Һәр ведомство карамагындагы учреждениедә түләүле хезмәтләр күрсәтүгә бәя прейс
+учреждениедән	uçrejdeniedän	6	uçrejdyoniedän	6	dictionary lead only	ru_RU учреждён	sent_002877	119	чракта бюджет акчаларын баш бүлүченең учреждениедән (бюджет акчаларын бүлүченең) планлы с
+учреждениелар	uçrejdenielar	6	uçrejdyonielar	1	dictionary lead only	ru_RU учреждён	sent_021817	76	лар өчен оешма, ачык һәм ябык типтагы учреждениелар, белем бирү эшчәнлеге белән шөгыльлән
+учреждениеларда	uçrejdenielarda	6	uçrejdyonielarda	1	dictionary lead only	ru_RU учреждён	sent_017284	133	лар өчен оешма, ачык һәм ябык типтагы учреждениеларда булуның соңгы көне; ятим баланың беле
+учреждениеләр	uçrejdenielär	6	uçrejdyonielär	89	dictionary lead only	ru_RU учреждён	sent_003594	347	не ликвидацияләү өчен предприятиеләр, учреждениеләр һәм оешмалар резервлары.
+учреждениеләргә	uçrejdenielärgä	6	uçrejdyonielärgä	21	dictionary lead only	ru_RU учреждён	sent_003636	223	а мәгълүматларын региональ дәрәҗәдәге учреждениеләргә яки СберМедИИ санлы медицина диагност
+учреждениеләрдә	uçrejdenielärdä	6	uçrejdyonielärdä	26	dictionary lead only	ru_RU учреждён	sent_001803	210	еңчелтәр моделе; иң яхшы белем бирүче учреждениеләрдә комплекслы стажировка үтү моделе; мәг
+учреждениеләрдәге	uçrejdenielärdäge	6	uçrejdyonielärdäge	5	dictionary lead only	ru_RU учреждён	sent_005070	226	 берләшмәләрдәге һәм хәрбиләштерелгән учреждениеләрдәге хәрби трибуналлар тарафыннан каралган
+учреждениеләрдән	uçrejdenielärdän	6	uçrejdyonielärdän	10	dictionary lead only	ru_RU учреждён	sent_003891	64	стиный двор бинасын конторалардан һәм учреждениеләрдән бушатуга ирешкән Тамбов өлкә башкарма
+учреждениеләре	uçrejdenieläre	6	uçrejdyonieläre	143	dictionary lead only	ru_RU учреждён	sent_000177	93	Кузьмин мәгариф, югары мәктәп һәм фән учреждениеләре работниклары профсоюзының Буа район о
+учреждениеләрен	uçrejdenielären	6	uçrejdyonielären	30	dictionary lead only	ru_RU учреждён	sent_002680	27	Дәүләткә карамаган мәгариф учреждениеләрен дәүләти һәм муниципаль финанслауга Ро
+учреждениеләрендә	uçrejdenielärendä	6	uçrejdyonielärendä	44	dictionary lead only	ru_RU учреждён	sent_002663	148	еник күрсәткечләре «Гомуми белем бирү учреждениеләрендә, башлангыч һәм урта һөнәри белем бирү
+учреждениеләрендәге	uçrejdenielärendäge	6	uçrejdyonielärendäge	2	dictionary lead only	ru_RU учреждён	sent_013770	134	тән стационар дәвалау-профилактикалау учреждениеләрендәге һәм башка вакытлыча булу урыннарындаг
+учреждениеләренең	uçrejdenieläreneñ	6	uçrejdyonieläreneñ	40	dictionary lead only	ru_RU учреждён	sent_006355	21	Муниципаль мәдәни-ял учреждениеләренең нәтиҗәле эшчәнлеге һәм сыйфатлы үсеше
+учреждениеләреннән	uçrejdenielärennän	6	uçrejdyonielärennän	11	dictionary lead only	ru_RU учреждён	sent_005390	155	птән ябык типтагы махсус укыту-тәрбия учреждениеләреннән, тәрбия колониясеннән кайткан балигъ 
+учреждениеләренә	uçrejdenielärenä	6	uçrejdyonielärenä	24	dictionary lead only	ru_RU учреждён	sent_004689	197	е бюджетыннан финанслана торган казна учреждениеләренә, бюджет һәм автоном учреждениеләргә 0
+учреждениеләрне	uçrejdenielärne	6	uçrejdyonielärne	17	dictionary lead only	ru_RU учреждён	sent_007599	109	 заговорщиклардан шәһәрне һәм тылдагы учреждениеләрне каты кулы белән тазартты, таркау отря
+учреждениеләрнең	uçrejdenielärneñ	6	uçrejdyonielärneñ	35	dictionary lead only	ru_RU учреждён	sent_004790	154	м ведомстволарның, предприятиеләрнең, учреждениеләрнең һәм оешмаларның җитәкчеләре, урындагы
+учреждениене	uçrejdeniene	6	uçrejdyoniene	8	dictionary lead only	ru_RU учреждён	sent_003335	279	асының) составы күрсәтелә һәм йортны (учреждениене, мәктәпне) ПВО га хәзерләүдәге чарала
+учреждениенең	uçrejdenieneñ	6	uçrejdyonieneñ	38	dictionary lead only	ru_RU учреждён	sent_002183	0	Учреждениенең тулы рәсми исеме: — рус телендә - Мун
+учреждениесе	uçrejdeniese	6	uçrejdyoniese	186	dictionary lead only	ru_RU учреждён	sent_000545	312	 резервы спорт мәктәбе» дәүләт бюджет учреждениесе коллективына
+учреждениесенең	uçrejdenieseneñ	6	uçrejdyonieseneñ	144	dictionary lead only	ru_RU учреждён	sent_000720	193	Дмитриевичка «Шинник» спорт комплексы учреждениесенең җиңел атлетика буенча балалар һәм яшү
+учреждениесенә	uçrejdeniesenä	6	uçrejdyoniesenä	26	dictionary lead only	ru_RU учреждён	sent_004276	43	т унитар предприятиесенә, яисә дәүләт учреждениесенә, яисә гариза биргән датага әлеге мөлк
+учреждениесы	uçrejdeniesı	6	uçrejdyoniesı	2	dictionary lead only	ru_RU учреждён	sent_000064	54	тәбе бюджеттагы муниципаль белем бирү учреждениесы Подлесный п., Дурасово ав., Воздвижен
+федорина	fedorina	1	fyodorina	1	proposal in review	dotted corpus stem фёдор / ru_RU фёдор	sent_025187	192	ын түбәндәге редакциядә бәян итәргә: «Федорина Екатерина Петровна - Лаеш муниципаль 
+федоринның	fedorinnıñ	1	fyodorinnıñ	1	proposal in review	dotted corpus stem фёдор / ru_RU фёдор	sent_013893	168	арәсе башлыгын; в) Совет әгъзасы В.А. Федоринның вазыйфасы атамасын түбәндәге редакция
+феноменнар	fenomennar	1	fyonomennar	1	dictionary lead only	ru_RU фёном	sent_011576	144	ый-сәяси-дини кануннар, уникаль фәнни феноменнар, бүгенге көндә дә безнең акыл ирешмәс
+феномены	fenomenı	1	fyonomenı	3	dictionary lead only	ru_RU фёном	sent_003375	48	", без хәнәфи туны ябынган ""сәләфиләр"" феномены белән очраштык, ягъни хәзерге вакытта"
+феноменын	fenomenın	1	fyonomenın	1	dictionary lead only	ru_RU фёном	sent_009400	38	Бу аңлатма кысаларында без проблемнар феноменын карап, аны югарырак аңлауга алып, бу 
+феноменының	fenomenınıñ	1	fyonomenınıñ	2	dictionary lead only	ru_RU фёном	sent_006704	295	әрешләр кичерүен, кыскасы, Ф. Яруллин феноменының ничек барлыкка килүе процессын ачудан
+флера	flera	2	flyora	14	dictionary lead only	dotted corpus form / ru_RU флёра	sent_000219	229	ьжан, Клара Булатова, Илдус Гыйләҗев, Флера Гыйззәтуллина, Салисә Гәрәева, Зиннур
+фразерларның	frazerlarnıñ	4	frazyorlarnıñ	1	dictionary lead only	ru_RU фразёр	sent_023846	267	ләре шундыйлар,— күз буяучыларның һәм фразерларның теләгенә каршы террордан башка эш ите
+хозрасчет	xozrasçet	7	xozrasçot	1	proposal in review	dotted corpus form / ru_RU хозрасчёт	sent_015715	70	АФның югарыгы органнары карары буенча хозрасчет принципларында спорт корылмалары (кеч
+хрущев	xruşçyov	4	xruşçov	59	proposal in review	dotted corpus form / ru_RU хрущёв	sent_000244	33	КПССның ХХІ съездына потеш Н. С. Хрущев доклады тезисларында әйтелганча, хозе
+хрущевка	xruşçyovka	4	xruşçovka	2	proposal in review	dotted corpus stem хрущёв / ru_RU хрущёв	sent_002147	20	Кирпечтән төзелгән «хрущевка», панельдән төзелгән «хрущевка», «кир
+хрущевка	xruşçyovqa	4	xruşçovqa	4	proposal in review	dotted corpus stem хрущёв / ru_RU хрущёв	sent_007572	25	Хәбәрчеләрнең берсе Н.С. Хрущевка: Англия матбугаты хәбәрләренә караган
+хрущевны	xruşçyovnı	4	xruşçovnı	3	proposal in review	dotted corpus stem хрущёв / ru_RU хрущёв	sent_020548	129	партиябез Үзәк Комитетын, иптәш Н. С. Хрущевны Татарстан АССР партия оешмасының комм
+хрущевның	xruşçyovnıñ	4	xruşçovnıñ	27	proposal in review	dotted corpus form / ru_RU хрущёв	sent_001552	46	к Комитетының беренче секретаре Н. С. Хрущевның АКШка визиты, халык революциясенең ун
+царев	tsarev	3	tsaryov	1	dictionary lead only	ru_RU царёв	sent_007266	92	лена Гоголева, Варвара Рыжова, Михаил Царев, Игорь Ильинский, СССРның атказанган 
+царевны	tsarevnı	3	tsaryovnı	1	dictionary lead only	ru_RU царёв	sent_007171	73	 ротага мактау сүзе әйткәннән соң мин Царевны сафтан чакырып чыгардым да, мөгаен, у
+чебышев	çebışyov	5	çebışov	1	proposal in review	ru_RU чебышёв	sent_005267	17	Пафнутий Львович Чебышев - үзенең зур ачышлары белән бөтен дөн
+челлә	çellä	1	çollä	2	dictionary lead only	ru_RU чёл	sent_002094	102	кырда, Таллы буада җир җиләге җыюлар, челлә кызуында арыш серкә очырган кырлар бу
+челләләрдә	çellälärdä	1	çollälärdä	1	dictionary lead only	ru_RU чёл	sent_010238	75	урамлы авылны яшел төскә манып, җәйге челләләрдә тирә-якны күләгәсе белән саклап, кайн
+челнинка	çelninka	1	çolninka	1	dictionary lead only	ru_RU чёлн	sent_002125	100	"еждуречье"" микрорайонын проектлаганда Челнинка һәм Мәләкәс елгалары кушылган җирдә А"
+челны	çelnı	1	çolnı	1	other finding on this form	ru_RU чёлны	sent_001539	198	пального образования город Набережные Челны»; — татар телендә: «Яр Чаллы шәһәре м
+чем	çem	1	çom	4	dictionary lead only	ru_RU чём	sent_000323	193	кшергәннән соң мондый нәтиҗәгә килә: «Чем дальше, тем более летописи начинают с
+черемуха	çeremuxa	3	çeryomuxa	1	proposal in review	ru_RU черёмуха	sent_002092	254	23 нче тоташу ноктасыннан алып 3,8 км Черемуха инеше агымы буенча аска таба 24 нче т
+черная	çernaya	1	çornaya	1	proposal in review	ru_RU чёрная	sent_004682	89	«Повести временных лет» елъязмасын — «Черная легенда» дип атаса, аның фикерен куәт
+черталарында	çertalarında	1	çortalarında	1	proposal in review	ru_RU чёрта	sent_019136	55	әк Комитет тактикасы, - ул үзенең төп черталарында Циммервальд суллары тактикасына туры 
+чертежлар	çertejlar	4	çertyojlar	1	proposal in review	ru_RU чертёж	sent_003917	296	дерү өчен, инженерлык исәп-хисаплары, чертежлар хәзерләргә һәм А. Свинарский ясаган җ
+чертежлардан	çertejlardan	4	çertyojlardan	1	proposal in review	ru_RU чертёж	sent_011448	165	о технологиясенә булмаудан, расланган чертежлардан үз белдегең белән читкә чыгудан һәм а
+чертежларның	çertejlarnıñ	4	çertyojlarnıñ	2	proposal in review	ru_RU чертёж	sent_007619	153	н контроль ясауны начар алып баралар, чертежларның төгәл үтәлүен күзәтмиләр, технология 
+чертежларын	çertejların	4	çertyojların	1	proposal in review	ru_RU чертёж	sent_007619	221	әтмиләр, технология документларын һәм чертежларын раслау кебек шундый гаять җаваплы эшн
+чертежларына	çertejlarına	4	çertyojlarına	1	proposal in review	ru_RU чертёж	sent_002804	301	гән әйберләрнең конструкцияләренә һәм чертежларына үзгәрешләр кертүләрен тыярга тиешләр.
+чертежлы	çertejlı	4	çertyojlı	1	proposal in review	ru_RU чертёж	sent_013091	249	рның) урнашуын ачыклау өчен, башкарма чертежлы вәкилне җибәрергә һәм эш ысулын һәм с
+чертово	çertovo	1	çortovo	3	proposal in review	ru_RU чёртово	sent_016035	72	ципаль районы Белкино авыл җирлегенең Чертово торак пунктында 2019 елның 28 ноябрен
+чесе	çese	1	çose	1	dictionary lead only	ru_RU чёсе	sent_006040	134	ма булып мәйданга килде, ә аның җитәк-чесе яшь Әмирхан большевистик позициягә ба
+четверти	çetverti	4	çetvyorti	1	dictionary lead only	ru_RU четвёрт	sent_005532	259	атурного языка начиная с ХШ до первой четверти ХХ вв. не было...»
+четинга	çetinğa	1	çotinğa	1	dictionary lead only	ru_RU чёт	sent_008855	77	ерткән остазым доктор Чулпан Зарипова-Четинга, тәрҗемә мәсьәләсендә туган кыенлыкла
+чечетка	çeçyotka	3	çeçotka	2	proposal in review	ru_RU чечётка	sent_004684	104	 исәптән Джаз-модерн, акрогимнастика, чечетка, хип-хоп/фанк, ирекле стильдә (бию ст
+чинендә	çinendä	3	çinyondä	1	dictionary lead only	ru_RU чинён	sent_014464	259	ерациясенең башка субъектының класслы чинендә, муниципаль хезмәтнең квалификация ра
+шахтер	şaxter	4	şaxtyor	2	proposal in review	dotted corpus form / ru_RU шахтёр	sent_004814	194	ан барлык хуҗалык җитәкчеләрен җыеп: “Шахтер”да яңа комплекс буш торырга тиеш түге
+шахтерлар	şaxterlar	4	şaxtyorlar	3	proposal in review	dotted corpus form / ru_RU шахтёр	sent_001848	45	 янында ул Донга таба борылды, шуннан шахтерлар станицалары яныннан үтеп Ростовка бар
+шахтерларның	şaxterlarnıñ	4	şaxtyorlarnıñ	1	proposal in review	dotted corpus stem шахтёрлар / dotted corpus stem шахтёр / ru_RU шахтёр	sent_007846	246	 инде башларын хәмергә салган вакытлы шахтерларның мәгънәсез шаярулары аркасында җимерел
+шахтерлары	şaxterları	4	şaxtyorları	3	proposal in review	dotted corpus stem шахтёрлар / dotted corpus stem шахтёр / ru_RU шахтёр	sent_000407	66	төзүчеләре, Украина металлурглары һәм шахтерлары, Башкортстан нефтьчеләре, Урал төзүче
+шахтерларыннан	şaxterlarınnan	4	şaxtyorlarınnan	1	proposal in review	dotted corpus stem шахтёрлар / dotted corpus stem шахтёр / ru_RU шахтёр	sent_010809	127	мчесе иптәш Ворошилов булды, ул донец шахтерларыннан, металлистларыннан һәм казак ярлылары
+шелгәне	şelgäne	1	şolgäne	1	dictionary lead only	ru_RU шёл	sent_013777	304	сә дә, бу эшкә бер вакытка кадәр кере-шелгәне юк иде.
+шеллинең	şellineñ	1	şollineñ	1	dictionary lead only	ru_RU шёл	sent_003560	157	""", де-Костерның „Тиль Үленшпигель “е, Шеллинең „Азат ителгән Прометей"" исемле әсәрен"
+шелта	şelta	1	şolta	1	dictionary lead only	ru_RU шёл	sent_020444	247	ергә сүз бирүен исәпкә алып, аңа каты шелта бирү белән чиклонерга.
+шелтә	şeltä	1	şoltä	21	dictionary lead only	ru_RU шёл	sent_001027	213	яче бу тәртипсезлекне күреп балаларга шелтә белдерә, ләкин тәрбияченең бурычы бу 
+шелтәле	şeltäle	1	şoltäle	1	dictionary lead only	ru_RU шёл	sent_001751	168	па утының менә сүнәм, менә сүнәм дип, шелтәле бәргәләнүе, этләрнең колакларын кош к
+шелтәлиләр	şeltälilär	1	şoltälilär	1	dictionary lead only	ru_RU шёл	sent_008722	137	га алып бармауда, бәлки кирегә китүдә шелтәлиләр икән, аларның шелтәләүләре көлке: ала
+шелтәләр	şeltälär	1	şoltälär	2	dictionary lead only	ru_RU шёл	sent_008679	135	Киев администрациясе исеменә икейөзле шелтәләр юнәлдереп, газета начар өртелгән риял
+шелтәләргә	şeltälärgä	1	şoltälärgä	1	dictionary lead only	ru_RU шёл	sent_005424	15	— Дусларыгызны шелтәләргә ашыкмагыз, туганнарыгыз вә кардәшләре
+шелтәләре	şeltäläre	1	şoltäläre	2	dictionary lead only	ru_RU шёл	sent_017529	104	ләү (исәп-хисап) үзгәрешләренә карата шелтәләре булган очракта, планлы сметалы күрсәт
+шлемин	şlemin	2	şlyomin	1	dictionary lead only	ru_RU шлём	sent_009602	165	шәһәрен яулап алган генерал-лейтенант ШЛЕМИН, генерал-лейтенант ГАГЕН, генерал-лей
+шлемын	şlemın	2	şlyomın	1	dictionary lead only	ru_RU шлём	sent_003651	156	 чистарткан, ә башындагы зур йолдызлы шлемын әз генә кырын салып кигән, нечкәрәк к
+шофер	şofer	3	şofyor	7	proposal in review	dotted corpus form / ru_RU шофёр	sent_000358	321	дусник куя, тыңлап карый, рецепт яза, шофер машина йөртә, юл кагыйдәләрен төгәл ү
+шоферга	şoferğa	3	şofyorğa	1	proposal in review	dotted corpus stem шофёр / ru_RU шофёр	sent_007920	61	ракторчыга һәм бункердан ашлык ташучы шоферга, әгәр ул эштә тоткарлык тудырмаса, хе
+шоферлар	şoferlar	3	şofyorlar	5	proposal in review	dotted corpus stem шофёр / ru_RU шофёр	sent_000416	157	учылар, парашютчылар, мотоциклистлар, шоферлар, радистлар, телефонистлар, сигналчыла
+шоферларга	şoferlarğa	3	şofyorlarğa	1	proposal in review	dotted corpus stem шофёр / ru_RU шофёр	sent_002931	177	шкан колхозчыларга, механизаторларга, шоферларга көнлек нормадан тыш салынган һәр тонн
+шоферы	şoferı	3	şofyorı	2	proposal in review	ru_RU шофёры	sent_005472	160	кретары Закиров, Бөгелмә автохуҗалыгы шоферы Жаринов, Минзәлә районының „Урожайный
+электромонтерлар	elektromonterlar	11	elektromontyorlar	2	proposal in review	ru_RU электромонтёр	sent_001844	188	испетчерлар, электриклар, слесарьлар, электромонтерлар, машинистлар һ.б. эшли, алар йортыбыз
+электромонтеры	elektromonterı	11	elektromontyorı	1	proposal in review	ru_RU электромонтёры	sent_012986	272	өзекләндерү һәм аларга хезмәт күрсәтү электромонтеры Низамов Фаил Ирек улы “Өч миллиард то

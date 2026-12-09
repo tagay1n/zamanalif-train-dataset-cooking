@@ -1,0 +1,473 @@
+source_base	original_base_reading	decision
+COVID	COVID	Already illustrated in card
+FIFA	FIFA	Already illustrated in card
+FISU	FISU	Already illustrated in card
+GSM	GSM	Already illustrated in card
+ISBN	ISBN	Already illustrated in card
+SMS	SMS	Already illustrated in card
+ААЖ	AAJ	Already illustrated in card
+ААҖ	AAC	Already illustrated in card
+АГНКС	AGNKS	Already illustrated in card
+АГРС	AGRS	Already illustrated in card
+АЖ	AJ	Already illustrated in card
+АЗС	AZS	Already illustrated in card
+АИС	AİS	Already illustrated in card
+АК	AQ	Exclude ordinary word or false boundary
+АКШ	AQŞ	Already illustrated in card
+АН	AN	Exclude ordinary word or false boundary
+АО	AO	Already illustrated in card
+АПК	APK	Already illustrated in card
+АСОП	ASOP	Already illustrated in card
+АССР	ASSR	Already illustrated in card
+АТИ	ATİ	Already illustrated in card
+АТК	ATK	Already illustrated in card
+АХК	AXK	Already illustrated in card
+АЭС	AES	Already illustrated in card
+АҖ	AC	Already illustrated in card
+БАМ	BAM	Already illustrated in card
+БАССР	BASSR	Already illustrated in card
+БГ	BG	Already illustrated in card
+БГТО	BGTO	Already illustrated in card
+БДБ	BDB	Already illustrated in card
+БДИ	BDİ	Already illustrated in card
+БИҮ	BİÜ	Already illustrated in card
+БККШӘ	BKKŞÄ	Already illustrated in card
+БМО	BMO	Already illustrated in card
+БРИКС	BRİKS	Already illustrated in card
+БРТ	BRT	Already illustrated in card
+БСЭ	BSE	Already illustrated in card
+БТИ	BTİ	Already illustrated in card
+БТК	BTK	Already illustrated in card
+ВАМИН	VAMIN	Already illustrated in card
+ВДГО	VDGO	Already illustrated in card
+ВДНХ	VDNX	Already illustrated in card
+ВИЧ	VİÇ	Already illustrated in card
+ВКГП	VKGP	Already illustrated in card
+ВКП	VKP	Already illustrated in card
+ВЛКСМ	VLKSM	Already illustrated in card
+ВНИИДАД	VNIIDAD	Already illustrated in card
+ВРП	VRP	Already illustrated in card
+ВУЗ	VUZ	Lexicalized abbreviation
+ВЦИК	VTSİK	Already illustrated in card
+ВЦСПС	VTSSPS	Already illustrated in card
+ВЧК	VÇK	Already illustrated in card
+ГАЖ	GAJ	Already illustrated in card
+ГАУЗ	GAUZ	Already illustrated in card
+ГАҖ	ĞAC	Already illustrated in card
+ГДР	GDR	Already illustrated in card
+ГИС	GİS	Already illustrated in card
+ГИСОГД	GİSOGD	Already illustrated in card
+ГИХЛ	GİXL	Already illustrated in card
+ГКБК	GKBK	Already illustrated in card
+ГКК	GKQ	Already illustrated in card
+ГКС	GKS	Already illustrated in card
+ГКУ	GKU	Already illustrated in card
+ГНД	GND	Already illustrated in card
+ГОЗНАК	GOZNAK	Already illustrated in card
+ГОСТ	GOST	Already illustrated in card
+ГОЧС	GOÇS	Already illustrated in card
+ГОЭЛРО	GOELRO	Already illustrated in card
+ГРКЦ	GRKTS	Already illustrated in card
+ГРП	GRP	Already illustrated in card
+ГРПШ	GRPŞ	Already illustrated in card
+ГРЭС	GRES	Already illustrated in card
+ГСМ	GSM	Already illustrated in card
+ГТИ	GTİ	Already illustrated in card
+ГТО	GTO	Already illustrated in card
+ГТРК	GTRK	Already illustrated in card
+ГТС	GTS	Already illustrated in card
+ГТХК	ĞTXK	Base already illustrated inside a longer form
+ГТХМ	ĞTXM	Already illustrated in card
+ГУЛАГ	GULAG	Already illustrated in card
+ГУМ	GUM	Already illustrated in card
+ГХАТ	GXAT	Already illustrated in card
+ГЭС	GES	Already illustrated in card
+Гкал	Gkal	Already illustrated in card
+Главк	Glavk	Lexicalized abbreviation
+Гц	Gs	Already illustrated in card
+ДАИ	DAİ	Institution or identifier
+ДАССО	DASSO	Already illustrated in card
+ДАССУ	DASSU	Already illustrated in card
+ДАСУ	DASU	Already illustrated in card
+ДАУ	DAU	Already illustrated in card
+ДАУЗ	DAUZ	Already illustrated in card
+ДБУ	DBU	Already illustrated in card
+ДЗОТ	DZOT	Lexicalized abbreviation
+ДК	DK	Already illustrated in card
+ДНД	DND	Already illustrated in card
+ДНК	DNK	Already illustrated in card
+ДНТ	DNT	Already illustrated in card
+ДОСААФ	DOSAAF	Already illustrated in card
+ДОСАРМ	DOSARM	Already illustrated in card
+ДОТ	DOT	Already illustrated in card
+ДОУ	DOU	Already illustrated in card
+ДПО	DPO	Already illustrated in card
+ДРСУ	DRSU	Already illustrated in card
+ДТИ	DTİ	Already illustrated in card
+ДТК	DTK	Already illustrated in card
+ДЮСШ	DYUSŞ	Already illustrated in card
+ЕГИС	EGIS	Already illustrated in card
+ЕГИССО	EGISSO	Already illustrated in card
+ЕГРИП	EGRIP	Already illustrated in card
+ЕГРН	EGRN	Already illustrated in card
+ЕГРП	EGRP	Already illustrated in card
+ЕГРЮЛ	EGRUL	Already illustrated in card
+ЕДВ	YIDV	Already illustrated in card
+ЕДДС	EDDS	Already illustrated in card
+ЕДДС	YIDDS	Already illustrated in card
+ЕМСД	EMSD	Already illustrated in card
+ЕМСД	YIMSD	Already illustrated in card
+ЕПГУ	EPGU	Already illustrated in card
+ЕС	YIS	Already illustrated in card
+ЕСИА	ESİA	Already illustrated in card
+ЕСИА	YESİA	Already illustrated in card
+ЕЭС	YEES	Already illustrated in card
+ЕлАЗ	ElAZ	Already illustrated in card
+ЖК	JK	Already illustrated in card
+ЖЧЖ	JÇJ	Already illustrated in card
+ЗАГС	ZAGS	Lexicalized abbreviation
+ЗОУИТ	ZOUİT	Already illustrated in card
+ИВЛ	İVL	Already illustrated in card
+ИВФ	İVF	Already illustrated in card
+ИККИ	İKKİ	Already illustrated in card
+ИКТ	İKT	Already illustrated in card
+ИМБТ	İMBT	Already illustrated in card
+ИНН	İNN	Already illustrated in card
+ИТАР	İTAR	Already illustrated in card
+ИТИС	İTİS	Already illustrated in card
+ИТК	İTK	Already illustrated in card
+ИЭУП	İEUP	Already illustrated in card
+ИЮПАК	İYUPAK	Already illustrated in card
+КАИ	KAİ	Already illustrated in card
+КАИ	QAI	Already illustrated in card
+КАИ	QAİ	Already illustrated in card
+КАМАЗ	KAMAZ	Already illustrated in card
+КАПО	KAPO	Already illustrated in card
+КВЖД	KVJD	Already illustrated in card
+КВЗ	KVZ	Already illustrated in card
+КВН	KVN	Already illustrated in card
+КГБ	KGB	Already illustrated in card
+КГМИ	KGMİ	Already illustrated in card
+КГМУ	KGMU	Already illustrated in card
+КДАТУ	QDATU	Already illustrated in card
+КДМУ	QDMU	Already illustrated in card
+КДН	KDN	Already illustrated in card
+КДПИ	KDPİ	Already illustrated in card
+КДПУ	QDPU	Already illustrated in card
+КДТУ	QDTU	Already illustrated in card
+КДУ	QDU	Already illustrated in card
+КДЭУ	KDEU	Already illustrated in card
+КИМ	KİM	Already illustrated in card
+КИУ	KİU	Already illustrated in card
+КИЭП	KIEP	Already illustrated in card
+КИЭП	KİEP	Already illustrated in card
+ККК	KKK	Already illustrated in card
+ККК	QKQ	Already illustrated in card
+ККП	QKP	Already illustrated in card
+КМПО	KMPO	Already illustrated in card
+КНД	KND	Already illustrated in card
+КНИАТ	KNİAT	Institution or identifier
+КНИТУ	KNİTU	Already illustrated in card
+КНС	KNS	Already illustrated in card
+КОЛХОЗ	KOLXOZ	Lexicalized abbreviation
+КОМСОМОЛ	KOMSOMOL	Lexicalized abbreviation
+КОСГУ	KOSGU	Already illustrated in card
+КП	KP	Already illustrated in card
+КПО	KPO	Already illustrated in card
+КПП	KPP	Already illustrated in card
+КПРФ	KPRF	Already illustrated in card
+КПСС	KPSS	Already illustrated in card
+КПСС	QPSS	Already illustrated in card
+КРАЗ	KRAZ	Institution or identifier
+КСХИ	KSXİ	Already illustrated in card
+КУТВ	KUTV	Already illustrated in card
+КУУГ	KUUĞ	Already illustrated in card
+КФУ	KFU	Already illustrated in card
+КФУ	QFU	Already illustrated in card
+КФХ	KFX	Already illustrated in card
+КФЭИ	KFEİ	Already illustrated in card
+КФҮ	KFÜ	Already illustrated in card
+КХДР	KXDR	Institution or identifier
+КХЛ	KXL	Already illustrated in card
+КХР	QXR	Already illustrated in card
+КХТИ	KXTİ	Already illustrated in card
+КЦСР	KTSSR	Already illustrated in card
+КамАЗ	KamAZ	Already illustrated in card
+КамгэсЗЯБ	KamgesZYAB	Already illustrated in card
+КоАП	KoAP	Already illustrated in card
+Колхоз	Kolxoz	Lexicalized abbreviation
+Комсомол	Komsomol	Lexicalized abbreviation
+КҖП	KCP	Already illustrated in card
+ЛДПР	LDPR	Already illustrated in card
+ЛКСМ	LKSM	Already illustrated in card
+ЛПУ	LPU	Already illustrated in card
+ЛЭП	LEP	Already illustrated in card
+МАУ	MAU	Already illustrated in card
+МББУ	MBBU	Already illustrated in card
+МБГББУ	MBĞBBU	Already illustrated in card
+МБДОУ	MBDOU	Already illustrated in card
+МБМБУ	MBMBU	Already illustrated in card
+МБОУ	MBOU	Already illustrated in card
+МБУ	MBU	Already illustrated in card
+МДУ	MDU	Already illustrated in card
+МКД	MKD	Already illustrated in card
+МКУ	MKU	Already illustrated in card
+ММЧ	MMÇ	Already illustrated in card
+МПВО	MPVO	Already illustrated in card
+МРТ	MRT	Already illustrated in card
+МСП	MSP	Already illustrated in card
+МТЗ	MTZ	Already illustrated in card
+МТС	MTS	Already illustrated in card
+МУП	MUP	Already illustrated in card
+МФЦ	MFTS	Already illustrated in card
+МХО	MXO	Already illustrated in card
+МЧС	MÇS	Already illustrated in card
+Мед	Med	Printed shortening
+НАТО	NATO	Already illustrated in card
+НГДУ	NGDU	Already illustrated in card
+НДС	NDS	Already illustrated in card
+НДФЛ	NDFL	Already illustrated in card
+НКВД	NKVD	Already illustrated in card
+НКО	NKO	Already illustrated in card
+НПО	NPO	Already illustrated in card
+НПП	NPP	Already illustrated in card
+НТЦ	NTTS	Already illustrated in card
+НЭП	NEP	Lexicalized abbreviation
+Нарком	Narkom	Lexicalized abbreviation
+ОАО	OAO	Already illustrated in card
+ОБЖ	OBJ	Already illustrated in card
+ОВОС	OVOS	Already illustrated in card
+ОГИЗ	OGİZ	Already illustrated in card
+ОГПУ	OGPU	Already illustrated in card
+ОГРН	OGRN	Already illustrated in card
+ОГЭ	OGE	Already illustrated in card
+ОКБ	OKB	Already illustrated in card
+ОКПО	OKPO	Already illustrated in card
+ОКУД	OKUD	Already illustrated in card
+ОМС	OMS	Already illustrated in card
+ОМСУ	OMSU	Already illustrated in card
+ООО	OOO	Already illustrated in card
+Обком	Obkom	Lexicalized abbreviation
+ПАСЕ	PASE	Already illustrated in card
+ПВО	PVO	Already illustrated in card
+ПЖКХ	PJKX	Already illustrated in card
+ПНД	PND	Already illustrated in card
+ПСЧ	PSÇ	Already illustrated in card
+ПТС	PTS	Already illustrated in card
+ПТУ	PTU	Already illustrated in card
+ПЭК	PEK	Already illustrated in card
+Партком	Partkom	Lexicalized abbreviation
+Профсоюз	Profsoyuz	Lexicalized abbreviation
+РАН	RAN	Already illustrated in card
+РАПП	RAPP	Already illustrated in card
+РВП	RVP	Already illustrated in card
+РГНФ	RGNF	Already illustrated in card
+РЖД	RJD	Already illustrated in card
+РИИ	Rİİ	Already illustrated in card
+РИУ	RİU	Already illustrated in card
+РКИ	RKİ	Already illustrated in card
+РККА	RKKA	Already illustrated in card
+РКП	RKP	Already illustrated in card
+РКСМ	RKSM	Already illustrated in card
+РЛКСМ	RLKSM	Already illustrated in card
+РНКА	RNKA	Already illustrated in card
+РОНО	RONO	Already illustrated in card
+РПГУ	RPGU	Already illustrated in card
+РСДРП	RSDRP	Already illustrated in card
+РСФСР	RSFSR	Already illustrated in card
+РСЧС	RSÇS	Already illustrated in card
+РТ	RT	Already illustrated in card
+РТС	RTS	Already illustrated in card
+РУУГ	RUUĞ	Already illustrated in card
+РУЭС	RUES	Already illustrated in card
+РФ	RF	Already illustrated in card
+РФА	RFA	Already illustrated in card
+РФПП	RFPP	Already illustrated in card
+РЦ	RS	Already illustrated in card
+Райком	Raykom	Lexicalized abbreviation
+Ред	Red	Printed shortening with source punctuation
+СБЕР	SBER	Already illustrated in card
+СВО	SVO	Institution or identifier
+СДК	SDK	Already illustrated in card
+СЗЗ	SZZ	Already illustrated in card
+СИЗ	SİZ	Already illustrated in card
+СКБ	SKB	Already illustrated in card
+СМИ	SMİ	Already illustrated in card
+СМС	SMS	Already illustrated in card
+СНГ	SNG	Already illustrated in card
+СНИЛС	SNİLS	Already illustrated in card
+СНК	SNK	Already illustrated in card
+СНТ	SNT	Already illustrated in card
+СНиП	SNiP	Already illustrated in card
+СОУТ	SOUT	Already illustrated in card
+СПИД	SPİD	Already illustrated in card
+ССР	SSR	Already illustrated in card
+СССР	SSSR	Already illustrated in card
+СТО	STO	Already illustrated in card
+СТФА	STFA	Already illustrated in card
+СХТЗ	SXTZ	Already illustrated in card
+СЮКБО	SYKBO	Base already illustrated inside a longer form
+Сбц	Sbs	Already illustrated in card
+Сельпо	Selʼpo	Lexicalized abbreviation
+Совхоз	Sovxoz	Lexicalized abbreviation
+ТАИФ	TAIF	Already illustrated in card
+ТАИФ	TAİF	Already illustrated in card
+ТАКШ	TAQŞ	Already illustrated in card
+ТАНЕКО	TANEKO	Already illustrated in card
+ТАСС	TASS	Already illustrated in card
+ТАССР	TASSR	Already illustrated in card
+ТБО	TBO	Already illustrated in card
+ТБУУГ	TBUUĞ	Already illustrated in card
+ТВ	TV	Already illustrated in card
+ТДГПУ	TDGPU	Already illustrated in card
+ТДИ	TDİ	Already illustrated in card
+ТИСБИ	TİSBİ	Already illustrated in card
+ТИҮ	TİÜ	Already illustrated in card
+ТК	TK	Already illustrated in card
+ТКО	TKO	Already illustrated in card
+ТКХ	TKX	Already illustrated in card
+ТНВ	TNV	Already illustrated in card
+ТР	TR	Already illustrated in card
+ТРЗ	TRZ	Already illustrated in card
+ТРЯИФ	TRYİF	Already illustrated in card
+ТСЖ	TSJ	Already illustrated in card
+ТСЧС	TSÇS	Already illustrated in card
+ТФА	TFA	Already illustrated in card
+ТЭС	TES	Already illustrated in card
+ТЭЦ	TETS	Already illustrated in card
+ТЯГ	TYĞ	Already illustrated in card
+ТатЦИК	TatTSİK	Already illustrated in card
+ТӘҺСИ	TÄHSİ	Already illustrated in card
+УССР	USSR	Already illustrated in card
+УУГ	UUĞ	Already illustrated in card
+УФК	UFK	Already illustrated in card
+ФА	FA	Already illustrated in card
+ФАДН	FADN	Already illustrated in card
+ФАП	FAP	Already illustrated in card
+ФГКУ	FGKU	Already illustrated in card
+ФГОС	FGOS	Already illustrated in card
+ФДБУ	FDBU	Already illustrated in card
+ФДКУ	FDKU	Already illustrated in card
+ФДУП	FDUP	Already illustrated in card
+ФЗ	FZ	Already illustrated in card
+ФЗО	FZO	Already illustrated in card
+ФЗУ	FZU	Already illustrated in card
+ФЗӨ	FZÖ	Already illustrated in card
+ФИНА	FİNA	Already illustrated in card
+ФИО	FİO	Already illustrated in card
+ФИФА	FİFA	Already illustrated in card
+ФК	FK	Already illustrated in card
+ФКЗ	FKZ	Already illustrated in card
+ФКУ	FKU	Already illustrated in card
+ФМС	FMS	Already illustrated in card
+ФРГ	FRG	Already illustrated in card
+Ц20	Ts20	Already illustrated in card
+ЦАГИ	TSAGİ	Already illustrated in card
+ЦВР	TSVR	Already illustrated in card
+ЦК	TSK	Already illustrated in card
+ЦКС	TSKS	Already illustrated in card
+ЦНИИгеолнеруд	TSNİİgeolnerud	Already illustrated in card
+ЦОД	TSOD	Already illustrated in card
+ЦРБ	TSRB	Already illustrated in card
+ЦСКА	TSSKA	Already illustrated in card
+ЦСУ	TSSU	Already illustrated in card
+ЧС	ÇS	Already illustrated in card
+ЧТЗ	ÇTZ	Already illustrated in card
+ШОС	ŞOS	Already illustrated in card
+ШУУГ	ŞUUĞ	Already illustrated in card
+ЭВМ	EVM	Already illustrated in card
+ЭКОСОС	EKOSOS	Already illustrated in card
+ЭСС	ESS	Institution or identifier
+ЭЭМ	EEM	Already illustrated in card
+ЭЯСС	EYSS	Already illustrated in card
+ЮВЛ	YVL	Base already illustrated inside a longer form
+ЮЙК	YYQ	Already illustrated in card
+ЮНЕСКО	UNESCO	Already illustrated in card
+ЮХИДИ	YUXİDİ	Already illustrated in card
+ЯАЖ	YAAJ	Already illustrated in card
+ЯАҖ	YAAC	Already illustrated in card
+ЯАҖ	YAC	Already illustrated in card
+ЯККШӘ	YKQŞÄ	Already illustrated in card
+ЯКТИК	YQTİK	Base already illustrated inside a longer form
+ЯҮМР	YÜMR	Already illustrated in card
+а/ю	a/y	Already illustrated in card
+акад	akad	Use the attested punctuated form or longer component
+акад.	akad.	Punctuated short form
+б. э.	b. e.	Punctuated short form
+б.э.к.	b.e.k.	Punctuated short form
+военком	voyenkom	Lexicalized abbreviation
+военкомат	voyenkomat	Lexicalized abbreviation
+вуз	vuz	Lexicalized abbreviation
+г.с.	ğ.s.	Already illustrated in card
+главк	glavk	Lexicalized abbreviation
+дзот	dzot	Lexicalized abbreviation
+доц	dots	Use the attested punctuated form or longer component
+доц.	dots.	Punctuated short form
+завхоз	zavxoz	Lexicalized abbreviation
+загс	zags	Lexicalized abbreviation
+исполком	ispolkom	Lexicalized abbreviation
+кВ	kV	Already illustrated in card
+кВт	kVt	Already illustrated in card
+кДж	kDj	Already illustrated in card
+кДж	kJ	Already illustrated in card
+кг	kg	Already illustrated in card
+км	km	Already illustrated in card
+колхоз	kolxoz	Lexicalized abbreviation
+комбриг	kombrig	Lexicalized abbreviation
+комсомол	komsomol	Lexicalized abbreviation
+м²	m²	Already illustrated in card
+мед	med	Printed shortening
+мкЗв	mkZv	Already illustrated in card
+мкТл	mkTl	Already illustrated in card
+млн	mln	Already illustrated in card
+млрд	mlrd	Already illustrated in card
+мм	mm	Already illustrated in card
+нарком	narkom	Lexicalized abbreviation
+наркомат	narkomat	Lexicalized abbreviation
+нэп	nep	Lexicalized abbreviation
+обком	obkom	Lexicalized abbreviation
+обл	obl	Printed shortening
+партком	partkom	Lexicalized abbreviation
+парторг	partorg	Lexicalized abbreviation
+пос	pos	Use the attested punctuated form or longer component
+пос.	pos.	Punctuated short form
+проф	prof	Use the attested punctuated form or longer component
+проф.	prof.	Punctuated short form
+профсоюз	profsoyuz	Lexicalized abbreviation
+райком	raykom	Lexicalized abbreviation
+ред	red	Use the attested punctuated form or longer component
+ред.	red.	Punctuated short form
+с. г. в.	s. ğ. w.	Already illustrated in card
+с.г.в.	s.ğ.w.	Already illustrated in card
+с.г.в.с.	s.ğ.w.s.	Already illustrated in card
+с.г.с.	s.ğ.s.	Already illustrated in card
+с.г.у.с.	s.ğ.w.s.	Already illustrated in card
+сагв	sağw	Use the attested punctuated form or longer component
+сагв.	sağw.	Already illustrated in card
+сгв	sğw	Already illustrated in card
+сельпо	selʼpo	Lexicalized abbreviation
+сельсовет	selʼsovet	Lexicalized abbreviation
+см	sm	Already illustrated in card
+совхоз	sovxoz	Lexicalized abbreviation
+т. п.	t. p.	Punctuated short form
+т.п.	t.p.	Punctuated short form
+табл	tabl	Use the attested punctuated form or longer component
+табл.	tabl.	Punctuated short form
+тех	tex	Exclude ordinary word or false boundary
+ц/б	s/b	Already illustrated in card
+экз	ekz	Use the attested punctuated form or longer component
+экз.	ekz.	Punctuated short form
+ю.к.к.	y.k.k.	Already illustrated in card
+ҖЧҖ	CÇC	Already illustrated in card
+ҮК	ÜK	Already illustrated in card
+ҮКК	ÜKK	Already illustrated in card
+ҮЯВ	ÜYV	Already illustrated in card
+һ. б	h. b	Punctuated short form
+һ. б.	h. b.	Punctuated short form
+һ. б. ш.	h. b. ş.	Punctuated short form
+һ.б	h.b	Punctuated short form
+һ.б.	h.b.	Punctuated short form
+һ.б. ш.	h.b. ş.	Punctuated short form
+һ.б.ш.	h.b.ş.	Punctuated short form
+һ. б.	h. b.	Punctuated short form
+һ.  б.	h.  b.	Punctuated short form

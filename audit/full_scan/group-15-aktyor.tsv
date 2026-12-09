@@ -1,0 +1,26 @@
+status	sentence_id	source_offset	source	current	proposal	context
+proposed	sent_000274	78	Актерлык	Akterlıq	Aktyorlıq	төзелгән иде: « Актерлык осталыгы, практик режиссура
+already correct	sent_000274	308	актер	aktyor	aktyor	маркетинг-технологияләр», «Курчак театрында актер һәм режиссер сәнгате»,
+proposed	sent_001000	153	актерлык	akterlıq	aktyorlıq	(чыгыш ясаучының хислелеге, актерлык осталыгы, вокал күнекмәләренә
+already correct	sent_001689	28	актер	aktyor	aktyor	Гәрчә финал мизансценасында актер тере шәҗәрә буйлап
+already correct	sent_001795	85	актерлар	aktyorlar	aktyorlar	көчле, талантлы, үзешчән актерлар плеядасын хасил итә,
+already correct	sent_002466	99	актерлар	aktyorlar	aktyorlar	карый иде, олы актерлар да, рольләр бүленешенә
+proposed	sent_003966	79	актеры	akterı	aktyorı	сеңелем Пермьдә театр актеры белгечлегенә укый, шуңа
+already correct	sent_004556	128	актерның	aktyornıñ	aktyornıñ	үзара бәйләнеп бара: актерның салынган иңбашлары, ярым
+proposed	sent_004690	85	актерларыбыз	akterlarıbız	aktyorlarıbız	башында затлы, зыялы актерларыбыз Галия апа-Хәким абыйларның
+already correct	sent_004887	300	актерлар	aktyorlar	aktyorlar	башкалар иң яхшы актерлар булып саналалар.
+already correct	sent_005124	211	актёрга	aktyorğa	aktyorğa	шигырен теләсә нинди актёрга караганда да яхшырак
+proposed	sent_005744	198	актеры	akterı	aktyorı	Гатинага, Камал театры актеры , Татарстанның атказанган
+proposed	sent_007710	165	актерлары	akterları	aktyorları	һәм танылган артистлары, актерлары , композиторлары, укытучылары,
+proposed	sent_011730	6	Актерлык	Akterlıq	Aktyorlıq	Алар “ Актерлык сәнгате һәм гамәли
+proposed	sent_013701	86	актерларның	akterlarnıñ	aktyorlarnıñ	бай дәртле ритм, актерларның хискә бирелеп уйнавы,
+already correct	sent_015214	230	актерлар	aktyorlar	aktyorlar	театр өчен, сез актерлар өчен зыян эшләргә
+proposed	sent_015903	140	актерлык	akterlıq	aktyorlıq	мәктәбе» терминын «Кариевның актерлык мәктәбе», «Кариевның режиссура
+proposed	sent_016026	296	актерлары	akterları	aktyorları	яки чит ил актерлары башкаруны аерып күрсәтә
+already correct	sent_018351	68	актёрлары	aktyorları	aktyorları	театрының әйдәп баручы актёрлары Россиянең атказанган, Татарстанның
+proposed	sent_019267	244	актерлары	akterları	aktyorları	театры спектакльләре һәм актерлары турында) яктырту буенча
+proposed	sent_020619	48	актеры	akterı	aktyorı	икенче бөек трагик актеры М. Әпсәләмов тарафыннан
+already correct	sent_021761	15	актер	aktyor	aktyor	Драматургияме, актер уены, сценография, музыкаль
+already correct	sent_026325	71	актёр	aktyor	aktyor	күренекле шагыйрь, публицист, актёр һәм җәмәгать эшлеклесе
+already correct	sent_027630	254	актёрлар	aktyorlar	aktyorlar	т., б. 225], актёрлар коллективы тарафыннан иҗат
+already correct	sent_027859	247	актерлар	aktyorlar	aktyorlar	— режиссер һәм актерлар турында иҗади-биографик белешмәләр

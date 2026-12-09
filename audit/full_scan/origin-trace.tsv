@@ -1,0 +1,820 @@
+id	offset	topic	source	current	proposal	whole_annotation_token	original_label	export_origin	authority	winning_stored_DSL	family_donor	stored_compound_derivation	branch_state	cause_evidence
+sent_000026	226	Russian -ые/-ое	выделенные	vıdelennıyı	vıdelennıye	выделенные	RL	RL	dictionary	vıdelennıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_000076	180	Russian -ые/-ое	Новые	Novıyı	Novıye	Новые	RL	RL	dictionary	novıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_000106	253	Russian -ые/-ое	золотые	zolotıyı	zolotıye	золотые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000146	133	е/я reading	Ярцева	Yärtseva	Yartseva	Ярцева	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000157	235	Russian -ые/-ое	белые	belıyı	belıye	белые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000174	75	Russian -ые/-ое	Народное	Narodnoyı	Narodnoye	Народное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000176	74	Origin / compound	демократиясенең	demoqratiäseneñ	demokratiäseneñ	социал-демократиясенең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000209	169	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000247	195	Russian -ые/-ое	Молодые	Molodıyı	Molodıye	Молодые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000263	143	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000320	232	Names	ЭЙЗЕНХАУЭРНЫ	EISENHOWERNI	EYZENXAUERNI	ЭЙЗЕНХАУЭРНЫ	RL	RL	dictionary	EISENHOWERNI			origin_dependent	Word-wide review supplied the spelling.
+sent_000433	19	Names	Яушевләр	Yawşevlär	Yauşevlär	Яушевләр	N	N	dictionary	yawşevlär			origin_independent	Word-wide review supplied the spelling.
+sent_000496	56	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_000529	49	Origin / compound	бактерияләрне	baqteriälärne	bakteriälärne	микроб-бактерияләрне	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000536	290	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	U	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_000536	315	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000560	138	Russian -ые/-ое	белогрудые	belogrudıyı	belogrudıye	белогрудые	RL	RL	dictionary	belogrudıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_000560	234	Russian -ые/-ое	бурное	burnoyı	burnoye	бурное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000607	226	Russian -ые/-ое	выделенные	vıdelennıyı	vıdelennıye	выделенные	RL	RL	dictionary	vıdelennıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_000701	34	Written vowels elsewhere	сәнгать	sänğät	sänğat	музыка-сәнгать	U	U	dictionary	muzıka-sänğät			origin_dependent	Word-wide review supplied the spelling.
+sent_000763	205	Russian -ые/-ое	МОЩЕНОЕ	MOŞÇENOYI	MOŞÇENOYE	МОЩЕНОЕ	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000763	230	Printed capital И	БАБИКОВА	BABIKOVA	BABİKOVA	БАБИКОВА	RL	RL	dictionary	BABIKOVA			origin_dependent	Word-wide review supplied the spelling.
+sent_000801	135	Russian -ые/-ое	Речное	Reçnoyı	Reçnoye	Речное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000827	29	Origin / compound	Словакиядән	Slowakiädän	Slovakiädän	Чех-Словакиядән	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000916	165	Russian -ые/-ое	самые	samıyı	samıye	самые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_000916	165	е/я reading	самые	samıyı	samıye	самые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001012	188	Names	Эйзенхауэр	Eisenhower	Eyzenxauer	Эйзенхауэр	U	RL	dictionary	eisenhower			origin_dependent	Word-wide review supplied the spelling.
+sent_001038	235	Tatar suffix consonant	бюрога	byuroga	byuroğa	бюрога	RL	RL	dictionary	byuroga			origin_dependent	Word-wide review supplied the spelling.
+sent_001047	93	Printed capital И	Ильеус	Ilyeus	İlyeus	Ильеус	U	U	dictionary	Ilyeus			origin_dependent	Word-wide review supplied the spelling.
+sent_001047	144	Printed capital И	Ильеус	Ilyeus	İlyeus	Ильеус	U	U	dictionary	Ilyeus			origin_dependent	Word-wide review supplied the spelling.
+sent_001087	164	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_001121	231	Russian -ые/-ое	Железобетонные	Jelezobetonnıyı	Jelezobetonnıye	Железобетонные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001128	225	Origin / compound	демократларның	demoqratlarnıñ	demokratlarnıñ	социал-демократларның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001244	204	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_001244	244	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_001264	211	Russian -ые/-ое	оные	onıyı	onıye	оные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001285	7	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_001289	205	Russian -ые/-ое	Старые	Starıyı	Starıye	Старые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001289	218	Russian -ые/-ое	Новые	Novıyı	Novıye	Новые	RL	RL	dictionary	novıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_001299	135	Tatar suffix consonant	июльга	iyülga	iyülğa	июльга	RL	RL	dictionary	iyülga			origin_dependent	Word-wide review supplied the spelling.
+sent_001303	123	Russian -ые/-ое	сложные	slojnıyı	slojnıye	сложные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001303	247	Russian -ые/-ое	бессоюзные	bessoyuznıyı	bessoyuznıye	бессоюзные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001359	135	Russian -ые/-ое	войсковые	voyskovıyı	voyskovıye	войсковые	RL	RL	dictionary	voyskovıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_001387	183	Printed capital И	ВЕЛИКА	VELIKA	VELİKA	ВЕЛИКА	U	U	dictionary	VELIKA			origin_dependent	Word-wide review supplied the spelling.
+sent_001387	244	Printed capital И	ВЕЛИКА	VELIKA	VELİKA	ВЕЛИКА	U	U	dictionary	VELIKA			origin_dependent	Word-wide review supplied the spelling.
+sent_001504	151	Russian -ые/-ое	народные	narodnıyı	narodnıye	народные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001518	157	Origin / compound	Словакиядә	Slowakiädä	Slovakiädä	Чех-Словакиядә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001539	187	Russian -ые/-ое	Набережные	Naberejnıyı	Naberejnıye	Набережные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001569	274	Tatar suffix consonant	интенсивлыгыннан	intensivlıgınnan	intensivlığınnan	интенсивлыгыннан	RL	RL	dictionary	intensivlıgınnan			origin_dependent	Word-wide review supplied the spelling.
+sent_001591	195	Tatar suffix consonant	счеттагы	sçettagı	sçettağı	счеттагы	RL	RL	dictionary	sçettagı			origin_dependent	Word-wide review supplied the spelling.
+sent_001629	267	Printed capital И	ЮКИ	YUKI	YUKİ	ЮКИ	U	U	dictionary	YUKI			origin_dependent	Word-wide review supplied the spelling.
+sent_001665	59	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_001670	278	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001722	273	Russian -ые/-ое	общедоступное	obşçedostupnoyı	obşçedostupnoye	общедоступное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001775	85	Origin / compound	марксизмның	marqsizmnıñ	marksizmnıñ	ленинизм-марксизмның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001807	148	Russian -ые/-ое	ВЫСОКОЕ	VISOKOYI	VISOKOYE	ВЫСОКОЕ	RL	RL	dictionary	vısokoyı			origin_dependent	Word-wide review supplied the spelling.
+sent_001832	72	Tatar suffix consonant	ачылгач	açılgaç	açılğaç	ачылгач	U	U	dictionary	açılgaç			origin_dependent	Word-wide review supplied the spelling.
+sent_001856	25	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_001862	134	Names	Яушевлар	Yawşevlar	Yauşevlar	Яушевлар	N	RL	dictionary	yawşevlar			origin_independent	Word-wide review supplied the spelling.
+sent_001892	145	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_001937	321	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001956	42	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_001956	166	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_001982	171	Russian -ые/-ое	придаточные	pridatoçnıyı	pridatoçnıye	придаточные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_001985	93	Written vowels elsewhere	сәгать	säğät	säğat	киловатт-сәгать	U	U	dictionary	kilovatt-säğät			origin_dependent	Word-wide review supplied the spelling.
+sent_001997	314	Russian -ые/-ое	взысканные	vzıskannıyı	vzıskannıye	взысканные	RL	RL	dictionary	vzıskannıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_002023	113	Tatar suffix consonant	министрлыгыннан	ministrlıgınnan	ministrlığınnan	министрлыгыннан	RL	RL	dictionary	ministrlıgınnan			origin_dependent	Word-wide review supplied the spelling.
+sent_002084	161	Printed capital И	УФКСИТ	UFKSIT	UFKSİT	УФКСИТ	RL	RL	dictionary	UFKSIT			origin_dependent	Word-wide review supplied the spelling.
+sent_002129	172	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_002144	139	Tatar suffix consonant	Орелга	Orelga	Orelğa	Орелга	RL	RL	dictionary	orelga			origin_dependent	Word-wide review supplied the spelling.
+sent_002191	172	Russian -ые/-ое	Старое	Staroyı	Staroye	Старое	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002194	146	Origin / compound	демократларының	demoqratlarınıñ	demokratlarınıñ	социал-демократларының	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002221	108	Russian -ые/-ое	Военные	Voyennıyı	Voyennıye	Военные	RL	RL	dictionary	voyennıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_002245	78	Russian -ые/-ое	зеленые	zelenıyı	zelenıye	зеленые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002257	38	Printed capital И	И	I	İ	В.И.	U	N	contextual	V.I			origin_dependent	Occurrence-specific review supplied the spelling.
+sent_002257	85	Russian -ые/-ое	литературное	literaturnoyı	literaturnoye	литературное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002257	132	Printed capital И	И	I	İ	В.И.	U	N	contextual	V.I			origin_dependent	Occurrence-specific review supplied the spelling.
+sent_002393	99	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_002462	20	Origin / compound	фабрикаларның	fabriqalarnıñ	fabrikalarnıñ	фабрикаларның-Большая	RL	RL	dictionary	fabriqalarnıñ-bolʼşaya			origin_dependent	Word-wide review supplied the spelling.
+sent_002471	18	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002538	121	Russian -ые/-ое	Безводное	Bezvodnoyı	Bezvodnoye	Безводное	RL	RL	dictionary	bezvodnoyı			origin_dependent	Word-wide review supplied the spelling.
+sent_002538	121	е/я reading	Безводное	Bezvodnoyı	Bezvodnoye	Безводное	RL	RL	dictionary	bezvodnoyı			origin_dependent	Word-wide review supplied the spelling.
+sent_002547	49	Russian -ые/-ое	расчетные	rasçetnıyı	rasçetnıye	расчетные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002547	149	Russian -ые/-ое	расчетные	rasçetnıyı	rasçetnıye	расчетные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002554	158	Russian -ые/-ое	озимые	ozimıyı	ozimıye	озимые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002568	99	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_002604	0	Tatar suffix consonant	Цехтагы	Sextagı	Sextağı	Цехтагы	RL	RL	dictionary	sextagı			origin_dependent	Word-wide review supplied the spelling.
+sent_002680	280	Dative of named person	Грызловка	Grızlovka	Grızlovqa	Грызловка	RL	RL	dictionary	grızlovka			origin_dependent	Word-wide review supplied the spelling.
+sent_002714	62	Origin / compound	фабрикаларның	fabriqalarnıñ	fabrikalarnıñ	завод-фабрикаларның	RL	RL	dictionary	zavod-fabriqalarnıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_002743	23	Names	Эйзенхауэр	Eisenhower	Eyzenxauer	Эйзенхауэр	RL	RL	dictionary	eisenhower			origin_dependent	Word-wide review supplied the spelling.
+sent_002783	59	Names	Яушев	Yawşev	Yauşev	Яушев	N	RL	dictionary	yawşev			origin_independent	Word-wide review supplied the spelling.
+sent_002812	185	Tatar suffix consonant	командалыгында	komandalıgında	komandalığında	командалыгында	RL	RL	dictionary	komandalıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_002874	60	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_002907	38	Origin / compound	демократиясендәге	demoqratiäsendäge	demokratiäsendäge	социал-демократиясендәге	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_002966	73	Origin / compound	диалог	dialoğ	dialog	диалог-аңлатмалар	U	U	dictionary	dialoğ-añlatmalar			origin_dependent	Word-wide review supplied the spelling.
+sent_003034	51	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_003067	14	Russian -ые/-ое	Честное	Çestnoyı	Çestnoye	Честное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003075	67	Russian -ые/-ое	союзные	soyuznıyı	soyuznıye	союзные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003143	91	Names	Эйзенхауэр	Eisenhower	Eyzenxauer	Эйзенхауэр	RL	RL	dictionary	eisenhower			origin_dependent	Word-wide review supplied the spelling.
+sent_003197	30	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_003197	272	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_003215	44	Names	Яушев	Yawşev	Yauşev	Яушев	RL	RL	dictionary	yawşev			origin_independent	Word-wide review supplied the spelling.
+sent_003215	197	Names	Яушевлардан	Yawşevlardan	Yauşevlardan	Яушевлардан	RL	RL	dictionary	yawşevlardan			origin_independent	Word-wide review supplied the spelling.
+sent_003252	250	Tatar suffix consonant	интенсивлыгына	intensivlıgına	intensivlığına	интенсивлыгына	RL	RL	dictionary	intensivlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_003294	93	Printed capital И	ПОВЕТКИН	POVETKIN	POVETKİN	ПОВЕТКИН	RL	RL	dictionary	POVETKIN			origin_dependent	Word-wide review supplied the spelling.
+sent_003377	60	Origin / compound	хореографик	xoreoğrafik	xoreografik	әдәби-хореографик	U	U	dictionary	ädäbi-xoreoğrafik			origin_dependent	Word-wide review supplied the spelling.
+sent_003385	42	Printed capital И	ГУЛЛИН	GULLIN	GULLİN	ГУЛЛИН	U	U	dictionary	GULLIN			origin_dependent	Word-wide review supplied the spelling.
+sent_003385	74	Printed capital И	ГУЛЛИН	GULLIN	GULLİN	ГУЛЛИН	U	U	dictionary	GULLIN			origin_dependent	Word-wide review supplied the spelling.
+sent_003385	230	Origin / compound	коммунистларның	qommunistlarnıñ	kommunistlarnıñ	улы-коммунистларның	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003415	194	Origin / compound	шовинистларының	şowinistlarınıñ	şovinistlarınıñ	социал-шовинистларының	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003415	238	Origin / compound	шовинистларының	şowinistlarınıñ	şovinistlarınıñ	социал-шовинистларының	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003419	211	Russian -ые/-ое	оные	onıyı	onıye	оные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003453	111	Names	Голль	Goll	Gollʼ	Голль	RL	RL	dictionary	goll			origin_dependent	Word-wide review supplied the spelling.
+sent_003492	357	Origin / compound	чыгыш	çıgış	çığış	чыгыш-презентацияләр	U	U	dictionary	çıgış-prezentatsiälär			origin_dependent	Word-wide review supplied the spelling.
+sent_003506	195	Russian -ые/-ое	Старые	Starıyı	Starıye	Старые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003553	233	Tatar suffix consonant	АССРга	ASSRga	ASSRğa	АССРга	RL	RL	dictionary	assrga			origin_dependent	Word-wide review supplied the spelling.
+sent_003578	260	Russian -ые/-ое	Безопасное	Bezopasnoyı	Bezopasnoye	Безопасное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003580	0	Printed capital И	КИЭПка	KIEPqa	KİEPqa	КИЭПка	RL	RL	dictionary	KIEPqa			origin_dependent	Word-wide review supplied the spelling.
+sent_003591	268	Names	Даниял	Daniyäl	Daniäl	Даниял	N	N	dictionary	daniyäl			origin_independent	Word-wide review supplied the spelling.
+sent_003705	156	Russian -ые/-ое	Рубежное	Rubejnoyı	Rubejnoye	Рубежное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003730	191	Origin / compound	караш	karaş	qaraş	караш-феодаль	U	U	dictionary	karaş-feodalʼ			origin_dependent	Word-wide review supplied the spelling.
+sent_003740	37	Names	Яушевлар	Yawşevlar	Yauşevlar	Яушевлар	N	RL	dictionary	yawşevlar			origin_independent	Word-wide review supplied the spelling.
+sent_003766	262	Russian -ые/-ое	личное	liçnoyı	liçnoye	личное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003830	268	Russian -ые/-ое	СТЕПНОЕ	STEPNOYI	STEPNOYE	СТЕПНОЕ	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_003854	79	Printed capital И	Ильмет	Ilʼmet	İlʼmet	Чепкас-Ильмет	U	U	dictionary	Çepkas-Ilʼmet			origin_dependent	Word-wide review supplied the spelling.
+sent_003854	79	Name origin	Ильмет	Ilʼmet	İlmet	Чепкас-Ильмет	U	U	dictionary	Çepkas-Ilʼmet			origin_dependent	Word-wide review supplied the spelling.
+sent_003854	187	Printed capital И	Ильмет	Ilʼmet	İlʼmet	Чепкас-Ильмет	U	U	dictionary	Çepkas-Ilʼmet			origin_dependent	Word-wide review supplied the spelling.
+sent_003854	187	Name origin	Ильмет	Ilʼmet	İlmet	Чепкас-Ильмет	U	U	dictionary	Çepkas-Ilʼmet			origin_dependent	Word-wide review supplied the spelling.
+sent_003854	235	Printed capital И	Ильмет	Ilʼmet	İlʼmet	Чепкас-Ильмет	U	U	dictionary	Çepkas-Ilʼmet			origin_dependent	Word-wide review supplied the spelling.
+sent_003854	235	Name origin	Ильмет	Ilʼmet	İlmet	Чепкас-Ильмет	U	U	dictionary	Çepkas-Ilʼmet			origin_dependent	Word-wide review supplied the spelling.
+sent_003908	235	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_003937	171	Names	Яушев	Yawşev	Yauşev	Яушев	U	RL	dictionary	yawşev			origin_independent	Word-wide review supplied the spelling.
+sent_003961	191	Printed capital И	БИО	BIO	BİO	БИО-ЯМР	RL	RL	dictionary	BIO-YMR			origin_independent	Word-wide review supplied the spelling.
+sent_003974	98	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_003974	219	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_003988	264	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_004048	15	Origin / compound	конкурсантка	qonqursantqa	konkursantqa	конкурсантка	N	N	contextual	qonqursantqa			origin_dependent	Occurrence-specific review supplied the spelling.
+sent_004107	221	Russian -ые/-ое	Болотные	Bolotnıyı	Bolotnıye	Болотные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_004261	176	Tatar suffix consonant	эрага	eraga	erağa	эрага	RL	RL	dictionary	eraga			origin_dependent	Word-wide review supplied the spelling.
+sent_004322	81	Names	Яушевларның	Yawşevlarnıñ	Yauşevlarnıñ	Яушевларның	N	N	dictionary	yawşevlarnıñ			origin_independent	Word-wide review supplied the spelling.
+sent_004330	43	Russian -ые/-ое	боевое	boyevoyı	boyevoye	боевое	RL	RL	dictionary	boyevoyı			origin_dependent	Word-wide review supplied the spelling.
+sent_004343	158	е/я reading	Ерыклы	Yerıqlı	Yırıqlı	Сидулово-Ерыклы	U	U	dictionary	sidulovo-yerıqlı			origin_dependent	Word-wide review supplied the spelling.
+sent_004471	197	Russian -ые/-ое	захороненные	zaxoronennıyı	zaxoronennıye	захороненные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_004481	228	Origin / compound	уку	uku	uqu	уку-консультация	U	U	dictionary	uku-konsulʼtatsiä			origin_dependent	Word-wide review supplied the spelling.
+sent_004513	256	Russian -ые/-ое	общедоступное	obşçedostupnoyı	obşçedostupnoye	общедоступное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_004542	91	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_004568	32	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_004573	55	Russian -ые/-ое	Лесные	Lesnıyı	Lesnıye	Лесные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_004605	111	Russian -ые/-ое	Новые	Novıyı	Novıye	Новые	RL	RL	dictionary	novıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_004658	26	Tatar suffix consonant	марттагы	marttagı	marttağı	марттагы	RL	RL	dictionary	marttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_004662	125	Origin / compound	иллюстрацияләре	illyüstratsiäläre	illyustratsiäläre	рәсем-иллюстрацияләре	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_004931	20	Tatar suffix consonant	Министрлыгының	Ministrlıgınıñ	Ministrlığınıñ	Министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_004939	67	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_004983	68	Origin / compound	тревога	trevoğa	trevoga	тревога	RL	RL	dictionary	trevoğa	тревогасы		origin_dependent	Word-wide review supplied the spelling.
+sent_004983	95	Origin / compound	тревога	trevoğa	trevoga	тревога	RL	RL	dictionary	trevoğa	тревогасы		origin_dependent	Word-wide review supplied the spelling.
+sent_005049	45	Russian -ые/-ое	народное	narodnoyı	narodnoye	народное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005061	196	Russian -ые/-ое	Учебное	Uçebnoyı	Uçebnoye	Учебное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005115	70	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_005173	114	Origin / compound	терапевтларының	terapewtlarınıñ	terapevtlarınıñ	табиб-терапевтларының	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005182	47	Origin / compound	Туган	Tugan	Tuğan	Туган-Барановский	RL	RL	dictionary	tugan-baranovskiy			origin_dependent	Word-wide review supplied the spelling.
+sent_005257	87	Russian -ые/-ое	Старое	Staroyı	Staroye	Старое	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005275	121	Names	Эйзенхауэр	Eisenhower	Eyzenxauer	Эйзенхауэр	RL	RL	dictionary	eisenhower			origin_dependent	Word-wide review supplied the spelling.
+sent_005299	315	Origin / compound	фестивальләр	festiwallär	festivallär	бизнес-фестивальләр	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005323	40	Names	Бьярмиянеке	Biarmianeke	Byarmiäneke	Бьярмиянеке	RL	RL	dictionary	biarmianeke			origin_dependent	Word-wide review supplied the spelling.
+sent_005323	147	Names	Бьярмияне	Biarmiane	Byarmiäne	Бьярмияне	RL	RL	dictionary	biarmiane			origin_dependent	Word-wide review supplied the spelling.
+sent_005334	137	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_005347	0	Russian -ые/-ое	Озелененные	Ozelenennıyı	Ozelenennıye	Озелененные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005412	51	Russian -ые/-ое	Родное	Rodnoyı	Rodnoye	Родное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005441	96	Tatar suffix consonant	закончалыгына	zakonçalıgına	zakonçalığına	закончалыгына	RL	RL	dictionary	zakonçalıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_005447	34	Russian -ые/-ое	новые	novıyı	novıye	новые	RL	RL	dictionary	novıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_005504	10	Russian -ые/-ое	Вожатые	Vojatıyı	Vojatıye	Вожатые	RL	RL	dictionary	vojatıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_005548	70	Origin / compound	большевикларының	bolşewiklarınıñ	bolʼşeviklarınıñ	большевикларының-Коммунизм	RL	RL	dictionary	bolşewiklarınıñ-kommunizm			origin_dependent	Word-wide review supplied the spelling.
+sent_005574	118	Origin / compound	шовинизмның	şowinizmnıñ	şovinizmnıñ	социал-шовинизмның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005587	210	Tatar suffix consonant	министрлыгыннан	ministrlıgınnan	ministrlığınnan	министрлыгыннан	RL	RL	dictionary	ministrlıgınnan			origin_dependent	Word-wide review supplied the spelling.
+sent_005588	21	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_005588	188	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_005604	228	е/я reading	егеттә	egettä	yegettä	иде-егеттә	U	U	dictionary	ide-egettä			origin_independent	Word-wide review supplied the spelling.
+sent_005664	6	Origin / compound	штурмовикларның	şturmowiklarnıñ	şturmoviklarnıñ	Очучы-штурмовикларның	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005677	70	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_005677	129	Origin / compound	стоматологын	stomatoloğın	stomatologın	табиб-стоматологын	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005731	29	е/я reading	елаучыны	yelawçını	yılawçını	елаучыны	U	U	dictionary	yelawçını			origin_dependent	Word-wide review supplied the spelling.
+sent_005731	55	е/я reading	елаучыны	yelawçını	yılawçını	елаучыны	U	U	dictionary	yelawçını			origin_dependent	Word-wide review supplied the spelling.
+sent_005756	65	Russian -ые/-ое	декоративное	dekorativnoyı	dekorativnoye	Архитектурно-декоративное	RL	RL	dictionary	arxitekturno-dekorativnoyı			origin_dependent	Word-wide review supplied the spelling.
+sent_005756	196	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_005826	150	Russian -ые/-ое	должностное	doljnostnoyı	doljnostnoye	должностное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005835	169	Russian -ые/-ое	служилые	slujilıyı	slujilıye	служилые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005835	178	Russian -ые/-ое	определенные	opredelennıyı	opredelennıye	определенные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_005841	143	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_005855	119	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_005921	209	Tatar suffix consonant	флоттагы	flottagı	flottağı	флоттагы	RL	RL	dictionary	flottagı			origin_dependent	Word-wide review supplied the spelling.
+sent_005943	274	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	U	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_006017	198	Written vowels elsewhere	сәгатькәчә	säğätkäçä	säğatkäçä	17сәгатькәчә	U	U	dictionary	säğätkäçä			origin_dependent	Word-wide review supplied the spelling.
+sent_006054	18	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	U	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_006098	215	Russian -ые/-ое	Полное	Polnoyı	Polnoye	Полное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_006110	15	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_006119	176	Russian -ые/-ое	придаточные	pridatoçnıyı	pridatoçnıye	придаточные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_006240	124	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_006251	12	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_006277	78	Names	Данияр	Daniyar	Daniar	Данияр	N	N	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_006307	14	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_006320	260	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_006420	196	Russian -ые/-ое	захороненные	zaxoronennıyı	zaxoronennıye	захороненные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_006583	57	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_006583	289	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_006614	222	Written vowels elsewhere	сәнгатьлелек	sänğätlelek	sänğatlelek	сәнгатьлелек-художестволылык	U	U	dictionary	sänğätlelek-xudojestvolılıq			origin_dependent	Word-wide review supplied the spelling.
+sent_006726	7	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	Социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_006766	174	Russian -ые/-ое	СТАРЫЕ	STARIYI	STARIYE	СТАРЫЕ	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_006773	28	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_006831	200	Origin / compound	гыйльми	gıylʼmi	ğıylmi	гыйльми-публицистик	U	U	dictionary	gıylʼmi-publitsistik			origin_dependent	Word-wide review supplied the spelling.
+sent_006987	125	Origin / compound	Туган	Tugan	Tuğan	Туган-Барановский	RL	RL	dictionary	tugan-baranovskiy			origin_dependent	Word-wide review supplied the spelling.
+sent_007023	132	Tatar suffix consonant	наймга	naymga	naymğa	наймга	RL	RL	dictionary	naymga			origin_dependent	Word-wide review supplied the spelling.
+sent_007023	194	Tatar suffix consonant	наймга	naymga	naymğa	наймга	RL	RL	dictionary	naymga			origin_dependent	Word-wide review supplied the spelling.
+sent_007083	8	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	U	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_007129	124	е/я reading	Ерыклы	Yırıqlı	Yırıqlı	Ерыклы	N	N	dictionary	yırıqlı			origin_dependent	Word-wide review supplied the spelling.
+sent_007164	240	Russian -ые/-ое	богатые	bogatıyı	bogatıye	богатые	RL	RL	dictionary	bogatıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_007164	287	Russian -ые/-ое	бедные	bednıyı	bednıye	бедные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_007194	30	Origin / compound	демократларының	demoqratlarınıñ	demokratlarınıñ	социал-демократларының	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_007257	15	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_007301	236	Russian -ые/-ое	срочные	sroçnıyı	sroçnıye	срочные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_007330	9	Names	Яушевләрнең	Yawşevlärneñ	Yauşevlärneñ	Яушевләрнең	N	N	dictionary	yawşevlärneñ			origin_independent	Word-wide review supplied the spelling.
+sent_007407	293	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_007441	127	Origin / compound	капитализмның	qapitalizmnıñ	kapitalizmnıñ	Империализм-капитализмның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_007476	175	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_007478	287	Russian -ые/-ое	Уполномоченные	Upolnomoçennıyı	Upolnomoçennıye	Уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_007492	36	Printed capital И	КАКУНИН	KAKUNIN	KAKUNİN	КАКУНИН	RL	RL	dictionary	KAKUNIN			origin_dependent	Word-wide review supplied the spelling.
+sent_007514	266	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_007582	339	е/я reading	жыентыклар	jıyentıqlar	jıyıntıqlar	жыентыклар	U	U	dictionary	jıyentıqlar			origin_dependent	Word-wide review supplied the spelling.
+sent_007638	182	Names	Голльның	Ğollnıñ	Gollʼnıñ	де-Голльның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_007657	325	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_007672	233	Printed capital И	КИЭПка	KIEPqa	KİEPqa	КИЭПка	RL	RL	dictionary	KIEPqa			origin_dependent	Word-wide review supplied the spelling.
+sent_007712	122	Russian -ые/-ое	вожатые	vojatıyı	vojatıye	вожатые	RL	RL	dictionary	vojatıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_007771	34	Origin / compound	юл	yül	yul	юл-тәкъдирләре	N	N	dictionary	yül-täqdirläre			origin_independent	Word-wide review supplied the spelling.
+sent_007799	181	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_007799	215	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_007879	23	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_007881	328	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_007901	231	Origin / compound	демократиядән	demoqratiädän	demokratiädän	социал-демократиядән	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008063	130	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_008125	33	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_008181	76	Origin / compound	демократиясеннән	demoqratiäsennän	demokratiäsennän	социал-демократиясеннән	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008181	258	Tatar suffix consonant	бернштейнчылыгының	bernşteynçılıgınıñ	bernşteynçılığınıñ	бернштейнчылыгының	RL	RL	dictionary	bernşteynçılıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_008257	73	Russian -ые/-ое	Партийное	Partiynoyı	Partiynoye	Партийное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008277	295	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_008293	160	Russian -ые/-ое	должностные	doljnostnıyı	doljnostnıye	должностные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008372	168	Russian -ые/-ое	ЯМНОЕ	YAMNOYI	YAMNOYE	ЯМНОЕ	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008499	170	Names	Яушевлар	Yawşevlar	Yauşevlar	Яушевлар	N	RL	dictionary	yawşevlar			origin_independent	Word-wide review supplied the spelling.
+sent_008561	141	Russian -ые/-ое	должностное	doljnostnoyı	doljnostnoye	должностное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008592	266	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008597	42	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_008602	0	Printed capital И	ВНИИДАД	VNIIDAD	VNİIDAD	ВНИИДАД	RL	RL	dictionary	VNIIDAD			origin_dependent	Word-wide review supplied the spelling.
+sent_008602	0	Printed capital И	ВНИИДАД	VNIIDAD	VNIİDAD	ВНИИДАД	RL	RL	dictionary	VNIIDAD			origin_dependent	Word-wide review supplied the spelling.
+sent_008699	7	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_008735	107	Origin / compound	тревога	trevoğa	trevoga	тревога	RL	RL	dictionary	trevoğa	тревогасы		origin_dependent	Word-wide review supplied the spelling.
+sent_008790	21	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_008802	130	Russian -ые/-ое	размещенные	razmeşçennıyı	razmeşçennıye	размещенные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008808	168	Russian -ые/-ое	личное	liçnoyı	liçnoye	личное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008810	123	Russian -ые/-ое	добрые	dobrıyı	dobrıye	добрые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008837	194	Russian -ые/-ое	Масличные	Masliçnıyı	Masliçnıye	Масличные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008838	248	Names	Голль	Goll	Gollʼ	Голль	RL	RL	dictionary	goll			origin_dependent	Word-wide review supplied the spelling.
+sent_008881	154	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_008937	159	Origin / compound	Словакиядән	Slowakiädän	Slovakiädän	Чех-Словакиядән	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_008999	11	Origin / compound	телевидениедә	telewideniedä	televideniedä	радио-телевидениедә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_009050	220	Origin / compound	конференциядә	qonferensiädä	konferensiädä	пресс-конференциядә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_009128	286	Origin / compound	демократиясендә	demoqratiäsendä	demokratiäsendä	социал-демократиясендә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_009139	267	Tatar suffix consonant	июльга	iyülga	iyülğa	июльга	RL	RL	dictionary	iyülga			origin_dependent	Word-wide review supplied the spelling.
+sent_009145	177	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_009176	275	Tatar suffix consonant	пеняга	penyaga	penyağa	пеняга	RL	RL	dictionary	penyaga			origin_dependent	Word-wide review supplied the spelling.
+sent_009226	107	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_009227	69	Tatar suffix consonant	императорлыгына	imperatorlıgına	imperatorlığına	императорлыгына	RL	RL	dictionary	imperatorlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_009392	178	Russian -ые/-ое	Молодые	Molodıyı	Molodıye	Молодые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_009403	262	Tatar suffix consonant	бюрога	byuroga	byuroğa	бюрога	RL	RL	dictionary	byuroga			origin_dependent	Word-wide review supplied the spelling.
+sent_009423	218	Origin / compound	мониторингын	monitorinğın	monitoringın	мониторингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_009444	29	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_009470	14	Tatar suffix consonant	Орелга	Orelga	Orelğa	Орелга	RL	RL	dictionary	orelga			origin_dependent	Word-wide review supplied the spelling.
+sent_009520	72	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_009534	121	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_009571	49	Hamza known family	мөэминә	möeminä	möʼminä	мөэмин-мөэминә	N	N	dictionary	möʼmin-möeminä			origin_independent	Word-wide review supplied the spelling.
+sent_009639	177	Origin / compound	дискуссияләр	disqussiälär	diskussiälär	фәнни-дискуссияләр	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_009736	48	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_009742	36	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_009881	56	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_009881	128	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_009885	263	Origin / compound	монологын	monoloğın	monologın	монологын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_009915	40	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_009953	27	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_009954	48	Origin / compound	тревога	trevoğa	trevoga	тревога	RL	RL	dictionary	trevoğa	тревогасы		origin_dependent	Word-wide review supplied the spelling.
+sent_009960	83	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_010174	37	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_010284	191	Russian -ые/-ое	общедоступные	obşçedostupnıyı	obşçedostupnıye	общедоступные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_010323	141	Printed capital И	ТАИФ	TAIF	TAİF	ТАИФ-НК	U	U	dictionary	TAIF-NK			unconvertible	Word-wide review supplied the spelling.
+sent_010334	60	Names	Эйзенхауэрның	Eisenhowernıñ	Eyzenxauernıñ	Эйзенхауэрның	RL	RL	dictionary	eisenhowernıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010399	71	Names	Бьярмланд	Bjarmaland	Byarmland	Бьярмланд	RL	RL	dictionary	bjarmaland			origin_dependent	Word-wide review supplied the spelling.
+sent_010456	59	Tatar suffix consonant	командалыгында	komandalıgında	komandalığında	командалыгында	RL	RL	dictionary	komandalıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_010469	222	Tatar suffix consonant	пеняга	penyaga	penyağa	пеняга	RL	RL	dictionary	penyaga			origin_dependent	Word-wide review supplied the spelling.
+sent_010550	216	Russian -ые/-ое	денежное	denejnoyı	denejnoye	денежное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_010556	24	е/я reading	буе	buye	buyı	буе-таможня	U	U	dictionary	buye-tamojnya			origin_dependent	Word-wide review supplied the spelling.
+sent_010612	89	Origin / compound	демократизмның	demoqratizmnıñ	demokratizmnıñ	социал-демократизмның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_010636	254	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010695	60	Tatar suffix consonant	Министрлыгының	Ministrlıgınıñ	Ministrlığınıñ	Министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010705	90	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010724	105	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_010802	83	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010802	151	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010866	305	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010918	12	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010948	39	Written vowels elsewhere	сәнгать	sänğät	sänğat	декоратив-сәнгать	U	U	dictionary	dekorativ-sänğät			origin_dependent	Word-wide review supplied the spelling.
+sent_010953	179	Names	Эйзенхауэр	Eisenhower	Eyzenxauer	Эйзенхауэр	RL	RL	dictionary	eisenhower			origin_dependent	Word-wide review supplied the spelling.
+sent_010985	290	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_010985	315	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_011031	28	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011242	234	Dative of named person	Грызловка	Grızlovka	Grızlovqa	Грызловка	RL	RL	dictionary	grızlovka			origin_dependent	Word-wide review supplied the spelling.
+sent_011286	332	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011355	74	Tatar suffix consonant	расага	rasaga	rasağa	расага	RL	RL	dictionary	rasaga			origin_dependent	Word-wide review supplied the spelling.
+sent_011371	186	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_011379	32	Russian -ые/-ое	Объединенное	Obyedinennoyı	Obyedinennoye	Объединенное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_011409	160	Tatar suffix consonant	газга	gazga	gazğa	газга	RL	RL	dictionary	gazga			origin_dependent	Word-wide review supplied the spelling.
+sent_011488	123	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011563	226	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011572	164	Origin / compound	телекоммуникацияләр	teleqommuniqatsiälär	telekommunikatsiälär	мәгълүмат-телекоммуникацияләр	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_011605	80	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011618	291	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011621	18	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011639	55	Tatar suffix consonant	Министрлыгының	Ministrlıgınıñ	Ministrlığınıñ	Министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011682	149	Origin / compound	рейтингын	reytinğın	reytingın	рейтингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_011778	134	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011778	274	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011800	178	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011827	264	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_011841	210	Tatar suffix consonant	заводындагыга	zavodındagığa	zavodındağığa	заводындагыга	RL	RL	dictionary	zavodındagığa			origin_dependent	Word-wide review supplied the spelling.
+sent_011872	327	Russian -ые/-ое	понесенные	ponesennıyı	ponesennıye	понесенные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_011889	176	Tatar suffix consonant	пландагыдан	plandagıdan	plandağıdan	пландагыдан	RL	RL	dictionary	plandagıdan			origin_dependent	Word-wide review supplied the spelling.
+sent_011910	210	Origin / compound	Словакиянең	Slowakiäneñ	Slovakiäneñ	Чех-Словакиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_012134	196	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_012231	67	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_012347	197	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	co-циал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_012366	257	Russian -ые/-ое	Прекрасное	Prekrasnoyı	Prekrasnoye	Прекрасное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_012422	27	Origin / compound	мониторингын	monitorinğın	monitoringın	мониторингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_012434	331	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_012626	80	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_012626	131	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_012758	221	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_012766	226	Tatar suffix consonant	министрлыгыннан	ministrlıgınnan	ministrlığınnan	министрлыгыннан	RL	RL	dictionary	ministrlıgınnan			origin_dependent	Word-wide review supplied the spelling.
+sent_012766	258	Tatar suffix consonant	министрлыгыннан	ministrlıgınnan	ministrlığınnan	министрлыгыннан	RL	RL	dictionary	ministrlıgınnan			origin_dependent	Word-wide review supplied the spelling.
+sent_012785	33	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_012785	157	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_012853	135	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_012867	171	Printed capital И	УФКСИТ	UFKSIT	UFKSİT	УФКСИТ	U	RL	dictionary	UFKSIT			origin_dependent	Word-wide review supplied the spelling.
+sent_012874	184	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_012953	298	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_013080	92	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013080	136	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013092	290	Russian -ые/-ое	Ученые	Uçenıyı	Uçenıye	Ученые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_013098	304	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_013167	262	Origin / compound	большевикларның	bolşewiklarnıñ	bolʼşeviklarnıñ	буын-большевикларның	U	U	dictionary	buın-bolşewiklarnıñ			origin_independent	Word-wide review supplied the spelling.
+sent_013245	150	Russian -ые/-ое	запрошенные	zaproşennıyı	zaproşennıye	запрошенные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_013302	196	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_013309	193	Printed capital И	БИО	BIO	BİO	БИО-ЯМР	RL	RL	dictionary	BIO-YMR			origin_independent	Word-wide review supplied the spelling.
+sent_013334	188	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013389	296	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013436	31	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013454	31	Origin / compound	тревога	trevoğa	trevoga	тревога	RL	RL	dictionary	trevoğa	тревогасы		origin_dependent	Word-wide review supplied the spelling.
+sent_013538	20	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013640	301	Russian -ые/-ое	Уничтоженные	Uniçtojennıyı	Uniçtojennıye	Уничтоженные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_013698	117	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013765	0	Russian -ые/-ое	Расчетные	Rasçetnıyı	Rasçetnıye	Расчетные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_013787	147	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013831	39	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013927	176	Origin / compound	диалогын	dialoğın	dialogın	диалогын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_013938	7	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_013952	48	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_013952	92	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_013983	37	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_013983	118	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_013983	194	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014015	125	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014015	177	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014030	134	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_014035	51	Origin / compound	демократиясендәге	demoqratiäsendäge	demokratiäsendäge	социал-демократиясендәге	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014035	99	Origin / compound	демократиясендәге	demoqratiäsendäge	demokratiäsendäge	социал-демократиясендәге	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014049	130	Tatar suffix consonant	эрага	eraga	erağa	эрага	RL	RL	dictionary	eraga			origin_dependent	Word-wide review supplied the spelling.
+sent_014082	91	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014087	200	е/я reading	елардабашлангыч	yelardabaşlanğıç	yılardabaşlanğıç	елардабашлангыч	U	U	dictionary	yelardabaşlanğıç			origin_dependent	Word-wide review supplied the spelling.
+sent_014225	58	Names	Елаур	Yılaur	Yelaur	Елаур	N	N	dictionary	yılaur			origin_dependent	Word-wide review supplied the spelling.
+sent_014225	235	Names	Елаур	Yılaur	Yelaur	Елаур	N	N	dictionary	yılaur			origin_dependent	Word-wide review supplied the spelling.
+sent_014225	314	Names	Елаур	Yılaur	Yelaur	Елаур	N	N	dictionary	yılaur			origin_dependent	Word-wide review supplied the spelling.
+sent_014234	122	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014248	106	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014275	83	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014297	116	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_014357	39	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014442	203	Tatar suffix consonant	гражданлыгында	grajdanlıgında	grajdanlığında	гражданлыгында	RL	RL	dictionary	grajdanlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_014471	140	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014493	294	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014536	51	Names	Голль	Goll	Gollʼ	Голль	U	RL	dictionary	goll			origin_dependent	Word-wide review supplied the spelling.
+sent_014608	194	Origin / compound	демократиясенең	demoqratiäseneñ	demokratiäseneñ	социал-демократиясенең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014615	17	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_014740	133	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014778	13	е/я reading	настроениедән	nastroyıniedän	nastroyeniedän	кәеф-настроениедән	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014799	27	Origin / compound	мониторингын	monitorinğın	monitoringın	мониторингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014800	240	Tatar suffix consonant	агитаторларга	agitatorlarga	agitatorlarğa	агитаторларга-лекторларга	RL	RL	dictionary	agitatorlarga-lektorlarğa			origin_independent	Word-wide review supplied the spelling.
+sent_014834	210	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_014866	212	Tatar suffix consonant	флоттагы	flottagı	flottağı	флоттагы	RL	RL	dictionary	flottagı			origin_dependent	Word-wide review supplied the spelling.
+sent_014909	185	Printed capital И	Ильеус	Ilyeus	İlyeus	Ильеус	U	U	dictionary	Ilyeus			origin_dependent	Word-wide review supplied the spelling.
+sent_014943	26	Tatar suffix consonant	газга	gazga	gazğa	газга	RL	RL	dictionary	gazga			origin_dependent	Word-wide review supplied the spelling.
+sent_014949	105	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_014956	16	Origin / compound	шовинизмның	şowinizmnıñ	şovinizmnıñ	социал-шовинизмның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014957	87	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_014988	39	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015007	210	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_015007	297	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_015025	44	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015150	314	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_015191	25	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_015285	28	Russian -ые/-ое	Старое	Staroyı	Staroye	Старое	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_015291	241	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015464	258	Russian -ые/-ое	личное	liçnoyı	liçnoye	личное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_015505	204	Names	ДАНИЯР	DANİYAR	DANİAR	ДАНИЯР	N	N	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_015515	76	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_015516	149	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015557	38	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_015558	314	Origin / compound	рейтингын	reytinğın	reytingın	рейтингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_015564	107	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_015577	38	Origin / compound	тревога	trevoğa	trevoga	тревога	RL	RL	dictionary	trevoğa	тревогасы		origin_dependent	Word-wide review supplied the spelling.
+sent_015626	67	Tatar suffix consonant	газга	gazga	gazğa	газга	RL	RL	dictionary	gazga			origin_dependent	Word-wide review supplied the spelling.
+sent_015637	205	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015678	154	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015682	128	Tatar suffix consonant	министрлыгыннан	ministrlıgınnan	ministrlığınnan	министрлыгыннан	RL	RL	dictionary	ministrlıgınnan			origin_dependent	Word-wide review supplied the spelling.
+sent_015682	215	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_015698	279	Tatar suffix consonant	Орелга	Orelga	Orelğa	Орелга	RL	RL	dictionary	orelga			origin_dependent	Word-wide review supplied the spelling.
+sent_015729	302	Tatar suffix consonant	эрага	eraga	erağa	эрага	RL	RL	dictionary	eraga			origin_dependent	Word-wide review supplied the spelling.
+sent_015734	208	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	U	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015821	63	Origin / compound	телевидениенең	telewidenieneñ	televidenieneñ	радио-телевидениенең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_015859	1	Printed capital И	КАИ	QAI	QAİ	КАИ-ЛАЗЕР	RL	RL	dictionary	QAI-LAZER			origin_dependent	Word-wide review supplied the spelling.
+sent_015870	77	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015934	227	Tatar suffix consonant	Министрлыгының	Ministrlıgınıñ	Ministrlığınıñ	Министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_015963	56	Origin / compound	телекоммуникацияләр	teleqommuniqatsiälär	telekommunikatsiälär	мәгълүмати-телекоммуникацияләр	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_016007	14	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016033	333	Tatar suffix consonant	планлаштырганда	planlaştırganda	planlaştırğanda	планлаштырганда	RL	RL	dictionary	planlaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_016050	39	Written vowels elsewhere	сәнгать	sänğät	sänğat	декоратив-сәнгать	U	U	dictionary	dekorativ-sänğät			origin_dependent	Word-wide review supplied the spelling.
+sent_016144	33	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_016144	76	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_016144	201	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_016238	329	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016290	74	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016331	232	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016373	295	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016555	129	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016564	39	Tatar suffix consonant	командалыгында	komandalıgında	komandalığında	командалыгында	RL	RL	dictionary	komandalıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_016570	52	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016701	27	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016709	138	Tatar suffix consonant	наймга	naymga	naymğa	наймга	RL	RL	dictionary	naymga			origin_dependent	Word-wide review supplied the spelling.
+sent_016778	34	Origin / compound	юл	yül	yul	юл-тәкъдирләре	N	N	dictionary	yül-täqdirläre			origin_independent	Word-wide review supplied the spelling.
+sent_016798	200	Tatar suffix consonant	характерлаганда	xarakterlaganda	xarakterlağanda	характерлаганда	RL	RL	dictionary	xarakterlaganda			origin_dependent	Word-wide review supplied the spelling.
+sent_016844	171	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_016847	49	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016885	149	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016912	30	Origin / compound	мониторингын	monitorinğın	monitoringın	мониторингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_016917	306	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_016946	66	Russian -ые/-ое	высказанное	vıskazannoyı	vıskazannoye	высказанное	RL	RL	dictionary	vıskazannoyı			origin_dependent	Word-wide review supplied the spelling.
+sent_016965	97	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_016984	52	Origin / compound	Югары	Yugarı	Yuğarı	Югары-Исет	U	U	dictionary	yugarı-iset			origin_dependent	Word-wide review supplied the spelling.
+sent_017007	117	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_017007	148	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_017007	184	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_017191	111	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_017248	283	Printed capital И	ГИРЕВКАНЫ	GIREVKANI	GİREVKANI	ГИРЕВКАНЫ	RL	RL	dictionary	GIREVKANI			origin_dependent	Word-wide review supplied the spelling.
+sent_017359	128	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_017359	307	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_017429	117	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_017430	32	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_017478	41	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_017538	131	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_017780	33	Origin / compound	демократиясенең	demoqratiäseneñ	demokratiäseneñ	социал-демократиясенең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_017783	176	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_017804	110	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_017816	114	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_017820	41	Tatar suffix consonant	планлаштырганда	planlaştırganda	planlaştırğanda	планлаштырганда	RL	RL	dictionary	planlaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_017872	18	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018016	229	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018021	188	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_018041	85	Names	Эйзенхауэр	Eisenhower	Eyzenxauer	Эйзенхауэр	RL	RL	dictionary	eisenhower			origin_dependent	Word-wide review supplied the spelling.
+sent_018138	97	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_018157	87	Tatar suffix consonant	штаттагы	ştattagı	ştattağı	штаттагы	RL	RL	dictionary	ştattagı			origin_dependent	Word-wide review supplied the spelling.
+sent_018213	178	Russian -ые/-ое	расходные	rasxodnıyı	rasxodnıye	расходные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_018230	91	Origin / compound	демократларының	demoqratlarınıñ	demokratlarınıñ	социал-демократларының	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_018263	104	Origin / compound	меньшевикларның	menşewiklarnıñ	menʼşeviklarnıñ	партияче-меньшевикларның	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_018284	182	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018308	235	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018354	240	Origin / compound	уку	uku	uqu	уку-консультация	U	U	dictionary	uku-konsulʼtatsiä			origin_dependent	Word-wide review supplied the spelling.
+sent_018406	39	Written vowels elsewhere	сәнгать	sänğät	sänğat	декоратив-сәнгать	U	U	dictionary	dekorativ-sänğät			origin_dependent	Word-wide review supplied the spelling.
+sent_018461	186	е/я reading	Ерыклы	Yırıqlı	Yırıqlı	Сидул-Ерыклы	N	N	dictionary	sidul-yırıqlı			origin_dependent	Word-wide review supplied the spelling.
+sent_018476	133	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018488	7	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018572	113	Origin / compound	Словакиядә	Slowakiädä	Slovakiädä	Чех-Словакиядә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_018587	43	Tatar suffix consonant	демонтажлаганнан	demontajlagannan	demontajlağannan	демонтажлаганнан	RL	RL	dictionary	demontajlagannan			origin_dependent	Word-wide review supplied the spelling.
+sent_018602	125	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018624	34	Tatar suffix consonant	январендагыча	yanvarendagıça	yanvarendağıça	январендагыча	RL	RL	dictionary	yanvarendagıça			origin_dependent	Word-wide review supplied the spelling.
+sent_018626	13	Tatar suffix consonant	характерлаганда	xarakterlaganda	xarakterlağanda	характерлаганда	RL	RL	dictionary	xarakterlaganda			origin_dependent	Word-wide review supplied the spelling.
+sent_018659	132	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018688	225	Origin / compound	державаның	derjawanıñ	derjavanıñ	державаның-СССР	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_018708	116	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_018781	269	Tatar suffix consonant	арендагы	arendagı		арендагы	RL	RL	dictionary	arendagı			origin_dependent	Word-wide review supplied the spelling.
+sent_018789	232	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_018813	75	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018827	352	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_018858	35	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_019060	38	Russian -ые/-ое	Новые	Novıyı	Novıye	Новые	RL	RL	dictionary	novıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_019077	93	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_019077	236	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_019137	176	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_019148	80	е/я reading	буенчаТатарстан	buyençaTatarstan	buyınçaTatarstan	буенчаТатарстан	U	U	dictionary	buyençatatarstan			origin_dependent	Word-wide review supplied the spelling.
+sent_019171	114	Origin / compound	Словакиядә	Slowakiädä	Slovakiädä	Чех-Словакиядә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_019288	237	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_019303	33	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_019303	76	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_019303	334	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_019335	90	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_019406	74	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_019406	257	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_019535	49	Names	Голль	Goll	Gollʼ	Голль	RL	RL	dictionary	goll			origin_dependent	Word-wide review supplied the spelling.
+sent_019535	115	Names	Эйзенхауэр	Eisenhower	Eyzenxauer	Эйзенхауэр	RL	RL	dictionary	eisenhower			origin_dependent	Word-wide review supplied the spelling.
+sent_019583	178	Origin / compound	лизингын	lizinğın	lizingın	лизингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_019699	290	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_019701	141	Origin / compound	демократиядә	demoqratiädä	demokratiädä	социал-демократиядә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_019711	29	Names	Яушевлар	Yawşevlar	Yauşevlar	Яушевлар	RL	RL	dictionary	yawşevlar			origin_independent	Word-wide review supplied the spelling.
+sent_019978	71	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_019992	39	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_019992	171	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_019992	327	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020088	284	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020099	26	Printed capital И	И	I	İ	В.И.	U	N	contextual	V.I			origin_dependent	Occurrence-specific review supplied the spelling.
+sent_020123	103	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020175	137	Origin / compound	демократларның	demoqratlarnıñ	demokratlarnıñ	социал-демократларның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_020184	171	Written vowels elsewhere	сәнгать	sänğät	sänğat	декоратив-сәнгать	U	U	dictionary	dekorativ-sänğät			origin_dependent	Word-wide review supplied the spelling.
+sent_020201	331	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_020212	116	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_020314	39	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_020331	175	Russian -ые/-ое	Высокое	Vısokoyı	Vısokoye	Высокое	RL	RL	dictionary	vısokoyı			origin_dependent	Word-wide review supplied the spelling.
+sent_020336	17	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020390	83	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020390	282	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020399	18	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_020406	30	Tatar suffix consonant	счеттагы	sçettagı	sçettağı	счеттагы	RL	RL	dictionary	sçettagı			origin_dependent	Word-wide review supplied the spelling.
+sent_020465	220	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020497	208	Written vowels elsewhere	сәгать	säğät	säğat	киловатт-сәгать	U	U	dictionary	kilovatt-säğät			origin_dependent	Word-wide review supplied the spelling.
+sent_020499	132	Tatar suffix consonant	авторлыгындагы	avtorlıgındağı	avtorlığındağı	авторлыгындагы	U	RL	dictionary	avtorlıgındağı			origin_dependent	Word-wide review supplied the spelling.
+sent_020629	56	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020629	128	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020655	90	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_020694	78	Origin / compound	демагогларның	demağoğlarnıñ	demagoglarnıñ	лейборист-демагогларның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_020759	183	Dative of named person	Грызловка	Grızlovka	Grızlovqa	Грызловка	RL	RL	dictionary	grızlovka			origin_dependent	Word-wide review supplied the spelling.
+sent_020794	54	Origin / compound	юл	yül	yul	юл-төзелеш	N	N	dictionary	yül-tözeleş			origin_independent	Word-wide review supplied the spelling.
+sent_020794	120	Printed capital И	АВИА	AVIA	AVİA	АВИА	RL	RL	dictionary	AVIA			origin_dependent	Word-wide review supplied the spelling.
+sent_020800	72	Printed capital И	ВЕЙДЛИНГ	VEYDLING	VEYDLİNG	ВЕЙДЛИНГ	RL	RL	dictionary	VEYDLING			origin_dependent	Word-wide review supplied the spelling.
+sent_020815	207	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_020915	109	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_020976	182	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_021002	39	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_021079	36	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021160	33	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_021292	38	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_021295	39	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021318	249	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021390	58	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021410	82	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_021410	134	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021449	195	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021493	299	Origin / compound	урынга	urınga	urınğa	машина-урынга	U	U	dictionary	maşina-urınga			origin_dependent	Word-wide review supplied the spelling.
+sent_021493	336	Origin / compound	урынга	urınga	urınğa	машина-урынга	U	U	dictionary	maşina-urınga			origin_dependent	Word-wide review supplied the spelling.
+sent_021539	34	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021548	65	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_021578	120	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_021586	176	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_021588	117	Origin / compound	чыгу	çıgu	çığu	заездлар-чыгу	U	U	dictionary	zayezdlar-çıgu			origin_dependent	Word-wide review supplied the spelling.
+sent_021644	230	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_021644	242	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_021710	19	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_021715	117	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_021715	223	Origin / compound	телекоммуникацияләр	teleqommuniqatsiälär	telekommunikatsiälär	мәгълүмати-телекоммуникацияләр	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_021715	326	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021723	309	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_021739	123	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_021785	25	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_021877	72	Printed capital И	ВАМИН	VAMIN	VAMİN	ВАМИН	U	U	dictionary	VAMIN			origin_dependent	Word-wide review supplied the spelling.
+sent_021914	255	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_022200	41	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_022243	329	Russian -ые/-ое	сметное	smetnoyı	smetnoye	сметное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_022336	116	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_022402	29	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_022460	119	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_022543	134	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_022585	39	Written vowels elsewhere	сәнгать	sänğät	sänğat	декоратив-сәнгать	U	U	dictionary	dekorativ-sänğät			origin_dependent	Word-wide review supplied the spelling.
+sent_022703	329	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_022704	134	Origin / compound	юл	yül	yul	юл-төзелеш	N	N	dictionary	yül-tözeleş			origin_independent	Word-wide review supplied the spelling.
+sent_022765	25	Origin / compound	демократиясенең	demoqratiäseneñ	demokratiäseneñ	социал-демократиясенең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_022781	206	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_022791	132	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_022805	272	Origin / compound	иллюстратив	illyüstrativ	illyustrativ	аңлатмалы-иллюстратив	U	U	dictionary	añlatmalı-illyüstrativ			origin_dependent	Word-wide review supplied the spelling.
+sent_022816	268	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_022818	26	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_022839	27	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_022854	32	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_022854	77	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_022862	48	Russian -ые/-ое	Военные	Voyennıyı	Voyennıye	Военные	RL	RL	dictionary	voyennıyı			origin_dependent	Word-wide review supplied the spelling.
+sent_022863	164	Russian -ые/-ое	личное	liçnoyı	liçnoye	личное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_022921	119	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023040	32	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_023067	119	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_023067	301	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023078	221	Tatar suffix consonant	пландагыдан	plandagıdan	plandağıdan	пландагыдан	RL	RL	dictionary	plandagıdan			origin_dependent	Word-wide review supplied the spelling.
+sent_023078	333	Tatar suffix consonant	пландагыдан	plandagıdan	plandağıdan	пландагыдан	RL	RL	dictionary	plandagıdan			origin_dependent	Word-wide review supplied the spelling.
+sent_023125	197	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_023126	105	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023229	57	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023308	42	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023352	83	Origin / compound	коммуникацияләре	qommuniqatsiäläre	kommunikatsiäläre	коммуникацияләре-инженер-техник	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_023385	79	Russian -ые/-ое	Умные	Umnıyı	Umnıye	Умные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_023509	133	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023509	268	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023525	294	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023529	159	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_023537	184	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023577	32	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023577	80	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023616	198	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023637	7	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023640	35	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023657	94	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_023657	259	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_023727	79	Origin / compound	демократларның	demoqratlarnıñ	demokratlarnıñ	социал-демократларның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_023744	280	Tatar suffix consonant	Орелга	Orelga	Orelğa	Орелга	RL	RL	dictionary	orelga			origin_dependent	Word-wide review supplied the spelling.
+sent_023793	112	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023807	91	Origin / compound	коммунистларның	qommunistlarnıñ	kommunistlarnıñ	улы-коммунистларның	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_023857	176	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_023990	181	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_024021	198	Tatar suffix consonant	Министрлыгының	Ministrlıgınıñ	Ministrlığınıñ	Министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024067	332	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024110	71	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024205	7	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024229	26	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024256	92	Origin / compound	Словакиядә	Slowakiädä	Slovakiädä	Чех-Словакиядә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_024285	84	Origin / compound	коммуникацияләре	qommuniqatsiäläre	kommunikatsiäläre	коммуникацияләре-инженер-техник	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_024321	299	Origin / compound	Словакиягә	Slowakiägä	Slovakiägä	Чехо-Словакиягә	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_024327	247	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024337	40	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_024344	18	Origin / compound	иллюстратив	illyüstrativ	illyustrativ	аңлатмалы-иллюстратив	U	U	dictionary	añlatmalı-illyüstrativ			origin_dependent	Word-wide review supplied the spelling.
+sent_024363	97	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_024407	193	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024414	48	Names	Голль	Goll	Gollʼ	Голль	RL	RL	dictionary	goll			origin_dependent	Word-wide review supplied the spelling.
+sent_024493	38	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024493	92	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024505	207	Tatar suffix consonant	метрга	metrga	metrğa	метрга	RL	RL	dictionary	metrga			origin_dependent	Word-wide review supplied the spelling.
+sent_024510	29	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_024529	39	Origin / compound	шовинистларының	şowinistlarınıñ	şovinistlarınıñ	социал-шовинистларының	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_024575	211	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_024618	192	Tatar suffix consonant	эрага	eraga	erağa	эрага	RL	RL	dictionary	eraga			origin_dependent	Word-wide review supplied the spelling.
+sent_024649	54	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_024683	114	Origin / compound	мониторингын	monitorinğın	monitoringın	мониторингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_024900	37	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_024980	227	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025006	44	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025006	142	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025006	240	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025084	7	Tatar suffix consonant	эрага	eraga	erağa	эрага	RL	RL	dictionary	eraga			origin_dependent	Word-wide review supplied the spelling.
+sent_025199	27	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025208	242	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025269	223	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_025277	176	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025328	7	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025328	79	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025328	175	Names	Голльга	Gollğa	Gollʼğa	Голльга	RL	RL	dictionary	gollğa			origin_dependent	Word-wide review supplied the spelling.
+sent_025384	148	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025412	16	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_025414	97	Tatar suffix consonant	наймга	naymga	naymğa	наймга	RL	RL	dictionary	naymga			origin_dependent	Word-wide review supplied the spelling.
+sent_025435	40	Origin / compound	КПССның	QPSSnıñ	KPSSnıñ	оратор-КПССның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_025463	92	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025639	284	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_025706	41	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025765	355	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_025785	121	Origin / compound	демократларның	demoqratlarnıñ	demokratlarnıñ	социал-демократларның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_025792	22	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_025792	66	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_025792	337	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_025803	69	Origin / compound	юл	yül	yul	юл-төзелеш	N	N	dictionary	yül-tözeleş			origin_independent	Word-wide review supplied the spelling.
+sent_025893	52	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025893	268	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025929	49	Written vowels elsewhere	сәнгать	sänğät	sänğat	сәнгать-эстетика	U	U	dictionary	sänğät-estetika			origin_dependent	Word-wide review supplied the spelling.
+sent_025929	202	Written vowels elsewhere	сәнгать	sänğät	sänğat	сәнгать-эстетика	U	U	dictionary	sänğät-estetika			origin_dependent	Word-wide review supplied the spelling.
+sent_025933	101	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_025940	16	Origin / compound	шовинизмның	şowinizmnıñ	şovinizmnıñ	социал-шовинизмның	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_025974	244	Tatar suffix consonant	счеттагы	sçettagı	sçettağı	счеттагы	RL	RL	dictionary	sçettagı			origin_dependent	Word-wide review supplied the spelling.
+sent_026018	349	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_026043	226	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026057	132	Tatar suffix consonant	расага	rasaga	rasağa	расага	RL	RL	dictionary	rasaga			origin_dependent	Word-wide review supplied the spelling.
+sent_026063	161	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026097	180	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_026131	306	Tatar suffix consonant	Министрлыгының	Ministrlıgınıñ	Ministrlığınıñ	Министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026132	191	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_026179	242	е/я reading	герое	geroye	geroyı	герое-конструктор	RL	RL	dictionary	geroye-konstruktor			origin_dependent	Word-wide review supplied the spelling.
+sent_026197	31	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026239	181	Tatar suffix consonant	фронттагыларның	fronttagılarnıñ	fronttağılarnıñ	фронттагыларның	RL	RL	dictionary	fronttagılarnıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026270	208	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026276	35	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026303	32	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026388	201	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026396	131	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026408	77	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026440	81	Printed capital И	И	I	İ	В.И.	U	N	contextual	V.I			origin_dependent	Occurrence-specific review supplied the spelling.
+sent_026470	280	Tatar suffix consonant	Орелга	Orelga	Orelğa	Орелга	RL	RL	dictionary	orelga			origin_dependent	Word-wide review supplied the spelling.
+sent_026474	76	Tatar suffix consonant	авторлыгындагы	avtorlıgındağı	avtorlığındağı	авторлыгындагы	RL	RL	dictionary	avtorlıgındağı			origin_dependent	Word-wide review supplied the spelling.
+sent_026505	233	Russian -ые/-ое	оперуполномоченные	operupolnomoçennıyı	operupolnomoçennıye	оперуполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_026552	161	Written vowels elsewhere	сәгать	säğät	säğat	киловатт-сәгать	U	U	dictionary	kilovatt-säğät			origin_dependent	Word-wide review supplied the spelling.
+sent_026556	32	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026614	350	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026636	197	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_026636	225	Tatar suffix consonant	агентлыгының	agentlıgınıñ	agentlığınıñ	агентлыгының	RL	RL	dictionary	agentlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026760	91	Names	Елаур	Yılaur	Yelaur	Елаур	N	N	dictionary	yılaur			origin_dependent	Word-wide review supplied the spelling.
+sent_026760	223	Russian -ые/-ое	Кирпичное	Kirpiçnoyı	Kirpiçnoye	Кирпичное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_026769	49	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026858	133	Russian -ые/-ое	Малые	Malıyı	Malıye	Малые	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_026882	39	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_026900	60	Origin / compound	тюркологын	tyurkoloğın	tyurkologın	тюркологын	RL	RL	dictionary	tyurkoloğın	тюркологларыннан		origin_dependent	Word-wide review supplied the spelling.
+sent_026915	106	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_026932	214	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_026975	87	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_026975	139	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027009	161	Origin / compound	мониторингын	monitorinğın	monitoringın	мониторингын	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_027040	77	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027144	15	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_027173	288	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027189	285	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027196	82	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027207	107	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027250	115	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027270	68	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_027298	37	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027306	243	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_027313	192	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027327	41	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027421	202	Tatar suffix consonant	расага	rasaga	rasağa	расага	RL	RL	dictionary	rasaga			origin_dependent	Word-wide review supplied the spelling.
+sent_027492	296	Russian -ые/-ое	уполномоченные	upolnomoçennıyı	upolnomoçennıye	уполномоченные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_027511	52	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027551	104	Origin / compound	иллюстратив	illyüstrativ	illyustrativ	Аңлатмалы-иллюстратив	U	U	dictionary	añlatmalı-illyüstrativ			origin_dependent	Word-wide review supplied the spelling.
+sent_027582	44	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_027608	93	Origin / compound	демократларының	demoqratlarınıñ	demokratlarınıñ	социал-демократларының	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_027692	123	Origin / compound	телекоммуникацияләр	teleqommuniqatsiälär	telekommunikatsiälär	мәгълүмати-телекоммуникацияләр	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_027692	227	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027804	221	Russian -ые/-ое	крепостное	krepostnoyı	krepostnoye	крепостное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_027813	345	Tatar suffix consonant	марттагы	marttagı	marttağı	марттагы	RL	RL	dictionary	marttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_027833	44	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027853	64	Origin / compound	демократиясендәге	demoqratiäsendäge	demokratiäsendäge	социал-демократиясендәге	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_027872	243	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027935	242	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_027954	35	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_027967	272	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_027999	262	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028021	41	Tatar suffix consonant	планлаштырганда	planlaştırganda	planlaştırğanda	планлаштырганда	RL	RL	dictionary	planlaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_028038	272	Tatar suffix consonant	министрлыгың	ministrlıgıñ	ministrlığıñ	министрлыгың	RL	RL	dictionary	ministrlıgıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028132	27	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028148	174	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_028152	67	Tatar suffix consonant	газга	gazga	gazğa	газга	RL	RL	dictionary	gazga			origin_dependent	Word-wide review supplied the spelling.
+sent_028155	94	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_028155	179	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_028278	197	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028339	3	Origin / compound	Коррекцияләү	Qorreksiäläw	Korreksiäläw	Коррекцияләү-үстерү	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_028393	77	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028396	33	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_028396	76	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_028396	332	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_028398	40	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_028418	140	Russian -ые/-ое	личное	liçnoyı	liçnoye	личное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_028418	182	Russian -ые/-ое	личное	liçnoyı	liçnoye	личное	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_028429	142	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028449	188	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028493	103	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028506	43	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028611	134	Tatar suffix consonant	гражданлыгының	grajdanlıgınıñ	grajdanlığınıñ	гражданлыгының	RL	RL	dictionary	grajdanlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028631	218	Tatar suffix consonant	эрага	eraga	erağa	эрага	RL	RL	dictionary	eraga			origin_dependent	Word-wide review supplied the spelling.
+sent_028675	145	Origin / compound	активның	aqtiwnıñ	aktivnıñ	активның-партия	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_028702	230	Origin / compound	күпфункцияле	küpfunqsiäle	küpfunksiäle	таба-күпфункцияле	U	U	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_028757	80	е/я reading	буенчаТатарстан	buyençaTatarstan	buyınçaTatarstan	буенчаТатарстан	U	U	dictionary	buyençatatarstan			origin_dependent	Word-wide review supplied the spelling.
+sent_028794	52	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028807	89	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028814	148	Written vowels elsewhere	сәгать	säğät	säğat	киловатт-сәгать	U	U	dictionary	kilovatt-säğät			origin_dependent	Word-wide review supplied the spelling.
+sent_028814	200	Written vowels elsewhere	сәгать	säğät	säğat	киловатт-сәгать	U	U	dictionary	kilovatt-säğät			origin_dependent	Word-wide review supplied the spelling.
+sent_028814	243	Written vowels elsewhere	сәгать	säğät	säğat	киловатт-сәгать	U	U	dictionary	kilovatt-säğät			origin_dependent	Word-wide review supplied the spelling.
+sent_028814	286	Written vowels elsewhere	сәгать	säğät	säğat	киловатт-сәгать	U	U	dictionary	kilovatt-säğät			origin_dependent	Word-wide review supplied the spelling.
+sent_028814	329	Written vowels elsewhere	сәгать	säğät	säğat	киловатт-сәгать	U	U	dictionary	kilovatt-säğät			origin_dependent	Word-wide review supplied the spelling.
+sent_028815	172	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028876	139	Tatar suffix consonant	штаттагы	ştattagı	ştattağı	штаттагы	RL	RL	dictionary	ştattagı			origin_dependent	Word-wide review supplied the spelling.
+sent_028884	39	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_028886	199	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_028934	125	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_028960	172	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029034	255	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029086	43	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029094	59	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029118	74	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_029168	39	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029168	279	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_029227	227	Tatar suffix consonant	Министрлыгының	Ministrlıgınıñ	Ministrlığınıñ	Министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029256	101	Tatar suffix consonant	министрлыгыннан	ministrlıgınnan	ministrlığınnan	министрлыгыннан	RL	RL	dictionary	ministrlıgınnan			origin_dependent	Word-wide review supplied the spelling.
+sent_029409	219	Tatar suffix consonant	наймга	naymga	naymğa	наймга	RL	RL	dictionary	naymga			origin_dependent	Word-wide review supplied the spelling.
+sent_029438	109	Tatar suffix consonant	Министрлыгының	Ministrlıgınıñ	Ministrlığınıñ	Министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029450	52	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_029574	195	Russian -ые/-ое	общедоступные	obşçedostupnıyı	obşçedostupnıye	общедоступные	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_029577	113	Origin / compound	демократиянең	demoqratiäneñ	demokratiäneñ	социал-демократиянең	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
+sent_029615	169	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_029647	56	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029663	250	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_029670	60	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029728	33	Tatar suffix consonant	формалаштырганда	formalaştırganda	formalaştırğanda	формалаштырганда	RL	RL	dictionary	formalaştırganda			origin_dependent	Word-wide review supplied the spelling.
+sent_029728	210	Tatar suffix consonant	факттагы	fakttagı	fakttağı	факттагы	RL	RL	dictionary	fakttagı			origin_dependent	Word-wide review supplied the spelling.
+sent_029739	25	Tatar suffix consonant	министрлыгына	ministrlıgına	ministrlığına	министрлыгына	RL	RL	dictionary	ministrlıgına			origin_dependent	Word-wide review supplied the spelling.
+sent_029809	275	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029873	103	Tatar suffix consonant	министрлыгының	ministrlıgınıñ	ministrlığınıñ	министрлыгының	RL	RL	dictionary	ministrlıgınıñ			origin_dependent	Word-wide review supplied the spelling.
+sent_029928	239	Dative of named person	Грызловка	Grızlovka	Grızlovqa	Грызловка	RL	RL	dictionary	grızlovka			origin_dependent	Word-wide review supplied the spelling.
+sent_029973	334	Tatar suffix consonant	министрлыгында	ministrlıgında	ministrlığında	министрлыгында	RL	RL	dictionary	ministrlıgında			origin_dependent	Word-wide review supplied the spelling.
+sent_029978	161	Origin / compound	демократиясендәге	demoqratiäsendäge	demokratiäsendäge	социал-демократиясендәге	RL	RL	automatic				origin_independent	Both automatic branches give the same suggestion for the annotated token.
