@@ -246,6 +246,8 @@ The abbreviated stem retains its case through suffixes, as in `КДУ → QDU` a
 
 | Cyrillic base | Zamanalif base | Basis |
 |---|---|---|
+| `АВИА` | `AVİA` | In the company name Камдорстрой АВИА. |
+| `ВАМИН` | `VAMİN` | In the company name ВАМИН Татарстан. |
 | `ЕГИС` | `YEGİS` | Regional electronic health system. The locative in `ЕГИСТа → YEGİSTa` retains the printed capital `Т`. [Tatarstan health ministry](https://minzdrav.tatarstan.ru/file/pub/pub_3684137.pdf#page=25) |
 | `ЕГИССО` | `YEGİSSO` | Russian administrative initialism with initial `YE` and dotted `İ`. |
 | `ЕГРИП` | `YEGRİP` | The same reading of Russian `Е` and `И`. |
@@ -255,9 +257,12 @@ The abbreviated stem retains its case through suffixes, as in `КДУ → QDU` a
 | `ЕДВ` | `YEDV` | One-time cash payment in this passage. |
 | `ЕДДС` | `YEDDS` | Unified duty and dispatch service. |
 | `ЕлАЗ` | `YelAZ` | The dataset preserves written `Ел-` and uppercase `АЗ`. The related company name gives `Елазстрой → Yelazstroy`. §89 gives `AlAZ` from *Alabuğa avtomobil zavodı*. |
+| `ЕМСД` | `YEMSD` | The printed four-letter form takes `YE` from Russian *единая*, including before a Tatar suffix. The parallel instructions print Latin `EMSD`. |
 | `ЕПГУ` | `YEPGU` | Russian public services portal. |
 | `ЕСИА` | `YESİA` | Identification and authentication system. |
 | `КПСС` | `KPSS` | The Russian initials of *Коммунистическая партия Советского Союза* retain `K` before a Tatar suffix. |
+| `РОК` | `ROK` | Российская организационная комиссия. The borrowed stem takes `-ka` in `РОКка → ROKka` (§58). |
+| `ТАИФ` | `TAİF` | The Cyrillic company name retains dotted `İ`, including in `ТАИФ-НК → TAİF-NK`. |
 | `ЮНЕСКО` | `YuNESKO` | Printed in §88. |
 | `ЮХИДИ` | `YuXİDİ` | Printed in §88 from *yul xäräkäte iminlege däwlät inspeksiäse*. |
 
@@ -269,6 +274,7 @@ For an initialism formed from a Tatar phrase, each expanded word supplies its fi
 | `ГАЖ` | гавами акционерлык җәмгыяте, printed with final `Ж` | `ĞAJ` |
 | `ГАҖ` | гавами акционерлык җәмгыяте | `ĞAC` |
 | `ГТХКһәмЯКТИК` | emergency and fire-safety commission abbreviations joined by `һәм` | `ĞTXKhämYQTİK` |
+| `ЕС` | Европа Советы in the Congress of Local and Regional Authorities passage | `YS` |
 | `КҖП` | күптармаклы җитештерү предприятиесе | `KCP` |
 | `КИЭП` | Кабул итү эвакуация пункты | `QİEP` |
 | `ККК` | каты коммуналь калдыклар | `QKQ` |

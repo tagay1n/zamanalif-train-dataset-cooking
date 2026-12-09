@@ -915,7 +915,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "яшевка": {"Yaşevka"},
     "әгъләмовна": {"Äğlämovna"},
     # Additional confirmed reviewed forms, including known abbreviations and retained source typos.
-    "авиа": {"AVIA"},
+    "авиа": {"AVİA"},
     "авиа-кыр": {"avia-qır"},
     "аляевская": {"Alyayevskaya"},
     "бабикова": {"BABİKOVA"},
@@ -929,7 +929,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "булганкомплекс": {"bulğankompleks"},
     "бэлигьларын": {"beliğların"},
     "валга": {"Valğa"},
-    "вамин": {"VAMIN"},
+    "вамин": {"VAMİN"},
     "вейдлинг": {"VEYDLİNG"},
     "велика": {"VELİKA"},
     "вниидад": {"VNİİDAD"},
@@ -946,7 +946,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "евларның": {"yevlarnıñ"},
     "еглаган": {"yığlağan"},
     "еккан": {"yıqqan"},
-    "емсдга": {"EMSDĞA"},
+    "емсдның": {"YEMSDNIÑ"},
+    "емсдга": {"YEMSDĞA"},
     "жаекта": {"Jayıqta"},
     "ильдеряк": {"İlderyaq"},
     "кадəр": {"qadär"},
@@ -981,7 +982,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "ся": {"SY"},
     "сяб": {"SYB"},
     "сәнгатуллина": {"SÄNĞÄTULLİNA"},
-    "таиф-нк": {"TAIF-NK"},
+    "таиф-нк": {"TAİF-NK"},
     "таҗетдинов-рах-манкуловның": {"Tacetdinov-Rax-mankulovnıñ"},
     "толстоегызның": {"Tolstoyıgıznıñ"},
     "умкга": {"UMKğa"},
@@ -1797,7 +1798,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "пулеметка": {"pulemyotqa"},
     "ранковичка": {"rankoviçqa"},
     "ргупка": {"rgupqa"},
-    "рокка": {"rokqa"},
+    "рокка": {"ROKka"},
     "салихжановичка": {"salixjanoviçqa"},
     "сигаретка": {"sigaretqa"},
     "слетка": {"slyotqa"},
@@ -2055,6 +2056,7 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    ("sent_013883", 21, "ЕС"): {"YS"},
     **{key: {target} for key, target in CONTEXTUAL_YO_READINGS.items()},
     # Undotted ё in Russian pronouns in these quotations.
     ("sent_003331", 14, "Все"): {"Vsyo"},

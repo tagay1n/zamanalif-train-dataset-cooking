@@ -101,6 +101,22 @@ def store_word_reviews(path, reviewed_forms, *, contextual_reviews=(), supersede
             ).fetchone()
             if existing == (origin, spelling):
                 continue
+            if existing is None and before is None:
+                row = db.execute(
+                    "select tokens_json from preannotation_state where sample_id=?", (sample,)
+                ).fetchone()
+                tokens = json.loads(row[0]) if row else []
+                token = tokens[index] if 0 <= index < len(tokens) else None
+                if token is None or (normalize_word(token["text"]), token["label"]) != (word, old_origin):
+                    raise ValueError(f"Expected {word} at {sample}, token {index}.")
+                db.execute(
+                    """insert into contextual_reviews
+                       (sample_id, token_index, normalized_word, origin, zamanalif_dsl, updated_at)
+                       values (?, ?, ?, ?, ?, ?)""",
+                    (*key, origin, spelling, now),
+                )
+                changed += 1
+                continue
             if existing != (old_origin, before):
                 raise ValueError(f"Conflicting contextual review for {word} at {sample}, token {index}.")
             db.execute(
