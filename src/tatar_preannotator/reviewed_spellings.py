@@ -558,7 +558,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "паегын": {"payogın"},
     "паек": {"payok"},
     "парфенчиков": {"Parfyonçikov"},
-    "паспортаучетлы": {"pasportauçyotlı"},
+    "паспортаучетлы": {"pasportauçotlı"},
     "петрга": {"Pyotrğa"},
     "пискарев": {"Piskaryov"},
     "плугатыреваның": {"Plugatıryovanıñ"},
@@ -1012,7 +1012,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "максатка-коммунизмга": {"maqsatqa-kommunizmğa"},
     "счетка": {"sçotqa"},
     "танкка": {"tankka"},
-    "учетка": {"uçyotqa"},
+    "учетка": {"uçotqa"},
     "шкафка": {"şkafqa"},
     # Tatar -lıq keeps q when attached to a loanword stem.
     "активлыкларын": {"aktivlıqların"},
