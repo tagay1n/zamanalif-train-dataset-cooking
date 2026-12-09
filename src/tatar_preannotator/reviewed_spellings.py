@@ -3,6 +3,8 @@
 from .reviewed_yo import CONTEXTUAL_YO_READINGS, UNDOTTED_YO_READINGS
 
 WORD_SPELLING_EXCEPTIONS = {
+    "фитнес-акцияләр": {"fitnes-aksiälär"},
+    "онлайн-акциясендә": {"onlayn-aksiäsendä"},
     "кангар": {"qanğar"},
     "кдж": {"kJ"},
     "клейм-татуировканың": {"kleym-Tatuirovkanıñ"},
