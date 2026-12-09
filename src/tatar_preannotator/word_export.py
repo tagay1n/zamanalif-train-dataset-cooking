@@ -1954,6 +1954,10 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
             word = prefix + "счёт" + ending
     if word == "счёттагы":
         return "sçottağı"
+    if word in ("зеленая", "зеленый"):
+        word = word.replace("лен", "лён")
+    if word in ("зеленые", "зелёные"):
+        return "zelyonıye"
     if word in ("расчетные", "расчётные"):
         return "rasçotnıye"
     if word in REDUCED_LOAN_INFLECTIONS:

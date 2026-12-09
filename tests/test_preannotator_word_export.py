@@ -1449,6 +1449,17 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_standalone_green_adjective_forms(self) -> None:
+        for word, expected in {
+            "Зеленая": "Zelyonaya",
+            "Зеленый": "Zelyonıy",
+            "зеленые": "zelyonıye",
+            "зелёные": "zelyonıye",
+            "Зеленодольск": "Zelenodolʼsk",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_partner_stem_with_tatar_endings(self) -> None:
         for word, expected in {
             "партнер": "partnyor",
