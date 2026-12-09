@@ -16,7 +16,7 @@ configs:
 
 # Tatar Cyrillic to Zamanalif
 
-This dataset contains **29,551 parallel sentence pairs** for converting written Tatar from Cyrillic to Zamanalif, a Latin-based Tatar orthography. The two sides express the same text in different scripts. The selection emphasizes spellings whose conversion depends on the word or the surrounding passage.
+This dataset contains **29,551 parallel sentence pairs** for converting written Tatar from Cyrillic to Zamanalif. The selection emphasizes words whose Latin spelling depends on context.
 
 ## Dataset structure
 
@@ -40,9 +40,9 @@ This record shows the source spacing inside the parentheses and the Latin forms 
 
 ## Dataset creation
 
-1. **Source and selection.** The input was Tatar text extracted from EPUB and PDF documents into Markdown. Sampling favored sentences with letters that require contextual decisions or words with mixed vowel harmony. It filtered obvious extraction artifacts and limited the contribution of individual documents. [Upstream dataset](https://huggingface.co/datasets/yasalma/tt-structured-content)
-2. **Annotation.** Gemini supplied sentence and token pre-annotations. Rule-based conversion handled determinate forms. Human review focused on ambiguous word forms and specific occurrences in context, with reviewed spellings shared across compatible inflections where the stem and suffix behavior allowed it.
-3. **Export and checks.** The exporter checked word alignment, permitted characters and spellings, capitalization, punctuation, whitespace, and digits.
+The source corpus contains Tatar text extracted from EPUB and PDF documents. Sampling favored context-sensitive letters and mixed-vowel words, filtered obvious extraction artifacts and limited the contribution of each document. [Upstream dataset](https://huggingface.co/datasets/yasalma/tt-structured-content)
+
+Gemini supplied sentence and token annotations. Rules handled predictable forms. Human reviewers resolved ambiguous spellings in context and shared them across compatible inflections. Export checks covered word alignment, spelling, capitalization, punctuation, spacing and digits.
 
 ## Privacy protection
 
@@ -50,7 +50,7 @@ We protected private details by replacing names, addresses, and contact details 
 
 ## Conversion rules at a glance
 
-The reference is Tatarstan’s law No. 2352 of 15 September 1999, together with the orthography draft dated 15 July 2000 in the same PDF. The law provides the 34-letter Latin alphabet. The draft explains its use in spelling, loanwords, suffixes, and names. The English summary below describes how this dataset applies those conventions. Numbered sections in the rest of the card refer to the draft unless specified. [Reference PDF — Latin grafikası nigezendä tatar alfavitın torğızu turında](docs/Latin%20grafikas%C4%B1%20nigezend%C3%A4%20tatar%20alfavit%C4%B1n%20tor%C4%9F%C4%B1zu%20tur%C4%B1nda.pdf)
+Tatarstan’s law No. 2352 of 15 September 1999 gives the 34-letter Latin alphabet. The accompanying draft of 15 July 2000 gives the spelling rules. Section numbers below refer to the draft unless specified. [Reference PDF — Latin grafikası nigezendä tatar alfavitın torğızu turında](docs/Latin%20grafikas%C4%B1%20nigezend%C3%A4%20tatar%20alfavit%C4%B1n%20tor%C4%9F%C4%B1zu%20tur%C4%B1nda.pdf)
 
 | Area | How it appears in the dataset |
 |---|---|
@@ -81,12 +81,14 @@ We also preserve printed word boundaries, hyphens and short-form punctuation. Fo
 | Missing sound or letter | We use a dotted parallel or an identified referent to recover omitted `ё`, as in `поселок → posyolok`. We mark hamza in reviewed stems with lexical or historical evidence, as in `сөаль → söʼal`. |
 | Initials depend on the expansion | `КФУ → QFU` names the university in Kazan. `КФУ → KFU` names a multifunctional centre. When the source leaves an expansion uncertain, the index records the observed spelling, as in `КМР → QMR`. |
 
-The decision log gives the evidence for individual cases. The review registers identify the sentence and the occurrence within it. [Decision log](docs/dataset_audit_review.md) · [Review registers](audit/full_scan/resume.md)
+The audit registers identify the sentence and source offset for individual decisions. [Full-corpus audit](audit/full_scan/README.md) · [Hyphen review](audit/hyphen_components/README.md)
 
-<details>
-<summary>Detailed conversion rules, spellings and evidence</summary>
+## Detailed conversion rules
 
 ### Written form and suffixes
+
+<details>
+<summary>Stem vowels, loanword endings and source punctuation</summary>
 
 The target generally keeps source punctuation, whitespace, digits, and capitalization, including unusual joins such as `иде.Сөекле → ide.Söyekle` and internal hyphens such as `ок-тябрендәге → ok-täbrendäge`. Ordinary typos such as `коорупциягә → koorupsiägä` preserve realistic input noise. Clear artifacts that would teach an incorrect mapping were repaired or excluded.
 
@@ -116,7 +118,12 @@ Each part of a compound keeps its own reading. The Tatar road word gives `юл-�
 
 The wartime rank `фюрер → fyurer` follows §33’s Russian-loan reading of ю after a soft consonant. The three ranks listed together retain `fyurer` through the ending, as in `бригаден-фюрерларның → brigaden-fyurerlarnıñ`. In the Tatar word `юнь → yün`, the passage itself gives the pronunciation `йүн`.
 
+</details>
+
 ### е, ё, ия, and я
+
+<details>
+<summary>Vowel readings, glides and omitted ё</summary>
 
 #### е and ё
 
@@ -203,7 +210,12 @@ A front vowel without a glide in the Tatar reading gives `ä`. The draft gives g
 
 Written vowel variants can remain distinct, as in `бәлягате → bäläğate` and `бәлагать → bälağat`, or `калямне → kalämne` and `кәляме → käläme`. In historical book titles, `салят → salät` gives `әс-салят → äs-salät`. The Arabic word *ṣalāt* has no glide, and the attested Tatar spelling `әс-саләт` supports the front vowel. [Tatar Academy etymological dictionary](https://suzlek.antat.ru/about/Etim2015.pdf) · [Quranic Arabic Corpus](https://corpus.quran.com/qurandictionary.jsp?root=Slw) · [Tatarstan Academy of Sciences, p. 23](https://www.antat.ru/ru/iyli/publishing/book/2024/%D0%A0%D1%83%D1%85%D0%B8-%D0%BC%D0%B8%D1%80%D0%B0%D1%81%2025-%20%D0%9C%D3%99%D0%B4%D1%80%D3%99%D1%81%D3%99%D0%BB%D3%99%D1%80.pdf#page=23)
 
+</details>
+
 ### Apostrophes and hamza
+
+<details>
+<summary>Consonant softness, separating signs and hamza</summary>
 
 §35 uses the apostrophe for hamza and for soft consonants after back vowels in Russian loans. The dataset uses the modifier-letter apostrophe `ʼ` for these readings, as in `Польша → Polʼşa`, `Ольга → Olʼga`, and `Севастопольдә → Sevastopolʼdä`. Other loan spellings can also preserve it, as in `автомобиль → avtomobilʼ`. In Russian transcriptions of Mandarin, it keeps syllable-final `нь` distinct from `н`, as in `Чэнь → Çenʼ` and `Шаньдун → Şanʼdun`. [Palladius correspondence table](https://aclanthology.org/www.mt-archive.info/10/AMTA-2012-Young.pdf#page=1)
 
@@ -241,7 +253,12 @@ Hamza is a glottal stop that can be difficult to hear in everyday speech. Cyrill
 
 Context distinguishes `Көрән → Qörʼän` for the Quran from `көрән → körän` for the color brown. The shorter spellings `Яҗүҗ → Yäcüc` and `Мәҗүҗ → Mäcüc` follow the written forms. In `кальга → qalğa`, we leave the softness of `l` implicit to avoid implying hamza at the position of Arabic ʿayn. [Tatar lexicology, p. 186](https://www.antat.ru/ru/iyli/publishing/book/2021/%D0%9B%D0%B5%D0%BA%D1%81%D0%B8%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_3_%D1%82%D0%BE%D0%BC-%D0%A7.2%202018%20%281%29.pdf#page=186)
 
+</details>
+
 ### ц and adjacent consonants
+
+<details>
+<summary>Position within a stem and consonant clusters</summary>
 
 For adapted loans, §37 gives `s` at the beginning or end of a word and after a consonant, and `ts` between vowels. The position is evaluated within the stem, and the resulting spelling carries through Tatar endings.
 
@@ -253,7 +270,12 @@ For adapted loans, §37 gives `s` at the beginning or end of a word and after a 
 | `цс` across a boundary | `ts` followed by a separate `s` gives `tss` in `Спецстрой → Spetsstroy`, `Монолитспецсервис → Monolitspetsservis`, and `Бельцский → Belʼtsskiy`. This preserves the compound or suffix boundary and distinguishes `Бельцский` from `Бельцкий`. [1940 newspaper printing of the law](https://electro.nekrasovka.ru/books/6149471/pages/1) |
 | `ц` and `тц` in names | Names usually retain `ts` for recognition, as in `Цветаев → Tsvetayev`, `Казанцев → Kazantsev`, and `Ямал-Ненец → Yamal-Nenets` (§80 gives `Nenes`). Use one `ts` when `тц` represents a single affricate, as in `Хюнтцигер → Xyuntsiger` and `Кратц → Krats`. `Плётцензее`, `Плетцензее`, and `Плецензее` all give `Plyotsenzeye`, with `yo` and one `ts` across the variants. Established readings include `Франция → Fransiä` and the shared `s` in the surname `Герц → Gers` and the unit `герц → gers`. [Plötzensee Memorial](https://www.gedenkstaette-ploetzensee.de/en/) |
 
+</details>
+
 ### Names and places
+
+<details>
+<summary>Personal names, place names and ethnonyms</summary>
 
 The Komi-Permyak river name keeps the same `v` in `Сылва → Sılva` and `Сылва-Ирень → Sılva-İrenʼ`. The Latin-script edition of a Tatar text uses `Sılva` when naming the two rivers together. [Tatar usage](https://speak.tatar/en/lit/tat/text/urta-uraldagy-tatar-atamalary-3/?a=latin) · [Study of river names in the Chusovaya basin](https://vidzanin.komikyv.com/linguistics/Permistica/Permistica-15_14.pdf#page=3)
 
@@ -299,10 +321,10 @@ Neighboring Cyrillic alphabets and older newspaper transcriptions sometimes use 
 
 </details>
 
-<details>
-<summary>Abbreviations, units and symbols in context</summary>
-
 ### Abbreviations, units, and symbols
+
+<details>
+<summary>Initialisms, units, printed short forms and honorifics</summary>
 
 The abbreviated stem retains its case through suffixes, as in `КДУ → QDU` and `КДУның → QDUnıñ`. The expanded form determines the reading in language-dependent cases. `КАИ → QAİ` stands for Tatar *Qazan aviatsiä institutı*, while `КАИ → KAİ` stands for the Russian name. The reviewed bases below retain their spelling through inflection, as in `ЮНЕСКОның → YuNESKOnıñ` and `ЕГРИПка → YEGRİPqa`.
 
