@@ -2202,6 +2202,13 @@ LOAN_STEMS_ENDING_IN_G = frozenset({
 })
 
 
+# In these reviewed nouns, the к of -лык voices to ğ before a vowel (§20).
+LOANS_WITH_LYQ_SUFFIX = frozenset({
+    "авторлык", "агентлык", "бернштейнчылык", "гражданлык", "закончалык",
+    "императорлык", "интенсивлык", "командалык", "министрлык",
+})
+
+
 # Only these verified lexical prefixes identify hamza. Ordinary э/ь/ъ do not.
 # The loanword branch already preserves ь/ъ in the last four families.
 NATIVE_HAMZA_PREFIX_REPLACEMENTS: tuple[tuple[str, str, str], ...] = (
@@ -2461,6 +2468,8 @@ def _loanword_suffix_gk_conversion(char: str, word: str, index: int) -> str:
         "ләргә",
     } and len(prefix) >= 5:
         return "ğ" if suffix in {"га", "ларга"} else "g"
+    if suffix.startswith("гы") and prefix + "к" in LOANS_WITH_LYQ_SUFFIX:
+        return "ğ"
     if suffix == "гын" and word[:index + 1] in LOAN_STEMS_ENDING_IN_G:
         return "g"
     if char == "г" and suffix in {"ган", "гән", "гын", "ген"} and len(prefix) >= 5:
