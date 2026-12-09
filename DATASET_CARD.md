@@ -339,6 +339,8 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 <details>
 <summary>Alphabetical index of suffix-free abbreviation spellings</summary>
 
+The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `ССҖБ`, `ТРП`, `ХБДР` and `ХГФ` were inferred from suffixed forms in the reviewed passages, including `ДМСда` and `КДАТУның`. Both occurrences of `КМР` give `QMR` in the same municipal document. The passages leave the district unidentified.
+
 | Source base | Zamanalif base |
 |---|---|
 | `COVID` | `COVID` |
@@ -450,6 +452,7 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 | `ДК` | `DK` |
 | `ДКР` | `DKR` |
 | `ДКУ` | `DKU` |
+| `ДМС` | `DMS` |
 | `ДМТ` | `DMT` |
 | `ДНД` | `DND` |
 | `ДНК` | `DNK` |
@@ -506,7 +509,9 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 | `КГМИ` | `KGMİ` |
 | `КГМУ` | `KGMU` |
 | `КДАТА` | `QDATA` |
+| `КДАТУ` | `QDATU` |
 | `КДАХА` | `QDAXA` |
+| `КДМУ` | `QDMU` |
 | `КДН` | `KDN` |
 | `КДПИ` | `QDPİ` |
 | `КДПУ` | `QDPU` |
@@ -518,6 +523,7 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 | `КИУ` | `KİU` |
 | `ККП` | `QKP` |
 | `КМПО` | `KMPO` |
+| `КМР` | `QMR` |
 | `КНД` | `KND` |
 | `КНИТУ` | `KNİTU` |
 | `КНС` | `KNS` |
@@ -578,6 +584,7 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 | `МСРК` | `MSRK` |
 | `МСТТ` | `MSTT` |
 | `МСХиП` | `MSXiP` |
+| `МСЧ` | `MSÇ` |
 | `МТЗ` | `MTZ` |
 | `МТК` | `MTK` |
 | `МТМ` | `MTM` |
@@ -694,9 +701,12 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 | `СОК` | `SOK` |
 | `СОУТ` | `SOUT` |
 | `СПИД` | `SPİD` |
+| `СРН` | `SRN` |
 | `ССМ` | `SSM` |
+| `ССП` | `SSP` |
 | `ССР` | `SSR` |
 | `СССР` | `SSSR` |
+| `ССҖБ` | `SSCB` |
 | `СТО` | `STO` |
 | `СТФА` | `STFA` |
 | `СХТЗ` | `SXTZ` |
@@ -724,6 +734,7 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 | `ТР` | `TR` |
 | `ТРЗ` | `TRZ` |
 | `ТРК` | `TRK` |
+| `ТРП` | `TRP` |
 | `ТРС` | `TRS` |
 | `ТСЖ` | `TSJ` |
 | `ТСЧС` | `TSÇS` |
@@ -773,7 +784,9 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 | `ФХК` | `FXK` |
 | `ФҖБ` | `FCB` |
 | `ФҺМБ` | `FHMB` |
+| `ХБДР` | `XBDR` |
 | `ХВФ` | `XVF` |
+| `ХГФ` | `XGF` |
 | `ХКС` | `XKS` |
 | `ХММ` | `XMM` |
 | `ХТФА` | `XTFA` |
