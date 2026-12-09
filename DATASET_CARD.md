@@ -132,6 +132,8 @@ The target generally keeps source punctuation, whitespace, digits, and capitaliz
 | `ие` and quoted `ние` | The usual reading is compact `ie` (§33), as in `тиеш → tieş`, `заданиегә → zadaniegä`, and `Вәлиевнең → Wälievneñ`. Written `й` stays visible in `бийер → biyer`. Clear Russian quotations and titles may use `niye` for the glide, as in `проявление → proyavleniye` and `описанием → opisaniyem`. |
 | `е` after a vowel | Stems without a glide use plain `e`, as in `проект → proekt`, `проекция → proeksiä`, and `траекториясен → traektoriäsen`. A separate glide stays visible in `проектируемых → proektiruyemıx` and `поезд → poyezd`. [Russian Language Institute, §3](https://oross.ruslang.ru/paragraph/3) |
 
+Two occurrences of `маркерлар` have different readings. A list of sowing implements gives `markyorlar`, from agricultural `маркёр`. A list of art supplies gives `markerlar` for coloured pens. District names likewise identify the settlements in `Репьевка → Repyovka` and `Чертово → Çortovo`. [Agricultural term](https://gramota.ru/biblioteka/spravochniki/slovar-trudnostey/marker-i-marker) · [Репьёвка](https://tatarica.org/tat/razdely/municipalnye-obrazovaniya/municipalnye-rajony/kajbickij-rajon-1/repyovka) · [Чёртово](https://tatarica.org/tat/razdely/municipalnye-obrazovaniya/municipalnye-rajony/pestrechinskij-rajon-1/chyortovo)
+
 #### ия at stem endings and within stems
 
 | Context | Convention and examples |

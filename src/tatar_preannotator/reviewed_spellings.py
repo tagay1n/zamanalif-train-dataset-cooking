@@ -2057,6 +2057,28 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Group 87 readings verified for these specific people, places and senses.
+    ("sent_000216", 28, "Чернышев"): {"Çernışov"},
+    ("sent_000489", 12, "Березово"): {"Beryozovo"},
+    ("sent_000489", 32, "Березово"): {"Beryozovo"},
+    ("sent_000763", 27, "МОЩЕНОЕ"): {"MOŞÇONOYE"},
+    ("sent_000892", 27, "Аксеновның"): {"Aksyonovnıñ"},
+    ("sent_002371", 15, "Левен"): {"Lyoven"},
+    ("sent_002371", 18, "Левен"): {"Lyoven"},
+    ("sent_003560", 15, "де-Костерның"): {"de-Kosternıñ"},
+    ("sent_006629", 29, "Петр"): {"Pyotr"},
+    ("sent_007266", 11, "Царев"): {"Tsaryov"},
+    ("sent_007929", 33, "маркерлар"): {"markyorlar"},
+    ("sent_009342", 14, "Репьевка"): {"Repyovka"},
+    ("sent_009342", 30, "Репьевка"): {"Repyovka"},
+    ("sent_012011", 15, "Мельников-Печерский"): {"Melʼnikov-Peçorskiy"},
+    ("sent_016035", 8, "Чертово"): {"Çortovo"},
+    ("sent_016968", 22, "СОЛЕНОЕНЫ"): {"SOLYONOYENI"},
+    ("sent_019842", 18, "Репьевка"): {"Repyovka"},
+    ("sent_019842", 30, "Репьевка"): {"Repyovka"},
+    ("sent_020582", 30, "Мельников-Печерский"): {"Melʼnikov-Peçorskiy"},
+    ("sent_024356", 8, "Чертово"): {"Çortovo"},
+    ("sent_026879", 8, "Чертово"): {"Çortovo"},
     ("sent_013883", 21, "ЕС"): {"YS"},
     **{key: {target} for key, target in CONTEXTUAL_YO_READINGS.items()},
     # Undotted ё in Russian pronouns in these quotations.
