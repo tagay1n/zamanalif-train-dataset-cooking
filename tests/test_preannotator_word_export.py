@@ -1542,6 +1542,18 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_undotted_yo_in_reviewed_forms_and_contextual_names(self) -> None:
+        for word, expected in {
+            "гете": "gyote",
+            "пленкаларны": "plyonkalarnı",
+            "мино-метчыларга": "mino-myotçılarğa",
+            "ученые": "uçonıye",
+            "петр": "petr",
+            "королев": "korolev",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_gimnastyorka_and_tatar_adjective(self) -> None:
         for word, expected in {
             "гимнастерка": "gimnastyorka",

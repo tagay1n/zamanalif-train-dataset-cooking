@@ -1,5 +1,7 @@
 """Reviewed spellings used by training-export validation."""
 
+from .reviewed_yo import CONTEXTUAL_YO_READINGS, UNDOTTED_YO_READINGS
+
 WORD_SPELLING_EXCEPTIONS = {
     "кангар": {"qanğar"},
     "клейм-татуировканың": {"kleym-Tatuirovkanıñ"},
@@ -2006,7 +2008,11 @@ WORD_SPELLING_EXCEPTIONS = {
     "эффективлыгына": {"effektivlığına"},
 }
 
+for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
+    WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
+
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    **{key: {target} for key, target in CONTEXTUAL_YO_READINGS.items()},
     # Undotted ё in Russian pronouns in these quotations.
     ("sent_003331", 14, "Все"): {"Vsyo"},
     ("sent_004096", 14, "ее"): {"yeyo"},
