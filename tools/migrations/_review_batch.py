@@ -6,6 +6,8 @@ import hashlib
 import json
 import sqlite3
 
+from tatar_preannotator.word_export import normalize_word
+
 
 def apply_review_changes(path, update_spelling, expected_sha256, *, update_evidence=None):
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as db, db:
@@ -47,6 +49,11 @@ def apply_review_changes(path, update_spelling, expected_sha256, *, update_evide
 
 def add_native_word_reviews(path, reviewed_forms):
     """Store exact spellings after verifying each source token and its native label."""
+    return add_word_reviews(path, reviewed_forms, origin="N")
+
+
+def add_word_reviews(path, reviewed_forms, *, origin):
+    """Check the labeled source occurrence before inserting each word review."""
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as db, db:
         db.execute("begin immediate")
         now = datetime.now(timezone.utc).isoformat()
@@ -56,19 +63,19 @@ def add_native_word_reviews(path, reviewed_forms):
                 "select tokens_json from preannotation_state where sample_id=?", (sample,)
             ).fetchone()
             tokens = json.loads(row[0]) if row else []
-            if index >= len(tokens) or (tokens[index].get("text"), tokens[index].get("label")) != (source, "N"):
+            if index >= len(tokens) or (tokens[index].get("text"), tokens[index].get("label")) != (source, origin):
                 raise ValueError(f"Expected {source} at {sample}, token {index}.")
 
-            word = source.lower()
+            word = normalize_word(source)
             existing = db.execute(
                 "select zamanalif_dsl, origin from reviewed_words where normalized_word=?", (word,)
             ).fetchone()
             if existing is None:
                 db.execute(
                     "insert into reviewed_words (normalized_word, zamanalif_dsl, origin, updated_at) "
-                    "values (?, ?, 'N', ?)", (word, spelling, now),
+                    "values (?, ?, ?, ?)", (word, spelling, origin, now),
                 )
                 added += 1
-            elif existing != (spelling, "N"):
+            elif existing != (spelling, origin):
                 raise ValueError(f"Conflicting word review for {word}.")
         return added

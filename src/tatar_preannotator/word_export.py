@@ -2924,6 +2924,9 @@ def _split_report(
         "base_report": result.report,
     }
 def _guess_hyphen_part_label(part: str, parent_label: str) -> str:
+    # Tatar case endings also occur on the borrowed демократ- stem (§84).
+    if parent_label == "RL" and part.casefold().startswith("демократ"):
+        return "RL"
     if any(char in TATAR_SPECIFIC_PART_LETTERS for char in part.casefold()):
         return "N"
     return parent_label
