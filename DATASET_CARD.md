@@ -332,6 +332,28 @@ Short forms retain source punctuation and spacing. `ю.к.к. → y.k.k.` abbrev
 | Scientific symbols and Roman numerals | The target uses conventional Latin symbols such as `37 °С → 37 °C`. The nutrition table uses `кДж → kJ`, and the chemistry passage uses `кДж/моль → kJ/mol`. Source `рН` was repaired to `pH`. In numeral contexts, lookalikes yield Latin numerals, as in `ХХ → XX`, `ХІХ → XIX`, and `ХΙХ → XIX`. The last example contains a Greek capital iota. |
 | Original script | Latin `FIFA` stays `FIFA`. Cyrillic `ФИФА` gives `FİFA`, with dotted `İ` for `И`. |
 
+#### Printed short forms
+
+The reviewed passages preserve the periods and spacing of each form. In the editorial note `Ред.* → Red.*`, the asterisk follows the abbreviation.
+
+| Printed source | Zamanalif |
+|---|---|
+| `акад.` | `akad.` |
+| `б. э.` | `b. e.` |
+| `б.э.к.` | `b.e.k.` |
+| `доц.` | `dots.` |
+| `мед`<br>`Мед` | `med`<br>`Med` |
+| `обл` | `obl` |
+| `пос.` | `pos.` |
+| `проф.` | `prof.` |
+| `ред.`<br>`Ред.` | `red.`<br>`Red.` |
+| `т.п.`<br>`т. п.` | `t.p.`<br>`t. p.` |
+| `табл.` | `tabl.` |
+| `экз.` | `ekz.` |
+| `һ.б`<br>`һ. б` | `h.b`<br>`h. b` |
+| `һ.б.`<br>`һ. б.`<br>`һ. б.`<br>`һ.  б.` | `h.b.`<br>`h. b.`<br>`h. b.`<br>`h.  b.` |
+| `һ.б.ш.`<br>`һ.б. ш.`<br>`һ. б. ш.` | `h.b.ş.`<br>`h.b. ş.`<br>`h. b. ş.` |
+
 #### Islamic honorifics
 
 These forms preserve the written spacing, dots, and parentheses. The blessing for Muhammad appears as `с.г.в. → s.ğ.w.`, `с. г. в. → s. ğ. w.`, `сгв → sğw`, `с.г.с. → s.ğ.s.`, and `сагв. → sağw.`. Both `с.г.в.с.` and `с.г.у.с.` give `s.ğ.w.s.`. Tatar endings stay outside parentheses, as in `(с.г.в.)нең → (s.ğ.w.)neñ`. The ligature `ﷺ` is preserved, and `г.с. → ğ.s.` abbreviates `галәйһиссәләм` (“peace be upon him”). [Миллият сүзлеге](https://kazanutlary.ru/images/uploads/ckeditor/pdf/5f1dc303af351_2004_5.pdf#page=173)
@@ -340,6 +362,8 @@ These forms preserve the written spacing, dots, and parentheses. The blessing fo
 <summary>Alphabetical index of suffix-free abbreviation spellings</summary>
 
 The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `ССҖБ`, `ТРП`, `ХБДР` and `ХГФ` were inferred from suffixed forms in the reviewed passages, including `ДМСда` and `КДАТУның`. Both occurrences of `КМР` give `QMR` in the same municipal document. The passages leave the district unidentified.
+
+The reviewed forms `ДАИның`, `КНИАТның`, `КРАЗлар`, `КХДРның` and `СВОда` supply the corresponding bases below. The health-service passage gives standalone `ЭСС → ESS`. The two bases in `ГТХКһәмЯКТИК` have separate entries. Abbreviations used as ordinary words appear under their lowercase bases, including `вуз` and `колхоз`.
 
 | Source base | Zamanalif base |
 |---|---|
@@ -433,6 +457,7 @@ The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `С�
 | `ГТРК` | `GTRK` |
 | `ГТС` | `GTS` |
 | `ГТХ` | `ĞTX` |
+| `ГТХК` | `ĞTXK` |
 | `ГТХМ` | `ĞTXM` |
 | `ГУ` | `GU` |
 | `ГУЛАГ` | `GULAG` |
@@ -442,6 +467,7 @@ The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `С�
 | `ГЭС` | `GES` |
 | `Гкал` | `Gkal` |
 | `ГӨКҺАӘДП` | `ĞÖKHAÄDP` |
+| `ДАИ` | `DAİ` |
 | `ДАССО` | `DASSO` |
 | `ДАССУ` | `DASSU` |
 | `ДАСУ` | `DASU` |
@@ -525,6 +551,7 @@ The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `С�
 | `КМПО` | `KMPO` |
 | `КМР` | `QMR` |
 | `КНД` | `KND` |
+| `КНИАТ` | `KNİAT` |
 | `КНИТУ` | `KNİTU` |
 | `КНС` | `KNS` |
 | `КОСГУ` | `KOSGU` |
@@ -535,6 +562,7 @@ The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `С�
 | `КПП` | `KPP` |
 | `КПРФ` | `KPRF` |
 | `КПСС` | `KPSS` |
+| `КРАЗ` | `KRAZ` |
 | `КРС` | `KRS` |
 | `КСКТ` | `KSKT` |
 | `КСП` | `KSP` |
@@ -544,6 +572,7 @@ The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `С�
 | `КУЭ` | `KUE` |
 | `КФХ` | `KFX` |
 | `КФЭИ` | `KFEİ` |
+| `КХДР` | `KXDR` |
 | `КХЛ` | `KXL` |
 | `КХР` | `QXR` |
 | `КХТИ` | `KXTİ` |
@@ -685,6 +714,7 @@ The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `С�
 | `СБЕР` | `SBER` |
 | `СБР` | `SBR` |
 | `СБС` | `SBS` |
+| `СВО` | `SVO` |
 | `СДК` | `SDK` |
 | `СЗЗ` | `SZZ` |
 | `СИЗ` | `SİZ` |
@@ -710,6 +740,7 @@ The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `С�
 | `СТО` | `STO` |
 | `СТФА` | `STFA` |
 | `СХТЗ` | `SXTZ` |
+| `СЮКБО` | `SYKBO` |
 | `СЯБ` | `SYB` |
 | `ТАКШ` | `TAQŞ` |
 | `ТАНЕКО` | `TANEKO` |
@@ -809,21 +840,48 @@ The bases `ДМС`, `КДАТУ`, `КДМУ`, `МСЧ`, `СРН`, `ССП`, `С�
 | `ЩПС` | `ŞÇPS` |
 | `ЭВМ` | `EVM` |
 | `ЭКОСОС` | `EKOSOS` |
+| `ЭСС` | `ESS` |
 | `ЭЭМ` | `EEM` |
+| `ЮВЛ` | `YVL` |
 | `ЮИМ` | `YİM` |
+| `ЯКТИК` | `YQTİK` |
 | `ЯЭСБ` | `YÄESB` |
+| `военком` | `voyenkom` |
+| `военкомат` | `voyenkomat` |
+| `вуз` | `vuz` |
+| `главк` | `glavk` |
+| `горсовет` | `gorsovet` |
+| `дзот` | `dzot` |
+| `завхоз` | `zavxoz` |
+| `загс` | `zags` |
+| `исполком` | `ispolkom` |
 | `кВ` | `kV` |
 | `кВт` | `kVt` |
 | `кг` | `kg` |
 | `км` | `km` |
+| `колхоз` | `kolxoz` |
+| `комбриг` | `kombrig` |
+| `комсомол` | `komsomol` |
 | `м` | `m` |
 | `м²` | `m²` |
+| `местком` | `mestkom` |
 | `мкЗв` | `mkZv` |
 | `мкТл` | `mkTl` |
 | `млн` | `mln` |
 | `млрд` | `mlrd` |
 | `мм` | `mm` |
+| `нарком` | `narkom` |
+| `наркомат` | `narkomat` |
+| `нэп` | `nep` |
+| `обком` | `obkom` |
+| `партком` | `partkom` |
+| `парторг` | `partorg` |
+| `профсоюз` | `profsoyuz` |
+| `райком` | `raykom` |
+| `сельпо` | `selʼpo` |
+| `сельсовет` | `selʼsovet` |
 | `см` | `sm` |
+| `совхоз` | `sovxoz` |
 | `ҖЧҖ` | `CÇC` |
 | `ҖҮФХИ` | `CÜFXİ` |
 | `ҮК` | `ÜK` |
