@@ -182,6 +182,7 @@ Hamza is a glottal stop that can be difficult to hear in everyday speech. Cyrill
 | Variants of `мәсьәлә` | `мәсьә-ләдә → mäsʼä-lädä`, `мәсьәлсенә → mäsʼälsenä`, `масьолалере → masʼolalere`, `мосьоләләрен → mosʼolälären`, `мосьэлэлэрен → mosʼeleleren` |
 | Variants of `мөәллиф` | `мөәллиф → möʼällif`, `мөәллифләре → möʼällifläre`, `мөәллифләренең → möʼällifläreneñ`, `мөэллифнең → möʼellifneñ` |
 | Historical vocabulary and titles | `мәэзүн → mäʼzün`, `маэзун → maʼzun`, `мәэмүрләрендән → mäʼmürlärendän`, `мээмүриятләрендә → meʼmüriätlärendä`, `мөәссир → möʼässir`, `тәэссорат → täʼssorat`, `маэөз → maʼöz`, `фәридатилгыйшәэи → färidatilğıyşäʼi`, `Миръател-әхлак → Mirʼatel-äxlaq` |
+| Recitation, questions, and the religious observance | `кыйраәт → qıyraʼät`, `кыйраәтен → qıyraʼäten`, `сөаль → söʼal`, `сөаленә → söʼalenä`, and `Бәраәт → Bäraʼät`. The hamza position follows Arabic قراءة, سؤال, and براءة. |
 | Names and Quran spellings | `Мәэмүн → Mäʼmün`, `Луэйи → Luʼeyi`, `Әбу Люьлюьә → Äbu Lyuʼlyuʼä`, `Яэҗүҗ → Yäʼcüc`, `Мәэҗүҗ → Mäʼcüc`, `Коръән → Qorʼän`, `Куръән → Qurʼän`, `Көрьән → Qörʼän` |
 | Arabic quotations | `әсʻәлүкә → äsʼälükä`, `җәләʻә → cäläʼä`, `зәәъикат → zääʼiqat`, `ләһүәлбәләъүл → lähüälbäläʼül`. [Quran 3:185](https://quran.com/ali-imran/185) · [Quran 37:106](https://quran.com/as-saffat/106) |
 
