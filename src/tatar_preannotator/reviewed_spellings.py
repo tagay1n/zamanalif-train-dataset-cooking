@@ -2057,6 +2057,12 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Group 91 reviewed omitted ё readings.
+    ("sent_004814", 26, "Шахтер"): {"Şaxtyor"},
+    ("sent_012025", 32, "слет"): {"slyot"},
+    ("sent_014700", 33, "Алешин"): {"Alyoşin"},
+    ("sent_017347", 36, "Алена"): {"Alyona"},
+    ("sent_017385", 2, "Шахтер"): {"Şaxtyor"},
     # Group 90 reviewed separating signs in names.
     ("sent_001009", 20, "Ельяново"): {"Yelʼyanovo"},
     # Group 89 reviewed omitted ё readings.

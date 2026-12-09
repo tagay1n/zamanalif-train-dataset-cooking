@@ -134,6 +134,8 @@ The target generally keeps source punctuation, whitespace, digits, and capitaliz
 
 Two occurrences of `маркерлар` have different readings. A list of sowing implements gives `markyorlar`, from agricultural `маркёр`. A list of art supplies gives `markerlar` for coloured pens. The field-marking verb shares the agricultural stem in `маркерлау → markyorlaw`. In `сыек веретенной май`, the reviewed adjective keeps the written vowel in `веретенной → veretennoy`. District names likewise identify the settlements in `Репьевка → Repyovka` and `Чертово → Çortovo`. [Agricultural term](https://gramota.ru/biblioteka/spravochniki/slovar-trudnostey/marker-i-marker) · [Репьёвка](https://tatarica.org/tat/razdely/municipalnye-obrazovaniya/municipalnye-rajony/kajbickij-rajon-1/repyovka) · [Чёртово](https://tatarica.org/tat/razdely/municipalnye-obrazovaniya/municipalnye-rajony/pestrechinskij-rajon-1/chyortovo)
 
+In the road-safety report, the original newspaper prints `Алёна Александровна`, supporting `Алена → Alyona` for this speaker. Other people named `Алена` retain the written vowel where the reading is uncertain. The farm name `Шахтер → Şaxtyor` shares its stem with `шахтёр → şaxtyor`. [Interview with the inspector](https://bugulma-tatarstan.ru/news/news/sotrudnik-otdeleniia-gosavtoinspekcii-omvd-rossii-po-bugulminskomu-raionu-rasskazala-o-professii) · [Local account of the farm name](https://atnya-rt.ru/news/khbrlr/komyrgua-namazy)
+
 #### ия at stem endings and within stems
 
 | Context | Convention and examples |
