@@ -4,6 +4,7 @@ from .reviewed_yo import CONTEXTUAL_YO_READINGS, UNDOTTED_YO_READINGS
 
 WORD_SPELLING_EXCEPTIONS = {
     "кангар": {"qanğar"},
+    "кдж": {"kJ"},
     "клейм-татуировканың": {"kleym-Tatuirovkanıñ"},
     "эскадрельясен": {"eskadrelʼyasen"},
     "кипо-кулар": {"Kipo-Qular"},

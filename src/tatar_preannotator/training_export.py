@@ -129,12 +129,11 @@ REVIEWED_JOINED_CASE_FORMS = {
     "Бикафест": "Bikafest",
     "кВт": "kVt",
     "кВт-с": "kVt-s",
-    "кДж": "kDj",
     "мкТл": "mkTl",
     "МкВ": "MkV",
 }
 E_GLIDE_RE = re.compile(r"Y[EOI]")
-APPROVED_IDENTIFIER_CASE = {"Ц20": "Ts20", "ЮНЕСКО": "YuNESKO", "ЮХИДИ": "YuXİDİ"}
+APPROVED_IDENTIFIER_CASE = {"кДж": "kJ", "Ц20": "Ts20", "ЮНЕСКО": "YuNESKO", "ЮХИДИ": "YuXİDİ"}
 REVIEWED_MIXED_STEM_RE = re.compile(r"([^\w]*)КамАЗ([а-яёәөүҗңһ]*)([^\w]*)")
 UPPERCASE_PREFIX_LETTER_VARIANTS = {
     "А": "a", "Ә": "ä", "Б": "b", "В": "vw", "Г": "gğ", "Д": "d",

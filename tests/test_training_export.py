@@ -144,7 +144,7 @@ class TrainingExportTests(unittest.TestCase):
             for word, spelling in (
                 ("квт", "kvt"),
                 ("квт-с", "kvt-s"),
-                ("кдж", "kdj"),
+                ("кдж", "kJ"),
                 ("мктл", "mktl"),
                 ("мкв", "mkv"),
                 ("сәг", "säg"),
@@ -157,7 +157,7 @@ class TrainingExportTests(unittest.TestCase):
             self.assertEqual(_read_jsonl(output), [{
                 "id": "units",
                 "cyrillic": source,
-                "zamanalif": "kVt, kVt-s, kVt·s, kDj, mkTl, MkV/säg., pH.",
+                "zamanalif": "kVt, kVt-s, kVt·s, kJ, mkTl, MkV/säg., pH.",
             }])
 
     def test_reviewed_legal_references_preserve_punctuation_and_token_alignment(self) -> None:
