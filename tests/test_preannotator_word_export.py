@@ -734,6 +734,15 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation(word, "RL"), expected)
 
+    def test_reviewed_january_source_variants(self) -> None:
+        for word, label, expected in (
+            ("январендагыча", "RL", "yanvarendağıça"),
+            ("гинварында", "RL", "ğinwarında"),
+            ("гыйнврыннан", "N", "ğinwrınnan"),
+        ):
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, label), expected)
+
     def test_metal_family_keeps_written_l(self) -> None:
         cases = [
             ("метал", "metal"),

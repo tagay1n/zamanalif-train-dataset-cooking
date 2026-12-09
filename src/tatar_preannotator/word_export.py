@@ -2018,6 +2018,8 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
     # Use reviewed stems before converting the written endings.
     for prefixes, latin_stem in (
         (("гыйнвар",), "ğinwar"),
+        (("гинвар",), "ğinwar"),
+        (("гыйнврыннан",), "ğinwrınnan"),
         (("камзул",), "kamzul"),
         (("карават",), "karawat"),
         (("якшәмбе",), "yäkşämbe"),
@@ -2229,7 +2231,7 @@ SHORT_LOAN_DATIVE_STEMS = frozenset({
 
 
 # Retain the suffix reading when another ending follows the reviewed locative or verb.
-REVIEWED_BACK_LOCATIVES = frozenset({"заводында", "мартта", "планда", "флотта", "цехта", "штатта"})
+REVIEWED_BACK_LOCATIVES = frozenset({"заводында", "мартта", "планда", "флотта", "цехта", "штатта", "январенда"})
 REVIEWED_BACK_VERB_STEMS = frozenset({
     "ачыл", "демонтажла", "планлаштыр", "формалаштыр", "характерла",
 })
