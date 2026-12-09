@@ -720,6 +720,9 @@ class PreannotatorWordExportTests(unittest.TestCase):
     def test_reviewed_loan_boundaries_and_overlapping_suffix_corrections(self) -> None:
         for word, expected in (
             ("факттагы", "faktağı"),
+            ("Ташкенттагы", "Taşkentağı"),
+            ("Фонтейнның", "Fonteynıñ"),
+            ("пуктта", "pukta"),
             ("фронттагыларның", "frontağılarnıñ"),
             ("дизайн-проекттан", "dizayn-proektan"),
             ("мартта", "martta"),

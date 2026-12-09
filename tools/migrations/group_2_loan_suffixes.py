@@ -8,17 +8,17 @@ if __package__:
 else:
     from _review_batch import apply_review_changes
 
-from tatar_preannotator.loan_suffixes import REDUCED_LOAN_INFLECTIONS
+from tatar_preannotator.loan_suffixes import GROUP_2_INFLECTIONS
 
 BATCH_SHA256 = "b2d32cd6dd270dc58e39acfec5e0743497fbf435266f7d3e17680fbb213d1b5a"
 
 
 def corrected_spelling(word, before):
     components = word.split("-")
-    if not any(part in REDUCED_LOAN_INFLECTIONS for part in components):
+    if not any(part in GROUP_2_INFLECTIONS for part in components):
         return before
     return "-".join(
-        REDUCED_LOAN_INFLECTIONS.get(part, spelling)
+        GROUP_2_INFLECTIONS.get(part, spelling)
         for part, spelling in zip(components, before.split("-"), strict=True)
     )
 

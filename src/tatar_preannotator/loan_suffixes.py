@@ -88,8 +88,36 @@ _REVIEWED = (
 # All letters in these reviewed Tatar endings have a single Latin equivalent.
 _ENDING_LETTERS = str.maketrans("адглынрштйчумңк", "adğlınrştyçumñq")
 
-REDUCED_LOAN_INFLECTIONS = {
+GROUP_2_INFLECTIONS = {
     stem + ending: latin + ending[1:].translate(_ENDING_LETTERS)
     for stem, latin, endings in _REVIEWED
     for ending in endings.split()
+}
+
+# Additional reviewed name and loanword boundaries. The Group 2 migration
+# replays the original table independently of these later decisions.
+REDUCED_LOAN_INFLECTIONS = {
+    **GROUP_2_INFLECTIONS,
+    "авиатраспортта": "aviatrasporta",
+    "бернштейннар": "bernşteynar",
+    "бернштейнның": "bernşteynıñ",
+    "бресттан": "brestan",
+    "будапештта": "budapeşta",
+    "будапешттагы": "budapeştağı",
+    "будапешттан": "budapeştan",
+    "бухарестта": "buxaresta",
+    "валленштейнның": "vallenşteynıñ",
+    "вернның": "vernıñ",
+    "гогенцоллерннар": "gogentsollernar",
+    "дербентта": "derbenta",
+    "златоустта": "zlatousta",
+    "кронштадттагы": "kronştadtağı",
+    "кронштадттан": "kronştadtan",
+    "пуктта": "pukta",
+    "рейнның": "reynıñ",
+    "таксттагы": "takstağı",
+    "ташкентта": "taşkenta",
+    "ташкенттагы": "taşkentağı",
+    "ташкенттан": "taşkentan",
+    "фонтейнның": "fonteynıñ",
 }
