@@ -96,6 +96,7 @@ The target generally keeps source punctuation, whitespace, digits, and capitaliz
 | Russian `путёвка` (“voucher” or “referral”) | The plural `путевкалар → putyovkalar` and the possessive `путевкасы → putyovkası` keep the stem in `путевка → putyovka`. |
 | Russian `лётчик` and `переплётчик` | References to pilots give `летчик → lyotçik` and `летчикларга → lyotçiklarğa`. Lists of printing workers give `переплетчиклар → pereplyotçiklar` (“bookbinders”). |
 | Russian `чертёж` (“technical drawing”) | Tatar endings attach to `çertyoj`, as in `чертежлар → çertyojlar`, `чертежларның → çertyojlarnıñ`, and `чертежлы → çertyojlı`. |
+| Russian `гимнастёрка` (“military tunic”) | The noun gives `гимнастерка → gimnastyorka`. The Tatar adjective for someone wearing the tunic keeps the same stem in `гимнастеркалы → gimnastyorkalı`. |
 | Russian `ларёк` (“kiosk”) | Both `лареклар` and `ларёклар` give `laryoklar`. The same stem appears in `ларекны → laryoknı` and `лареклардагы → laryoklardağı`. |
 | Russian `козырёк` (“canopy”) | In descriptions of building entrances, `козырек` gives `kozıryok`. The same stem appears in `козырекларны → kozıryoklarnı` and `козырекларын → kozıryokların`. |
 | Russian `казённый` | The adjective gives `казенный → kazyonnıy`. Two parallel passages preserve their printed endings in `казенно-либераль → kazyonno-liberalʼ` and `казенный-либераль → kazyonnıy-liberalʼ`. |
