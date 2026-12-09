@@ -305,10 +305,190 @@ Short forms retain source punctuation and spacing. `ю.к.к. → y.k.k.` abbrev
 | Adjacent initials | Each initial contributes its letters, giving `ВЦСПС → VTSSPS`, `ВЦСПСның → VTSSPSnıñ`, `ЦСУ → TSSU`, `КЦСР → KTSSR`, `ЦСКА → TSSKA`, and `НТЦ → NTTS`. |
 | Units and contextual short forms | The expanded term gives `150 ц → 150 s` for centners, `50 Гц → 50 Gs` for hertz, and `ц/б → s/b` for cement concrete. Price labels use the initial of `цена → sena`, giving `Сбц → Sbs` and `РЦ → RS`. |
 | Scientific symbols and Roman numerals | The target uses conventional Latin symbols such as `37 °С → 37 °C`. Source `рН` was repaired to `pH`. In numeral contexts, lookalikes yield Latin numerals, as in `ХХ → XX`, `ХІХ → XIX`, and `ХΙХ → XIX`. The last example contains a Greek capital iota. |
+| Original script | Latin `FIFA` stays `FIFA`. Cyrillic `ФИФА` gives `FİFA`, with dotted `İ` for `И`. |
 
 #### Islamic honorifics
 
 These forms preserve the written spacing, dots, and parentheses. The blessing for Muhammad appears as `с.г.в. → s.ğ.w.`, `с. г. в. → s. ğ. w.`, `сгв → sğw`, `с.г.с. → s.ğ.s.`, and `сагв. → sağw.`. Both `с.г.в.с.` and `с.г.у.с.` give `s.ğ.w.s.`. Tatar endings stay outside parentheses, as in `(с.г.в.)нең → (s.ğ.w.)neñ`. The ligature `ﷺ` is preserved, and `г.с. → ğ.s.` abbreviates `галәйһиссәләм` (“peace be upon him”). [Миллият сүзлеге](https://kazanutlary.ru/images/uploads/ckeditor/pdf/5f1dc303af351_2004_5.pdf#page=173)
+
+<details>
+<summary>Alphabetical index of suffix-free abbreviation spellings</summary>
+
+| Source base | Zamanalif base |
+|---|---|
+| `COVID` | `COVID` |
+| `FIFA` | `FIFA` |
+| `FISU` | `FISU` |
+| `GSM` | `GSM` |
+| `ISBN` | `ISBN` |
+| `SMS` | `SMS` |
+| `ААЖ` | `AAJ` |
+| `ААҖ` | `AAC` |
+| `АГНКС` | `AGNKS` |
+| `АГРС` | `AGRS` |
+| `АЖ` | `AJ` |
+| `АҖ` | `AC` |
+| `АЗС` | `AZS` |
+| `АИС` | `AİS` |
+| `АКШ` | `AQŞ` |
+| `АО` | `AO` |
+| `АПК` | `APK` |
+| `АССР` | `ASSR` |
+| `АЭС` | `AES` |
+| `БАМ` | `BAM` |
+| `БАССР` | `BASSR` |
+| `БГТО` | `BGTO` |
+| `БДБ` | `BDB` |
+| `БДИ` | `BDİ` |
+| `БИҮ` | `BİÜ` |
+| `БМО` | `BMO` |
+| `БРИКС` | `BRİKS` |
+| `БСЭ` | `BSE` |
+| `БТИ` | `BTİ` |
+| `БТК` | `BTK` |
+| `ВДНХ` | `VDNX` |
+| `ВИЧ` | `VİÇ` |
+| `ВКП` | `VKP` |
+| `ВЛКСМ` | `VLKSM` |
+| `ВНИИДАД` | `VNİİDAD` |
+| `ВУЗ` | `VUZ` |
+| `ВЦИК` | `VTSİK` |
+| `ВЦСПС` | `VTSSPS` |
+| `ВЧК` | `VÇK` |
+| `ГАУЗ` | `GAUZ` |
+| `ГДР` | `GDR` |
+| `ГИС` | `GİS` |
+| `ГИСОГД` | `GİSOGD` |
+| `ГОЗНАК` | `GOZNAK` |
+| `ГОСТ` | `GOST` |
+| `ГОЭЛРО` | `GOELRO` |
+| `ГРЭС` | `GRES` |
+| `ГСМ` | `GSM` |
+| `ГТО` | `GTO` |
+| `ГТРК` | `GTRK` |
+| `ГТС` | `GTS` |
+| `ГУЛАГ` | `GULAG` |
+| `ГУМ` | `GUM` |
+| `ГЭС` | `GES` |
+| `ДЗОТ` | `DZOT` |
+| `ДНД` | `DND` |
+| `ДНК` | `DNK` |
+| `ДОСААФ` | `DOSAAF` |
+| `ДОСАРМ` | `DOSARM` |
+| `ДОТ` | `DOT` |
+| `ДОУ` | `DOU` |
+| `ДРСУ` | `DRSU` |
+| `ДЮСШ` | `DYUSŞ` |
+| `ҖЧҖ` | `CÇC` |
+| `ЗАГС` | `ZAGS` |
+| `ИВЛ` | `İVL` |
+| `ИККИ` | `İKKİ` |
+| `ИКТ` | `İKT` |
+| `ИНН` | `İNN` |
+| `ИТАР` | `İTAR` |
+| `ИЮПАК` | `İYUPAK` |
+| `КГБ` | `KGB` |
+| `КПРФ` | `KPRF` |
+| `КПСС` | `KPSS` |
+| `ЛДПР` | `LDPR` |
+| `ЛКСМ` | `LKSM` |
+| `МБУ` | `MBU` |
+| `МКУ` | `MKU` |
+| `МРТ` | `MRT` |
+| `МУП` | `MUP` |
+| `МФЦ` | `MFTS` |
+| `МЧС` | `MÇS` |
+| `НАТО` | `NATO` |
+| `НГДУ` | `NGDU` |
+| `НДС` | `NDS` |
+| `НДФЛ` | `NDFL` |
+| `НКВД` | `NKVD` |
+| `НКО` | `NKO` |
+| `НПО` | `NPO` |
+| `НТЦ` | `NTTS` |
+| `ОАО` | `OAO` |
+| `ОБЖ` | `OBJ` |
+| `ОВОС` | `OVOS` |
+| `ОГПУ` | `OGPU` |
+| `ОГРН` | `OGRN` |
+| `ОКПО` | `OKPO` |
+| `ОКУД` | `OKUD` |
+| `ООО` | `OOO` |
+| `ПАСЕ` | `PASE` |
+| `ПВО` | `PVO` |
+| `ПТУ` | `PTU` |
+| `РАН` | `RAN` |
+| `РАПП` | `RAPP` |
+| `РЖД` | `RJD` |
+| `РККА` | `RKKA` |
+| `РКП` | `RKP` |
+| `РКСМ` | `RKSM` |
+| `РЛКСМ` | `RLKSM` |
+| `РНКА` | `RNKA` |
+| `РПГУ` | `RPGU` |
+| `РСДРП` | `RSDRP` |
+| `РСФСР` | `RSFSR` |
+| `РСЧС` | `RSÇS` |
+| `РФ` | `RF` |
+| `РФА` | `RFA` |
+| `СЗЗ` | `SZZ` |
+| `СИЗ` | `SİZ` |
+| `СКБ` | `SKB` |
+| `СМИ` | `SMİ` |
+| `СМС` | `SMS` |
+| `СНГ` | `SNG` |
+| `СНИЛС` | `SNİLS` |
+| `СНК` | `SNK` |
+| `СНТ` | `SNT` |
+| `СОУТ` | `SOUT` |
+| `СПИД` | `SPİD` |
+| `ССР` | `SSR` |
+| `СССР` | `SSSR` |
+| `ТАКШ` | `TAQŞ` |
+| `ТАНЕКО` | `TANEKO` |
+| `ТАСС` | `TASS` |
+| `ТАССР` | `TASSR` |
+| `ТБО` | `TBO` |
+| `ТВ` | `TV` |
+| `ТДИ` | `TDİ` |
+| `ТИҮ` | `TİÜ` |
+| `ТКО` | `TKO` |
+| `ТКХ` | `TKX` |
+| `ТР` | `TR` |
+| `ТСЖ` | `TSJ` |
+| `ТФА` | `TFA` |
+| `ТЭС` | `TES` |
+| `ТЭЦ` | `TETS` |
+| `УССР` | `USSR` |
+| `ФАП` | `FAP` |
+| `ФГКУ` | `FGKU` |
+| `ФГОС` | `FGOS` |
+| `ФДБУ` | `FDBU` |
+| `ФДУП` | `FDUP` |
+| `ФЗ` | `FZ` |
+| `ФЗО` | `FZO` |
+| `ФЗУ` | `FZU` |
+| `ФИО` | `FİO` |
+| `ФИФА` | `FİFA` |
+| `ФКЗ` | `FKZ` |
+| `ФКУ` | `FKU` |
+| `ФМС` | `FMS` |
+| `ФРГ` | `FRG` |
+| `ЦАГИ` | `TSAGİ` |
+| `ЦВР` | `TSVR` |
+| `ЦК` | `TSK` |
+| `ЦКС` | `TSKS` |
+| `ЦОД` | `TSOD` |
+| `ЦРБ` | `TSRB` |
+| `ЦСКА` | `TSSKA` |
+| `ЦСУ` | `TSSU` |
+| `ЧС` | `ÇS` |
+| `ЧТЗ` | `ÇTZ` |
+| `ШОС` | `ŞOS` |
+| `ЭВМ` | `EVM` |
+| `ЭКОСОС` | `EKOSOS` |
+
+</details>
 
 ## Intended uses and limitations
 
