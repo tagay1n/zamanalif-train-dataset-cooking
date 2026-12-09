@@ -246,9 +246,17 @@ The abbreviated stem retains its case through suffixes, as in `КДУ → QDU` a
 
 | Cyrillic base | Zamanalif base | Basis |
 |---|---|---|
+| `ЕГИС` | `YEGİS` | Regional electronic health system. The locative in `ЕГИСТа → YEGİSTa` retains the printed capital `Т`. [Tatarstan health ministry](https://minzdrav.tatarstan.ru/file/pub/pub_3684137.pdf#page=25) |
 | `ЕГИССО` | `YEGİSSO` | Russian administrative initialism with initial `YE` and dotted `İ`. |
 | `ЕГРИП` | `YEGRİP` | The same reading of Russian `Е` and `И`. |
-| `ЕлАЗ` | `YelAZ` | The dataset preserves written `Ел-` and uppercase `АЗ`. §89 gives `AlAZ` from *Alabuğa avtomobil zavodı*. |
+| `ЕГРН` | `YEGRN` | Russian real estate register in the reviewed passages. |
+| `ЕГРП` | `YEGRP` | Russian register of rights. |
+| `ЕГРЮЛ` | `YEGRYUL` | Russian register of legal entities. The initial `Ю` in *юридических* gives `YU`. |
+| `ЕДВ` | `YEDV` | One-time cash payment in this passage. |
+| `ЕДДС` | `YEDDS` | Unified duty and dispatch service. |
+| `ЕлАЗ` | `YelAZ` | The dataset preserves written `Ел-` and uppercase `АЗ`. The related company name gives `Елазстрой → Yelazstroy`. §89 gives `AlAZ` from *Alabuğa avtomobil zavodı*. |
+| `ЕПГУ` | `YEPGU` | Russian public services portal. |
+| `ЕСИА` | `YESİA` | Identification and authentication system. |
 | `КПСС` | `KPSS` | The Russian initials of *Коммунистическая партия Советского Союза* retain `K` before a Tatar suffix. |
 | `ЮНЕСКО` | `YuNESKO` | Printed in §88. |
 | `ЮХИДИ` | `YuXİDİ` | Printed in §88 from *yul xäräkäte iminlege däwlät inspeksiäse*. |
@@ -280,7 +288,6 @@ Short forms retain source punctuation and spacing. `ю.к.к. → y.k.k.` abbrev
 
 | Rule | Examples |
 |---|---|
-| Other administrative identifiers with initial `Е` | The current export has `ЕГРН → EGRN`, `ЕГРП → EGRP`, `ЕГРЮЛ → EGRUL`, `ЕПГУ → EPGU`, and `ЕГИСТа → EGISTa`. These readings and the base of `ЕГИСТа` await review. |
 | `Ц → TS` in initialisms | `МФЦ → MFTS`, `ТЭЦ → TETS`, `ЦК → TSK`, `ЦКС → TSKS`, `ЦВР → TSVR`, `ВЦИК → VTSİK`, `ЦНИИгеолнеруд → TSNİİgeolnerud`, `ТатЦИК → TatTSİK`, `ЦОДны → TSODnı`, `МФЦга → MFTSğa`, `ЦКлары → TSKları`. The model identifier gives `Ц20 → Ts20`. |
 | Adjacent initials | Each initial contributes its letters, giving `ВЦСПС → VTSSPS`, `ВЦСПСның → VTSSPSnıñ`, `ЦСУ → TSSU`, `КЦСР → KTSSR`, `ЦСКА → TSSKA`, and `НТЦ → NTTS`. |
 | Units and contextual short forms | The expanded term gives `150 ц → 150 s` for centners, `50 Гц → 50 Gs` for hertz, and `ц/б → s/b` for cement concrete. Price labels use the initial of `цена → sena`, giving `Сбц → Sbs` and `РЦ → RS`. |
