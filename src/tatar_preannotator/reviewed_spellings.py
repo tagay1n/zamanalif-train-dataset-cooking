@@ -2057,6 +2057,27 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Group 89 reviewed omitted ё readings.
+    ("sent_000838", 11, "ЛЕВЕН"): {"LYOVEN"},
+    ("sent_002092", 0, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_002092", 13, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_002092", 19, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_002092", 33, "Черемуха"): {"Çeryomuxa"},
+    ("sent_002579", 25, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_007459", 39, "Алена"): {"Alyona"},
+    ("sent_007725", 19, "маркерлау"): {"markyorlaw"},
+    ("sent_009602", 17, "ШЛЕМИН"): {"ŞLYOMİN"},
+    ("sent_010817", 4, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_011271", 13, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_011271", 41, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_012654", 6, "Черемухо"): {"Çeryomuxo"},
+    ("sent_018192", 10, "Приозерная"): {"Priozyornaya"},
+    ("sent_022503", 24, "Артемов"): {"Artyomov"},
+    ("sent_025472", 0, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_026212", 10, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_028497", 6, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_029050", 21, "Черемухово"): {"Çeryomuxovo"},
+    ("sent_029050", 34, "Черемухово"): {"Çeryomuxovo"},
     # Group 88 reviewed signs and name readings.
     ("sent_000268", 20, "Мавәраэннәһер"): {"Mawäraʼennäher"},
     ("sent_000792", 34, "Мавәраәннәһердә"): {"Mawäraʼännäherdä"},
