@@ -723,6 +723,11 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("фронттагыларның", "frontağılarnıñ"),
             ("дизайн-проекттан", "dizayn-proektan"),
             ("мартта", "martta"),
+            ("марттан", "marttan"),
+            ("марттагы", "marttağı"),
+            ("августта", "avgustta"),
+            ("августтан", "avgusttan"),
+            ("августтагы", "avgusttağı"),
             ("посттравматик", "posttravmatik"),
             ("спектакльләр", "spektaklʼlär"),
         ):

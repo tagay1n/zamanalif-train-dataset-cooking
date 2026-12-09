@@ -2229,7 +2229,7 @@ SHORT_LOAN_DATIVE_STEMS = frozenset({
 
 
 # Retain the suffix reading when another ending follows the reviewed locative or verb.
-REVIEWED_BACK_LOCATIVES = frozenset({"заводында", "планда", "флотта", "цехта", "штатта"})
+REVIEWED_BACK_LOCATIVES = frozenset({"заводында", "мартта", "планда", "флотта", "цехта", "штатта"})
 REVIEWED_BACK_VERB_STEMS = frozenset({
     "ачыл", "демонтажла", "планлаштыр", "формалаштыр", "характерла",
 })
