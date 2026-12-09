@@ -228,6 +228,12 @@ TATAR_SUFFIXES_AFTER_QUOTE = frozenset(
 )
 RL_REVIEW_LETTERS = frozenset("ёьъщ")
 TATAR_SPECIFIC_PART_LETTERS = frozenset("әөүҗңһ")
+
+# Borrowed components retain their stem consonants with Tatar endings (§§30, 84).
+BORROWED_COMPOUND_STEMS = (
+    "демократ", "держав", "словаки", "телевидени", "терапевт",
+    "фестивал", "шовинизм", "шовинист", "штурмовик",
+)
 FAMILY_DIVERGENCE_RISK_LETTERS = (
     frozenset(CONDITIONAL_LETTERS) | RL_REVIEW_LETTERS
 )
@@ -2931,9 +2937,10 @@ def _split_report(
         ],
         "base_report": result.report,
     }
+
+
 def _guess_hyphen_part_label(part: str, parent_label: str) -> str:
-    # Tatar case endings also occur on the borrowed демократ- stem (§84).
-    if parent_label == "RL" and part.casefold().startswith("демократ"):
+    if parent_label == "RL" and part.casefold().startswith(BORROWED_COMPOUND_STEMS):
         return "RL"
     if any(char in TATAR_SPECIFIC_PART_LETTERS for char in part.casefold()):
         return "N"
