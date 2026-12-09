@@ -3,6 +3,15 @@
 from .reviewed_yo import CONTEXTUAL_YO_READINGS, UNDOTTED_YO_READINGS
 
 WORD_SPELLING_EXCEPTIONS = {
+    "игтибар": {"iğtibar"},
+    "игтибарга": {"iğtibarğa"},
+    "игтибарлы": {"iğtibarlı"},
+    "игтибарны": {"iğtibarnı"},
+    "игтибарын": {"iğtibarın"},
+    "мәгьнә": {"mäğnä"},
+    "мәгьнәне": {"mäğnäne"},
+    "мәгьнәсе": {"mäğnäse"},
+    "покров-урустамак": {"Pokrov-Urustamaq"},
     "участогын": {"uçastogın"},
     "каторга": {"katorga"},
     "значогын": {"znaçogın"},
@@ -173,7 +182,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "гомулка-польшаның": {"Gomulka-Polʼşanıñ"},
     "гомумгражданлык": {"ğomumgrajdanlıq"},
     "гомумдидактик": {"ğomumdidaktik"},
-    "гомумевропа": {"ğomumevropa"},
+    "гомумевропа": {"ğomumyevropa"},
     "гомумкультура": {"ğomumkulʼtura"},
     "гомумтюркологик": {"ğomumtyurkologik"},
     "гомумуниверситет": {"ğomumuniversitet"},
@@ -531,8 +540,8 @@ WORD_SPELLING_EXCEPTIONS = {
     "янгын-профилактика": {"yanğın-profilaktika"},
     "янгын-тактик": {"yanğın-taktik"},
     "ярымкалькалаштырылганда": {"Yarımkalʼkalaştırılğanda"},
-    "һинд-европа": {"hind-evropa"},
-    "һинд-европа-лыларны": {"hind-evropa-lılarnı"},
+    "һинд-европа": {"hind-yevropa"},
+    "һинд-европа-лыларны": {"hind-yevropa-lılarnı"},
     "әкият-повестьлары": {"äkiät-povestları"},
     # Attested Russian readings where the text omits the dots on ё.
     "актерлар": {"aktyorlar"},
@@ -2062,6 +2071,14 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    ("sent_007635", 19, "ЮМР"): {"YMR"},
+    ("sent_007635", 24, "ЮМР"): {"YMR"},
+    ("sent_007635", 35, "ЮМР"): {"YMR"},
+    ("sent_011018", 10, "ЮМР"): {"YMR"},
+    ("sent_011018", 33, "ЮМР"): {"YMR"},
+    ("sent_022422", 24, "ЮМР"): {"YMR"},
+    ("sent_024172", 30, "ЮМР"): {"YMR"},
+    ("sent_024172", 35, "ЮМРның"): {"YMRnıñ"},
     # Group 95 reviewed compound stems.
     ("sent_000166", 23, "сендвич-панельләр"): {"sendviç-panelʼlär"},
     ("sent_000623", 40, "орден-медальләрнен"): {"orden-medalʼlärnen"},
