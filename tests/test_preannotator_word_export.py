@@ -1449,6 +1449,11 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_khrushchev_surname_with_and_without_yo_dots(self) -> None:
+        for word in ("Хрущевның", "Хрущёвның"):
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), "Xruşçovnıñ")
+
     def test_account_noun_keeps_yo_in_reviewed_forms(self) -> None:
         for word, expected in {
             "Счет": "Sçot",
