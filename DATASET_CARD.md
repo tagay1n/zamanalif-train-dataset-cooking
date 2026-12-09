@@ -93,6 +93,7 @@ The target generally keeps source punctuation, whitespace, digits, and capitaliz
 | Russian `актёр` (“actor”) | The reading `aktyor` carries through Tatar endings and derivatives. Both `актерлары` and `актёрлары` give `aktyorları`, and `актерлык` gives `aktyorlıq`. |
 | Russian `контролёр` (“inspector”) | The stem in `контролер → kontrolyor` carries through Tatar endings, as in `контролердан → kontrolyordan` and `контролерларына → kontrolyorlarına`. |
 | Russian `ларёк` (“kiosk”) | Both `лареклар` and `ларёклар` give `laryoklar`. The same stem appears in `ларекны → laryoknı` and `лареклардагы → laryoklardağı`. |
+| Russian `козырёк` (“canopy”) | In descriptions of building entrances, `козырек` gives `kozıryok`. The same stem appears in `козырекларны → kozıryoklarnı` and `козырекларын → kozıryokların`. |
 | Russian pronouns in quotations | In the two passages beginning `Все это было бы смешно`, neuter `всё` gives `Все → Vsyo`. Plural `все` gives `vse` in `Пока все дома`. In `словно бы ее ничего не касалось`, the pronoun `её` (“her”) gives `ее → yeyo`. |
 | Place name `Орёл` | Both the regional capital and the Laishevo District village give `Орел → Oryol`. The Tatar dative gives `Орелга → Oryolğa` and the ablative gives `Орелдан → Oryoldan`. |
 | Names with `Берёзов-` | The city name gives `Березовскийдан → Beryozovskiydan` and the company name gives `Березовские → Beryozovskie`. The village name keeps its stem in `Березовканы → Beryozovkanı`. |
