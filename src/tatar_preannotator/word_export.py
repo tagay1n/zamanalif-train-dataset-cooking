@@ -1944,6 +1944,8 @@ def _convert_known_label(word: str, label: str) -> str:
 
 
 def _convert_known_label_without_hyphen(word: str, label: str) -> str:
+    if word in ("расчетные", "расчётные"):
+        return "rasçotnıye"
     if word in REDUCED_LOAN_INFLECTIONS:
         return REDUCED_LOAN_INFLECTIONS[word]
     if word in PERSONAL_NAMES_WITHOUT_FRONT_SOFTNESS_MARK:
@@ -1974,6 +1976,8 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("поселог", "посёлог"), "posyolog"),
         # The reviewed plural means miners. Bare Шахтер also occurs as a farm name.
         (("шахтерлар",), "şaxtyorlar"),
+        (("расчет", "расчёт"), "rasçot"),
+        (("хозрасчет", "хозрасчёт"), "xozrasçot"),
         (("учет", "учёт"), "uçot"),
         (("зачет", "зачёт"), "zaçot"),
         (("почет", "почёт"), "poçot"),

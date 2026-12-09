@@ -1449,6 +1449,18 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_calculation_stem_and_russian_plural_adjective(self) -> None:
+        for word, expected in {
+            "расчет": "rasçot",
+            "расчетларны": "rasçotlarnı",
+            "расчётлар": "rasçotlar",
+            "хозрасчет": "xozrasçot",
+            "Расчетные": "Rasçotnıye",
+            "расчётные": "rasçotnıye",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_accounting_stem_with_written_endings(self) -> None:
         for word, expected in {
             "учет": "uçot",
