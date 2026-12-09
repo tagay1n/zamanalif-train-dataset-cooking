@@ -60,7 +60,7 @@ def add_word_reviews(path, reviewed_forms, *, origin):
     ))
 
 
-def store_word_reviews(path, reviewed_forms):
+def store_word_reviews(path, reviewed_forms, *, contextual_reviews=()):
     """Apply reviewed word spellings if each token and its previous review match."""
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=rw", uri=True)) as db, db:
         db.execute("begin immediate")
@@ -92,5 +92,21 @@ def store_word_reviews(path, reviewed_forms):
                 )
             else:
                 raise ValueError(f"Conflicting word review for {word}.")
+            changed += 1
+        for sample, index, word, old_origin, before, origin, spelling in contextual_reviews:
+            key = (sample, index, word)
+            existing = db.execute(
+                "select origin, zamanalif_dsl from contextual_reviews "
+                "where sample_id=? and token_index=? and normalized_word=?", key,
+            ).fetchone()
+            if existing == (origin, spelling):
+                continue
+            if existing != (old_origin, before):
+                raise ValueError(f"Conflicting contextual review for {word} at {sample}, token {index}.")
+            db.execute(
+                "update contextual_reviews set origin=?, zamanalif_dsl=?, updated_at=? "
+                "where sample_id=? and token_index=? and normalized_word=?",
+                (origin, spelling, now, *key),
+            )
             changed += 1
         return changed

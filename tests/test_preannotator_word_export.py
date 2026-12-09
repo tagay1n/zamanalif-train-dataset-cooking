@@ -962,6 +962,8 @@ class PreannotatorWordExportTests(unittest.TestCase):
 
     def test_hyphenated_loanwords_guess_native_tatar_parts(self) -> None:
         cases = [
+            ("активның-партия", "aktivnıñ-partiä"),
+            ("мәгълүмати-телекоммуникацияләр", "mäğlümati-telekommunikatsiälär"),
             ("радио-телевидениедә", "radio-televideniedä"),
             ("бизнес-фестивальләр", "biznes-festivalʼlär"),
             ("социал-демократиянең", "sotsial-demokratiäneñ"),

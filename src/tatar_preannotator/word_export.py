@@ -229,9 +229,11 @@ TATAR_SUFFIXES_AFTER_QUOTE = frozenset(
 RL_REVIEW_LETTERS = frozenset("ёьъщ")
 TATAR_SPECIFIC_PART_LETTERS = frozenset("әөүҗңһ")
 
-# Borrowed components retain their stem consonants with Tatar endings (§§30, 84).
+# Borrowed components retain their stem consonants with Tatar endings (§§19, 30, 84).
 BORROWED_COMPOUND_STEMS = (
-    "демократ", "держав", "словаки", "телевидени", "терапевт",
+    "актив", "бактери", "демократ", "держав", "дискусси", "капитализм",
+    "коммуникаци", "коммунист", "конференц", "коррекц", "күпфункци", "марксизм",
+    "словаки", "телевидени", "телекоммуникаци", "терапевт", "фабрик",
     "фестивал", "шовинизм", "шовинист", "штурмовик",
 )
 FAMILY_DIVERGENCE_RISK_LETTERS = (
