@@ -1,5 +1,7 @@
 # Resuming the audit
 
+The local rollback snapshots and generated SQLite checkpoint were removed after publication. The per-group paths below record where verification ran during review. The live annotation database, training export and manifest are in `data/`. For a new scan of that release, run `index.py` and `common.py` in order to rebuild the checkpoint and its morphology table.
+
 The review can resume directly from [the form list](review-by-form.tsv) or [the occurrence file](findings.tsv.gz). Filter the occurrence file by topic and status. An occurrence is identified by its sentence ID and zero-based Unicode character offset in the released source. The token can be a component of a hyphenated word. The context column preserves its neighbors. The origin trace also includes the full annotation token. Open the JSONL record to read the whole passage.
 
 The following stages run from the repository root with `.venv/bin/python audit/full_scan/SCRIPT.py`. Each table is published by a temporary file rename. A failed stage can be rerun independently after its prerequisites. An existing complete stage can be reused. The input hashes for this review are in [verification.json](verification.json).

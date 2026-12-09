@@ -31,9 +31,11 @@ Coverage is exhaustive for the specified separators. Independent linguistic evid
 
 ## Resuming the scan
 
-From the repository root, run the two commands in order with the project environment and the previous audit's local morphology checkpoint present.
+From the repository root, use the project environment and the Apertium Tatar transducer. The first two commands build the local morphology checkpoint from the live release. If a checkpoint for the same inputs already contains the morphology table, start with the third command.
 
 ```sh
+.venv/bin/python audit/full_scan/index.py
+.venv/bin/python audit/full_scan/common.py
 .venv/bin/python audit/hyphen_components/scan.py
 .venv/bin/python audit/hyphen_components/families.py
 ```
