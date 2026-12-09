@@ -1582,6 +1582,8 @@ class PreannotatorWordExportTests(unittest.TestCase):
             "краеның": "krayınıñ",
             "строена": "stroyına",
             "маеннан": "mayınnan",
+            "музеен": "muzeyen",
+            "музейы": "muzeyı",
             "музеена": "muzeyena",
             "строевой": "stroyevoy",
         }.items():

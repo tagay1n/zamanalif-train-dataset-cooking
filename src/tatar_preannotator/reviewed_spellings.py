@@ -321,7 +321,7 @@ WORD_SPELLING_EXCEPTIONS = {
     "модельлэү": {"modelʼlew"},
     "монголларгача": {"mongollarğaça"},
     "москва-казан": {"Moskva-Qazan"},
-    "музеен": {"muzeyın"},
+    "музеен": {"muzeyen"},
     "музыка-сәнгать": {"muzıka-sänğät"},
     "мәръям": {"Märyäm"},
     "мәрьямбикә": {"Märyämbikä"},
