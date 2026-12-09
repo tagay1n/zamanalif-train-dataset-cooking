@@ -1479,6 +1479,17 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_oryol_place_name_and_tatar_case_endings(self) -> None:
+        for word, expected in {
+            "Орел": "Oryol",
+            "Орелга": "Oryolğa",
+            "Орелдан": "Oryoldan",
+            "Орёлга": "Oryolğa",
+            "Орель": "Orelʼ",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_partner_stem_with_tatar_endings(self) -> None:
         for word, expected in {
             "партнер": "partnyor",
