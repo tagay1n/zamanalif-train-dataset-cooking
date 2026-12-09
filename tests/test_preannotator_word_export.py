@@ -1542,6 +1542,17 @@ class PreannotatorWordExportTests(unittest.TestCase):
             with self.subTest(word=word):
                 self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
+    def test_reviewed_possessive_vowel_in_inflected_loans(self) -> None:
+        for word, expected in {
+            "краеның": "krayınıñ",
+            "строена": "stroyına",
+            "маеннан": "mayınnan",
+            "музеена": "muzeyena",
+            "строевой": "stroyevoy",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
+
     def test_reviewed_russian_endings_and_tatar_possessives(self) -> None:
         for word, expected in {
             "новые": "novıye",
