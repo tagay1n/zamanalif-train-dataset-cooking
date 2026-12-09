@@ -220,6 +220,8 @@ The same Cyrillic surname can have different targets. The export has `Камае
 
 The dataset keeps `Камал → Qamal` for Галиәсгар Камал and the theater and streets named for him, including `Камалның → Qamalnıñ`. This is a deliberate departure from `Kamal` in §§19 and 84. Azatlıq uses `G. Qamal isemendäge teatr` for the same theater in Tatar Latin. [Azatlıq theater report](https://www.azatliq.org/a/821727.html)
 
+For the writer Шәриф Камал, the dataset uses the same stem in `Камал → Qamal`, `Камалның → Qamalnıñ`, and the possessive `Камалы → Qamalı`. Azatlıq uses both `Şärif Qamal` and `Şärif Qamalnıñ`. The educator Зыя Камали also appears as `Qamali` in the dataset and in Tatar Latin usage. [Шәриф Камал in Azatlıq](https://www.azatliq.org/amp/810468.html) · [Зыя Камали in Azatlıq](https://www.azatliq.org/a/742311.html)
+
 #### Other name conventions
 
 | Decision | Examples |
