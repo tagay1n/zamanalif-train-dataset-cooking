@@ -1,0 +1,4 @@
+export_row	sample_id	word_number	source	proposed_source	current	proposed_target	source_offset	target_offset	status	context
+3193	sent_003450	58	И. 3.	И. З.	İ. 3.	İ. Z.	377	385	pending	нының Якты Күл авылы); Токранов И. 3.
+3601	sent_003868	2	(/V)	(IV)	(/V)	(IV)	8	8	pending	Углерод (/V) оксиды, атмосфера һавасына караганда, авыррак, шуңа к
+3669	sent_003939	23	Ф30	ФЗО	F30	FZO	210	212	pending	хникумнар комсомол оешмаларының Ф30 мәктәпләренә һәм һөнәр училищеларына шефлык эшләрен ое

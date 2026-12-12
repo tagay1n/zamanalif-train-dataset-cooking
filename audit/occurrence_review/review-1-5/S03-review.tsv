@@ -1,0 +1,3 @@
+export_row	sample_id	word_number	source	proposed_source	current	proposed_target	source_offset	target_offset	status	context
+4819	sent_005112	5	к	къ	q	q	27	27	pending	Татар телендә сүз азагында к, г, п тартыклары сузык аваз өстәлгәндә яңгыраулашалар: ак – ага, түк - түгә, тап
+4819	sent_005112	6	г	к	g	k	30	30	pending	Татар телендә сүз азагында к, г, п тартыклары сузык аваз өстәлгәндә яңгыраулашалар: ак – ага, түк - түгә, тап

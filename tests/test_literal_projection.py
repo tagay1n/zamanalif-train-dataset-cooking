@@ -4,6 +4,49 @@ from tatar_preannotator.literal_projection import literal_source_view
 
 
 class LiteralProjectionTests(unittest.TestCase):
+    def test_notation_repairs_require_the_reviewed_context(self):
+        for source, expected in (
+            ("92-201-900 ΟΠ МР 92-049", "92-201-900 OP МР 92-049"),
+            ("(TACC) Минск паровоз", "(TASS) Минск паровоз"),
+            ("XYIII, XYII, XIX гасырларда", "XVIII, XVII, XIX гасырларда"),
+            ("[е/э], [y], [ү]", "[е/э], [u], [ү]"),
+            ("Зарифуллина Μ.Χ.", "Зарифуллина M.X."),
+            ("Клянчино ΦΑΠ", "Клянчино FAP"),
+            ("Советлар Союзы Герое Α.Π.", "Советлар Союзы Герое A.P."),
+        ):
+            with self.subTest(source=source):
+                actual = literal_source_view(source)
+                self.assertEqual(actual, expected)
+                self.assertEqual(len(actual), len(source))
+                self.assertEqual(literal_source_view(actual), actual)
+        unrelated = "К(П)ФУ VOIGES ΟΠ TACC XYIII XYII [y] Μ.Χ. ΦΑΠ Α.Π. Ф30 (/V)"
+        self.assertEqual(literal_source_view(unrelated), unrelated)
+
+    def test_reviewed_initials_and_quotations_keep_source_offsets(self):
+        for source, expected in (
+            ("Раtrie rесоnnassainte", "Patrie reconnassainte"),
+            ("Гафур Koләхмәтев", "Гафур Коләхмәтев"),
+            ("⁸Aca Ehoшафатның", "⁸Asa Еһошафатның"),
+            ("B. Киршон, P. Ишморат, H. Исәнбәт", "V. Киршон, R. Ишморат, N. Исәнбәт"),
+            ("Климов A. C. (", "Климов A. S. ("),
+            ("Любов C. H., Максимов H. M.", "Любов S. N., Максимов N. M."),
+            ("Моисеев E. B., Сабатеева H. П.", "Моисеев Y. V., Сабатеева N. П."),
+            ("H. B. Гогольнең", "N. V. Гогольнең"),
+            ("P. Вәлиева, M. X. Вәлиев", "R. Вәлиева, M. X. Вәлиев"),
+            ("Ф. P. Шәй-хиева, P. A. Юсуповка", "Ф. R. Шәй-хиева, R. A. Юсуповка"),
+            ("проживавшие B Казани", "проживавшие V Казани"),
+            ("а сарреШа җырлана", "а сарреша җырлана"),
+            ("may култыгы", "taw култыгы"),
+            ("кешеләр юуy эшендә", "кешеләр юуу эшендә"),
+        ):
+            with self.subTest(source=source):
+                actual = literal_source_view(source)
+                self.assertEqual(actual, expected)
+                self.assertEqual(len(actual), len(source))
+                self.assertEqual(literal_source_view(actual), actual)
+        unrelated = "Токранов И. 3. H. B. Smith, E. coli, Aca, may, Коmms"
+        self.assertEqual(literal_source_view(unrelated), unrelated)
+
     def test_reviewed_ocr_lookalikes_keep_token_offsets(self):
         source = "Хәbәрнамәне һəм мəктəп; хәbәрне; ѵз-ѵзләрен."
         expected = "Хәбәрнамәне һәм мәктәп; хәbәрне; үз-үзләрен."

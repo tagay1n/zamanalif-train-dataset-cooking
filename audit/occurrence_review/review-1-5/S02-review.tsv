@@ -1,0 +1,7 @@
+export_row	sample_id	word_number	source	proposed_source	current	proposed_target	source_offset	target_offset	status	context
+3521	sent_003785	36	б	ε	b	ε	267	272	pending	 үчәнлекнең (Q0) һәм суыту коэффициентының (б) шкафтагы һаваның уртача температ
+4609	sent_004899	16	J	I	J	I	111	111	pending	итүче көч *(F)* үткәргечтәге ток зурлыгына (J), үткәргечнең озынлыгына (/), маг
+4609	sent_004899	18	озынлыгына (/)	озынлыгына (l)	ozınlığına (/)	ozınlığına (l)	127	127	pending	үткәргечтәге ток зурлыгына (J), үткәргечнең озынлыгына (/), магнит кырының индукциясенә (Z?)
+4609	sent_004899	22	(Z?)	(B)	(Z?)	(B)	171	171	pending	озынлыгына (/), магнит кырының индукциясенә (Z?), үткәргечтәге ток юнәлеше һәм *B*
+4609	sent_004899	35	I-Bl	IBl	I-Bl	IBl	269	270	pending	ткән почмакның синусына пропорциональ: *F = I-Bl sina.*(1)
+4609	sent_004899	36	sina	sin α	sina	sin α	274	275	pending	почмакның синусына пропорциональ: *F = I-Bl sina.*(1)

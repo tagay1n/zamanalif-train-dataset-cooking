@@ -1,15 +1,43 @@
 # Cases requiring judgment
 
-Each row is one finding. The linked export row and word number open the original ledger at the occurrence, including both contexts, the authority and any external evidence. Each proposal is pending review. [Review order](README.md)
+The [verified J01–S04 release](J01-S04-release.json) includes the approved changes below. Group notes describe export status when each decision was applied. The [change list](J01-S04-substitutions.tsv) maps prior rows and offsets to the current release.
+
+Each row is one finding. The linked export row and word number open the original ledger at the occurrence, including both contexts, the authority and any external evidence. The tables preserve the original proposals. Group summaries record subsequent decisions. [Review order](README.md)
 
 <a id="j01"></a>
 
 ## J01 · Names recurring across families and inflections
 
-**28 occurrences across 22 sentences, pending.** The original candidates are below. The recommendations distinguish a spelling supported by another form of the same name from a spelling inferred for a different bearer. See the [card on surnames](../../../DATASET_CARD.md#surnames-in-tatar-and-russian-passages).
+**[Applied 11 changes in 10 sentences](J01-applied.json) in SQLite.** All 28 occurrences across 22 sentences were checked. Eleven spellings were retained and six were resolved in the [follow-up](#j01-open). The export is unchanged.
+
+The accepted changes cover Şaul twice, Wağıyzov twice, Äyüp and Äyüpov twice each for the poet, Yaqupova once and Yaqupov twice. The six follow-up occurrences are in rows 3, 301 (twice), 1499 (word 13), 2512 and 3297.
+
+<a id="j01-open"></a>
+
+### J01 follow-up on six names and the Әюп family
+
+**[Applied 17 changes in 16 sentences](J01-open-applied.json).** The [approved family decision](J01-ayup-family.tsv) uses Äyüp, Äyüpov and Äyüpova with all suffixes as printed. The released targets had 19 instances of u and four of ü. Four J01 changes and 15 follow-up changes bring all 23 occurrences in 22 sentences to ü. Ten later sentences received the family correction only. These remain unreviewed for batch coverage. Әйүп in 2073 already gives Äyüp and is counted separately. The family TSV records the pre-application readings and release offsets.
+
+Both Касаев tokens in 301 now give Qasayev. Валиев → Valiev was retained in 1499. All six earlier questions are resolved. No new export.
+
+Draft §33, note 1(1a), uses yü in a front syllable. The [printed caption in Qazan utları, May 2002, p. 13](https://kazanutlary.ru/images/uploads/ckeditor/pdf/5f1dc106e9f3e_2002_5.pdf#page=15) appears to have a diacritic over the u in the poet's name, like Flüs in the same caption. The indexed text loses it. The scan is soft. The repeated Әюпнең in 7565 supports a front reading, while Әюпның in 2087 and 10386 illustrates variation even for the same poet. Retain both -neñ and -nıñ. The published Äyupov examples below support the alternative. There is no evidence here of a reliable pronunciation distinction among these bearers. A shared stem is a dataset choice.
+
+### Earlier occurrence-by-occurrence proposal
+
+The [original six recommendations](J01-open-review.tsv) predate the approved family decision, which supersedes the proposed retentions in 3, 2512 and 3297. The [card's surname decision](../../../DATASET_CARD.md#surnames-in-tatar-and-russian-passages) favors the established spelling in a bare list and allows different readings for different bearers.
+
+- **301 · 9, 11** — I favor Ğosman Qasayev and Ğali Qasayev over Ğosman Kasayev and Ğali Kasayev. The [Academy history of Aznaqay, pp. 83–84](https://tatarica.org/application/files/8017/0670/4636/Istoriya_Aznakaevskogo_r-na.pdf#page=83) gives the historical Tatar setting. [Baskakov's discussion of Касаев](https://djvu.online/file/G76Jin7bbEc6w) connects the surname to Касай and considers a Kipchak qasa derivation among alternatives. That supports the back consonant q under §§19–20 with moderate confidence. The particular families' pronunciation remains unverified. Preserve -ayev. The village Касай in row 33 is a separate referent.
+- **3 · 6, 2512 · 23, 3297 · 26** — Keep Yaqupov Äyup, Äyupova Älfiä and Ruslan Äyupov. A [village history](https://flatik.ru/mslim-rajoni-balanli-tp-gomumi-belem-bir-mktbe-minem-tugan-avi) contains both the collective farm and school rosters. The [theatre cast](https://chelnyteatr.tatar/tt/histrionics/h%D3%99l-bu-ki-r%D3%A9st%D3%99m-yahin/) confirms the actor's Cyrillic surname. Under §33 the choice of yu or yü depends on the vowel. Azatlıq prints [Zöfär Äyupov](https://www.azatliq.org/amp/744350.html) and [Färit Äyupov](https://www.azatliq.org/a/821702.html), showing that u has published Tatar Latin support for other bearers. Compare Әюп улы → Äyup ulı in 16735 and Ренат Әюпов in 932, 5499 and 6219. The given name in row 3 is the least certain. No direct pronunciation was found for these three people.
+- **1499 · 13** — Keep Valiev Ğani abıy. The [printed recollection in Kazan Utları, p. 48](https://kazanutlary.ru/images/uploads/ckeditor/pdf/5f1d9710ec9eb_1983_8.pdf#page=48) spells the first chairman's name Валиев Гани. All five Валиев / Валиева occurrences in 1499, 4729, 5446 (twice) and 15671 have V. The nearby Вәли belongs to another person. The Tatar reading with W remains possible under §§30–31, but no evidence specific to this chairman establishes it. Preserve written а and final v.
+
+**Later comparisons.** Rows 6731 and 22995 now give Xarras Äyüpov and Xarras Äyüpovnıñ. Check the village Kasay in 27640 against Qasay in 33 during its own batch. These later rows have not been counted as reviewed.
+
+### Original J01 recommendations
+
+The original candidates are below. The recommendations distinguish a spelling supported by another form of the same name from a spelling inferred for a different bearer. See the [card on surnames](../../../DATASET_CARD.md#surnames-in-tatar-and-russian-passages).
 
 - **1081 · 7, 31, 41** — Change both Şawl to Şaul and retain Şaulnıñ. All three are the same king. The [Hebrew lexicon](https://www.biblehub.com/strongs/hebrew/7586.htm) supports two vowels. The card allows au in names.
-- **4385 · 15, 34** — Prefer Fäwriägä and retain Fäwriäneñ for the same woman. PDF §31 supports the glide by analogy with däwlät. The single stem is better established than its exact pronunciation.
+- **4385 · 15, 34** — Keep Фәүриягә → Fäüriägä by explicit request. Retain Фәүриянең → Fäwriäneñ as recommended. Both refer to the same woman. The proposed change to Fäwriägä by analogy with däwlät (§31) was declined.
 - **3730 · 14** — Prefer Wağıyzov. The [encyclopedia](https://tatarica.org/application/files/2617/4480/1834/kayum-nasyri-enciklopediya.pdf#page=91) identifies Сәләй Гатат улы Вагыйзов. Row 8259 names the same teacher and uses Wağıyzovnıñ. **186 · 26** — Lean toward the same spelling for З. Вагыйзов from the Tatar given name Вагыйз. Evidence is weaker for this person.
 - **1124 · 4, 1892 · 6, 2300 · 4, 4634 · 22** — Prefer Äyüp and Äyüpov for [Харрас Әюпов](https://tatarica.org/tat/razdely/kultura/literatura/shheslr/yupov-harras-gyjlmegali-uly). Rows 2087, 7565 and 10386 keep ü in the stem, with both -neñ and -nıñ. Preserve printed endings. The reference identifies the poet, leaving the vowel to context and §33. **3 · 6, 2512 · 23, 3297 · 26** — Leave Äyup, Äyupova and Äyupov open for other bearers.
 - **72 · 24, 450 · 13, 530 · 13** — Lean toward Yaqupova and Yaqupov in these Tatar personal names. Compare rows 3 and 60. The family-specific readings are unconfirmed.
@@ -52,7 +80,42 @@ Each row is one finding. The linked export row and word number open the original
 
 ## J02 · Country names, place names and ethnonyms
 
-Identify the place or people and check the historical or local reading. **28 occurrences.**
+**[Applied 24 changes in 20 sentences](J02-applied.json).** The 28 original occurrences comprise 22 changes and six retentions. The two supplemental changes were also approved. All 25 complete sentence pairs matched the baseline with exactly the approved changes. No new export. The table below preserves first-pass proposals. The decisions above it supersede those candidates, including the revised Vilyandiädä in row 4088.
+
+### Applied changes with stronger support (14)
+
+- **718 · 1, 9, 28 · 1994 · 17 · 2409 · 23, 24** — Use BRESLAU, OLAU, MİXELAU, Doyç-Eylau, Breslau and Olau. The German ending agrees with GROTTKAU, ŞENAU, NİDER-ŞTRİGAU and TEYXAU in row 718 and Zorau in 2409. Preserve the Cyrillic transcriptions, including Олау without German h. The common noun олау in row 159 keeps olaw. See [Silesian names](https://sbc.org.pl/Content/299323/PDF/ii500-1926-00-0001.pdf#page=15), [Deutsch Eylau](https://brockhaus.de/ecs/julex/article/deutsch-eylau), §31 and the [card’s Eyzenxauer example](../../../DATASET_CARD.md#other-name-conventions). The PDF also prints Braun in §76 note 4.
+- **551 · 42, 684 · 38, 4603 · 11** — Prefer Bağdad, Bağdadnıñ and Bağdad in these passages on Sufi schools, poetry and the caliphate. Row 551 has Bağdadi. Azatlıq attests both [Bağdadnıñ](https://www.azatliq.org/a/740170.html) and [Bagdad](https://www.azatliq.org/a/807778.html). The historical contexts favor ğ under §§15–16. Compare later city references at 5792, 9692, 14888, 16815, 21683 and 24594 when reviewing their batches.
+- **1301 · 41, 4593 · 3** — Use Bolğariä in the manuscript title and Bolğariäse for Volga Bulgaria. Compare bolğarlar and bolğar in 4593 and Älbolğari in §76 note 3. Preserve the closing quotation mark and suffix in «Täwarixı Bolğariä»se. The Bulgarian diplomatic mission in row 115 is a different referent. The same historical title recurs at 5178.
+- **12 · 3** — Use syanʼbi. The [ethnonym](https://old.bigenc.ru/world_history/text/1970521) follows a Russian transcription. Use ya after с in §33 note 1(2) and the [card’s Mandarin syllable-final нь](../../../DATASET_CARD.md#apostrophes-and-hamza) under §35.
+- **115 · 22** — Use Yeton for the American attaché's printed surname (§33 note 1(4), compare Yegorov on the card). The original surname is unconfirmed. Keep the printed letters and initial.
+- **4088 · 35** — Revise the candidate to Vilyandiädä. [Viljandi](https://visitviljandi.ee/) supports v and the vowel a after j. The Russian-mediated ля takes lya (§§30, 33), as in all three Финляндиядә → Finlyandiädä parallels. Preserve the historical -ия and Tatar -дә as -iädä. The first-pass proposal corrected only W.
+
+### Applied changes based on analogy (7)
+
+- **457 · 17, 802 · 29, 965 · 9** — Prefer İraq twice and İran-İraq. [Azatlıq](https://www.azatliq.org/a/740170.html) gives Ğiraq, supporting final q (§§19–20). Keeping the printed И makes İraq an inference. The alternative İrak is consistent with the Russian-mediated lists and later rows 5221 and 5403. Preserve İran-, the hyphen and the C12 changes in 457.
+- **1289 · 4, 20** — Prefer Afğanstan and Afğan. Compare [Äfğanstan](https://www.azatliq.org/a/806083.html) and row 1083. The missing и in -стан and Tatar wording of the medal favor a Tatar stem even with the printed А (§§15–16). The full Russian spelling Афганистан → Afganistan in row 965 is a weaker parallel and stays outside this change.
+- **3025 · 17, 4669 · 25** — Prefer Gancäwi for Nizami and Gancä for the city. [Azerbaijani usage](https://thehague.mfa.gov.az/az/news/nizami-ganjavi) connects Gəncəvi and Gəncə. It supports initial G while leaving the Tatar reading uncertain (§§15–16). Retain printed а and the Tatar ending. Ганҗә in row 3132 is a woman's given name and remains outside this proposal.
+
+### Retain (2)
+
+- **985 · 15** — Keep Qanlıdäräneñ. [Tatar usage](https://tatar-inform.tatar/news/torek-galime-nadir-daulatnen-escanlegen-ham-keselegen-yugary-bayalade-5932897) shows the adapted Канлыдәрә. The reading qanlı is consistent with the treatment of [Aqbaş and Albayraq in C13](clear.md#c13). Turkish K alone does not settle the Tatar consonant (§§19–20).
+- **1655 · 35** — Keep Podberezye provisionally. [Tatarica](https://tatarica.org/ru/razdely/istoriya/novejshee-vremya/territorialnye-edinicy/podberezinskij-rajon) identifies the district centre. The [stress-marked entry](https://ru.wikipedia.org/wiki/Большое_Подберезье) gives Подбере́зье. The [Rosstat listing](https://16.rosstat.gov.ru/list_of_municipalities) retrieved for this review shows Большое Подберезье in the relevant entry, so I could not confirm the earlier ё citation. The [card’s omitted ё decision](../../../DATASET_CARD.md#е-and-ё) needs stronger evidence to change the reading.
+
+### Decisions after discussion (four retained, one changed)
+
+- **1422 · 8, 4136 · 5, 12** — Retain Yırsubay and the same stem in Yırsubaykino twice. [Tatarica in Tatar](https://tatarica.org/tat/razdely/municipalnye-obrazovaniya/municipalnye-rajony/lmt-rajony/klementejkino) uses Ерсубай for the village and [the Russian entry](https://tatarica.org/ru/razdely/municipalnye-obrazovaniya/municipalnye-rajony/almetevskij-rajon/ersubajkino) records Ярсубаево. Neither establishes Ye versus Yı for the village or river (§33). Row 21107 repeats the village.
+- **1912 · 35** — Retain Yıruqay by request. The roster's tentative Яркәй identification leaves the initial vowel unsettled (§33).
+- **3585 · 17** — Printed Еубасс → Yıubass is suspect. The [regional name](https://epp.genproc.gov.ru/ru/proc_42/) points to Кузбасс, which the export spells Kuzbass in rows 240, 1832 and 15626. Applied Yeubass, preserving every printed letter. No source repair.
+
+### Supplemental changes within rows 1–5,000 (2 applied)
+
+| Row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
+| --- | --- | --- | --- | --- | --- |
+| 157 · 28 | sent_000203 | Ганҗәви | Ğancäwi | Gancäwi | Кол Гали, Ганҗәви Низами, Галишер Нәвои. Same poet and spelling as row 3025. |
+| 2249 · 12 | sent_002473 | Афганда | Afganda | Afğanda | Лотфуллин Наил – Афганда. The military service list adds -да to the short stem Афган found in row 1289. |
+
+### Original J02 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -89,7 +152,32 @@ Identify the place or people and check the historical or local reading. **28 occ
 
 ## J03 · Foreign names and their Tatar readings
 
-Check the identified name and its pronunciation in the language and passage at hand. **22 occurrences.**
+**Applied 12 changes across 10 sentences and retained 10 spellings.** All 22 occurrences in 20 sentences are accounted for. The two application records cover [row 4478](J03-4478-applied.json) and [the other 21 occurrences](J03-applied.json). All full targets were verified. The export remains unchanged. The decisions here supersede the first-pass candidates below.
+
+- **4478 · 42** — Applied Люьлюьә → Luʼluʼa by explicit request. This replaces Lyuʼlyuʼä for the cited person. Both hamzas remain (§35). [Encyclopaedia Iranica](https://www.iranicaonline.org/articles/abu-loloa-a-persian-slave-of-mogira-b/) identifies the person. The [card example](../../../DATASET_CARD.md#L251) now reflects the approved reading.
+
+### Applied changes with stronger support (7)
+
+- **233 · 7, 505 · 31, 1103 · 34** — Гейне, Xeyne → Geyne for Heinrich Heine. Row 233 prints Генрих Гейне → Genrix Xeyne. [Tatarica](https://tatarica.org/tat/razdely/kultura/literatura/shheslr/tukaj-gabdulla) also uses Cyrillic Гейне. The printed transcription, the first name and the same poet’s Geyneneñ in 1451 support G (§15 and the [card on transcribed names](../../../DATASET_CARD.md#other-name-conventions)). The existing word-wide Xeyne approval does not establish a different reading in these passages. Compare 5161 in batch 6.
+- **371 · 13, 14** — Еһошафатның, Еһошафат → Yehoşafatnıñ, Yehoşafat. [The Hebrew name](https://www.biblehub.com/strongs/hebrew/3092.htm) supports Ye (§33 note 1(4)). The same genealogy recurs in [J14](#j14), row 2417. Use the same reading for the Cyrillic occurrence there when that group is reviewed. The mixed Latin prefix Eho in word 13 is a separate question.
+- **1551 · 43** — Кай, Qay → Kay. The Ürümqi delegation list gives the name Джан Кай. The [Palladius table](https://ru.wikipedia.org/wiki/Транскрипционная_система_Палладия) maps kai to кай, supporting k under §§19–20. The official’s exact identity is unconfirmed. Keep Qay for the interrogative in 1088 and 9461.
+- **2025 · 8** — Немец, Nemes → Nemets for Ян Немец. The [historical record](https://www.ustrcr.cz/data/pdf/projekty/srpen1968/zpravy-kgb/0010.pdf#page=37) identifies the official. The [card’s name-specific ts convention](../../../DATASET_CARD.md#L271) takes precedence over §37’s usual final s. This surname is distinct from the ethnonym and from the explicitly listed Gers exception.
+
+### Other approved changes (4)
+
+- **350 · 18** — Гейне, Xeyne → Geyne in Герман Гейне. The transport firm’s original name remains unconfirmed. I favor following both printed Г letters in this passage independently of the poet. There is no evidence for X here.
+- **2424 · 22** — Чошкун, Çoşqun → Çoşkun. [The publisher’s credits](https://www.dergah.com.tr/kitaplar/ilm-i-servet-veyahud-ilm-i-iktisat) actually print Gökçen Çoşkun Albayrak, supporting both Ç and k. The original finding cites Coşkun. The source Ч also supports Ç. The Tatarized q remains plausible by analogy with the other names retained in [C13](clear.md#c13). Keep Albayraq and Qocaqaplan unchanged.
+- **2424 · 31** — Дәргяһ, Därğyäh → Därgäh, revising the initial candidate Därgyah. The [Turkish Language Association](https://tdk.gov.tr/icerik/yazim-kurallari/duzeltme-isareti/) explicitly gives dergâh with a soft g. A [Tatar glossary](https://dspace.kpfu.ru/xmlui/bitstream/handle/net/22216/5-900049-74-4.pdf#page=79) has дәргәһ for the common noun. The [card’s гяһ example](../../../DATASET_CARD.md#L209) supports ä without an extra y. Rows 227 and 367 use ğäh for the Persian element in Tatar words, making Därğäh a plausible alternative if the publisher is treated as fully adapted. I favor g for the specific Turkish imprint.
+- **4930 · 21** — Кафур, Qafur → Kafur. [Quranic Arabic](https://corpus.quran.com/treebank.jsp?chapter=76&verse=5) uses kāf. [Казан утлары](https://kazanutlary.ru/images/uploads/ckeditor/pdf/5f1dc331b9cd6_2004_8.pdf#page=172) uses кәфур for the related substance. This favors k (§§19–20), with printed а preserved. The passage names a river, so the analogy is indirect.
+
+### Retained (10)
+
+- **1451 · 2** — Keep Гейненең → Geyneneñ. This is the genitive of the poet’s name above.
+- **1740 · 15** — Keep Жордания → Jordaniä. [Georgia’s parliament](https://parliament.ge/en/media/news/safrangetshi-vizitit-mqofma-parlamentis-tavmjdomare-shalva-papuashvili-da-sakartvelos-demokratiuli-respublikis-damfudznebelta-khsovnas-pativi) uses Noe Jordania. The Tatar passage transcribes the Georgian surname through Cyrillic. I favor the compact Tatar ending (§33), as in Берия → Beriä in 1385. Row 10205 repeats the same passage.
+- **3863 · 20** — Keep Слуцкие → Slutskie. The parallel delegation list in 596 prints Слуцкис → Slutskis, and 706 has Слуцкисның → Slutskisnıñ. These identify [Mykolas Sluckis](https://www.vle.lt/straipsnis/mykolas-sluckis/). Changing final е to s would silently repair a source error.
+- **4083 · 17, 4452 · 15, 4858 · 8, 4125 · 11, 4725 · 4, 4856 · 10, 4985 · 27** — Retain Mariä (three times), Yevdokiä, Yevgeniä, Anastasiä and Nataliä. All seven occur in Tatar prose, including the attribution before the telegram. The [card on ия](../../../DATASET_CARD.md#ия-at-stem-endings-and-within-stems) favors iä in Tatar usage, with iya in clear Russian text. [Azatlıq](https://www.azatliq.org/a/742193.html) uses Mariä for an empress. Across the baseline all 58 exact tokens for these five names have iä (31, 3, 9, 8 and 7 respectively). Compare the patronymics in rows 110, 681, 773 and 983 and the named people in 899, 2228 and 3398.
+
+### Original J03 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -120,7 +208,48 @@ Check the identified name and its pronunciation in the language and passage at h
 
 ## J04 · Names with competing consonant or vowel readings
 
-Check a name’s attested reading and any related spelling before choosing an occurrence-specific form. **32 occurrences.**
+**[Applied 27 changes in 24 sentences](J04-applied.json).** The 32 original occurrences comprise 26 changes and six retentions. The additional change in row 1131 was also approved. All 29 complete pairs matched the baseline plus approved edits. The [card’s surname guidance](../../../DATASET_CARD.md#surnames-in-tatar-and-russian-passages) and §§15–16, 19–20, 30–31, 33 and 66 govern the readings. The original findings remain below. No new export.
+
+### Applied changes with stronger support (12)
+
+- **80 · 27** — Yısuf → Yesuf. [KFU](https://kpfu.ru/portal/docs/F1072951405/2014.pdf#page=1) confirms Ethiopian graduate Сирадж Есуф Адем. Prefer Ye for the transcribed Е without reconstructing the original name (§33).
+- **619 · 15** — Gäbdelfät → Ğäbdelfät. [Intertat](https://intertat.tatar/grats/gabdelfat-safin) uses both Гәбделфәт and Габделфәт for Safin. Row 317 has the same singer as Ğabdelfät. Keep printed ә.
+- **1112 · 4** — Salavatullin → Salawatullin. The very same entry has Söläyman Salawatulla ulı. Apply the same w to the stem before -in (§§31, 66). Row 19323 has another bearer.
+- **2096 · 8, 3343 · 6** — Yämşçikov → Yamşçikov and Yäginova → Yaginova. These are Russian surnames in workplace lists, like the card’s Yartseva (§33). The printed я does not justify fronting based on a later и.
+- **2607 · 37, 4539 · 12** — Ğabdullı → Gabdullı in the Russian blurb, matching Tukaya. Waleyeva → Valeyeva in the Russian address. Keep Ğabdulla Tuqaynıñ and Ä.Wäliev in the Tatar halves. Both passages explicitly repeat the names in two languages.
+- **2840 · 33** — XÄSİÄNOV → XÄSİANOV. [KFU](https://kpfu.ru/eng/itis/structure/departments/department-of-software-engineering/department-of-software-engineering-117272.html) gives Airat Khasianov and an address spelling Khasyanov. Both support a. Keep printed ә and use the card’s compact ia.
+- **2962 · 41** — Gömär → Ğömär. The exact spelling Ğömär appears in §16. Both mentions in row 4478 now follow it.
+- **3064 · 47** — äl-Kämali → äl-Qämali. [Tatarica](https://tatarica.org/application/files/5117/4781/8845/Zhizn_i_tvorchestvo_Ibragimova.pdf#page=26) connects Зыя Камали with the Ufa madrasa. The [card](../../../DATASET_CARD.md#L292) gives Qamali for this educator. Retain the printed ә and hyphen here and in 1131. Compare 5194 and 19273 in future batches.
+- **3932 · 12** — Gizzät → Ğizzät. The [theatre’s credit](https://tat.karievteatr.ru/repertoie/bashmachki) identifies Таҗи Гыйззәт. Compare Ğıyzzät in 2034 and the inflection at 8437. Keep this spelling’s и.
+- **3951 · 9** — Kuliev → Quliev. [The encyclopedia entry](https://esu.com.ua/article-51364) gives the Balkar name Къулийланы Къайсын. The literary context identifies the poet. Use q while retaining the printed surname ending.
+
+### Applied changes based on analogy (13)
+
+- **4 · 28, 37** — Syunyaev → Syunyayev twice. [Harvard](https://dbmi.hms.harvard.edu/people/shamil-sunyaev) and [Max Planck](https://www.mpa-garching.mpg.de/289280/Rashid_Sunyaev) both publish Sunyaev. That spelling supports recognition but is not a Zamanalif transcription. Preserve printed Сю and use -yayev as in Черняева → Çernyayeva (22) and Беляев → Belyayev (16 exact matches). Compare later rows 6903 and 9508.
+- **33 · 37** — Kasay → Qasay. The [Academy register](https://toponym.antat.ru/toponym/717) derives this Agryz-area village name from a Turkic group name. The back vowels favor q. This does not resolve the two surnames Касаев in J01.
+- **311 · 41, 1314 · 11** — Gabbasov → Ğabbasov, Gıymastinova → Ğıymastinova. Compare Ğabbasov in 108 and 2442, and the Ğıy- pattern in Ğıymadi (2962). These are Tatar readings with incomplete evidence for the individual families.
+- **330 · 23** — Motıgiä → Motığiä. Change only g to ğ. [Tatarica](https://tatarica.org/tat/razdely/sredstva-massovoj-informacii/shheslr/motyjgyj-kamil-motyjgulla-uly) uses Мотыйгия. Compare Мотыгый → Motığıy in 2427 and Мотыйгыя → Motıyğıya in 4163. Keep the written ы and ия of Мотыгия, giving Motığiä. Compare 15144 in its batch.
+- **1062 · 26** — Säyetgaliev → Säyetğaliev. The Tatar street name contains the Гали stem. Compare Ğaliev in 619 and [Сәетгалиев](https://www.azatliq.org/a/28538125.html). The Cyrillic source identifies the name but does not settle the consonant. Compare 9157 and 13402 later.
+- **2962 · 1, 4084 · 18** — Gädel → Ğädel and Gäliäxmät → Ğäliäxmät. Likely variants of Гадел and Гали + Әхмәт. Retain the printed front vowels. The readings are inferred from the name list and patronymic context.
+- **3613 · 25, 34** — Giniätullin → Ğiniätullin twice. Рамил and Камил share a surname and patronymic. [Azatlıq](https://www.azatliq.org/amp/813639.html) has Ğiniätullin for another man. Preserve и, unlike the longer Гыйниятуллин.
+- **4437 · 25** — Mäsgüt → Mäsğüt. [Azatlıq](https://www.azatliq.org/a/817246.html) attests Mäsğüt for another person. Compare Mäsğut in 301 and 497. Keep printed ү. Row 21888 has a different bearer.
+- **4772 · 1** — Batırkayeva → Batırqayeva. [Ялкын](https://yalkyn.ru/news/shahes/mirfatyjh-zakiev-ham-luiza-batyr-bolgari-kone) names the composer’s ancestor Батыркай Иткинин. A Tatar Batırqay stem is plausible. This is evidence for the derivation, with no direct confirmation of the family’s Latin spelling.
+
+### Retain (3)
+
+- **2237 · 31** — Keep Gizzatullin provisionally. The same foreman Рәзим is named in row 585. [Azatlıq](https://www.azatliq.org/a/742627.html) uses Gizzatullin for another bearer. The card distinguishes Russified Ги- spellings from Гый-. The link to the specific playwright in 3932 is stronger than the evidence here.
+- **3128 · 6, 11** — Keep both GULLİN fragments and their preceding spaces. ГАФИЯ ГУЛЛИН and САЛАВА ГУЛЛИН look like damaged Гафиятуллин and Салаватуллин given the patronymics Гафият and Салават. There are 15 exact Гафиятуллин tokens and two Салаватуллин tokens in the release. The evidence favors damaged т, so there is little basis for selecting ğ. No source reconstruction proposed.
+
+### Final decisions (one change and three retentions)
+
+- **1122 · 4** — Applied Täüfıyq → Täwfıyq in this occurrence. [Azatlıq](https://www.azatliq.org/a/742627.html) gives Täwfiq for a different bearer. Row 1129 has тәуфыйклы → täwfıyqlı with у. All other capitalized Тәүфыйк and Тәүфикъ spellings checked have äü, including rows 505 and 2181. This approval covers only the listed name in row 1122. Other spellings may warrant review as a family.
+- **1348 · 24, 3017 · 31, 4810 · 21** — Retained Yınğalıçevqa, Yınborisov and Yınbayev by explicit request. [Tatarica](https://tatarica.org/tat/razdely/istoriya/novejshee-vremya/personalii/engalychev-sagidmuhammad) identifies a Saratov Енгалычев relevant to row 186. The same surname stem occurs there, with no proof the two people are identical. The initial reading of these three families is uncertain. The approved -qa ending in 1348 is unchanged.
+
+### Supplemental change applied within batches 1–5
+
+**1131 · 15 · sent_001278 · әл-Кәмали · äl-Kämali → äl-Qämali.** The roster identifies Зыяэтдин бине Җәмалетдин әл-Кәмали, the same educator as in 3064. Only K → Q changed. This is separate from the 32 original occurrences.
+
+### Original J04 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -161,7 +290,23 @@ Check a name’s attested reading and any related spelling before choosing an oc
 
 ## J05 · Omitted ё with incomplete pronunciation evidence
 
-Resolve the vowel for the identified word or individual. **6 occurrences.**
+**[Applied six changes across six sentences](J05-applied.json).** All six complete pairs matched SQLite after J04. Only the six approved words changed in the reconstructed sentences. The evidence below identifies the people or the word. The [card’s omitted ё decision](../../../DATASET_CARD.md#L146) and [vowel convention](../../../DATASET_CARD.md#L136) determine the spelling. A confirmed ё gives yo (§33 note 1(3)), or o after ч in the card’s extension of §36. No new export.
+
+### Stronger evidence (2 changes)
+
+- **3824 · 24** — Королева, Koroleva → Korolyova. The [biography of Екатерина Антоновна Королёва](https://www.event.warheroes.ru/hero/hero.asp?Hero_id=34877) supplies ё, the agricultural award wording and the date 8 March 1958. The [Sverdlovsk award list](https://ru.wikipedia.org/wiki/Герои_Социалистического_Труда_Свердловской_области) matches four nearby names and initials on that date, Е. Г. Бельков, М. И. Козленко, Е. В. Котикова and А. Ф. Кротова. This identifies the recipient beyond initials alone. Rows 8343, 12487 and 27309 concern other women.
+- **610 · 16** — Головлев, Golovlev → Golovlyov. The [Tatarstan skating federation](https://fstatarstan.ru/pozdravlyaem-evgeniyu-tarasovu-i-vladimira-morozova-2/) identifies the Kazan coach by all three names. A [Kazan skating interview](https://m.sport.business-gazeta.ru/article/176595) names Вячеслав Головлев and later prints Головлёв in the account of Илья Спиридонов’s coaches. This supplies a dotted parallel in the same sport and city.
+
+### Probable readings (3 changes)
+
+- **2899 · 13** — Фомичев, Fomiçev → Fomiçov. The list omits the patronymic. Both [Михаил Георгиевич Фомичёв](https://warheroes.ru/hero/hero.asp?id=32219) and [Михаил Арсентьевич Фомичёв](https://rtg.warheroes.ru/hero/hero.asp?Hero_id=4634) are documented Soviet heroes. The former better fits the WWII passage. The exact bearer remains uncertain, but both plausible readings give чё → ço. Rows 16050 and 27443 name different people.
+- **4394 · 24 and 4544 · 41** — Демин, Demin → Dyomin twice. The [biographical entry](https://ru.wikipedia.org/wiki/Дёмин,_Валерий_Никитич) gives Валерий Никитич Дёмин. A [regional library publication, p. 45](https://kray.chelib.ru/images/books_el_pdf/Pyatkov/ebooks/2008_34_ASNU.pdf#page=45) also prints Дёмин in a historical discussion. [Bibliographical references](https://laleshin.narod.ru/Moskoviy.pdf#page=2) give Загадки русских летописей. Row 4394 gives Никитович and Загадки древних летописей, so identification rests on the profession, name and subject together. Preserve both printed differences. Row 4544 is less certain, with initials В. Н. in a list of historical writers. Row 7652 independently pairs В. Демин and А. Бушков, as in 4544. Revisit 7652 in batch 8. The farm director in row 3005 is unrelated.
+
+### User decision (1 change)
+
+- **4827 · 23** — Applied маневрда, manevrda → manyovrda in Мирсәй Әмир’s title by explicit request. The source retains е. The [Tatar Writers’ Union](https://sptatar.com/mir-mirs-j/) reproduces the title with е. [Ushakov’s 1938 dictionary](https://imwerden.de/pdf/ushakov_tolkovy_slovar_russkogo_yazyka_tom2_1938__ocr.pdf#page=71) records both readings. The [Academy FEINT entry](https://suzlek.antat.ru/text.php?id=282303&sourname=29&kind=1) has манёвр for a feint, and row 426 has a figurative манёвры → manyovrı. Neither establishes the title’s pronunciation. The 16 undotted forms in the release use manevr-. The other 15 remain unchanged, including military contexts in rows 3225 and 3370.
+
+### Original J05 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -176,7 +321,42 @@ Resolve the vowel for the identified word or individual. **6 occurrences.**
 
 ## J06 · Russian institutional titles and Tatar inflections
 
-Decide whether each name is being cited in Russian or used as an adapted word in Tatar. **19 occurrences.**
+**[Applied three changes and retained 20 spellings](J06-applied.json).** The 19 original findings comprise one change and 18 retentions. The four supplemental occurrences comprise two changes and two retentions. All 20 complete pairs matched SQLite with the approved changes. No new export.
+
+All 23 occur in Tatar sentences. A sentence may contain a separately identifiable Russian title, as in «Октябрьская революция» исемле агитпоезд (1002) and «Советская тюркология» журналы (4307) in C08. There the Russian adjective agrees with the noun inside the title. Quotation marks alone do not identify the language. The draft's §§83–85 cover capitalization and illustrate Rossiä in organization names. The [card's ie decision](../../../DATASET_CARD.md#L173) allows niye in clear Russian citations. Its [ия decision](../../../DATASET_CARD.md#L184) uses iä for ambiguous or mixed usage. A Tatar suffix is evidence of integration, though it can also follow an intact quotation, as in row 2146.
+
+### Applied change (1 original occurrence)
+
+- **4440 · 42** — нак, nak → naq in нак әнә шундый ук. The particle emphasizes the similarity between proposals. Keep the printed а. The reason for q under §§19–20 is the comparison with нәкъ менә → näq menä in 2893. [Bulatova, p. 159](https://ft.antat.ru/uploads/109895e997e81e191c-%D0%A4%D0%A2-2020-1-157-161.pdf#page=3) gives standard нәкъ [нәқ] alongside dialectal нәк. This supports q by analogy and leaves the exact reading of historical нак uncertain. The vowel alone cannot decide k versus q. The naq in 6402 is part of тый-нак. Rows 1317 and 1597 remain in J13.
+
+### Retained quoted names (5 original occurrences)
+
+- **1278 · 17** — Россия → Rossiä. The [channel](https://www.islam-portal.ru/novosti/104/6249/) appears in "Россия" телеканалында, with possessive and locative endings on телеканалында. The next quoted word names a separate program. [Azatlıq](https://www.azatliq.org/a/1108722.html) uses Rossiä in a Tatar Latin list of TV channels. Compare row 19722.
+- **1372 · 29** — Россия → Rossiä. In В.Гридин җитәкчелегендәге «Россия» ансамбле the [ensemble](https://russia-ensemble.ru/) has a Tatar modifier and possessive head. The reference differs from the two earlier country mentions Rossiäneñ. There is no independent indication of a different pronunciation.
+- **1963 · 30** — Россия → Rossiä. The [farm at Ямбухтино](https://tatarica.org/ru/razdely/municipalnye-obrazovaniya/municipalnye-rajony/tetyushskij-rajon-1/yambuhtino) occurs in „Россия" колхозының Ямбухтино фермасы. Compare «Революция» колхозының (811) and “Мелиорация” колхозының (3570), both with compact iä. The other two farm names are listed below.
+- **1007 · 29** — Подстанция → Podstansiä, less certain. The adjacent «Тепловой узел» is Russian, but it has separate quotation marks. In «Подстанция 110/10 кВ» the voltage adds no language-specific grammar. The two labels are joined by һәм and governed by уку полигоннарында. Favor the technical loan reading, including s after н under §37 (stansiä) and [the card](../../../DATASET_CARD.md#L267).
+- **4807 · 26** — Станкоконструкция → Stankokonstruktsiä, less certain. In Мәскәү «Станкоконструкция» заводы слесарь-электромонтажчысы, the name fills the same position as the other factory designations in the Tatar list. The [factory history](https://stancons.ru/about.shtml) identifies the enterprise but cannot settle the Tatar pronunciation. Compare "Синергия" технологик паркын (1658). A Russian brand reading remains possible, as with «Известия» in 2906. The mixed-context default favors keeping iä here.
+
+### Other retained spellings (13)
+
+- **1071 · 4 and 2957 · 4** — Потребкооперация → Potrebkooperatsiä twice. Both book notices integrate the name into Потребкооперация магазиннарыннан. The later Russian address is separate. The mixed-context default favors iä.
+- **2450 · 18, 28 and 3369 · 29** — Собраниесе → Sobraniese three times. Федераль Собраниесе and Закон чыгару Собраниесе use Tatar institutional phrasing with possessive -се. Compare Милли Собраниене in 867.
+- **2824 · 21** — собраниене → sobraniene. Here Учредительный lacks the neuter agreement of Учредительное собрание. The nearby гражданский праволарны and полный амнистия reinforce the mixed Tatar construction. Preserve the printed form.
+- **2443 · 28 and 2893 · 27** — Keep Собраниегә → Sobraniegä and Собраниенең → Sobranieneñ. In Учредительное Собраниегә кадәр, the postposition кадәр governs the Tatar dative. In Учредительное Собраниенең … биргәнлеге the genitive marks the subject of the nominalized clause. The adjective keeps its Russian form in both. Compare заданиегә in the card and the same dative in row 10577.
+- **2248 · 10** — Keep собраниеның → sobranienıñ in духовное собраниеның … мәэзүн икәнлеген. The same Tatar genitive construction applies. Preserve the printed -ның.
+- **1243 · 44 and 4440 · 17, 33** — Keep собрание → sobranie and Собрание → Sobranie twice. The [institution](https://www.prlib.ru/item/703392) is named in running Tatar prose, including two uses with белән. I favor the same stem as in 2443 and 2893. Compare 1997 · 6 in J08. Row 2146 quotes an intact Russian publication title with the suffix outside the quotation, «Собрание законодательства Российской Федерации»да.
+- **4492 · 39** — Keep оппозициянең → oppozitsiäneñ. The [group](https://old.bigenc.ru/domestic_history/text/3487335) is named in quotes, but the genitive inside the quotes pairs with possessive карашлары in „Рабочая оппозициянең" барлык карашлары. The [mixed-context default](../../../DATASET_CARD.md#L185) and [социал-демократиянең](../../../DATASET_CARD.md#L102) support iä. Row 27500 has the same group twice with Tatar группасы and группалары. These outside-batch comparisons do not constitute full audit coverage.
+
+### Supplemental decisions within batches 1–5 (4)
+
+| Row · word | Sentence ID | Source context | Decision | Reason |
+| --- | --- | --- | --- | --- |
+| 3011 · 28 | sent_003262 | ничек итеп нак табигат белеменең үзенең үсеше белән | nak → naq | The particle singles out the development of natural science itself. Same inference as 4440. |
+| 3227 · 20 | sent_003486 | нак менә крестьян мәсьәләсенә | nak → naq | Emphatic нак менә, as in 1317 and 1597. Keep Gerslar elsewhere in this sentence. |
+| 3607 · 14 | sent_003874 | „Россия" (Рәх-мәтуллин, Саттаров иптәш-ләр) | Keep Rossiä | The list shares the Tatar plural possessive and genitive head колхозларының. |
+| 4268 · 37 | sent_004553 | „Россия" авыл хуҗалыгы артеле | Keep Rossiä | The name modifies the Tatar expression авыл хуҗалыгы артеле in a list of members. |
+
+### Original J06 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -204,7 +384,40 @@ Decide whether each name is being cited in Russian or used as an adapted word in
 
 ## J07 · Russian plural adjectives and participles
 
-Consider the glide in Russian plural endings in titles and quotations. **15 occurrences.**
+**Rechecked after the user clarified the Russian endings.** The agreed convention gives Russian -ие → -iye and -ые → -ıye in explicit Russian titles, quotations and addresses. Keep compact ie in Tatar usage. **[Applied 17 changes across 14 sentences](J07-applied.json).** The original 15 occurrences comprise 13 changes and two retentions. The four supplemental changes span three additional sentences. All 16 full sentence pairs were verified. No new export. The original findings below preserve the earlier proposals.
+
+The draft's §33, note 1(4), gives compact ie after и. The [card's citation exception](../../../DATASET_CARD.md#L173) mentions ние. Applying it to other final ие sequences in Russian citations is a deliberate user decision. The [plural -ые examples](../../../DATASET_CARD.md#L145) keep ı. I previously used 1207 and 1344 to defend compact ie even in Russian titles. Both sentences identify the language of their titles explicitly, so both belong under the clarified convention. The [company example](../../../DATASET_CARD.md#L154) Березовские зори in 9048 is an enterprise designation in Tatar prose. Keep it separate from a newspaper title explicitly cited in Russian.
+
+### J07 changes applied from the original findings (13)
+
+- **2349 · 10, 3067 · 6 and 3125 · 33** — Moskovskiye, Russkiye and Kaybitskiye in Russian newspaper titles. In 3125 the Russian title follows the Tatar title in parentheses. Preserve the printed ведомосте in 3067.
+- **2465 · 40 and 3997 · 22, 28** — Dorogiye in the Russian salutation and tatarskiye, projivavşiye in the Russian quotation. Leave the printed И and Latin B outside this decision.
+- **2530 · 15** — Verxniye in с. Верхние Шипки in the Russian address. The Tatar block separately gives Югары Шепкә авылы.
+- **2614 · 10, 4444 · 35 and 4907 · 2** — ekonomiçeskiye, Pedagogiçeskiye and Tatarskiye in Russian publication titles and a bibliographic citation.
+- **4201 · 7, 9 and 4284 · 2** — Obşçestvenno-politiçeskiye, nravstenno-etiçeskiye and Sanitarno-epidimiologiçeskiye in Russian titles. Preserve both components, including the printed нравстенно- and эпидимиологические. Add only y before final e.
+
+### J07 retentions (2)
+
+- **52 · 8 and 3117 · 16** — Velikie Luki şähärendä and Bolʼşie Polyanı mäktäbendä. The place names occur directly in Tatar narration. The Russian parenthesis in 3117 ends before туган. Compare Вятские Поляныга → Vyatskie Polyanığa (896). There is no separate Russian address block in these cases.
+
+### Additional J07 changes applied within rows 1–5000 (4)
+
+| Row · word | Sentence ID | Title in source | Before → after | Evidence |
+| --- | --- | --- | --- | --- |
+| 1207 · 16 | sent_001359 | «Уральские войсковые ведомости» | Uralʼskie → Uralʼskiye | The sentence introduces Russian periodicals. Keep voyskovıye. |
+| 1305 · 1 | sent_001464 | Исторические очерки» | İstoriçeskie → İstoriçeskiye | The sentence starts mid-title. китабын identifies it as a book. Preserve the missing opening quote. |
+| 1305 · 34 | sent_001464 | «Воткинские татары» | Votkinskie → Votkinskiye | One of two cited book titles by the same author. |
+| 1344 · 15 | sent_001504 | «Татарские народные сказки» | Tatarskie → Tatarskiye | The collection was prepared рус телендә. Keep narodnıye. |
+
+### Previously discussed decisions and scope
+
+The [pre-application comparison inventory](J07-ending-recheck.tsv) covers rows 1–5000, using the current release and the J01–J06 records in the [checkpoint](../checkpoint.json). It contains 238 instances of component-final ие and 74 of ые in 311 words across 235 sentences. Both components of самые-самые count. All 235 complete source and target pairs matched SQLite after the approved substitutions. Offsets are zero-based in the source and reconstructed Latin sentence. Inventory-only entries document the search and carry no new decision.
+
+- **J03, row 3863** — Slutskie refers to a person in a Tatar list. Keep the printed name. **J06, rows 1243 and 4440 twice** — Keep sobranie and Sobranie as institutional terms in running Tatar. The same applies to the case-marked forms and to the comparison in 1997. Contrast the complete publication title in 2146, «Sobraniye zakonodatelʼstva Rossiyskoy Federatsii»da. J06's Россия and оппозициянең involve ия and remain outside the clarified rule.
+- **C08** dealt with ия. Keep those decisions. The same sentences also contain separate ие cases in 244 and 1934 (J08), 1801 and 4769 (J09), and 980 (new comparison below). The approved substitutions are distinct.
+- **Comparison only outside batches 1–5** — In the book title in 7050, Drevniye already fits. Revisit drugie and bulgaro-tatarskie in batch 8. No later row counts as reviewed here.
+
+### Original J07 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -228,7 +441,35 @@ Consider the glide in Russian plural endings in titles and quotations. **15 occu
 
 ## J08 · Russian citation forms in -ние
 
-Decide where to use the explicit glide permitted for Russian citations. Compare repeated glosses across batches. **23 occurrences.**
+**[Applied 27 changes across 17 sentences](J08-applied.json).** The [occurrence list](J08-review.tsv) covers 20 original changes, three retained spellings and seven additional changes from the [J07 recheck](J07-ending-recheck.tsv). All 20 complete sentence pairs matched SQLite with the approved edits. No new export.
+
+The default in §33, note 1(4), is compact ie. The [card's citation decision](../../../DATASET_CARD.md#L173) permits niye in Russian quotations and titles. Apply the J07 convention to clearly identified Russian text, including directly quoted translations. The [ия decision](../../../DATASET_CARD.md#L184) applies separately to rows 1500 and 2625.
+
+### Explicit Russian translations and passages (22 changes)
+
+- **17 · 26, 28 and 175 · 2, 12** — The first list gives Russian source words followed by Tatar translations. The second reverses that order. Use predstavleniye, samosoznaniye, istoçnikovedeniye and poseleniye. Two other words in 17 belong to J09.
+- **244 and 1934 · 22, 28 in each** — Both lists pair хакимият with правление and инша with изложение. Use pravleniye and izlojeniye in both, as with the Russian glosses already reviewed in C08.
+- **1315 · 5, 20, 32** — The parenthetical translations of кушылгалану, охшату and кагыйдәдән чыгарма give smeşeniye, podrajaniye and isklyuçeniye.
+- **1432 · 28 and 2768 · 22** — The phrases обретение святых мощей and жировое перерождение печени have internal Russian grammar. Use obreteniye and pererojdeniye.
+- **3117 · 12** — Use obrazovaniye in the parenthetical образование неоконченное высшее. The parentheses end before туган Большие Поляны мәктәбендә, where J07 kept Bolʼşie.
+- **3907 · 10** — Азнакаевское отделение ФМС РФ по РТ belongs to the Russian administrative list. Use otdeleniye. Compare the Tatar phrase ике отделение командирын in 3489.
+- **4042 · 36 and 4647 · 39** — Use vozmuşçeniye for the Russian term paired with хәрәкәт бозылу. Use nasloyeniye for the parenthetical Russian explanation of кабыкларын.
+- **4922 · 43–45** — The author explicitly identifies the following as Russian grammatical terms. Use soglosovaniye, upravleniye and primıkaniye, preserving the printed соглосование.
+- **Supplemental 460 · 32 (sent_000560) and 791 · 12 (sent_000916)** — In бурное объяснение and ощущение, что видишь это, the parenthetical text translates the adjacent Tatar. Change obyasnenie → obyasneniye and oşçuşçenie → oşçuşçeniye.
+
+### Retained spellings (3)
+
+- **1500 · 1** — Keep opresneniä in опреснения һәм транспортлау өчен. The initial comma indicates lost context. A Russian genitive is plausible, but only the mixed coordination is visible. Compare the card's Поселения буенча. The ending is ия.
+- **1997 · 6** — Keep sobranie in Учредительное собрание байрагын күтәреп. This is the institution in Tatar narrative, like 1243 and 4440 in J06. Compare the Russian publication title in 2146.
+- **2901 · 18** — Keep uvedomleniem in алдан язмача уведомлением яллаучы вәкиленең. The Russian instrumental is clear, but the word stands alone between Tatar phrases. Contrast the complete Russian phrase с кратким описанием → s kratkim opisaniyem in 3727. The mixed construction in 20758 uses opisaniem. The boundary here is a judgment call.
+
+### Additional mixed contexts (5 changes applied)
+
+- **503 · 5, 15 (sent_000606)** — Освобождение, Osvobojdeniye → Osvobojdenie twice. The [Russian source passage](https://leninism.su/works/115-conspect/4273-ob-otnoshenii-revolyutsionnogo-proletariata-k-burzhuaznym-i-melkoburzhuaznym-partiyam.html?start=2) identifies the [organization](https://old.bigenc.ru/domestic_history/text/4245813) as Союз освобождения. Both occurrences in the translation reverse the order and use the Tatar possessive союзы inside the quotation marks. Follow J06. Keep Osvobojdeniye in the film title in 3561.
+- **708 · 1 (sent_000828)** — Формирование, Formirovanie → Formirovaniye. Even in this mixed sentence, Формирование межкультурных компетентностей is a complete Russian phrase with a genitive complement. The shift to Tatar begins at укучыларның. Compare the phrase формирование гражданственности in 3242.
+- **2625 · 22–23 (sent_002865)** — мировоззрение, mirovozzrenie → mirovozzreniye and идеология, ideologiä → ideologiya. I read both words in мәсләк (мировоззрение, идеология) as paired Russian glosses, as in 244 and 1934. The second word is also a Tatar loan, so the pair is less conclusive than an explicit bilingual list. The second change uses the C08 rule for ия. Compare the repeated passage in 7914 when that batch is reached. Later comparisons do not extend audit coverage.
+
+### Original J08 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -260,7 +501,34 @@ Decide where to use the explicit glide permitted for Russian citations. Compare 
 
 ## J09 · Other Russian glosses and endings
 
-Consider the printed Russian phrase and the extent of its glide or consonant convention. **17 occurrences.**
+**[Applied 20 changes across 17 sentences](J09-applied.json).** The [occurrence list](J09-review.tsv) covers 15 original changes, two retentions and five additional changes from the [J07 recheck](J07-ending-recheck.tsv). All 18 complete sentence pairs matched SQLite with the approved edits. No new export.
+
+The default under §33, note 1(4), is compact ie. The J07 decision extends the [card's citation convention](../../../DATASET_CARD.md#L173) to other final ие sequences in explicit Russian material. J08 applied the same distinction to translations and glosses. The separate ц decision concerns §37.
+
+### Russian translations and glosses (9 changes)
+
+- **15 · 39 and 504 · 39** — четверостишие, çetverostişie → çetverostişiye twice. Both exercises switch to the same full Russian instruction after the slash. Keep the difference in the Tatar verbs before it.
+- **17 · 16, 22** — многоточие, mnogotoçie → mnogotoçiye and великодушие, velikoduşie → velikoduşiye. These are Russian headwords opposite күпнокта and олыҗанлылык in the same list as J08's predstavleniye and samosoznaniye. Preserve those two changes.
+- **284 · 15 and 2511 · 9** — наречие, nareçie → nareçiye and открытие, otkrıtie → otkrıtiye. The first is a second Russian equivalent of җирле тел after диалект. The second explains гыйлми кәшефләрне in parentheses.
+- **Supplemental 918 · 16, 24, 33 (sent_001056)** — здравомыслие, zdravomıslie → zdravomısliye, хладнокровие, xladnokrovie → xladnokroviye and самолюбие, samolyubie → samolyubiye. The opening Рус сүзләрен калькалаштырганда explicitly identifies the source language of this list.
+
+### Russian titles and citations (10 changes)
+
+- **1801 · 19, 4378 · 14 and 4805 · 8** — развитие, razvitie → razvitiye in a monograph title and two program titles. The last two include Tatar equivalents. In 4805 the coordinated Russian nouns already read Soxraneniye and izuçeniye.
+- **2906 · 2, 3531 · 28 and 4760 · 20** — земледелие, zemledelie → zemledeliye in «Социалистическое земледелие», взятие, vzyatie → vzyatiye in the medal name “За взятие Кенингсберга”, and наследие, nasledie → naslediye in the proceedings title after //. Keep all other words as printed.
+- **3240 · 2** — энергоразвитие, energorazvitie → energorazvitiye. The full Russian company name «Комплексное энергоразвитие - Генерация» preserves the Russian adjective and noun phrase. The Tatar description of the company begins after the closing quote. Compare the existing Kompleksnoye and Generatsiya.
+- **4769 · 27 and supplemental 980 · 36 (sent_001121)** — пособие, posobie → posobiye and Пособие, Posobie → Posobiye. The first occurs in a Russian bibliographic description. The second appears with «Наставление», «Правила» and «Нормы» in a list of Russian books. Compare the ordinary Tatar loan for a benefit in row 1890, where posobie stays compact.
+- **Supplemental 1799 · 25 (sent_001993)** — вследствие, vsledstvie → vsledstviye. This preposition occurs within the quoted Russian title of an archival document.
+
+### Russian ц in a translated phrase (1 change applied)
+
+- **229 · 28** — овцеводческая, ovsevodçeskaya → ovtsevodçeskaya. The lesson gives сарыкчылык фермасы (овцеводческая ферма) among several complete Russian equivalents. The [transcription of the stem in овцевод](https://wikislovo.com/phonetic/овцевод) supports the Russian affricate after в. The spelling decision follows the [card's distinction between Russian phrases and adapted loans](../../../DATASET_CARD.md#L267). Compare вц → vts in the Russian titles Певцы and Счастливцы in rows 704 and 1464. §37 would give s after a consonant in an adapted loan. The nearby птицеводческая has ц between vowels, so it cannot settle this case alone.
+
+### Retained spellings (2)
+
+- **4413 · 3, 9** — Keep Правосудие → Pravosudie twice. The [court's description](https://vkas.sudrf.ru/modules.php?name=info_court&rid=14) identifies the Russian system. This sentence uses the Tatar wording «Правосудие» дәүләт автоматлаштырылган системасына and the Tatar abbreviation «Правосудие» ДАС. Compare the one-word organizational labels in J06. A reading as a separately cited Russian title would yield Pravosudiye. The compact spelling was retained because both mentions have Tatar framing and no additional Russian wording inside the quotes. Rows 11721 and 25462 are parallels for future batches only.
+
+### Original J09 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -286,7 +554,28 @@ Consider the printed Russian phrase and the extent of its glide or consonant con
 
 ## J10 · Historical ля and recurring learned spellings
 
-Resolve pronounced vowels across the inflections of ляихә and comparable historical forms. **13 occurrences.**
+**[Applied 15 changes across eight sentences](J10-applied.json).** The [occurrence list](J10-review.tsv) includes 13 original findings and two supplemental instances of ля in row 724. The approved spelling for 4547 is läʼixä. All eight complete pairs matched SQLite with the approved changes. No new export.
+
+The [historical ля decision](../../../DATASET_CARD.md#L207) gives lä when there is no separate y sound, as in Киляб, Тәгаля, ислях and лязим. See the draft's §§2, 33 and 39 for the underlying vowel and glide rules. The [hamza decision](../../../DATASET_CARD.md#L238) applies §35(a) using evidence from the Arabic spelling and carries it through inflections.
+
+### A single stem for draft proposals (9 changes)
+
+The [Arabic–Tatar–Russian loanword dictionary](https://garap-farsy.narod.ru/lja.htm) gives ляихә in the sense of a project. Row 739 explicitly supplies [проект]. The [TDV article on lâyiha](https://islamansiklopedisi.org.tr/layiha) gives the Arabic spelling لائحة for a report or draft. The ئ places hamza between the first two vowels. This supports läʼixä under the card's historical convention. It does not establish how prominently the stop was pronounced in Tatar.
+
+- **739 · 10, 16, 23, 41 and 4547 · 22** — ляихә, lyäixä → läʼixä. In 739 the author contrasts two drafts, then repeats the term for the second one. In 4547 a political proposal concerns the religious administration and the election of the mufti. The original proposal läixä for 4547 fixed only the initial glide. Use the same hamza as in 739.
+- **739 · 20, 37** — ляихәсе, läixäse → läʼixäse. Both possessives refer to the documents also mentioned in the bare form.
+- **1284 · 14** — ляихәне, läixäne → läʼixäne. The commission must prepare a draft. Keep the accusative.
+- **1651 · 26** — ляихәләремез, läixäläremez → läʼixäläremez. Keep the printed historical ending in the school reform proposals. Compare ляихәләрнең in 5420 and 11949 when reached. Neither comparison extends audit coverage.
+
+### Other historical readings (6 changes)
+
+- **143 · 26** — талябиһа, talyabiha → taläbiha. The [Arabic parallel](https://dorar.net/h/XvpaO5h3) identifies the phrase ending وطلابها كلاب. It supports the absence of a consonantal y after l. The adjacent киляб → kiläb gives a local parallel. Preserve the remaining printed vowels and the separate Arabic-script passage.
+- **1065 · 20** — Җәляледдин, Cälyäleddin → Cäläleddin. The passage names a teacher in Bukhara. Compare Җәләлетдин → Cäläletdin in 81 and 3025 for the stem only. Preserve дд. This is a name-family inference. The exact teacher's reading remains unconfirmed.
+- **1080 · 11** — кауля, qawlya → qawlä. The [Tatar use of кауль for an utterance](https://kpfu.ru/portal/docs/F2053788460/3.pdf#page=69) and the [Arabic introductory formula before this verse](https://ar.wikisource.org/wiki/الجامع_لأحكام_القرآن/سورة_البقرة/الآية_رقم_235) support qawl-. The transcription is unusual, so preserve the written final vowel using the same ля convention as Тәгаля. This is the least certain reading.
+- **1080 · 14** — ля, lya → lä. The words following вә ля match the start of the prohibition in [Quran 2:235](https://corpus.quran.com/treebank.jsp?chapter=2&token=27&verse=235). The negative particle is lā. Keep the separate й of any following word.
+- **Supplemental 724 · 28, 31 (sent_000844)** — ля, lya → lä twice in ля йүхсә вә ля йүгаддү. Compare the [Arabic sequence لا يحصى ولا يعد](https://mc.dlib.nyu.edu/files/books/columbia_aco001092/columbia_aco001092_hi.pdf#page=86). Each negative particle precedes a verb starting with its own y. The result is lä yüxsä wä lä yüğaddü.
+
+### Original J10 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -308,7 +597,36 @@ Resolve pronounced vowels across the inflections of ляихә and comparable hi
 
 ## J11 · Prayer formulas and religious expressions
 
-Use the wording of the particular formula and compare established Tatar adaptations. **19 occurrences.**
+**[Applied 14 changes across nine sentences and retained six forms](J11-applied.json).** The [occurrence list](J11-review.tsv) covers 19 original findings plus сүү-ә in row 906. Both hyphenated hamzas are approved. The рия family keeps compact riä. All 12 complete pairs matched the approved results. No new export.
+
+### Consonants in the formulas (7 changes)
+
+The draft's §§15–16 and 39 allow ğ beside front vowels. The [card's abbreviations](../../../DATASET_CARD.md#L423) and [C16](clear.md#c16) establish parallels for these readings. The source vowels and word divisions remain intact.
+
+- **462 · 5, 746 · 18 and 818 · 2, 12** — гәләйһис-сәләм → ğäläyhis-säläm, гәләйһи → ğäläyhi, гәләйһиссәләм → ğäläyhissäläm twice. Each is a blessing, respectively after Adam, the Messenger, Ibrahim and Ismagil. Keep the written ә and the hyphen in 462. Rows 2278, 3974 and 4436 already have ğäläyhi for the same formula.
+- **906 · 41** — гиңдәк → ğiñdäk. The Arabic line in this sentence ends in عِنْدَكَ. Compare the ʿayn in C16's bidäğüäti just before this word and the form ğıyndäk in 465. Keep и and ң in 906. The Arabic words are unchanged, with the combining marks counted as part of each word.
+- **1264 · 1** — Әгүүзү → Äğüüzü. The [Arabic aʿūdhu](https://corpus.quran.com/search.jsp?q=pos%3Av+%28I%29+root%3AEw%2A) and the identical opening word in 4436 support ğ. Preserve both ü vowels.
+- **2076 · 40** — гамма → ğamma. The storyteller boasts about keeping a fast secret. The ironic phrase рәҗгать гамма сәҗгать matches [رجعت عما سجعت](https://scribetools.com/ar/library/adhkar-dua/الحصن-الحصين/الحرز-الثمين-17093147/text/0013). Its middle word ʿammā starts with ʿayn. This is a contextual reading specific to the expression.
+
+### Exercise and the two orders (5 changes by analogy)
+
+- **1676 · 1, 24, 39** — Риязат → Riyazat, риязат → riyazat, риязаттыр → riyazattır. The author gives гимнастика and lists examples of exercise. [Arabic riyāḍa](https://fahm.app/themes/sports/) supports a medial glide. I favor iya within this historical stem under [the internal vowel decision](../../../DATASET_CARD.md#L186) and §§33, 39. The precise historical Tatar vowel is less certain. Preserve the final written а and -тыр. Compare the repeated passage in 12319 when reached.
+- **3355 · 5, 6** — нәкшибәндия → näqşibändiä and кубравия → kubrawiä. These are names of orders listed with ясәвия. [Naqshbandiyya](https://islamansiklopedisi.org.tr/naksibendiyye) has ق, while [Kubrawiyya](https://islamansiklopedisi.org.tr/kubreviyye) has ك. Compare the [Tatar name Нәкышбәнд](https://kitaphane.tatarstan.ru/file/kitaphane/File/Марданов%20Джабали%20с%20обложкой.pdf#page=148) and [нәкыш → näqış](../../../tests/antat_gold_reference_cases.py#L4629). §§19–20 distinguish the sounds independently of vowel backness. The etymology supports these readings but does not settle local pronunciation, particularly for кубравия. Preserve the short first stem and both Tatar endings.
+
+### Hamza after a hyphen (2 proposed changes requiring a convention)
+
+- **51 · 22** — җәә-ә, cää-ä → cää-ʼä. [Quran 63:11, word 6](https://corpus.quran.com/wordmorphology.jsp?location=%2863%3A11%3A6%29) identifies جاءَ with final root hamza. Preserve both written vowels before the hyphen and the vowel after it.
+- **Supplemental 906 · 32 (sent_001042)** — сүү-ә, süü-ä → süü-ʼä. The same sentence supplies سَوءَ directly above the transcription. Keep the source vowels. This is the same boundary as in 51.
+
+§35(a) and the [card's Arabic quotations](../../../DATASET_CARD.md#L252) support marking the stop. I favor placing ʼ at the beginning of the second component while preserving the printed hyphen. No example of a hyphen immediately followed by ʼ was found in the release. Both proposed targets would need occurrence-specific validation. If the printed hyphen alone represents the stop, retain both current spellings together.
+
+### Recommended retentions (6)
+
+- **2076 · 17, 44 and 2110 · 20** — Keep риялы → riälı, рия → riä and риясыз → riäsız. The story concerns showing off and the tribute praises selfless service. The [Academy etymological dictionary](https://www.antat.ru/ru/iyli/publishing/book/2015/Этимологический%20словарь-2%20том.pdf#page=122) connects the derivatives to рия. The [Academy reference cases](../../../tests/antat_gold_reference_cases.py#L5242) split between riyalı and riyäsız. The [dataset examples](../../../tests/test_preannotator_word_export.py#L641) use compact forms for both. I favor the [Tatar stem-final ия default](../../../DATASET_CARD.md#L184) in §33 and a single stem through both suffixes. Back suffixes alone do not prove a separate y. The medial ия of риязат is a different case.
+- **2561 · 1, 37** — Keep Ас-сиая → As-siaya in both the first mention and the reference. [Al-Laknawī's book](https://ketabonline.com/ar/books/15332) has السعاية with medial ʿayn. The source supplies no г here. The [card distinguishes ʿayn from hamza](../../../DATASET_CARD.md#L254). Neither inserting ğ nor marking a hamza is justified by this transcription.
+- **3778 · 14** — Keep вәл-мәгез-золәл → wäl-mägez-zoläl. [Tatarica](https://tatarica.org/tat/razdely/nauka/personalii/mrani-shiabetdin) reproduces the title with г. The related water expression in 3344 uses маэөз → maʼöz under the [historical title decision](../../../DATASET_CARD.md#L246). Here replacing г with ʼ would overwrite a printed consonant. Preserve all three components pending stronger evidence for that substitution.
+
+### Original J11 findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -336,7 +654,42 @@ Use the wording of the particular formula and compare established Tatar adaptati
 
 ## J12 · Hamza and consonants in historical loans
 
-Check the underlying word and the evidence for its Tatar pronunciation. **24 occurrences.**
+**[Applied 27 changes across 20 sentences and retained four forms](J12-applied.json).** The [occurrence list](J12-review.tsv) covers 24 original findings and seven supplemental changes in rows 44, 227 and 2306. All 23 complete pairs matched the approved results. No new export.
+
+### Consonants (11 changes)
+
+The draft distinguishes g and ğ in §§15–16 and k and q in §§19–20, including beside front vowels. Section 39 gives examples in Arabic and Persian loans. The sources below establish the underlying words. The Latin consonants are judgments about the Tatar readings. Keep the written vowels.
+
+- **135 · 26** — әл-Каттани → äl-Kattani. The definition of Sufism as good character identifies [Abu Bakr al-Kattani](https://awkafonline.gov.eg/content-sections/97/6856/أهم-تعريفات-التصوف-وأبرز-اتجاهاته). His name الكتاني has kāf. A local q reading remains possible, but I found no supporting parallel for this name. Keep the hyphen and the double t.
+- **1019 · 8** — бәгдә → bäğdä. The letter moves to the next matter with вә бәгдә. Compare the same transition Бәгъдә → Bäğdä in 2497.
+- **1203 · 18, 22** — гәһед → ğähed and гәһедләрен → ğähedlären. The gloss ант and [the covenant in the cited verse, 13:25](https://corpus.quran.com/wordmorphology.jsp?location=%2813%3A25%3A3%29), identify the same word ʿahd. The initial ğ follows the Tatar гаһед reading.
+- **1341 · 26** — фиргәвеннәр → firğäwennär. The tombs at Luxor identify the pharaohs. Compare Фиргавен → Firğawen in 91 and Фиргаун → Firğawn in 1826.
+- **1588 · 46** — тәгәйер → täğäyer. The passage concerns a change in religion. The [Tatar loan dictionary](https://garap-farsy.narod.ru/taag.htm) gives тәгайер in this sense. Compare тәгайер → täğayer in 3170. Leave the following тымай intact.
+- **1773 · 44** — Мәгәддә → Mäğäddä. The [genealogy of Nizar](https://islam.museum/ar/ansab/nizar-ibn-maadd/) places Maʿadd between Nizar and Adnan, matching this exact sequence. Retain the doubled d.
+- **1876 · 25** — мөкәддәм → möqäddäm. Ике йә өч көн мөкәддәм means two or three days earlier. Compare мөкаддәм → möqaddäm in 1044 and 1210.
+- **2655 · 37** — Гашик → Ğaşiq. Гайшә Гашик кызы gives her father's name. The [Tatar names dictionary, p. 104](https://www.tatar.kz/tatar_imena.pdf#page=104) links Гашик to the Arabic word for a lover. Compare гашыйк → ğaşıyq in 594 and Гашигуллина → Ğaşiğullina in 6422. I infer q by family analogy. The person's own pronunciation is unknown.
+- **2832 · 11** — галәкәсе → ğaläqäse. Tukay denies a connection between the paper and the Tatars. [Arabic ʿalāqa](https://www.hanswehr.com/word/علاقة) supports q in that meaning. Compare the front-vowel examples in [the card](../../../DATASET_CARD.md#L205).
+- **3054 · 21** — әгниядан → äğniädan. The list includes wealthy benefactors. Compare [әгъния in the annotated Tatar poems, note 353](https://eusp.org/sites/default/files/archive/islamology/Sochinenya/Кыям_ад-Дин_ал-Кадыйри._Шигырьләр.pdf#page=95). Keep compact iä and the historical ending -dan.
+
+### Medial hamza (16 changes including seven supplemental occurrences)
+
+Section 35(a) identifies the mark. The [card's reviewed hamza decision](../../../DATASET_CARD.md#L236) allows historical and Arabic evidence to establish its position. [C15](clear.md#c15) already uses this convention for җаиз and кәбаир. The evidence supports the following historical readings, with uncertainty about how distinctly each speaker pronounced the stop.
+
+- **3344 · 32** — гакаид → ğaqaʼid in Шәрхе гакаид. Same theological term as C15's Гакаид in 757 and гакаиде in 422 and 1257. This is the strongest consistency correction.
+- **2176 · 15, 30, 33 and supplemental 227 · 11** — таифәсе → taʼifäse, таифәсен → taʼifäsen, таифә → taʼifä and таваифе → tawaʼife. The first three denote the same group. The imperial title импәратуры таваифе руси uses the plural for peoples. [PONS](https://en.pons.com/translate/arabic-german/طائفة) gives طائفة and طوائف. The internal vowel sequence differs in the plural.
+- **2539 · 15 and supplemental 44 · 43** — гаид → ğaʼid. The first has the gloss мөнәсәбәтле. The second refers to pictures relating to the Battle of Sedan. The [Academy dictionary, vol. 2, p. 28](https://www.antat.ru/ru/iyli/publishing/book/2016/Толковый%20словарь-2_оптим.pdf#page=28) confirms the sense and [the Arabic source ʿāʾid](https://www.nisanyansozluk.com/kelime/ait) locates the hamza.
+- **3735 · 21 and 4715 · 10** — бинаән → binaʼän and бинаән² → binaʼän². Both mean “on the basis of”, referring to customary law and a written order. Compare [bināʾ and its derivative binaen](https://www.nisanyansozluk.com/kelime/bina). Keep the superscript.
+- **4011 · 1, 4888 · 16 and supplemental 44 · 33, 227 · 26, 28, 30 and 2306 · 13** — Саир → Saʼir and саир → saʼir. The historical adjective means “other” in references to provinces, registry details and officers. All three repetitions in 227 continue the list of realms. [Wehr, sāʾir](https://kutub.nur.nu/Arabic-Language/Hans-Wehr.pdf#page=333) gives the underlying form.
+
+### Retain four occurrences
+
+- **615 · 23** — шамаилләр → şamaillär. The objects on glass are the Tatar wall panels described by [Tatarica](https://tatarica.org/tat/razdely/kultura/iskusstvo/izobrazitelnoe-iskusstvo-i-dpi/shamail). Compare шәмаил → şämail in 3687 and шәмаилләр → şämaillär in 5143. An audible internal stop in this established art term is uncertain. Keep the printed first a.
+- **4660 · 2, 17** — жүзеннән → jüzennän and жүзе → jüze. Both refer to Quran divisions, including the thirtieth part. [Arabic juzʾ](https://www.nisanyansozluk.com/kelime/cüz) has a stem-final stop. Its survival before Tatar suffixes is uncertain. Compare җүздән and җүз for textbook divisions in 398, preserving the ж versus җ distinction. I would leave both unchanged.
+- **4910 · 42** — пакь → paq. The context is purity of faith. The [Tatar loan dictionary](https://garap-farsy.narod.ru/p.htm) records пакь and a derivative printed with къ. The [Academy reference](../../../tests/antat_gold_reference_cases.py#L4813) has пакьлек → paqlek. Compare пакь in 1337, 1996, 2747 and 3176, пакьлек in 452 and 2059 and пакълап in 3340. The evidence favors q despite Persian pāk.
+
+Comparison only, outside the five batches. Revisit гаид in 6139, таифәләре in 7016, бинаән in 10093, фиргәвеннәргә in 12978 and саир in 16272 if the changes are approved. Гаид in 18771 is a person's name and needs its own assessment. No later row counts as reviewed here.
+
+### Original findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -369,7 +722,54 @@ Check the underlying word and the evidence for its Tatar pronunciation. **24 occ
 
 ## J13 · Printed suffixes, stems and damaged vowels
 
-Review inflection, pronunciation and visible source errors in their original context. **35 occurrences.**
+**[Applied 34 changes across 29 sentences and retained three forms](J13-applied.json).** The [original occurrence list](J13-review.tsv) includes supplemental changes in 1980 and 2463. The tentative e in 4412 was approved. All 32 full sentence pairs matched the approved results. No new export.
+
+### Approved decision on ячейка
+
+Keep yäçeykalı-diskalı in 2346. The [comparison across all 29,551 rows](J13-yacheyka.tsv) found 12 occurrences in ten sentences. All share yäçeyka-, including the split ячей-каларына in 19155. One occurrence describes the recesses of a seed drill. The other eleven refer to organizational units. The evidence does not establish a pronunciation difference by meaning. The later rows are comparison only.
+
+Section 33, note 1(2a), allows initial ya or yä according to the vowel. The rule about ya after a soft consonant in Russian loans in note 1(2ä) does not govern initial я here. [Fatix Ämirxan's Шәфигулла агай](https://www.azatliq.org/a/33710114.html) repeatedly uses the adapted form ячәйкә for an organizational unit. It supports a front-vowel reading by analogy, though it does not directly document the Latin form of the technical term. Apply the [card's stable stem principle](../../../DATASET_CARD.md#L191) and preserve the printed ейка, the suffix -лы, the hyphen and дискалы. A uniform yaçeyka- would require 12 changes. None has been applied.
+
+### Fragments and endings (six changes, one tentative)
+
+Sections 8 and 33 distinguish the vowel e from the sequences ye and yı. The [card's boundary policy](../../../DATASET_CARD.md#L93) keeps the damaged or separated source as printed. No letters are restored and no token is dropped.
+
+- **1183 · 1** — ен, yın → en. [Timerğalin's Карурман аша](https://baigysh.medium.com/карурман-аша-ce0aa0201523) has Үзен әтисе белән әнисенең эзли башлаулары, followed by the same railway worker and search. Only the end of Үзен survives.
+- **1390 · 1** — езнең, yezneñ → ezneñ. [Әйтелмәгән васыять](https://speak.tatar/ru/lit/tat/text/aytelmagan-vasyyat-2/) begins this sentence Сезнең «Зыятүләк белән Сусылу» әкиятен. The remaining е followed С.
+- **2612 · 9** — есе, yese → ese. In яшь эшчесе есе Никола Чернов the immediately preceding noun already carries the same three letters. A repeated ending is likely. Retain the separate fragment.
+- **3301 · 19 and 4693 · 12** — е, yı → e. The first is a possessive after Үленшпигель, preserving the space and quote. In the second, «Моабит дәфтәрләре»е occurs among three instances of «Сайланма әсәрләр»е already ending in e. Keep the extra printed ending even though the title contains a possessive.
+- **4412 · 1, tentative** — е, yı → e. The passage starts е ятмаларны эшкәртү буенча проект документларында. I could not recover the preceding text. A clipped ending or item marker is possible. I favor plain e as a conservative reading of this isolated letter. The evidence cannot establish the missing context or rule out a glide.
+
+### Borrowed terms (seven changes and one retention)
+
+- **126 · 7** — айва, aywa → ayva. Between груша and слива this is quince. The Academy's aligned QUINCE entry 6779 explicitly pairs [айва](https://suzlek.antat.ru/text.php?id=285735&sourname=29&kind=1) and [ayva](https://suzlek.antat.ru/text.php?id=295415&sourname=30&kind=1) in the saved SQLite dictionary. That supports v in this horticultural inventory under §§30–31.
+- **158 · 18–20** — чыртыкыш, çırtıqış → çırtıkış and тирлык, tirlıq → tirlık. The parenthesis lists Udmurt garment terms. [The parallel description](https://mamadysh-rt.ru/news/obshchestvo/ziteli-mamadysskogo-raiona-pokazali-nacionalnye-kostiumy-svoix-narodov) identifies the items. [Udmurt consonants](https://eurphon.info/languages/html?lang_id=87) support k under §§19–20. Compare азькышет → azʼkışet here. For уксе, ukse → uksyo, [Kosareva's ethnography](https://cyberleninka.ru/article/n/etnograficheskie-gruppy-udmurtskogo-naroda-opyt-vydeleniya-chast-1-tekst.pdf#page=76) and the [Udmurt dictionary](https://dict.fu-lab.ru/pagesearch?dict=129449&lang=udm&word=уксё) support уксё for money on the coin ornament. Extending §33's ё convention to this Udmurt gloss is a judgment. Preserve printed ш, и and the space.
+- **205 · 21** — подездларның, podezdlarnıñ → podyezdlarnıñ. The apartment entrances are mentioned with the basement and electrical service. The [standard подъезд](https://gramota.ru/biblioteka/spravochniki/imya-chislitelnoe) has a separating ъ. Preserve the glide as in подъездлар in 4138 and подъездлы in 3413 under §33.
+- **1441 · 12 and 4914 · 15** — канюлянең, kanyulyäneñ → kanyulyaneñ. Both passages describe obstruction of the same kind of cannula. Section 33, note 1(2ä), gives ya after the softened consonant in Russian loans. Compare Valya and the [stable stem before a front suffix](../../../DATASET_CARD.md#L195). Both sentences already have dekanyulya- in деканюляция.
+- **2346 · 29** — ячейкалы-дискалы, yäçeykalı-diskalı → yaçeykalı-diskalı. The first component denotes cells in a mechanical seed drill. The original proposal was declined. Keep yäçeykalı-diskalı as agreed in the family decision above.
+
+### Recognizable stems in damaged printing (21 changes)
+
+Use §§15–16 and 19–20 for consonants, the [printed-vowel decision](../../../DATASET_CARD.md#L67) and the [stem and suffix guidance](../../../DATASET_CARD.md#L112). The source column and written vowels remain intact.
+
+- **494 · 17, 815 · 21** — җәмагәт → cämağät. Both are җәмагәт фикеренең, public opinion. Compare cämağät in 3755 and cämäğät in §39.
+- **799 · 12, 849 · 34** — конкүреш → konküreş for household refrigerators and куктән → kuktän for the clear sky. Compare көнкүреш in 836 and күктән in 386. The latter preserves both k sounds.
+- **845 · 30, 1150 · 23** — гәдәттән → ğädättän and июльго → iyülğo. The same sentences give гадәттән and июльга respectively. Keep the printed ә and final о, including in the damaged date ending.
+- **1317 · 10, 1597 · 1** — нак → naq and Нак → Naq. Both emphasize менә, like [J06](judgment.md#j06) in 3227. Compare нәкъ → näq in 279. Keep а.
+- **1396 · 13, 29, 34** — куңел → kuñel, гузәллеген → guzällegen and курсәтә → kursätä. The passage about embroidery and beauty has three instances of у in familiar front-vowel stems. Compare күңел in 26, гүзәллеген in 327 and күрсәтә in 85.
+- **1756 · 36, 1785 · 35** — яш → yäş for young students as in 2431, 3368 and 3706, and кочле → koçle for loud lowing as in көчле in 147. Apply §33 to я and keep printed о in the second.
+- **1817 · 28, supplemental 2463 · 10, 3806 · 6 and 4204 · 24** — купчелек → kupçelek, куп → kup, купьеллык → kupyıllıq and куптавышлы → kuptawışlı. These mean majority, many overlooked figures, perennial crops and polyphonic music. The shared stem is күп, which also opens the first sentence after Комсомолның. Preserve the glide in ел and contrast бертавышлы in 4204. No change to unrelated купшы or куптару.
+- **Supplemental 1980 · 8, 3469 · 22, 37** — күәт → qüät. All three are prayers or religious statements about strength. Section 20 gives qüät explicitly. The printed ү here differs from куәт → quät in 716.
+- **3924 · 35** — кулэме → kuleme. Акчалар кулэме refers to the amount of funds. Compare күләме in 686. Preserve у and э as u and e.
+
+### Retain two occurrences
+
+- **10 · 36** — гарәбияе → ğaräbiäe. Keep §33's compact iä. The historical phrase җәраиде гарәбияе gives no decisive evidence of a separate glide before the final e. Compare the [written -е linkers](../../hyphen_components/review.tsv#L43) elsewhere in this sentence and the [compact ияе examples](../../../tests/test_zamanalif_pdf_reference.py#L2515). The historical reading remains uncertain.
+- **3227 · 38** — Герцлар → Gerslar. The [card's surname decision](../../../DATASET_CARD.md#L271) applies to Герц here just as in 2831. The plural -lar stays. The already approved J06 change at word 20 is independent.
+
+Comparison only. Later rows include июльго in 6732, курсәтә in 6865, җәмагәт in 8223, куңел in 10123, конкүреш in 17118, күәт derivatives in 17301, 21643 and 24273, and кочле in 24830. Revisit these and the organizational ячейка family starting in 5573 in their own batches. No later sentence is marked reviewed.
+
+### Original findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -413,7 +813,33 @@ Review inflection, pronunciation and visible source errors in their original con
 
 ## J14 · Mixed alphabets in names, initials and quotations
 
-Decide whether the printed characters are the intended letters or visually similar substitutions. **24 occurrences.**
+**[Applied 25 target changes across 12 sentences](J14-applied.json).** The [occurrence list](J14-review.tsv) includes three supplemental initials in row 629. Kept Komms and deferred the digit in 3193 · 58 for separate source review. No new export.
+
+The [card](../../../DATASET_CARD.md#L93) preserves printed boundaries, case, punctuation, digits and ordinary errors. The [original-script decision](../../../DATASET_CARD.md#L397) protects Latin text. Where a parallel passage or the surrounding language identifies a substituted character, I use the [C07](clear.md#c07) approach of interpreting that occurrence in context. The draft's §§30–33 and 76 and the [personal initials decision](../../../DATASET_CARD.md#L389) inform the Latin spelling. They do not identify printing errors on their own. All offsets are relative to the unchanged release. The earlier J07 and J13 substitutions in these sentences remain independent.
+
+### Names and initials (20 changes)
+
+- **629 · 5, 16, 34, supplemental** — The list of roles played by Мутин provides three more name initials. B. Киршон → V. Kirşon for [Vladimir Kirshon, author of Хлеб](https://www.mxat.ru/o-teatre/imena/persona/kirshon/), called Икмәк here. P. Ишморат → R. İşmorat for [Riza İşmorat](https://sptatar.com/ishmorat-riza-2/), [coauthor of Тургай](https://kpfu.ru/portal/docs/F_1130080482/8.pdf#page=14). H. Исәнбәт → N. İsänbät for [Näqıy İsänbät and the characters Mirkäy and Aysılu](https://kazanutlary.ru/j-archive/journal-materials/1979-11/chchklr-bylme). Compare R. İşmorat and N. İsänbät in 6644. Preserve both K. Тинчурин initials and the printed M initials. I would not correct the attribution to Микитенко as part of this conversion.
+- **702 · 33** — Koләхмәтев, Koläxmätev → Qoläxmätev. The preceding Гафур and the revolutionary context identify [Гафур Коләхмәтов](https://sptatar.com/kol-hm-tov-gafur/). Compare 629 and 1627. Read the mixed Ko as Ко and preserve the source variant -ев under §§19–20.
+- **2417 · 12–14** — ⁸Aca → ⁸Asa, Ehoşafatnıñ → Yehoşafatnıñ and Yıhoşafat → Yehoşafat. [J03](#j03) established the two Ye readings in the matching genealogy in 371. The names and preceding Асаның confirm the readings of the Latin lookalikes. Preserve the superscript.
+- **3193 · 3, 10, 11, 26, 34, 35, 50** — The [published list of teachers](https://tatkniga.ru/upload/oldbook/pdf/2866.pdf#page=126) confirms Климов А. С., Любов С. Н., Максимов Н. М., Моисеев Е. В. and Сабатеева Н. П. This gives A. S., S. N., N. M., Y. V. and N. P. in the five groups. Compare Е. → Y. in 3824. Keep all existing spaces and punctuation. The parallel list differs in places and membership. It supplies evidence for the initials only.
+- **3511 · 7–8** — H. B. Гогольнең → N. V. Gogolʼneñ. The story identifies [Nikolai Vasilievich Gogol](https://rusmuseumvrm.ru/online_resources/art_gallery/pushkin/index.php?lang=ru&p=0&page=6&ps=100). Compare 214, 1486 and 2188.
+- **3841 · 1, 10, 12, by analogy** — P. Вәлиева → R. Wälieva, Ф. P. Шәй-хиева → F. R. Şäy-xieva and P. A. Юсуповка → R. A. Yusupovqa. In these acknowledgments the initials repeatedly use Latin characters shaped like Cyrillic letters. Р.И.Раску-ловага in the same list and Р.А. Юсупов in 22063 support the reading. The identities of the first two people are uncertain. Keep X, K, M and A, the surname break and the approved dative.
+- **4061 · 25, likely identification** — В.Булатов, W.Bulatov → V.Bulatov. [Tatarica](https://tatarica.org/ru/about_us_ru/avtory-tatarskoj-enciklopedii) lists В.Е.Булатов. The [institute's illustrated encyclopedia](https://www.encyclopedia.ru/cat/books/book/85616/) credits the artist, [Виталий Евгеньевич Булатов](https://www.encyclopedia.ru/persons/bulatov_vitaliy_evgenevich/). The institutional match favors V under §§30–31. I did not find a catalogue explicitly expanding the initial for the exhibited drawings.
+
+### Quotations and substituted letters (five changes, one retention)
+
+- **274 · 29, 32** — Keep Коmms → Komms. Change rесоnnassainte, ryısonnassainte → reconnassainte. The [Panthéon inscription](https://www.paris-pantheon.fr/enseignants/ressources-pedagogiques/documents/fiche-de-visite-exposition-quatre-vies-en-resistance-20152#page=7) establishes French hommes and reconnaissante. In the first word the visible letters already carry through. In the second, read Cyrillic есо as Latin eco, retaining the rest. Reproducing the correct French would require additional editorial changes. Preserve C07's Patrie.
+- **3997 · 29** — In the Russian quotation проживавшие B Казани, change B → V. The preposition is в. Preserve uppercase as printed, like the conjunction И → İ nearby. This supersedes the earlier lowercase proposal.
+- **4204 · 37, judgment** — а сарреШа, a sarreŞa → a cappella. The passage is about [unaccompanied choral singing](https://dictionary.cambridge.org/dictionary/english/a-cappella). The proposal reads Cyrillic с, р, р as Latin c, p, p and Ш as a merged ll. The latter requires an explicit exception. Compare the [reviewed Ш → III](../../../src/tatar_preannotator/reviewed_spellings.py#L2984) in a numeral. Keep the existing separate a, the space and J13's kuptawışlı.
+- **4245 · 28** — may → taw in may култыгы. A [parallel geography list](https://www.gramota.net/article/phil20200667/pdf#page=3) gives тау култыгы immediately after тау тишеге. Italic Cyrillic тау explains all three Latin shapes. Use the same taw as the preceding four occurrences.
+- **4302 · 32, revised proposal** — юуy, yuuy → yuuu. One [journal text, p. 72](https://ft.antat.ru/uploads/28591659d489d5e331-ФТ-2023-4-Текстовый_блок%281%29_compressed.pdf#page=72) has юуу here and again immediately afterwards. [Another version](https://ft.antat.ru/uploads/77747659d487c7d352-ФТ-2023-4-Текстовый_блок%281%29_compressed.pdf#page=72) gives the ordinary юу. Read the final Latin y as Cyrillic у, preserving the extra printed letter. Compare мәетне юуу → mäyetne yuuu in 1096. The earlier proposed yuu would delete that letter.
+
+### Separate source question (one occurrence)
+
+- **3193 · 58** — Токранов И. 3. → Toqranov İ. 3. The [parallel list](https://tatkniga.ru/upload/oldbook/pdf/2866.pdf#page=126) gives И. З., supporting İ. Z. The printed 3 is a digit. I recommend deferring this one occurrence for a separate source correction of 3 → З, which would then yield Z. Keep the [digit check](../../../src/tatar_preannotator/training_export.py#L611) in place. The TSV records the proposed result with status defer. It is outside the 25 target changes.
+
+### Original findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |
@@ -447,6 +873,45 @@ Decide whether the printed characters are the intended letters or visually simil
 ## J15 · Notation, abbreviations and source layout
 
 Use the surrounding diagram, formula, abbreviation or original page to settle the intended reading. **29 occurrences.**
+
+**[Applied 16 target changes across ten sentences](J15-applied.json).** The [29 occurrences](J15-review.tsv) include two retentions, K(P)FU and VOIGES, and 11 deferrals in six sentences. Both century readings were approved. All 18 pairs matched the release plus the approved substitutions. No new export. Proposals marked defer are for separate source review. A blank proposal leaves the reading open.
+
+The [card on layout and input noise](../../../DATASET_CARD.md#L93) and [symbol and original-script decisions](../../../DATASET_CARD.md#L396) guide the distinction between recognizing a letter in context and editing a damaged source. The draft's §§76 and 88 cover capitalization. The particular initials depend on the name and the [short-form decisions](../../../DATASET_CARD.md#L389). These are occurrence-specific recommendations.
+
+### Scientific labels and sounds (seven changes)
+
+- **1135 · 9, 25** — Both ОС labels name the moving rod. Change OS → OC twice. A [parallel version of the problem](https://phys-olymp.sdamgia.ru/test?id=488) identifies the endpoint as C. Keep OA, O, R, L and the B already settled in [C06](clear.md#c06).
+- **1185 · 43, 50** — В and АВ are the endpoint and segment in the same geometry question. Use B and AB, following АВ → AB in 1521. The item marker в) stays v).
+- **2954 · 38** — Read [y] as [u]. [Ibrahimov and Saykhunov, p. 43](https://ft.antat.ru/uploads/6721558480b98e7f70-%D0%A4%D0%A2-2016-3_%D0%BE%D0%BF%D1%82%D0%B8%D0%BC.pdf#page=41) give у before ү in the same passage. Draft §§5–6 distinguish u and ü. Their preceding vowel pair also differs from the dataset. Keep the printed е/э → e/e and the Latin o as supplied.
+- **3234 · 22** — л-өлкәгә, l-ölkägä → n-ölkägä. The other three labels already give n → p for electrons and a starting region p for holes. [NPTEL on junctions](https://archive.nptel.ac.in/content/storage2/courses/115102025/module5/3.html) confirms that holes diffuse into n. The [scientific symbol decision](../../../DATASET_CARD.md#L396) supports using n for this label. Keep the hyphen and ölkägä.
+- **4109 · 4** — ж, j → c in the introductory statement. A [parallel text on the Çüpräle dialect](https://www.flatik.ru/recenzentlari-tarih-fnnre-doktori-professor-f-sh-huzin-filolog-index-4) gives җ here. All 13 pairs contrast з with җ, from зил ~ җил to кәзә ~ кәҗә. Apply §11 for that sound. Ordinary ж still gives j under §18. Leave the examples and the apostrophe in uzʼım intact.
+
+### Institutional names, road code and personal initials (seven changes and one approved retention)
+
+- **1343 · 27, approved retention** — Keep К(П)ФУ → K(P)FU. The parenthetical П identifies the Russian expansion Казанский (Приволжский) федеральный университет, printed with K and P in 391, 1896 and 4373. The Tatar name for the same rector’s institution in 26811 is Казан (Идел буе) федераль университеты → Qazan (İdel buyı) federalʼ universitetı. The surrounding Tatar prose can include a Russian abbreviation. Follow the [expansion rule](../../../DATASET_CARD.md#L82) and keep ordinary [КФУ → QFU](../../../DATASET_CARD.md#L369) for the university in Tatar, as in 182. Row 1343 is the only parenthesized abbreviation in the release. Row 26811 was checked for comparison only.
+- **1771 · 53** — Greek ΟΠ → OP. The [district road inventory, p. 6](https://pravo.tatarstan.ru/file/npa/2025-09/1683085/npa_1683086.pdf#page=6) identifies Байтуганово – Ожбуй with ОП МР and the same number ending in 049. Keep MR, all digits and spaces.
+- **2660 · 1** — (TACC) → (TASS). The parenthesized credit at the start of the Soviet railway report supports reading the four Latin shapes as ТАСС. Compare 840 and 4231 and the [card entry](../../../DATASET_CARD.md#L813). This is an inferred exception to Latin preservation, limited to this credit.
+- **3201 · 45, 46** — Зарифуллина’s Greek Μ.Χ. → M.X. The [Aznaqay education department’s examination report, p. 2](https://edu.tatar.ru/upload/storage/org2417/files/Методические%20рекомендаации%20по%20итогам%20ГИА.pdf#page=2) lists Зарифуллина М.Х. alongside Ганиуллина А.М. Preserve the two dots and compact spacing.
+- **3285 · 36, 40, 41** — Клянчино ΦΑΠ → Klyançino FAP after the outpatient clinic. A [regional health bulletin, p. 7](https://rmbic.tatarstan.ru/file/pub/pub_4591985.pdf#page=7) identifies the facility and the [card](../../../DATASET_CARD.md#L855) gives ФАП → FAP. The school name earlier in the sentence supplies А. П.Исаев. In the repeated heading use Α.Π. → A.P. with no added space or surname.
+
+### Century numerals (two approved changes)
+
+- **2690 · 18, 19** — XYIII, XYII, XIX → XVIII, XVII, XIX. The same Y occurs twice where V produces plausible centuries before гасырларда. Retain the unusual order. Section 70 illustrates century notation. The [card](../../../DATASET_CARD.md#L396) covers lookalikes, but Y → V within already Latin text requires a judgment. I did not verify these two dates against the printed page.
+
+### Retain one Latin spelling
+
+- **2995 · 32** — Keep VOIGES. [The university](https://kpfu.ru/law/struktura/strukturnye-podrazdeleniya/nauchno-obrazovatelnyj-centr-39prava-cheloveka/centr-prevoshodstva-v-oblasti-evropejskih/centr-prevoshodstva-v-oblasti-evropejskih-184947.html) calls the project VOICES. Replacing the printed Latin G with C would correct the name editorially. Both letters are Latin and the source offers no separate script cue. Follow the [original-script decision](../../../DATASET_CARD.md#L397).
+
+### Separate source review (11 occurrences)
+
+- **3521 · 36** — The duty factor is already (b). The cooling coefficient (б) also converts to (b) under §10. The two quantities differ, but the intended second symbol is unconfirmed. Keep both readings pending inspection of the original graph or legend.
+- **3601 · 2** — Углерод (/V) оксиды likely means (IV). The following note names углекислый газ. Compare the [Tatar chemistry textbook](https://ru.djvu.online/file/w5kKhjIvNsyQ1). Changing the slash into I would alter punctuation.
+- **3669 · 23** — Ф30 → F30. ФЗО мәктәпләренә → FZO mäktäplärenä in row 3010 and the [card entry](../../../DATASET_CARD.md#L867) support ФЗО as the intended abbreviation. Defer both digits, as in J14 row 3193.
+- **4573 · 20** — сугыш → suğış is sound by itself. The text appears to interleave newspaper columns, separating сугыш- from чылар and misjoining other fragments. Review the whole source page before reconstructing or excluding this pair.
+- **4609 · 16, 18, 22, 35, 36** — Review the five parts together. J probably means I for current, the slash after озынлыгына probably denotes length l and (Z?) probably denotes (B). I-Bl looks like a product of the three factors. The last letter in sina may denote the angle α. [OpenStax §22.7](https://openstax.org/books/college-physics-2e/pages/22-7-magnetic-force-on-a-current-carrying-conductor) confirms the relationship, leaving the exact glyphs, spacing and angle name open. Preserve the existing string until the typeset formula can be checked.
+- **4819 · 5, 6** — The list к, г, п gives q, g, p. The examples aq – ağa, tük – tügä and tap – taba suggest a list q, k, p under §§10, 15–16, 19–20 and 25. The first q fits the first example. The second k would require interpreting printed г as к. Defer both labels together until the original list can be checked.
+
+### Original findings
 
 | Export row · word | Sentence ID | Cyrillic | Current | Proposed | Context and reason |
 | --- | --- | --- | --- | --- | --- |

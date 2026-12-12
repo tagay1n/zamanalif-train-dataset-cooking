@@ -1,0 +1,199 @@
+{
+  "status": "Verified against the saved C01–C18 release and all J01–S04 approvals",
+  "verified_utc": "2026-12-12T14:48:34.801684+00:00",
+  "baseline_backup": "data/before-J01-S04-f748fb927010",
+  "baseline_sha256": {
+    "data/training.jsonl": "f748fb92701004710d1189dbbaebb096460d09cc92a63995baeb386a617bbbfc",
+    "data/training.jsonl.manifest.json": "c01b683b5a0e6ae14ab6805d8b9fb5dcf796da238d97f4f9fe26af854ff533ab",
+    "data/zamanalif.sqlite": "93d9a99be4149c39512450c0adb6c2a5a217ad2053946ce2ed435c8da92a6a2f",
+    "DATASET_CARD.md": "6536607e9c5983bf801f7522db87b827a4b902b395263e52a1a154a5997d2a6a",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "release_sha256": {
+    "data/training.jsonl": "7b0683b85d8b37f5e189b91fa4dfc5038079bb44652b0c5a1d92fd679791d198",
+    "data/training.jsonl.manifest.json": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+    "data/zamanalif.sqlite": "621205d1f8b93055ead3dd0c0e015abf2f7b9ae826ff2de822a54af10934fa8e",
+    "DATASET_CARD.md": "6536607e9c5983bf801f7522db87b827a4b902b395263e52a1a154a5997d2a6a",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "expected_export_sha256": "7b0683b85d8b37f5e189b91fa4dfc5038079bb44652b0c5a1d92fd679791d198",
+  "expected_manifest_sha256": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+  "approval_log_sha256": {
+    "J01-applied.json": "33d6fa9c3d2be8b030af947a1743cc0cdcc61f8ee881d9866f582bc4ab1fe5c1",
+    "J02-applied.json": "abfd2a8f37d91ebca289e8a53d938f25d9967d93628c667b08c203c700318450",
+    "J03-4478-applied.json": "2d321db56fac82d09e8c55e5664f7b886c6513684df69a47d1e3ba843cabb011",
+    "J03-applied.json": "2cca7a0bd105c9e78aa8e402c56fb57f6512f2024aea9586583d9976cb3f946c",
+    "J04-applied.json": "2e202b021bfadf7ee7699fb57be0df37aa321a04b92f2808b525a61f996ff28a",
+    "J05-applied.json": "7475ddaab34ee50e2fe73de71862d25bc493583c7860a812eeaf759486ef4efe",
+    "J06-applied.json": "3a368c4d3bdc132f5a7d7e4eda34e68fa68f8934dfb1f2d92cc86d1f4bc8a965",
+    "J07-applied.json": "9823c47cca5b734b458300b03534e25c4e71bfd853047b018bf89eded357f103",
+    "J08-applied.json": "23c79d71f51f450a7d0ee6964ba642ab2335323f8e02d1799fed11e2436bbada",
+    "J09-applied.json": "f76ce4a93525aa52acac37ab177396dcc892eea2b6cfd6045ad6d071e5d994c8",
+    "J10-applied.json": "4613955d8e6971637a67ff4e7ce7664860e82f6f71fb57e731b57bb2304b5a0b",
+    "J11-applied.json": "b69607cdd037ed266256caf1aad7213ea9877d79e29ac929a157a4a894901073",
+    "J12-applied.json": "3e2daeaf5199d998ce20cafcfd0b4f65333c72a3baee01f8d9ebfa61db192bd9",
+    "J13-applied.json": "345ce25c5ab7bbd23a47bb3ac1df97cdfd61f5b024ed48568635a46060257b84",
+    "J14-applied.json": "07be8dffd4f3c185be222472bca3db9b3cc69bb41a2b0824686ac797f9084ae9",
+    "J15-applied.json": "2cfe6cffab15eca969fc01a403e59dd23d79241e56a801997f17aadd122efba9",
+    "J01-open-applied.json": "b991ab0b5b526e02e1332fc75059dcd16d3203ee7455a47907751f5da3288110",
+    "S01-applied.json": "83647195ba50396c08d69ecf6d74c26cceadda1f803ced2d35ce0bd4b3fc8297",
+    "S02-applied.json": "5eaf8ba1d180d66ed22fa6a5b426884aa405ca2556b775ca91c090dbd9802cae",
+    "S04-applied.json": "b78f5cea77180b627b698b8ff0efc86f2869cad5e3ae14de93e48124bab45b72",
+    "S03-retained.json": "c9f2ef9516e999cf3c531555f339648e1e5a486484beb441de27bd145c06fdb2"
+  },
+  "substitutions": "J01-S04-substitutions.tsv",
+  "substitutions_sha256": "200330eec7e0089d3bb49260fffa40f3b16f3015fb4c7d38df717aa062e128b4",
+  "ordering": "One-based physical JSONL rows, ascending samples.id. The first eligible ID for an exact pair wins. All surviving IDs in original order.",
+  "baseline_rows": 29551,
+  "export_rows": 29550,
+  "changed_rows": 226,
+  "unchanged_rows_byte_identical": 29324,
+  "approved_substitutions": 304,
+  "retained_occurrences_checked": 79,
+  "edits_per_changed_row": {
+    "1": 178,
+    "2": 30,
+    "3": 13,
+    "4": 2,
+    "5": 1,
+    "6": 1,
+    "8": 1
+  },
+  "source_changes": 9,
+  "source_rows_changed": 5,
+  "source_rows_before_exclusion": [
+    3193,
+    3521,
+    3601,
+    3669,
+    4609
+  ],
+  "excluded_pairs": [
+    {
+      "export_row": 4573,
+      "sample_id": "sent_004861",
+      "source_sha256": "96d015f58e996ebf8d474b74eafa776e0ad52066cf811c0ef71058eec5373f56",
+      "reason": "excluded_source_layout",
+      "review": "S04-review.tsv"
+    }
+  ],
+  "unexpected_rows": 0,
+  "unexpected_target_changes": 0,
+  "unexpected_source_changes": 0,
+  "missing_approved_changes": 0,
+  "unexpected_id_or_order_changes": 0,
+  "manifest": {
+    "effective_policy": {
+      "E_GLIDE": "glide",
+      "FIGYL_STEM": "pdf",
+      "IJTIMAGIY_STEM": "antat",
+      "KAGAZ_STEM": "pdf",
+      "MASHGUL_STEM": "pdf",
+      "MOSTAQIL": "antat",
+      "SHIGYR_STEM": "pdf",
+      "YA": "ya"
+    },
+    "overrides": {},
+    "counts": {
+      "annotated_sentences": 29884,
+      "tatar_sentences": 29557,
+      "non_tatar_sentences_ignored": 327,
+      "exported_sentences": 29550,
+      "duplicate_pairs": 6,
+      "skipped_not_ready_sentences": 0,
+      "excluded_source_layout": 1
+    },
+    "skipped_by_reason": {
+      "excluded_source_layout": 1
+    }
+  },
+  "manifest_changes": [
+    "exported_sentences decreased from 29,551 to 29,550",
+    "excluded_source_layout added with value 1 under counts and skipped_by_reason"
+  ],
+  "spelling_policy_unchanged": true,
+  "method": "Replayed approvals by stable ID and release offset, validating intermediate hashes. Checked each replacement, every leading, intervening and trailing substring, and the full UTF-8 bytes including line endings. Matched every source to annotated SQLite. Only sent_004861 was excluded. Validated both the staged and installed files.",
+  "coverage": "The first unreviewed sentence sent_005298 moved from row 5001 to row 5000. Batch 6 has not started. The ten later family changes and old row 7653 (now 7652) still require full review.",
+  "cumulative_from_original_audit": {
+    "original_export_sha256": "c01d05733ebd780f51c9a21ea85007d19188189b0cf79d42383afbdadea750ef",
+    "previous_release": "review-1-5/C01-C18-release.json",
+    "approved_target_substitutions": 583,
+    "distinct_changed_rows": 423,
+    "rows_changed_in_both_releases": 21,
+    "source_substitutions": 9,
+    "excluded_rows": 1,
+    "unchanged_rows_byte_identical": 29127
+  },
+  "unit_tests": {
+    "passed": 561,
+    "skipped": 4,
+    "failed": 0,
+    "skipped_reason": "Four legacy E_GLIDE tests in test_labelstudio_import.py"
+  },
+  "reproducibility": {
+    "tool": "tools/verify_training_export.py",
+    "result": "Passed. A separate export from a temporary SQLite snapshot matched the independently reconstructed expected JSONL and manifest byte for byte. Both expected files also matched the installed release byte for byte."
+  },
+  "next_unreviewed": {
+    "export_row": 5000,
+    "sample_id": "sent_005298",
+    "previous_row": 5001
+  },
+  "later_rows_requiring_full_review": [
+    {
+      "previous_row": 5499,
+      "release_row": 5498,
+      "sample_id": "sent_005803"
+    },
+    {
+      "previous_row": 6219,
+      "release_row": 6218,
+      "sample_id": "sent_006530"
+    },
+    {
+      "previous_row": 6731,
+      "release_row": 6730,
+      "sample_id": "sent_007051"
+    },
+    {
+      "previous_row": 7630,
+      "release_row": 7629,
+      "sample_id": "sent_007964"
+    },
+    {
+      "previous_row": 7653,
+      "release_row": 7652,
+      "sample_id": "sent_007987"
+    },
+    {
+      "previous_row": 7971,
+      "release_row": 7970,
+      "sample_id": "sent_008312"
+    },
+    {
+      "previous_row": 15664,
+      "release_row": 15663,
+      "sample_id": "sent_016070"
+    },
+    {
+      "previous_row": 16433,
+      "release_row": 16432,
+      "sample_id": "sent_016842"
+    },
+    {
+      "previous_row": 16735,
+      "release_row": 16734,
+      "sample_id": "sent_017144"
+    },
+    {
+      "previous_row": 22995,
+      "release_row": 22994,
+      "sample_id": "sent_023432"
+    },
+    {
+      "previous_row": 26160,
+      "release_row": 26159,
+      "sample_id": "sent_026603"
+    }
+  ]
+}

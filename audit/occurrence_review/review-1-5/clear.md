@@ -1,6 +1,6 @@
 # Clear corrections
 
-Each row is one finding. The linked export row and word number open the original ledger at the occurrence, including both contexts, the authority and any external evidence. Groups C01–C18 are complete. Review continues with [J01](judgment.md#j01). [Review order](README.md)
+Each row is one finding. The linked export row and word number open the original ledger at the occurrence, including both contexts, the authority and any external evidence. Groups C01–C18 are complete. See the [judgment groups](judgment.md) for subsequent decisions. [Review order](README.md)
 
 <a id="c01"></a>
 

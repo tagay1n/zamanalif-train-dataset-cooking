@@ -1,0 +1,44 @@
+{
+  "group": "S03",
+  "status": "retained unchanged",
+  "approved_changes": [],
+  "retained_occurrences": [
+    {
+      "export_row": 4819,
+      "sample_id": "sent_005112",
+      "word_number": 5,
+      "token_index": 4,
+      "source": "к",
+      "source_offset": 27,
+      "target_offset": 27,
+      "current": "q",
+      "original_proposal": null,
+      "decision": "keep both source and target by explicit request",
+      "group": "J15",
+      "retained": "q",
+      "declined_source": "къ",
+      "declined_target": "q"
+    },
+    {
+      "export_row": 4819,
+      "sample_id": "sent_005112",
+      "word_number": 6,
+      "token_index": 5,
+      "source": "г",
+      "source_offset": 30,
+      "target_offset": 30,
+      "current": "g",
+      "original_proposal": "k",
+      "decision": "keep both source and target by explicit request",
+      "group": "J15",
+      "retained": "g",
+      "declined_source": "к",
+      "declined_target": "k"
+    }
+  ],
+  "validation": "Both full sentence pairs verified read-only in SQLite against the existing release. The labels in 4819 remain к, г, п and q, g, p. No new export.",
+  "sqlite_before_sha256": "621205d1f8b93055ead3dd0c0e015abf2f7b9ae826ff2de822a54af10934fa8e",
+  "sqlite_after_sha256": "621205d1f8b93055ead3dd0c0e015abf2f7b9ae826ff2de822a54af10934fa8e",
+  "baseline_export_sha256": "f748fb92701004710d1189dbbaebb096460d09cc92a63995baeb386a617bbbfc",
+  "baseline_manifest_sha256": "c01b683b5a0e6ae14ab6805d8b9fb5dcf796da238d97f4f9fe26af854ff533ab"
+}

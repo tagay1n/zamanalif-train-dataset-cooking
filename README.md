@@ -1,6 +1,6 @@
 # Tatar Cyrillic to Zamanalif
 
-The published dataset contains 29,551 parallel sentences. Each JSONL record has an `id`, a Cyrillic source and its reviewed Zamanalif spelling. The dataset card explains the conversion policy, deliberate departures from the reference, and decisions the reference leaves open. [Hugging Face release](https://huggingface.co/datasets/yasalma/tt-cyrillic-to-latin-zamanalif) · [Dataset card](DATASET_CARD.md)
+The local training export contains 29,550 parallel sentence pairs. Each JSONL record has an `id`, a Cyrillic source and its reviewed Zamanalif spelling. The dataset card explains the conversion policy, deliberate departures from the reference, and decisions the reference leaves open. [Hugging Face release](https://huggingface.co/datasets/yasalma/tt-cyrillic-to-latin-zamanalif) · [Dataset card](DATASET_CARD.md)
 
 ## Reproduce the release
 
@@ -25,7 +25,7 @@ The manifest records the spelling policy, exported count, duplicates and skipped
 
 ## Inspect a spelling
 
-The full-corpus audit is closed. The hyphen review is also closed. Its register records each applied change and confirmed spelling. Each finding identifies the sentence and its zero-based character offset. [Full audit index](audit/full_scan/README.md) · [Hyphen findings](audit/hyphen_components/README.md)
+The [word-by-word review](audit/occurrence_review/batches-1-5.md) covers the first five batches. The earlier full-corpus audit and hyphen review are closed. The hyphen register records each applied change and confirmed spelling. Each finding identifies the sentence and its zero-based character offset. [Full audit index](audit/full_scan/README.md) · [Hyphen findings](audit/hyphen_components/README.md)
 
 To locate a form in the live database, build the search index and query either `cyrillic` or `zamanalif`. Rebuild the index after external database edits or a change of export policy.
 

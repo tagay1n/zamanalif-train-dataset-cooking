@@ -30,6 +30,94 @@ from tatar_preannotator.word_export import load_reviewed_words, save_reviewed_wo
 
 
 class TrainingExportTests(unittest.TestCase):
+    def test_interleaved_columns_exclusion_is_specific_to_id_and_source(self) -> None:
+        from tatar_preannotator.training_export import _excluded_source_layout, _SentenceRecord
+
+        text = (
+            "Төньяк-көнбатышның да туп кин, аркасын пич-фронтында, Карел муе- тергә куеп, "
+            "кышкы сезон-нында фин ак гвардия- нан чаңгычыларның Спорт-челәренә каршы сугыш- "
+            "чылар көнендәге парадта лар арасында дан каза- чыкканнарыннан соң, без-нан "
+            "спортчылар, физкуль- нең спортчыларның күбесе тура-спорт эшен яхшыга тынычланып калды."
+        )
+        self.assertFalse(_excluded_source_layout(_SentenceRecord("other", text, True, [])))
+        self.assertFalse(_excluded_source_layout(_SentenceRecord("sent_004861", "Мин.", True, [])))
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            db = _write_db(root / "db.sqlite", [
+                {"id": "sent_004861", "text": text},
+                {"id": "sent_004862", "text": "Мин.", "tokens": [{"text": "Мин", "label": "N"}]},
+            ])
+            summary = export_training_dataset(db, root / "train.jsonl")
+            self.assertEqual([row["id"] for row in _read_jsonl(summary.output_path)], ["sent_004862"])
+            self.assertEqual(summary.skipped_count, 1)
+            manifest = json.loads(summary.manifest_path.read_text(encoding="utf-8"))
+            self.assertEqual(manifest["skipped_by_reason"], {"excluded_source_layout": 1})
+            self.assertEqual(manifest["counts"]["skipped_not_ready_sentences"], 0)
+            self.assertEqual(manifest["counts"]["excluded_source_layout"], 1)
+            with closing(sqlite3.connect(db)) as conn:
+                self.assertEqual(conn.execute(
+                    "select text from samples where id='sent_004861'"
+                ).fetchone(), (text,))
+
+    def test_reviewed_spellings_are_limited_to_their_occurrences(self) -> None:
+        for sample, index, source, target in (
+            ("sent_000838", 8, "ОЛАУ", "OLAU"),
+            ("sent_002638", 25, "Олау", "Olau"),
+            ("sent_003276", 14, "Ганҗәви", "Gancäwi"),
+            ("sent_003851", 16, "Еубасс", "Yeubass"),
+            ("sent_004766", 41, "Люьлюьә", "Luʼluʼa"),
+            ("sent_000458", 13, "Еһошафат", "Yehoşafat"),
+            ("sent_002231", 7, "Немец", "Nemets"),
+            ("sent_002654", 30, "Дәргяһ", "Därgäh"),
+            ("sent_001269", 3, "Тәүфыйкъ", "Täwfıyq"),
+            ("sent_001278", 14, "әл-Кәмали", "äl-Qämali"),
+            ("sent_003316", 49, "Кәмали", "Qämali"),
+            ("sent_003088", 32, "ХӘСИЯНОВ", "XÄSİANOV"),
+            ("sent_003148", 12, "Фомичев", "Fomiçov"),
+            ("sent_004682", 23, "Демин", "Dyomin"),
+            ("sent_005120", 23, "маневрда", "manyovrda"),
+            ("sent_000188", 25, "талябиһа", "taläbiha"),
+            ("sent_000844", 27, "ля", "lä"),
+            ("sent_000859", 9, "ляихә", "läʼixä"),
+            ("sent_001225", 10, "кауля", "qawlä"),
+            ("sent_001836", 25, "ляихәләремез", "läʼixäläremez"),
+            ("sent_000073", 21, "җәә-ә", "cää-ʼä"),
+            ("sent_000944", 11, "гәләйһиссәләм", "ğäläyhissäläm"),
+            ("sent_001042", 18, "сүү-ә", "süü-ʼä"),
+            ("sent_001861", 38, "риязаттыр", "riyazattır"),
+            ("sent_003615", 5, "кубравия", "kubrawiä"),
+            ("sent_000066", 32, "саир", "saʼir"),
+            ("sent_000288", 10, "таваифе", "tawaʼife"),
+            ("sent_001355", 22, "гәһедләрен", "ğähedlären"),
+            ("sent_002895", 36, "Гашик", "Ğaşiq"),
+            ("sent_003604", 31, "гакаид", "ğaqaʼid"),
+            ("sent_005007", 9, "бинаән²", "binaʼän²"),
+            ("sent_000205", 18, "уксе", "uksyo"),
+            ("sent_001334", 0, "ен", "en"),
+            ("sent_001553", 0, "езнең", "ezneñ"),
+            ("sent_002184", 7, "күәт", "qüät"),
+            ("sent_004078", 5, "купьеллык", "kupyıllıq"),
+            ("sent_004984", 11, "е", "e"),
+            ("sent_002646", 12, "Ehoшафатның", "Yehoşafatnıñ"),
+            ("sent_002646", 13, "Еһошафат", "Yehoşafat"),
+            ("sent_004488", 36, "сарреШа", "cappella"),
+            ("sent_001283", 8, "ОС", "OC"),
+            ("sent_001283", 24, "ОС", "OC"),
+            ("sent_001337", 39, "В", "B"),
+            ("sent_001337", 46, "АВ", "AB"),
+            ("sent_003493", 21, "л-өлкәгә", "n-ölkägä"),
+            ("sent_004390", 3, "ж", "c"),
+            ("sent_000377", 8, "Касаев", "Qasayev"),
+            ("sent_000377", 10, "Касаев", "Qasayev"),
+            ("sent_023432", 1, "Әюповның", "Äyüpovnıñ"),
+        ):
+            with self.subTest(sample=sample, source=source):
+                self.assertTrue(is_approved_spelling(sample, index, source, target))
+                self.assertFalse(is_approved_spelling(sample, index + 1, source, target))
+                self.assertFalse(is_approved_spelling("other", index, source, target))
+        self.assertFalse(is_approved_spelling("sent_003851", 16, "Еубасс", "Kuzbass"))
+        self.assertFalse(is_approved_spelling("sent_000377", 8, "Касай", "Qasayev"))
+
     def test_title_case_russian_pronoun_requires_its_occurrence_review(self) -> None:
         from tatar_preannotator.training_export import _SentenceRecord, _convert_sentence
 

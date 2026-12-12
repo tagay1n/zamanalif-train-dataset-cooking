@@ -3,6 +3,7 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 from contextlib import closing, contextmanager
 from dataclasses import dataclass
+from hashlib import sha256
 from itertools import groupby, zip_longest
 import json
 from math import inf
@@ -178,6 +179,15 @@ class _SentenceRecord:
     tokens: list[dict]
 
 
+def _excluded_source_layout(record: _SentenceRecord) -> bool:
+    # S04: interleaved newspaper columns. A corrected text or reused ID stays eligible.
+    return (
+        record.sample_id == "sent_004861"
+        and sha256(record.text.encode("utf-8")).hexdigest()
+        == "96d015f58e996ebf8d474b74eafa776e0ad52066cf811c0ef71058eec5373f56"
+    )
+
+
 @dataclass(frozen=True)
 class _NotReady:
     reason: str
@@ -286,6 +296,7 @@ def export_training_dataset(
     effective_policy, overrides = parse_policy_overrides(choice_overrides)
     output.parent.mkdir(parents=True, exist_ok=True)
     skipped: Counter[str] = Counter()
+    excluded_layout = 0
     total_annotated = 0
     tatar_sentences = 0
     non_tatar_sentences = 0
@@ -309,6 +320,9 @@ def export_training_dataset(
                     non_tatar_sentences += 1
                     continue
                 tatar_sentences += 1
+                if _excluded_source_layout(record):
+                    excluded_layout += 1
+                    continue
                 try:
                     converted = _convert_sentence(
                         record,
@@ -370,6 +384,9 @@ def export_training_dataset(
         if failures:
             raise TrainingExportError("\n".join(failures))
 
+        not_ready = sum(skipped.values())
+        if excluded_layout:
+            skipped["excluded_source_layout"] = excluded_layout
         manifest_data = {
             "effective_policy": dict(sorted(effective_policy.items())),
             "overrides": dict(sorted(overrides.items())),
@@ -379,7 +396,8 @@ def export_training_dataset(
                 "non_tatar_sentences_ignored": non_tatar_sentences,
                 "exported_sentences": exported_count,
                 "duplicate_pairs": duplicate_pairs,
-                "skipped_not_ready_sentences": sum(skipped.values()),
+                "skipped_not_ready_sentences": not_ready,
+                **({"excluded_source_layout": excluded_layout} if excluded_layout else {}),
             },
             "skipped_by_reason": dict(sorted(skipped.items())),
         }

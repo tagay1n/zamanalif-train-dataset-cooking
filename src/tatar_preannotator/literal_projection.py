@@ -296,8 +296,36 @@ _REVIEWED_DELIMITED_FORMULA_RE = re.compile(
     "|".join(map(re.escape, _REVIEWED_DELIMITED_FORMULAS))
 )
 _REVIEWED_SYMBOL_PHRASES = {
+    # Reviewed identifiers, initials, numerals and a vowel in a phoneme list.
+    "92-201-900 ΟΠ МР 92-049": "92-201-900 OP МР 92-049",
+    "(TACC) Минск паровоз": "(TASS) Минск паровоз",
+    "XYIII, XYII, XIX гасырларда": "XVIII, XVII, XIX гасырларда",
+    "[е/э], [y], [ү]": "[е/э], [u], [ү]",
+    "Зарифуллина Μ.Χ.": "Зарифуллина M.X.",
+    "Клянчино ΦΑΠ": "Клянчино FAP",
+    "Советлар Союзы Герое Α.Π.": "Советлар Союзы Герое A.P.",
     # Mixed-script characters in quoted text, identifiers and Tatar words.
-    "Раtrie rесоnnassainte": "Patrie rесоnnassainte",
+    "Раtrie rесоnnassainte": "Patrie reconnassainte",
+    "Гафур Koләхмәтев": "Гафур Коләхмәтев",
+    "⁸Aca Ehoшафатның": "⁸Asa Еһошафатның",
+    "проживавшие B Казани": "проживавшие V Казани",
+    "may култыгы": "taw култыгы",
+    "кешеләр юуy эшендә": "кешеләр юуу эшендә",
+    # Lowercase the spurious capital before the contextual review expands it to ll.
+    "а сарреШа җырлана": "а сарреша җырлана",
+    # Latin lookalikes of Cyrillic initials in credits and lists of names.
+    "B. Киршон": "V. Киршон",
+    "P. Ишморат": "R. Ишморат",
+    "H. Исәнбәт": "N. Исәнбәт",
+    "Климов A. C.": "Климов A. S.",
+    "Любов C. H.": "Любов S. N.",
+    "Максимов H. M.": "Максимов N. M.",
+    "Моисеев E. B.": "Моисеев Y. V.",
+    "Сабатеева H. П.": "Сабатеева N. П.",
+    "H. B. Гогольнең": "N. V. Гогольнең",
+    "P. Вәлиева, M. X. Вәлиев": "R. Вәлиева, M. X. Вәлиев",
+    "Ф. P. Шәй-хиева": "Ф. R. Шәй-хиева",
+    "P. A. Юсуповка": "R. A. Юсуповка",
     "МР3 форматында": "MP3 форматында",
     "тəэмин итə торган": "тəэмин итә торган",
     "җәмгыятьтә узенə тиешле": "җәмгыятьтә узенә тиешле",
