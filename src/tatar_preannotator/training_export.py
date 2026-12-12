@@ -30,6 +30,7 @@ from .contextual_review import (
     read_contextual_reviews,
 )
 from .literal_projection import literal_source_view, reviewed_hard_sign_view
+from .reviewed_spellings import OCCURRENCE_SPELLING_EXCEPTIONS
 from .spelling_validation import is_approved_spelling, spelling_matches
 from .token_alignment import find_token_span
 from .word_export import (
@@ -68,6 +69,7 @@ REVIEWED_INTERNAL_MARKS = {
     ("гүаһла[р]", "güahlar"): "güahla[r",
     ("[та]шында", "taşında"): "ta]şında",
     ("Тәг[ал]әнең", "tägaläneñ"): "täg[al]äneñ",
+    ("Тәг[ал]әнең", "täğaläneñ"): "täğ[al]äneñ",
     ("Мүхәммә[дүр-расүүлү-ллааһ]", "müxämmädür-rasüülü-llaah"): "müxämmä[dür-rasüülü-llaah",
     ("эш[ләнеше]", "eşläneşe"): "eş[läneşe",
     ("«җәһел»-ләре", "cähel-läre"): "cähel»-läre",
@@ -538,8 +540,17 @@ def _convert_sentence(
                     f"{record.sample_id}: letter correspondence mismatch at token {token_index} "
                     f"{text!r} -> {conversion.text!r}"
                 )
-        if capitalization_error is None and not _capitalization_matches(
-            text, conversion.text, conversion.origin,
+        # A reviewed OCR substitution can change the case of the source glyph.
+        case_source = text
+        if projected_text != text and conversion.text in OCCURRENCE_SPELLING_EXCEPTIONS.get(
+            (record.sample_id, token_index, text), (),
+        ):
+            case_source = projected_text
+        if capitalization_error is None and not (
+            _capitalization_matches(case_source, conversion.text, conversion.origin)
+            or (conversion.source == "contextual" and _approved_letter_titlecase(
+                record.sample_id, token_index, text, conversion.text,
+            ))
         ):
             capitalization_error = (
                 f"{record.sample_id}: capitalization mismatch at token {token_index} "
@@ -633,6 +644,14 @@ def _spelling_length(value: str) -> int:
 
 def _cased_letters(value: str) -> str:
     return "".join(char for char in value if char.lower() != char.upper())
+
+
+def _approved_letter_titlecase(sample_id: str, index: int, source: str, target: str) -> bool:
+    # A one-letter word such as Russian Я can open a sentence in title case.
+    return (
+        len(source) == 1 and source.isupper() and len(target) > 1 and target.istitle()
+        and target in OCCURRENCE_SPELLING_EXCEPTIONS.get((sample_id, index, source), ())
+    )
 
 
 def _capitalization_matches(source: str, target: str, origin: str) -> bool:
@@ -863,7 +882,13 @@ def resolve_training_token(
         and text.isupper()
         and contextual.zamanalif_dsl == "y"
     )
-    if origin_independent_homonym and not compact_initial:
+    # A single letter may be a printed word fragment or a coordinate symbol.
+    reviewed_single_letter = (
+        len(text) == 1
+        and contextual is not None
+        and contextual.zamanalif_dsl in OCCURRENCE_SPELLING_EXCEPTIONS.get((sample_id, token_index, text), ())
+    )
+    if origin_independent_homonym and not (compact_initial or reviewed_single_letter):
         dsl = branches.native_dsl
     elif contextual is not None:
         if contextual.normalized_word != normalized:
@@ -927,6 +952,8 @@ def resolve_training_token(
     rendered = _apply_source_case(
         text, _restore_edge_punctuation(text, with_internal_punctuation)
     )
+    if source == "contextual" and _approved_letter_titlecase(sample_id, token_index, text, resolved):
+        rendered = resolved
     return TokenConversion(source_word, rendered, origin, source, dsl.count("{{E_GLIDE|"))
 
 

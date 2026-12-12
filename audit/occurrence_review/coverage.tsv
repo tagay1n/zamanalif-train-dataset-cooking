@@ -1,0 +1,1001 @@
+row	id	source_words_checked	target_words_checked	internal_hyphens	alignment	open_word_numbers	context_note
+1	sent_000001	52	52	3	1:1, same separators		All four крае have the possessive krayı. The dotted а.о. items and plus-separated names retain their boundaries.
+2	sent_000003	42	42	5	1:1, same separators		Lake and settlement names keep both parts of each hyphenated form. Printed Безнен and теньяктарак retain their source vowels/consonants.
+3	sent_000004	43	43	0	1:1, same separators	6	Roster of founders. The two Гыйльфанов occurrences keep the written ый and omit the non-separating sign in the Tatar surname.
+4	sent_000008	45	45	0	1:1, same separators	28,37	Separate Yu. initial uses compact Y. in Ю.Либих. Russian-transcribed Mandarin Синьцзян retains syllable-final softness.
+5	sent_000009	30	30	7	1:1, same separators		Ranks retain both components and the written voicing in генерал-полковнигы. Artillery and aviation use compact stem endings.
+6	sent_000012	41	41	1	1:1, same separators	37	Student credits. Ефимова repeats with different given names. Hyphen links two subject adjectives.
+7	sent_000013	45	45	0	1:1, same separators		Geographical names take Tatar endings. Distinguish Франция (established s) from Греция (intervocalic ts).
+8	sent_000014	38	38	0	1:1, same separators		Award list. Two occurrences of Александровичка agree. ЦАГИ retains affricate and uppercase dotted İ.
+9	sent_000017	43	43	2	1:1, same separators		Film credits. Илья has both softness and glide. Setkina-Nesterovağa and kino-kartina each retain two parts.
+10	sent_000018	53	53	4	1:1, same separators	36	Historical prose. Both consecutive итә survive. Separate izafet markers and source hyphens survive.
+11	sent_000021	46	46	2	1:1, same separators		Letter with paired greetings. äs-sälame and bil-xäyrläreñezgä retain both components.
+12	sent_000023	41	41	1	1:1, same separators	3	Tatar narrative introduces Russian titles. Initials preserve their dots, and both components of орхон-енисей appear.
+13	sent_000024	52	52	1	1:1, same separators		Territorial list. Both Выборг occurrences retain Russian consonants, the printed Finnish alternative remains in parentheses.
+14	sent_000025	53	53	1	1:1, same separators		Historical deed. Restored bracketed р and the incomplete не-мне remain visible, including the printed ellipsis.
+15	sent_000026	45	45	1	1:1, same separators	39	The slash marks the switch from Tatar to Russian. Check both parts of бер-берсенә and written й in склоняйте.
+16	sent_000030	50	50	0	1:1, same separators		Author list. Marsel Ğaliev follows the card’s identification. һ.б. keeps both initials.
+17	sent_000031	33	33	1	1:1, same separators	16,22,26,28	Russian lexical models paired in order with their Tatar translations, including the printed soft/hard compound boundaries. самоцель retains ts in the quoted Russian model.
+18	sent_000032	39	39	1	1:1, same separators		Roster. The hyphen after Васильевич directly links a Russian patronymic to коммунистларның. Both words survive.
+19	sent_000033	45	45	0	1:1, same separators		Noisy source systematically uses е in place of other vowels. Three ечен remain separate. The literal readings follow the written-form policy.
+20	sent_000034	35	35	1	1:1, same separators		Russian technical terms and Tatar glosses alternate. Omitted ё recovered in влагоемкость. Parenthetic тө-рән preserves an internal break.
+21	sent_000036	14	14	1	1:1, same separators		Faculty student. Both halves of Әти-әнисе present, and факультетта retains both t at a single-consonant stem boundary.
+22	sent_000037	47	47	0	1:1, same separators		Tatar author list followed by foreign contributors. The Russian surname Черняева retains the glide in -яева.
+23	sent_000038	47	47	1	1:1, same separators		Mixed-script YО maintained as YO. Quoted Голос has three different following endings. Distinct from a missing space.
+24	sent_000039	54	54	1	1:1, same separators		Old Turkic proverbs precede their Tatar glosses. Printed йарпуз-дан keeps the boundary. Later йарпуздан is one word.
+25	sent_000041	43	43	1	1:1, same separators		Polish settlement list in Russian transcription. Distinguish uppercase I from İ in ЩЕКОЦИНЫ. Both hyphenated name components retained.
+26	sent_000042	48	48	1	1:1, same separators		Historical quotation. Parenthetic modern Tatar glosses are separate words. Explicit йу in йулында gives one glide.
+27	sent_000043	48	48	1	1:1, same separators		Military transfer. Written fused генералмайор and separate rank генерал-лейтенант retain their respective boundaries. Фёдор carries explicit ё.
+28	sent_000046	32	32	1	1:1, same separators		All repeated концепциясе items follow the after-consonant ц rule. Final nested parentheses and the two parts of норматив-эчтәлек align.
+29	sent_000047	54	54	0	1:1, same separators		Historical dating with November and Rajab. Two дәгъвасын occurrences and both җәмәгатен occurrences retain the same lexical reading.
+30	sent_000048	48	48	2	1:1, same separators		Two Russian titles use Баки with k, the Tatar geographic names have q. Алявиянең keeps the card’s Uzbek surname. Both parts of each hyphenated adjective checked.
+31	sent_000049	45	45	0	1:1, same separators		Polish delegation in Russian transcription. Polish names keep consonants in Спыхальский and Винценты. The source distinguishes Ендриховский from Эмиль.
+32	sent_000051	45	45	0	1:1, same separators		Geometry exercise. Printed өчпомакның repeats as written. The first уткәреп and later үткәрәсе retain the contrasting vowels.
+33	sent_000053	48	48	3	1:1, same separators	37	Surveyed villages. Иж-Бәйки and Иж-Бубый share the first component. Both Кызылъяр occurrences use the glide at the internal boundary.
+34	sent_000054	48	48	0	1:1, same separators		Russian decree title uses upotrebleniye inside Tatar prose, a comparison for the Russian gloss in row 17. All five dates and calendar form align.
+35	sent_000055	44	44	0	1:1, same separators		German names in Russian spelling, with Tatar suffixes. The written Геринг keeps е. The compound-free title фюрер uses yu.
+36	sent_000057	40	40	0	1:1, same separators		Auction regulations. Every repeated аукцион уздыруга and шулай ук has an independent counterpart. Audio and video compound stems retain their vowels.
+37	sent_000058	44	44	3	1:1, same separators		Two mentions of Санкт-Петербург retain the same two stems in bare and suffixed forms. Ватан-ана uses Tatar w, веноклар uses borrowed v.
+38	sent_000059	57	57	0	1:1, same separators		Historical account names Әбүгалисина three times. The source ends inside a quotation after язсам and the target stops at the corresponding word.
+39	sent_000060	35	35	1	1:1, same separators		Six company names each followed by ҖЧҖ. Preserve the final written Ивановаич, and the -К component of Отделстрой-К.
+40	sent_000061	49	49	1	1:1, same separators		Literary list. Distinguish both кан occurrences and the two components of кызганусыз-нисез. The final ellipsis remains.
+41	sent_000062	40	40	0	1:1, same separators		Tatar accounting text switches to Russian at Одновременно. Each ГКБК remains paired with its own number.
+42	sent_000063	46	46	0	1:1, same separators		Commission roster. Distinguish председателе from председатель and both occurrences of Насыйбулла. The unexpected Айзатов remains in place.
+43	sent_000064	49	49	1	1:1, same separators		School transport list. Dotted ав. and п. stay separate. Both halves of мәктәп-балалар and duplicated names accounted for.
+44	sent_000066	45	45	0	1:1, same separators		Historical account. French princely title принц has stem-final s. Printed full stop after императоры remains mid-passage.
+45	sent_000067	47	47	0	1:1, same separators		Historical letter. Embedded wə and initial wa in waфир survive. Explicit й in the source is assessed with adjacent vowels.
+46	sent_000068	39	39	0	1:1, same separators		Three printed breaks survive on both sides: вәкиллә- ре / wäkillä- re, Мартеро- сян / Martero- syan, Белорусси- ядән / Belorussi- yädän. First two reconstruct their stems. Third has a spelling finding.
+47	sent_000069	45	45	0	1:1, same separators		Pipeline engineering. Both compound inflections retain Torbaütkärgeç. Металлга and металлдагы each keep stem-final ll.
+48	sent_000070	40	40	0	1:1, same separators		Regional award recipients. Абульханов has the card’s Tatar personal-name treatment. Tatarica identifies the hero as Ежков Валентин Фёдорович (https://tatarica.org/ru/razdely/istoriya/novejshee-vremya/personalii/ezhkov-valentin-fyodorovich).
+49	sent_000071	29	29	8	1:1, same separators		Arabic prayer read aloud. Separate repeated vocatives and conjunctions are all represented. Compare qāf and kāf in the actual quoted words.
+50	sent_000072	43	43	0	1:1, same separators		Roster grouped by regions. Distinguish Курган (Russian city) from Tatar k/q contexts. Preserve татарized Сарытау.
+51	sent_000073	43	43	2	1:1, same separators	22	Verse and accompanying footnote both present. Source newline, asterisks, verse numbering and the repeated chapter title survive.
+52	sent_000074	45	45	0	1:1, same separators	8	Theatres and quoted Russian play titles. Explicit Ё in Ёжикина gives Yo. Contrast Kazakh place name with Russian Великие Луки.
+53	sent_000075	44	44	0	1:1, same separators		Works and artists. Written жырлары retains j. Spaced surname Соловьев - Седой keeps both parts and recovered ё. киносценарие shares senari- with row 9.
+54	sent_000076	41	41	0	1:1, same separators		Bilingual exhibition titles stay paired across all equals signs. The Russian phrase в сердце моем requires possessive моём and supports moyom.
+55	sent_000077	34	34	0	1:1, same separators		Math contents. Each numbered subsection retains its repeated vector terms and digits. Compare скаляр and коллинеар as borrowed adjectives.
+56	sent_000078	44	44	2	1:1, same separators		Family history. Three Kazakov family references retain k. A family account distinguishing Қазан from Казаковлар supports the reading (https://www.academia.edu/180792032/). The joins була.Оныклары and Казакова.Мостафа retain both words.
+57	sent_000080	40	40	3	1:1, same separators		Regional names. Source prints Казагстан twice with г. Көнбатын retains its last н. АССР лары and ССР лар both retain the detached suffix.
+58	sent_000082	39	39	1	1:1, same separators		Newspaper account. German newspaper name retains affricates in both components. The two Вена occurrences keep v and the Romanian newspaper title preserves its separate words.
+59	sent_000083	47	47	0	1:1, same separators		Literary delegation. The spaced dashes separate Russian personal names from their Sakha pen names. Xabırııs and Ondoroos retain the doubled written vowels.
+60	sent_000084	39	39	0	1:1, same separators	19	Roster. Check all three successive Габделхәннан occurrences. The family of Халиков also occurs in row 6.
+61	sent_000086	46	46	3	1:1, same separators		Manuscript quotation. Keep old infinitive spellings and both components of фәкыйрел-хәкыйрь and сораб-эзләб. The folio reference 16-2а keeps both numbers and the letter.
+62	sent_000088	46	46	0	1:1, same separators		Prize listing retains the space after офицер-, the newline before 4, and the spaced numeral 5 000. The local Sabantuy listing uses Гильфанов for this veteran (https://www.xn--90amcbj9j.xn--p1ai/news/2618). Row 3 prints Гыйльфанов for other people.
+63	sent_000089	42	42	3	1:1, same separators		Political text twice attaches Tatar endings to собрания, supporting compact iä. The card explicitly gives тәэсис → täʼsis. Both occurrences of милли-мәдәни remain hyphenated.
+64	sent_000091	42	42	0	1:1, same separators		Literary comparisons. Two тасвирда and the inflection тасвирларында share taswir-. The historical writer name and its following Tatar plural remain distinct in Демьян Бедныйлар.
+65	sent_000092	42	42	2	1:1, same separators		Genealogy with superscript verse numbers. Repeated parent names and the internal Обид-нең boundary all align.
+66	sent_000093	45	45	0	1:1, same separators		The two низаг stems agree in nominative and accusative. The printed hard sign follows к in икътисади. The ordinary Tatar noun компания here differs from the quoted Russian company name in row 336.
+67	sent_000094	32	32	0	1:1, same separators		Technical list distinguishes сорбция after a consonant from intervocalic ц in преципитацияләү.
+68	sent_000095	33	33	0	1:1, same separators		Poem titles and attributions. Isolated «...га» remains its own printed fragment.
+69	sent_000096	36	36	1	1:1, same separators		Building crew. Object locative follows §65, while the two components of the occupation retain their boundary.
+70	sent_000097	46	46	1	1:1, same separators		Parallel negative traits retain each participle, including both яратмаучы occurrences and uppercase verse reference.
+71	sent_000098	48	48	2	1:1, same separators		Lettered list and repeated Russian compound adjective preserve both halves.
+72	sent_000101	41	41	0	1:1, same separators	24	School prize list. Distinguish the printed endings on Зәкиева and Зәкиев.
+73	sent_000102	51	51	3	1:1, same separators		Historical religious prose. Both repetitions of дога вә тәзаррыг and the paired hyphenated nouns align.
+74	sent_000104	44	44	1	1:1, same separators		Industrialists and companies in German and Russian renderings. Рейн-рур keeps lowercase second component.
+75	sent_000105	36	36	0	1:1, same separators		Plant names and Russian glosses. Printed ё in василёк yields yo, the two names for күкчәчәк remain separate.
+76	sent_000106	50	50	0	1:1, same separators		The Rousseau quotation switches to Russian plural adjectives. граненый in the crystal description correctly recovers ё.
+77	sent_000107	22	22	1	1:1, same separators		Drug names use several positions of ц. Printed цефатаксим preserves its source vowel.
+78	sent_000108	47	47	0	1:1, same separators		Marxist literary prose. Repeated вульгар has the same softness before the consonant each time.
+79	sent_000109	40	40	0	1:1, same separators		Bilingual table of contents includes repeated ballet titles, numbers and a switch to Russian in parentheses.
+80	sent_000110	46	46	1	1:1, same separators	27	Foreign graduate names. Both parts of Сьерра-Леонедан retain the spelling boundary.
+81	sent_000111	45	45	6	1:1, same separators		Khan list. Each member of the seven hyphenated names and the separate Олуг Мөхәммәд remain in order.
+82	sent_000112	50	50	0	1:1, same separators		Alternating translated titles. Русская ц in Цыгане and царь occurs inside explicitly Russian titles.
+83	sent_000113	38	38	3	1:1, same separators		German aviators, ranks and places. Кратц has one affricate, and the numbered model preserves the hyphen.
+84	sent_000114	32	32	1	1:1, same separators		Legal extract with repeated инфраструктурасы, its inflected form, and isolated numeral on the last line.
+85	sent_000115	46	46	0	1:1, same separators		Komsomol records. Three ablatives and two bare forms of учет retain the accounting reading.
+86	sent_000116	35	35	0	1:1, same separators		Onomastics branches retain each distinct compound, including anthropotoponymy.
+87	sent_000117	46	46	1	1:1, same separators		Writers and teachers. The Russian surname suffix on a Tatar root retains v throughout.
+88	sent_000118	39	39	2	1:1, same separators		Political groupings. Both parts of socialist compounds retain the borrowed consonants.
+89	sent_000120	33	33	7	1:1, same separators		Mixed Russian military ranks and Tatar case suffixes remain distinguishable.
+90	sent_000122	45	45	2	1:1, same separators		Russian dissertation and book titles retain both parts of their compounds and the repeated title text.
+91	sent_000123	36	36	0	1:1, same separators		Religious names. The printed lowercase әзәр and әбү remain lowercase.
+92	sent_000124	39	39	0	1:1, same separators		Medical terms include Russian-transcribed Hodgkin and Tatar inflections on the technical nouns.
+93	sent_000125	45	45	0	1:1, same separators		Zemstvo references have different case endings. The source spells уңгайсыз with both ң and г.
+94	sent_000126	54	54	1	1:1, same separators		Anatomical list retains both items in күкрәк-корсак and distinguishes буын from муен.
+95	sent_000128	47	47	1	1:1, same separators		Historical catalogue. The two components of якага-яка and the intervening names are preserved.
+96	sent_000129	46	46	0	1:1, same separators		Commission roster. Distinguish председателе from председатель, and the written name components before улы and кызы.
+97	sent_000131	37	37	0	1:1, same separators		Signatures retain each of the different written surname variants. The listed initials derive from the actual name.
+98	sent_000132	42	42	0	1:1, same separators		Equipment list. Repeated патологик материал phrases retain their separate endings.
+99	sent_000133	41	41	0	1:1, same separators		Rail stations repeat two previous place names. All four occurrences remain, with their respective softness marks.
+100	sent_000135	26	26	0	1:1, same separators		Genealogy continues with both suffixed and bare forms. Ягъкуб shares the earlier genealogy reading.
+101	sent_000136	46	46	0	1:1, same separators		Russian and Tatar titles. Two Живой occurrences align separately, including the character reference.
+102	sent_000137	40	40	0	1:1, same separators		Sixteen women are named. Рәйсә and Рәисә retain their written differences.
+103	sent_000138	49	49	0	1:1, same separators		Literary river description. Printed ж in дәрәжәгә is preserved, alongside both forms of елга.
+104	sent_000140	41	41	0	1:1, same separators		Jury photograph caption, including occupations and names in a Tatar narrative.
+105	sent_000141	39	39	3	1:1, same separators		Medical services. Repeated initialism and each hyphen between the members of multiword professional titles align.
+106	sent_000142	39	39	0	1:1, same separators		Financial text. The accounting terms счет and расчет both use the established reduced sçot sequence.
+107	sent_000143	49	49	0	1:1, same separators		Scientific biographies. евклидча and the proper name Евклид in row 95 have the same stem.
+108	sent_000144	43	43	0	1:1, same separators		Prosecution records. Repeated district names and variant inflections remain separate.
+109	sent_000145	51	51	3	1:1, same separators		Industrial sounds. Riveting supports omitted ё. Repeated сызгыра and contrasting калынлы-нечкәле retain their hyphens.
+110	sent_000146	34	34	2	1:1, same separators		Two unspaced hyphens join a person to the description that follows. Printed жиде remains jide.
+111	sent_000148	28	28	7	1:1, same separators		Interview types. The shortened second component of блиц-нтервью remains ntervyu.
+112	sent_000149	43	43	1	1:1, same separators		Guardianship assessment. Both instances of legal majority and both rehabilitation references are represented.
+113	sent_000150	44	44	0	1:1, same separators		Metallurgy. Repeated casting and stamping terms contrast ordinary and semi-liquid stamping.
+114	sent_000152	40	40	4	1:1, same separators		The hyphens in three personal names preserve internal breaks, including Sala-wat.
+115	sent_000153	48	48	2	1:1, same separators	22	Diplomatic roster. The printed three-part Chinese name and final abbreviated Хр. are preserved.
+116	sent_000154	45	45	1	1:1, same separators		Source line breaks split шөгыль- ләнде and җыен- тыкларын. The target retains both pieces and their spacing.
+117	sent_000156	47	47	3	1:1, same separators		Three instances of the same two-part settlement align. Килнә is the river in both route descriptions.
+118	sent_000157	41	41	0	1:1, same separators		Russian glosses switch кытай q to kitayskaya and биография iä to biografiyu.
+119	sent_000158	45	45	2	1:1, same separators		The divisions spell Александрия and Адександрия differently. The ordinal нчы is printed after 110.
+120	sent_000159	41	41	1	1:1, same separators		Schoolteachers paired with local settlements. Two occurrences of Кукмара agree.
+121	sent_000160	47	47	0	1:1, same separators		The linguistic examples explicitly print қ and ғ, including contrastive affix pairs.
+122	sent_000161	48	48	0	1:1, same separators		Role list. The repeated initials belong to different authors, and the space before the comma survives.
+123	sent_000163	51	51	0	1:1, same separators		Political discussion repeats нэпка, кооперация and its suffixed forms.
+124	sent_000165	51	51	0	1:1, same separators		Two numbered cases. All three printed кагъдә forms share the same stem, and әүвәлге follows the card’s äüw convention.
+125	sent_000166	41	41	2	1:1, same separators		Company abbreviations and quoted names align with parenthetic descriptions. The compound sendviç-panelʼlär retains both members.
+126	sent_000168	54	54	0	1:1, same separators	7	Fruit list mixes borrowed and Tatar names. Printed initial Ж in Жимеш yields J.
+127	sent_000169	42	42	0	1:1, same separators		Different people share the name Вазыйх. The suffix after һ.б. keeps the second period.
+128	sent_000171	45	45	0	1:1, same separators		Alternating Tatar and Russian explanations distinguish the bird names ганка and анки.
+129	sent_000172	43	43	0	1:1, same separators		Job title contains a quoted Russian company name. Heading and title remain on separate lines.
+130	sent_000174	34	34	0	1:1, same separators		Two quoted Russian book titles give obrazovaniye. Printed Внешколное retains the absent soft sign.
+131	sent_000175	37	37	0	1:1, same separators		List of authors. Both the surname and shortened pen name retain the same Сөнгат- stem.
+132	sent_000176	42	42	1	1:1, same separators		Nested quotation and initial Роза Люксембургка preserve the borrowed name and final suffix.
+133	sent_000177	42	42	2	1:1, same separators		Both колхоз-совхоз occurrences align. The bare председатель differs from председателе.
+134	sent_000179	41	41	2	1:1, same separators		Inscription. Printed restoration [та]шында stays bracketed. кяфер follows the card’s explicit qäfer decision.
+135	sent_000180	45	45	2	1:1, same separators	26	Definitions of Sufism repeat the headword six times, with hyphenated Arabic articles in the first definition.
+136	sent_000181	43	43	0	1:1, same separators		Russian quotation starts with the first-person pronoun inside a complete first-person statement.
+137	sent_000182	32	32	0	1:1, same separators		Given names retain distinct written Ғ/Г contexts and lowercase җомгабикә.
+138	sent_000183	49	49	1	1:1, same separators		The two process terms in the compound share the same borrowed suffix. сыеклана retains sıyıq as in row 113.
+139	sent_000184	53	53	2	1:1, same separators		Technical list. Both compounds and the parenthetic gloss retain the source boundaries.
+140	sent_000185	46	46	0	1:1, same separators		Aviation report. Ш in the expanded US abbreviation, Russian aircraft vocabulary and place names align.
+141	sent_000186	46	46	0	1:1, same separators		Newspaper staff. In the design credit верстка means page layout and recovers ё.
+142	sent_000187	33	33	0	1:1, same separators		Three different linguistic subject compounds retain their distinct second stems.
+143	sent_000188	49	49	6	1:1, same separators	26	Arabic-script opening is copied intact. The following Cyrillic transcription and translation retain their order.
+144	sent_000189	46	46	1	1:1, same separators		Academic awards. Three candidates, repeated credentials and the university compound align.
+145	sent_000190	42	42	1	1:1, same separators		List of politicians preserves surname stems before Tatar plurals, including the separated Ко се.
+146	sent_000191	46	46	0	1:1, same separators		Historical legal vocabulary. никях is an explicit niqäx decision. Both occurrences of мәсьәлә have hamza.
+147	sent_000192	46	46	0	1:1, same separators		Burial places and corresponding personal names retain order, with Tatar suffixes on place names.
+148	sent_000194	35	35	0	1:1, same separators		
+149	sent_000195	40	40	0	1:1, same separators		All fifteen cited compound spellings stay joined as in the source.
+150	sent_000196	41	41	1	1:1, same separators		
+151	sent_000197	56	56	5	1:1, same separators		Both parts of the sound-imitating expressions remain separate across the internal hyphens.
+152	sent_000198	32	32	0	1:1, same separators		
+153	sent_000199	32	32	0	1:1, same separators		Genitive city list. Both n sounds in Tallinnıñ are accounted for under the card’s overlap decision.
+154	sent_000200	31	31	0	1:1, same separators		
+155	sent_000201	38	38	0	1:1, same separators		
+156	sent_000202	48	48	0	1:1, same separators		Embedded domain is preserved between descriptions. The four museum possessives use muzeye.
+157	sent_000203	46	46	0	1:1, same separators		
+158	sent_000205	49	49	1	1:1, same separators	18,19,20	Parentheses switch to Udmurt garment terms.
+159	sent_000206	50	50	0	1:1, same separators		
+160	sent_000208	42	42	3	1:1, same separators		Йорк and Иорк are distinct printed variants in this passage.
+161	sent_000209	43	43	2	1:1, same separators		
+162	sent_000210	33	33	0	1:1, same separators		
+163	sent_000212	54	54	0	1:1, same separators		
+164	sent_000215	29	29	0	1:1, same separators		Eight cooperative names and their associated counts correspond in order.
+165	sent_000216	52	52	0	1:1, same separators		
+166	sent_000217	39	39	5	1:1, same separators		
+167	sent_000218	49	49	4	1:1, same separators		Printed spacing inside the last GSM brand and all quoted name boundaries survive.
+168	sent_000219	49	49	0	1:1, same separators		The repeated Зиннур Мансуров and printed ж in Шагыйрьжан are retained.
+169	sent_000220	40	40	0	1:1, same separators		
+170	sent_000222	37	37	0	1:1, same separators		
+171	sent_000223	44	44	1	1:1, same separators		
+172	sent_000225	50	50	0	1:1, same separators		
+173	sent_000227	42	42	1	1:1, same separators		
+174	sent_000228	47	47	0	1:1, same separators		
+175	sent_000229	38	38	3	1:1, same separators	2,12	
+176	sent_000230	51	51	6	1:1, same separators		
+177	sent_000231	45	45	1	1:1, same separators		
+178	sent_000232	39	39	0	1:1, same separators		
+179	sent_000233	44	44	0	1:1, same separators		The printed очен, остәмә and тозелгән differ from the standard vowels and survive as written.
+180	sent_000234	47	47	0	1:1, same separators		
+181	sent_000235	38	38	0	1:1, same separators		Repeated uppercase district and station names keep the same spellings.
+182	sent_000236	48	48	0	1:1, same separators		
+183	sent_000238	42	42	4	1:1, same separators		Printed Жир remains Jir in the quoted expansion.
+184	sent_000239	35	35	0	1:1, same separators		All four люминесцентлы and three opening терекөмешле occurrences remain distinct.
+185	sent_000240	43	43	0	1:1, same separators		
+186	sent_000241	39	39	0	1:1, same separators	26	
+187	sent_000242	37	37	0	1:1, same separators		
+188	sent_000243	45	45	0	1:1, same separators		
+189	sent_000244	46	46	0	1:1, same separators		The noisy document includes Roman XXI and numerous nonstandard source vowels.
+190	sent_000245	51	51	1	1:1, same separators		
+191	sent_000246	41	41	0	1:1, same separators		
+192	sent_000247	42	42	0	1:1, same separators		
+193	sent_000248	54	54	8	1:1, same separators		Printed page number 53 interrupts төш- / те. Target preserves töş-, 53, and te in order.
+194	sent_000250	42	42	0	1:1, same separators		
+195	sent_000251	35	35	2	1:1, same separators		Each abbreviation was compared with its expansion. К can stand for künekmä or qamilläşterü here.
+196	sent_000252	53	53	1	1:1, same separators		
+197	sent_000254	45	45	1	1:1, same separators		
+198	sent_000255	37	37	0	1:1, same separators		
+199	sent_000256	46	46	0	1:1, same separators		
+200	sent_000257	46	46	0	1:1, same separators		
+201	sent_000258	38	38	0	1:1, same separators		
+202	sent_000259	50	50	0	1:1, same separators		All repeated account numbers and their separate debit/credit labels align.
+203	sent_000260	53	53	0	1:1, same separators		
+204	sent_000261	41	41	0	1:1, same separators		
+205	sent_000262	47	47	0	1:1, same separators	21	
+206	sent_000263	47	47	2	1:1, same separators		
+207	sent_000265	49	49	2	1:1, same separators		
+208	sent_000266	47	47	0	1:1, same separators		
+209	sent_000268	39	39	2	1:1, same separators		Historical toponym Мавәраэннәһер follows the card’s hamza decision.
+210	sent_000269	46	46	0	1:1, same separators		
+211	sent_000270	50	50	0	1:1, same separators		
+212	sent_000271	54	54	0	1:1, same separators		
+213	sent_000272	38	38	4	1:1, same separators		
+214	sent_000273	49	49	0	1:1, same separators		Russian titles switch to explicit -niye in Преступление и наказание. Both surnames Камал follow the documented family decisions.
+215	sent_000274	44	44	1	1:1, same separators		The bare режиссер and its derivative режиссура have different vowels as documented.
+216	sent_000275	44	44	0	1:1, same separators		
+217	sent_000276	39	39	0	1:1, same separators		Ильмира Камаева is the author identified in the card.
+218	sent_000278	39	39	1	1:1, same separators		
+219	sent_000280	43	43	0	1:1, same separators		The final cartilage repeats item 18. Both occurrences are present.
+220	sent_000281	44	44	1	1:1, same separators		
+221	sent_000282	38	38	0	1:1, same separators		
+222	sent_000283	44	44	0	1:1, same separators		
+223	sent_000284	43	43	0	1:1, same separators		Glosses in square brackets remain in place after their historical equivalents.
+224	sent_000285	51	51	2	1:1, same separators		Белоруссиядә supplies an unbroken comparison for row 46.
+225	sent_000286	27	27	4	1:1, same separators		
+226	sent_000287	47	47	1	1:1, same separators		
+227	sent_000288	37	37	6	1:1, same separators		The three саир occurrences and all Arabic article components remain.
+228	sent_000289	45	45	0	1:1, same separators		
+229	sent_000290	33	33	2	1:1, same separators	28	
+230	sent_000291	48	48	0	1:1, same separators		
+231	sent_000292	40	40	0	1:1, same separators		
+232	sent_000295	54	54	2	1:1, same separators		
+233	sent_000296	33	33	0	1:1, same separators	7	
+234	sent_000297	45	45	1	1:1, same separators		
+235	sent_000298	42	42	2	1:1, same separators		
+236	sent_000299	46	46	1	1:1, same separators		
+237	sent_000300	28	28	6	1:1, same separators		
+238	sent_000301	44	44	0	1:1, same separators		Explicit қ and ғ in the literary quotation align with q and ğ.
+239	sent_000302	42	42	1	1:1, same separators		
+240	sent_000303	40	40	0	1:1, same separators		The power stations have separate inflected ГЭС references.
+241	sent_000304	43	43	12	1:1, same separators		
+242	sent_000305	37	37	5	1:1, same separators		
+243	sent_000306	46	46	2	1:1, same separators		
+244	sent_000307	37	37	2	1:1, same separators	22,28	
+245	sent_000308	46	46	0	1:1, same separators		
+246	sent_000310	47	47	0	1:1, same separators		The country name has written къ, unlike Казахстан in row 235.
+247	sent_000312	36	36	2	1:1, same separators		сыекчаны supports q in the same stem at row 113.
+248	sent_000313	40	40	0	1:1, same separators		The route returns to two previously named streets. Their occurrences remain independent.
+249	sent_000314	52	52	3	1:1, same separators		
+250	sent_000315	30	30	1	1:1, same separators		The parenthetic Latin Kypecape is untouched. Валга is the city named alongside its county.
+251	sent_000318	47	47	0	1:1, same separators		Source distinguishes Инҗил and Иңҗил. Both spellings survive.
+252	sent_000319	44	44	0	1:1, same separators		
+253	sent_000320	44	44	0	1:1, same separators		
+254	sent_000323	39	39	0	1:1, same separators		
+255	sent_000325	44	44	0	1:1, same separators		
+256	sent_000326	48	48	0	1:1, same separators		
+257	sent_000327	44	44	0	1:1, same separators		
+258	sent_000328	40	40	0	1:1, same separators		The award title Почет recovers ё after ч.
+259	sent_000329	45	45	0	1:1, same separators		
+260	sent_000330	53	53	0	1:1, same separators		
+261	sent_000332	42	42	1	1:1, same separators		
+262	sent_000333	49	49	0	1:1, same separators		
+263	sent_000334	35	35	4	1:1, same separators		
+264	sent_000335	42	42	2	1:1, same separators		
+265	sent_000337	31	31	0	1:1, same separators		
+266	sent_000338	46	46	1	1:1, same separators		
+267	sent_000339	55	55	1	1:1, same separators		Three cases of Кариев retain the actor’s surname. The stage surname keeps its two components.
+268	sent_000340	31	31	1	1:1, same separators		
+269	sent_000341	57	57	0	1:1, same separators		
+270	sent_000342	48	48	0	1:1, same separators		The prison spelling matches the explicit card decision. Both alternative prisoner names remain.
+271	sent_000343	40	40	0	1:1, same separators		
+272	sent_000344	38	38	0	1:1, same separators		
+273	sent_000345	49	49	0	1:1, same separators		
+274	sent_000346	53	53	0	1:1, same separators	29,32	Six mixed-script words quote the French Panthéon inscription. Aux grands and la survive. See three findings for the damaged words.
+275	sent_000347	38	38	0	1:1, same separators		
+276	sent_000348	36	36	0	1:1, same separators		Two separate Russian paper titles retain the printed typo сняряжений.
+277	sent_000349	42	42	0	1:1, same separators		
+278	sent_000350	46	46	1	1:1, same separators		
+279	sent_000351	45	45	2	1:1, same separators		The article title and both inflected cloth words retain the internal glide.
+280	sent_000353	37	37	1	1:1, same separators		
+281	sent_000354	51	51	2	1:1, same separators		
+282	sent_000355	42	42	2	1:1, same separators		
+283	sent_000356	35	35	0	1:1, same separators		Two adjacent comma-separated name pairs lack a following space on both sides.
+284	sent_000357	46	46	0	1:1, same separators	15	
+285	sent_000358	53	53	0	1:1, same separators		
+286	sent_000359	37	37	3	1:1, same separators		
+287	sent_000361	39	39	2	1:1, same separators		
+288	sent_000362	47	47	0	1:1, same separators		Element lists and Roman grade/group numerals align.
+289	sent_000363	28	28	0	1:1, same separators		
+290	sent_000364	46	46	1	1:1, same separators		Taşkenta follows §65, and the two кәгазь forms use the card’s written vowels.
+291	sent_000365	39	39	1	1:1, same separators		
+292	sent_000367	42	42	3	1:1, same separators		
+293	sent_000368	25	25	1	1:1, same separators		
+294	sent_000369	33	33	8	1:1, same separators		
+295	sent_000370	48	48	2	1:1, same separators		
+296	sent_000371	46	46	0	1:1, same separators		
+297	sent_000372	43	43	1	1:1, same separators		
+298	sent_000373	54	54	3	1:1, same separators		шар-тларымны is a printed break inside the inflected шарт stem. The target retains it.
+299	sent_000374	39	39	1	1:1, same separators		
+300	sent_000376	43	43	2	1:1, same separators		
+301	sent_000377	35	35	0	1:1, same separators	9,11	
+302	sent_000378	37	37	0	1:1, same separators		
+303	sent_000379	38	38	1	1:1, same separators		
+304	sent_000380	55	55	1	1:1, same separators		
+305	sent_000381	41	41	5	1:1, same separators		Possessive -е after the quoted title contrasts with the incorrect yı at row 171.
+306	sent_000382	50	50	2	1:1, same separators		Two Russian phrases use soçetaniye, alongside distinct upravleniya and upravlenii.
+307	sent_000383	43	43	0	1:1, same separators		
+308	sent_000385	41	41	0	1:1, same separators		
+309	sent_000386	56	56	0	1:1, same separators		
+310	sent_000387	37	37	6	1:1, same separators		Mixed case in ЧЕРНЯХОвский survives the script change.
+311	sent_000388	41	41	4	1:1, same separators	41	
+312	sent_000389	44	44	1	1:1, same separators		
+313	sent_000390	37	37	0	1:1, same separators		
+314	sent_000391	47	47	2	1:1, same separators		
+315	sent_000392	51	51	1	1:1, same separators		
+316	sent_000393	38	38	0	1:1, same separators		
+317	sent_000395	50	50	0	1:1, same separators		
+318	sent_000396	49	49	0	1:1, same separators		
+319	sent_000397	48	48	1	1:1, same separators		
+320	sent_000398	49	49	3	1:1, same separators		
+321	sent_000399	47	47	1	1:1, same separators		
+322	sent_000400	49	49	0	1:1, same separators		Mogilyov and Kişinyov recover the vowels of the named cities.
+323	sent_000402	52	52	5	1:1, same separators		
+324	sent_000403	40	40	0	1:1, same separators		Checked Y. as the personal initial, and prinesyot in the Russian book title.
+325	sent_000404	48	48	0	1:1, same separators		
+326	sent_000405	42	42	1	1:1, same separators		
+327	sent_000406	48	48	0	1:1, same separators		
+328	sent_000407	40	40	0	1:1, same separators		
+329	sent_000408	33	33	0	1:1, same separators		
+330	sent_000411	41	41	0	1:1, same separators	23	
+331	sent_000413	45	45	3	1:1, same separators		
+332	sent_000414	33	33	0	1:1, same separators		
+333	sent_000415	39	39	2	1:1, same separators		
+334	sent_000416	29	29	1	1:1, same separators		
+335	sent_000417	39	39	0	1:1, same separators		
+336	sent_000418	42	42	3	1:1, same separators		
+337	sent_000419	40	40	0	1:1, same separators		
+338	sent_000420	43	43	0	1:1, same separators		Russian award inscriptions begin with orden and medalʼ. The earlier awards use Tatar syntax.
+339	sent_000421	54	54	0	1:1, same separators		
+340	sent_000422	44	44	2	1:1, same separators		
+341	sent_000423	52	52	6	1:1, same separators		
+342	sent_000425	57	57	1	1:1, same separators		
+343	sent_000426	42	42	0	1:1, same separators		The repeated dialect numeral йеде has the same reading in each of the eleven positions.
+344	sent_000427	48	48	0	1:1, same separators		
+345	sent_000428	45	45	0	1:1, same separators		
+346	sent_000429	24	24	0	1:1, same separators		
+347	sent_000430	54	54	0	1:1, same separators		
+348	sent_000431	43	43	1	1:1, same separators		
+349	sent_000432	34	34	0	1:1, same separators		
+350	sent_000433	43	43	0	1:1, same separators	18	Яушевләр uses the attested family spelling Yauşevlär.
+351	sent_000434	45	45	4	1:1, same separators		
+352	sent_000435	39	39	1	1:1, same separators		
+353	sent_000436	41	41	2	1:1, same separators		Авдотья uses the glide alone after т.
+354	sent_000438	30	30	0	1:1, same separators		
+355	sent_000439	34	34	2	1:1, same separators		
+356	sent_000440	54	54	0	1:1, same separators		
+357	sent_000442	49	49	1	1:1, same separators		
+358	sent_000443	34	34	0	1:1, same separators		
+359	sent_000444	42	42	2	1:1, same separators		
+360	sent_000445	55	55	1	1:1, same separators		
+361	sent_000446	56	56	2	1:1, same separators		
+362	sent_000447	44	44	0	1:1, same separators		
+363	sent_000448	38	38	3	1:1, same separators		
+364	sent_000449	48	48	0	1:1, same separators		
+365	sent_000451	51	51	0	1:1, same separators		
+366	sent_000452	40	40	1	1:1, same separators		
+367	sent_000454	43	43	1	1:1, same separators		
+368	sent_000455	50	50	0	1:1, same separators		
+369	sent_000456	48	48	1	1:1, same separators		
+370	sent_000457	50	50	0	1:1, same separators		
+371	sent_000458	31	31	0	1:1, same separators	13,14	
+372	sent_000459	52	52	0	1:1, same separators		
+373	sent_000461	55	55	1	1:1, same separators		булмадыАвыл contains two lexical forms already fused in the source. Both are present in bulmadıAwıl. Counted as one written occurrence.
+374	sent_000462	35	35	0	1:1, same separators		
+375	sent_000464	50	50	1	1:1, same separators		
+376	sent_000465	36	36	0	1:1, same separators		
+377	sent_000466	48	48	0	1:1, same separators		
+378	sent_000467	52	52	0	1:1, same separators		
+379	sent_000468	50	50	1	1:1, same separators		
+380	sent_000469	44	44	0	1:1, same separators		
+381	sent_000470	32	32	0	1:1, same separators		
+382	sent_000471	42	42	0	1:1, same separators		The printed сыек- чага, бир- ми and ме- талл each span two fragments. The same fragments and intervening spaces appear in the target.
+383	sent_000473	40	40	1	1:1, same separators		
+384	sent_000474	57	57	0	1:1, same separators		
+385	sent_000475	41	41	0	1:1, same separators		
+386	sent_000476	46	46	3	1:1, same separators		
+387	sent_000477	42	42	0	1:1, same separators		
+388	sent_000478	44	44	0	1:1, same separators		
+389	sent_000479	44	44	0	1:1, same separators		
+390	sent_000481	46	46	0	1:1, same separators		
+391	sent_000482	39	39	0	1:1, same separators		
+392	sent_000484	27	27	5	1:1, same separators		
+393	sent_000485	43	43	0	1:1, same separators		
+394	sent_000486	48	48	3	1:1, same separators		
+395	sent_000487	49	49	0	1:1, same separators		
+396	sent_000488	46	46	2	1:1, same separators		
+397	sent_000489	43	43	0	1:1, same separators		
+398	sent_000490	44	44	0	1:1, same separators		
+399	sent_000491	35	35	2	1:1, same separators		
+400	sent_000492	24	24	0	1:1, same separators		
+401	sent_000493	47	47	2	1:1, same separators		
+402	sent_000494	42	42	1	1:1, same separators		
+403	sent_000495	42	42	0	1:1, same separators		
+404	sent_000496	45	45	0	1:1, same separators		
+405	sent_000497	40	40	1	1:1, same separators		
+406	sent_000498	42	42	1	1:1, same separators		
+407	sent_000499	41	41	1	1:1, same separators		
+408	sent_000500	51	51	1	1:1, same separators		
+409	sent_000501	44	44	0	1:1, same separators		
+410	sent_000502	48	48	1	1:1, same separators		
+411	sent_000503	40	40	0	1:1, same separators		
+412	sent_000504	47	47	2	1:1, same separators		
+413	sent_000505	51	51	0	1:1, same separators		
+414	sent_000508	48	48	1	1:1, same separators		
+415	sent_000509	46	46	0	1:1, same separators		
+416	sent_000510	46	46	2	1:1, same separators		
+417	sent_000511	31	31	0	1:1, same separators		
+418	sent_000512	39	39	3	1:1, same separators		
+419	sent_000514	45	45	0	1:1, same separators		
+420	sent_000515	42	42	0	1:1, same separators		
+421	sent_000516	55	55	0	1:1, same separators		The source gap inside лампа- сы is preserved as lampa- sı.
+422	sent_000517	51	51	1	1:1, same separators		
+423	sent_000518	42	42	3	1:1, same separators		
+424	sent_000519	41	41	0	1:1, same separators		
+425	sent_000520	51	51	0	1:1, same separators	43	
+426	sent_000521	33	33	0	1:1, same separators		
+427	sent_000522	41	41	2	1:1, same separators		
+428	sent_000523	48	48	2	1:1, same separators		
+429	sent_000524	51	51	0	1:1, same separators		
+430	sent_000526	45	45	0	1:1, same separators		
+431	sent_000527	42	42	0	1:1, same separators		
+432	sent_000528	46	46	1	1:1, same separators		Üzçığışınıñ preserves the initial joined words. ğadellekyäqlı likewise preserves a source join, with a suffix-reading question.
+433	sent_000529	44	44	1	1:1, same separators		
+434	sent_000530	47	47	0	1:1, same separators		
+435	sent_000531	41	41	0	1:1, same separators		
+436	sent_000532	55	55	0	1:1, same separators		
+437	sent_000533	49	49	0	1:1, same separators		
+438	sent_000534	42	42	0	1:1, same separators		
+439	sent_000535	40	40	0	1:1, same separators		
+440	sent_000536	53	53	0	1:1, same separators		The singular officeholder makes the Russian title plus Tatar possessive reading of уполномоченные plausible.
+441	sent_000538	36	36	0	1:1, same separators		
+442	sent_000539	39	39	0	1:1, same separators		
+443	sent_000540	37	37	2	1:1, same separators		
+444	sent_000541	39	39	1	1:1, same separators		
+445	sent_000542	34	34	0	1:1, same separators		
+446	sent_000543	52	52	0	1:1, same separators		
+447	sent_000544	46	46	0	1:1, same separators		
+448	sent_000545	39	39	1	1:1, same separators		
+449	sent_000546	36	36	0	1:1, same separators		
+450	sent_000547	44	44	0	1:1, same separators	13	
+451	sent_000549	41	41	0	1:1, same separators		
+452	sent_000550	27	27	3	1:1, same separators		miyawbikä is the animal name in PDF §78, distinct from the compact miaw-miaw.
+453	sent_000551	38	38	4	1:1, same separators		
+454	sent_000552	38	38	2	1:1, same separators		
+455	sent_000554	36	36	0	1:1, same separators		
+456	sent_000556	38	38	2	1:1, same separators		
+457	sent_000557	46	46	0	1:1, same separators	17	
+458	sent_000558	39	39	0	1:1, same separators		
+459	sent_000559	33	33	2	1:1, same separators		
+460	sent_000560	40	40	0	1:1, same separators		
+461	sent_000561	51	51	0	1:1, same separators		
+462	sent_000562	53	53	3	1:1, same separators	5	
+463	sent_000563	41	41	0	1:1, same separators		
+464	sent_000564	38	38	0	1:1, same separators		
+465	sent_000565	52	52	2	1:1, same separators		
+466	sent_000566	54	54	0	1:1, same separators		
+467	sent_000567	63	63	1	1:1, same separators		
+468	sent_000568	48	48	2	1:1, same separators		
+469	sent_000569	42	42	1	1:1, same separators		
+470	sent_000570	28	28	2	1:1, same separators		
+471	sent_000571	35	35	0	1:1, same separators		The numbered amendment switches between quoted Russian tsifrovıx/tsifrovoy and Tatar sifrlı.
+472	sent_000572	50	50	0	1:1, same separators		
+473	sent_000573	43	43	2	1:1, same separators		
+474	sent_000574	52	52	2	1:1, same separators		
+475	sent_000575	49	49	1	1:1, same separators		
+476	sent_000576	36	36	5	1:1, same separators		
+477	sent_000577	53	53	2	1:1, same separators		
+478	sent_000578	30	30	0	1:1, same separators		
+479	sent_000579	42	42	0	1:1, same separators		
+480	sent_000580	45	45	1	1:1, same separators		
+481	sent_000581	46	46	1	1:1, same separators		
+482	sent_000583	32	32	0	1:1, same separators		
+483	sent_000584	50	50	6	1:1, same separators		
+484	sent_000585	42	42	3	1:1, same separators		
+485	sent_000586	49	49	0	1:1, same separators		
+486	sent_000587	29	29	0	1:1, same separators		
+487	sent_000588	37	37	2	1:1, same separators		
+488	sent_000589	47	47	1	1:1, same separators		
+489	sent_000590	37	37	1	1:1, same separators		
+490	sent_000591	53	53	0	1:1, same separators		
+491	sent_000592	31	31	4	1:1, same separators		
+492	sent_000594	45	45	2	1:1, same separators		
+493	sent_000595	49	49	2	1:1, same separators		
+494	sent_000596	39	39	2	1:1, same separators	17	
+495	sent_000597	35	35	0	1:1, same separators		
+496	sent_000598	48	48	0	1:1, same separators		
+497	sent_000599	38	38	0	1:1, same separators		
+498	sent_000600	48	48	1	1:1, same separators		
+499	sent_000602	46	46	0	1:1, same separators		
+500	sent_000603	46	46	0	1:1, same separators		
+501	sent_000604	39	39	1	1:1, same separators		
+502	sent_000605	47	47	1	1:1, same separators		
+503	sent_000606	51	51	0	1:1, same separators		
+504	sent_000607	45	45	1	1:1, same separators	39	
+505	sent_000608	34	34	0	1:1, same separators	31	
+506	sent_000609	52	52	2	1:1, same separators		
+507	sent_000610	43	43	2	1:1, same separators		
+508	sent_000611	44	44	0	1:1, same separators		
+509	sent_000612	39	39	0	1:1, same separators		
+510	sent_000613	44	44	1	1:1, same separators		
+511	sent_000614	40	40	0	1:1, same separators		
+512	sent_000615	37	37	0	1:1, same separators		
+513	sent_000616	45	45	0	1:1, same separators		
+514	sent_000617	44	44	0	1:1, same separators		
+515	sent_000618	44	44	1	1:1, same separators		
+516	sent_000619	47	47	0	1:1, same separators		
+517	sent_000620	52	52	0	1:1, same separators		
+518	sent_000621	41	41	0	1:1, same separators		
+519	sent_000622	58	58	0	1:1, same separators		
+520	sent_000623	53	53	3	1:1, same separators		
+521	sent_000624	34	34	0	1:1, same separators		
+522	sent_000625	48	48	2	1:1, same separators		
+523	sent_000626	48	48	0	1:1, same separators		
+524	sent_000627	42	42	2	1:1, same separators		
+525	sent_000628	35	35	1	1:1, same separators		
+526	sent_000629	45	45	8	1:1, same separators		The internal breaks in көче-безне, са-ен, ком-байнда and җиткерер-без have matching components in the target.
+527	sent_000630	43	43	0	1:1, same separators		
+528	sent_000631	38	38	1	1:1, same separators		
+529	sent_000632	50	50	1	1:1, same separators		
+530	sent_000633	35	35	0	1:1, same separators	13	
+531	sent_000634	41	41	1	1:1, same separators		
+532	sent_000635	33	33	1	1:1, same separators		
+533	sent_000636	58	58	0	1:1, same separators		
+534	sent_000637	35	35	1	1:1, same separators		
+535	sent_000638	42	42	0	1:1, same separators		
+536	sent_000639	49	49	0	1:1, same separators		
+537	sent_000640	32	32	1	1:1, same separators		
+538	sent_000641	42	42	2	1:1, same separators		
+539	sent_000642	36	36	1	1:1, same separators		
+540	sent_000643	39	39	5	1:1, same separators		
+541	sent_000644	47	47	3	1:1, same separators		
+542	sent_000645	43	43	2	1:1, same separators		
+543	sent_000646	51	51	2	1:1, same separators		
+544	sent_000647	52	52	0	1:1, same separators		
+545	sent_000648	48	48	0	1:1, same separators		
+546	sent_000649	42	42	0	1:1, same separators		
+547	sent_000650	48	48	0	1:1, same separators		
+548	sent_000651	38	38	6	1:1, same separators		
+549	sent_000652	45	45	0	1:1, same separators		
+550	sent_000653	22	22	0	1:1, same separators		
+551	sent_000654	49	49	0	1:1, same separators	42	
+552	sent_000655	41	41	0	1:1, same separators		
+553	sent_000656	50	50	0	1:1, same separators		
+554	sent_000657	53	53	0	1:1, same separators		
+555	sent_000658	40	40	2	1:1, same separators		
+556	sent_000659	53	53	0	1:1, same separators		
+557	sent_000660	40	40	0	1:1, same separators		
+558	sent_000661	43	43	0	1:1, same separators		The two family names are written Җантурина and Жантурин. Initial C/J follows the distinct source letters.
+559	sent_000662	43	43	1	1:1, same separators		
+560	sent_000663	40	40	1	1:1, same separators		
+561	sent_000665	37	37	1	1:1, same separators		
+562	sent_000666	41	41	2	1:1, same separators		
+563	sent_000667	42	42	2	1:1, same separators		Çebotaryovnıñ gives the yo missing from the scholarship name in row 394. Here the cited topic is geography.
+564	sent_000668	28	28	0	1:1, same separators		
+565	sent_000669	44	44	4	1:1, same separators		
+566	sent_000670	44	44	0	1:1, same separators		
+567	sent_000671	40	40	0	1:1, same separators		
+568	sent_000672	50	50	0	1:1, same separators		
+569	sent_000673	36	36	0	1:1, same separators		
+570	sent_000674	39	39	0	1:1, same separators		
+571	sent_000675	38	38	0	1:1, same separators		
+572	sent_000676	53	53	0	1:1, same separators		
+573	sent_000677	45	45	1	1:1, same separators		
+574	sent_000679	48	48	0	1:1, same separators		
+575	sent_000680	36	36	0	1:1, same separators		
+576	sent_000681	48	48	1	1:1, same separators		
+577	sent_000682	42	42	0	1:1, same separators		
+578	sent_000683	56	56	1	1:1, same separators		
+579	sent_000685	40	40	0	1:1, same separators		
+580	sent_000686	49	49	0	1:1, same separators		The reference is the philosopher Kant, also printed Кант earlier in the sentence. The nonstandard Қ in Қантка still refers to him.
+581	sent_000687	44	44	0	1:1, same separators		
+582	sent_000688	43	43	1	1:1, same separators		
+583	sent_000689	44	44	0	1:1, same separators		
+584	sent_000690	45	45	2	1:1, same separators		
+585	sent_000691	37	37	0	1:1, same separators		
+586	sent_000692	45	45	0	1:1, same separators		
+587	sent_000693	43	43	0	1:1, same separators		
+588	sent_000694	44	44	2	1:1, same separators		
+589	sent_000695	32	32	0	1:1, same separators		
+590	sent_000696	47	47	1	1:1, same separators		
+591	sent_000698	37	37	0	1:1, same separators		
+592	sent_000699	45	45	1	1:1, same separators		
+593	sent_000700	49	49	0	1:1, same separators		
+594	sent_000701	43	43	1	1:1, same separators		
+595	sent_000702	37	37	0	1:1, same separators		
+596	sent_000703	39	39	0	1:1, same separators		
+597	sent_000704	49	49	0	1:1, same separators		
+598	sent_000705	49	49	5	1:1, same separators		
+599	sent_000706	46	46	0	1:1, same separators		
+600	sent_000707	53	53	0	1:1, same separators		
+601	sent_000709	42	42	0	1:1, same separators		
+602	sent_000710	50	50	2	1:1, same separators		
+603	sent_000712	52	52	3	1:1, same separators		
+604	sent_000714	44	44	0	1:1, same separators		
+605	sent_000715	43	43	2	1:1, same separators		
+606	sent_000716	48	48	0	1:1, same separators		
+607	sent_000717	48	48	0	1:1, same separators		
+608	sent_000718	33	33	0	1:1, same separators		
+609	sent_000719	46	46	0	1:1, same separators		
+610	sent_000720	37	37	1	1:1, same separators	16	
+611	sent_000721	35	35	0	1:1, same separators		
+612	sent_000722	43	43	1	1:1, same separators		
+613	sent_000723	49	49	0	1:1, same separators		
+614	sent_000724	44	44	2	1:1, same separators		
+615	sent_000725	46	46	0	1:1, same separators	23	
+616	sent_000727	42	42	0	1:1, same separators		
+617	sent_000728	45	45	7	1:1, same separators		
+618	sent_000729	49	49	1	1:1, same separators		
+619	sent_000730	41	41	0	1:1, same separators	15	
+620	sent_000731	49	49	1	1:1, same separators		
+621	sent_000732	49	49	0	1:1, same separators		
+622	sent_000733	51	51	0	1:1, same separators		Азербайжан and Азербайҗанны have distinct printed ж/җ, reflected by j/c.
+623	sent_000734	37	37	2	1:1, same separators		
+624	sent_000735	45	45	0	1:1, same separators		
+625	sent_000736	48	48	0	1:1, same separators		
+626	sent_000737	47	47	3	1:1, same separators		
+627	sent_000738	46	46	0	1:1, same separators		
+628	sent_000739	25	25	0	1:1, same separators		
+629	sent_000740	51	51	0	1:1, same separators		
+630	sent_000741	37	37	1	1:1, same separators		
+631	sent_000742	39	39	1	1:1, same separators		
+632	sent_000743	44	44	0	1:1, same separators		
+633	sent_000744	39	39	1	1:1, same separators		
+634	sent_000745	54	54	0	1:1, same separators		
+635	sent_000746	46	46	1	1:1, same separators		
+636	sent_000747	36	36	1	1:1, same separators		
+637	sent_000748	52	52	1	1:1, same separators		
+638	sent_000749	46	46	1	1:1, same separators		
+639	sent_000750	31	31	9	1:1, same separators		
+640	sent_000751	49	49	0	1:1, same separators		
+641	sent_000752	48	48	1	1:1, same separators		
+642	sent_000753	50	50	0	1:1, same separators		
+643	sent_000754	47	47	0	1:1, same separators		
+644	sent_000755	37	37	2	1:1, same separators		
+645	sent_000756	46	46	3	1:1, same separators		
+646	sent_000757	42	42	0	1:1, same separators		
+647	sent_000758	45	45	2	1:1, same separators		
+648	sent_000759	50	50	1	1:1, same separators		
+649	sent_000760	41	41	0	1:1, same separators		
+650	sent_000761	38	38	1	1:1 lexical, discretionary breaks removed (soft_hyphens.tsv)		All discretionary breaks are itemized in soft_hyphens.tsv. The lexical hyphen in мәгълүмәт-телекоммуникация stays.
+651	sent_000762	40	40	3	1:1, same separators		
+652	sent_000763	39	39	1	1:1, same separators		
+653	sent_000764	32	32	1	1:1 lexical, discretionary breaks removed (soft_hyphens.tsv)		Both optional break positions are itemized. The hyphen in ач-ялангач is present on both sides.
+654	sent_000765	40	40	2	1:1, same separators		
+655	sent_000766	41	41	1	1:1, same separators		
+656	sent_000767	43	43	0	1:1, same separators		
+657	sent_000768	46	46	0	1:1, same separators		
+658	sent_000769	54	54	0	1:1, same separators		
+659	sent_000770	46	46	1	1:1, same separators		
+660	sent_000771	42	42	0	1:1, same separators		
+661	sent_000772	45	45	1	1:1, same separators		
+662	sent_000773	36	36	0	1:1, same separators		
+663	sent_000774	43	43	0	1:1, same separators		
+664	sent_000775	44	44	1	1:1, same separators		
+665	sent_000776	52	52	2	1:1, same separators		
+666	sent_000777	46	46	1	1:1, same separators		
+667	sent_000778	50	50	0	1:1, same separators		
+668	sent_000779	51	51	1	1:1, same separators		
+669	sent_000780	46	46	1	1:1, same separators		
+670	sent_000782	46	46	0	1:1, same separators		
+671	sent_000783	60	60	0	1:1, same separators		
+672	sent_000784	41	41	0	1:1, same separators		
+673	sent_000785	35	35	1	1:1, same separators		
+674	sent_000786	41	41	0	1:1, same separators		
+675	sent_000788	47	47	3	1:1, same separators		
+676	sent_000789	42	42	0	1:1, same separators		
+677	sent_000790	43	43	0	1:1, same separators		
+678	sent_000792	46	46	0	1:1, same separators		
+679	sent_000793	39	39	1	1:1, same separators		The two words in the theatre title ending in гаиләсе run together in both texts.
+680	sent_000794	47	47	2	1:1, same separators		
+681	sent_000795	41	41	0	1:1, same separators		
+682	sent_000796	45	45	0	1:1, same separators		
+683	sent_000798	35	35	0	1:1, same separators		
+684	sent_000799	47	47	0	1:1, same separators	38	
+685	sent_000800	51	51	0	1:1, same separators		
+686	sent_000801	44	44	0	1:1, same separators		
+687	sent_000802	44	44	1	1:1, same separators		
+688	sent_000804	37	37	3	1:1, same separators		
+689	sent_000805	28	28	12	1:1, same separators		
+690	sent_000806	42	42	2	1:1, same separators		
+691	sent_000807	43	43	0	1:1, same separators		
+692	sent_000808	49	49	0	1:1, same separators		
+693	sent_000809	37	37	0	1:1, same separators		
+694	sent_000810	39	39	0	1:1, same separators		
+695	sent_000811	53	53	0	1:1, same separators		
+696	sent_000812	35	35	4	1:1, same separators		
+697	sent_000815	51	51	2	1:1, same separators		
+698	sent_000816	41	41	0	1:1, same separators		
+699	sent_000817	36	36	2	1:1, same separators		
+700	sent_000818	47	47	0	1:1, same separators		
+701	sent_000820	45	45	1	1:1, same separators		
+702	sent_000821	42	42	1	1:1, same separators	33	
+703	sent_000822	49	49	0	1:1, same separators		
+704	sent_000824	50	50	0	1:1, same separators		
+705	sent_000825	39	39	0	1:1, same separators		
+706	sent_000826	50	50	1	1:1, same separators		
+707	sent_000827	36	36	1	1:1, same separators		
+708	sent_000828	35	35	0	1:1, same separators		
+709	sent_000829	51	51	1	1:1, same separators		
+710	sent_000830	39	39	1	1:1, same separators		
+711	sent_000831	39	39	2	1:1, same separators		
+712	sent_000832	39	39	0	1:1, same separators		
+713	sent_000833	47	47	0	1:1, same separators		
+714	sent_000834	44	44	0	1:1, same separators		
+715	sent_000835	35	35	0	1:1, same separators		
+716	sent_000836	49	49	2	1:1, same separators		
+717	sent_000837	45	45	0	1:1, same separators		
+718	sent_000838	41	41	3	1:1, same separators	1,9,28	
+719	sent_000839	57	57	2	1:1, same separators		
+720	sent_000840	49	49	0	1:1, same separators		
+721	sent_000841	46	46	1	1:1, same separators		
+722	sent_000842	45	45	0	1:1, same separators		
+723	sent_000843	47	47	0	1:1, same separators		
+724	sent_000844	47	47	0	1:1, same separators		
+725	sent_000845	41	41	2	1:1, same separators		
+726	sent_000846	37	37	0	1:1, same separators		In итәУнынчы the source already joins the verb to the next ordinal. Both are retained.
+727	sent_000847	28	28	4	1:1, same separators		
+728	sent_000848	31	31	0	1:1, same separators		
+729	sent_000849	43	43	1	1:1, same separators		
+730	sent_000850	55	55	0	1:1, same separators		
+731	sent_000851	39	39	6	1:1, same separators		
+732	sent_000852	31	31	0	1:1, same separators		
+733	sent_000853	41	41	2	1:1, same separators		
+734	sent_000854	47	47	0	1:1, same separators		
+735	sent_000855	47	47	0	1:1, same separators		
+736	sent_000856	41	41	0	1:1, same separators		
+737	sent_000857	46	46	0	1:1, same separators		
+738	sent_000858	42	42	0	1:1, same separators		
+739	sent_000859	42	42	0	1:1, same separators	10,16,20,23,37,41	
+740	sent_000860	49	49	0	1:1, same separators		
+741	sent_000861	51	51	0	1:1, same separators		
+742	sent_000862	36	36	0	1:1, same separators		
+743	sent_000863	53	53	0	1:1, same separators		
+744	sent_000864	33	33	6	1:1, same separators		
+745	sent_000866	46	46	0	1:1, same separators		The source runs the producer and biotechnology adjective together. Both are present in citeşterüçebiotexnologik.
+746	sent_000867	36	36	3	1:1, same separators	18	
+747	sent_000868	33	33	1	1:1, same separators		
+748	sent_000869	45	45	0	1:1, same separators		
+749	sent_000870	53	53	0	1:1, same separators		
+750	sent_000871	45	45	0	1:1, same separators		The five isolated ц occurrences abbreviate centners in the inventory and use s for sentner.
+751	sent_000872	44	44	0	1:1, same separators		
+752	sent_000873	47	47	0	1:1, same separators		
+753	sent_000874	48	48	0	1:1, same separators		
+754	sent_000875	47	47	3	1:1, same separators		
+755	sent_000876	43	43	0	1:1, same separators		
+756	sent_000877	39	39	0	1:1, same separators		
+757	sent_000878	50	50	0	1:1, same separators		
+758	sent_000880	36	36	2	1:1, same separators		
+759	sent_000881	39	39	1	1:1, same separators		
+760	sent_000882	42	42	1	1:1, same separators		
+761	sent_000883	45	45	1	1:1, same separators		
+762	sent_000885	50	50	4	1:1, same separators		
+763	sent_000886	41	41	1	1:1, same separators		
+764	sent_000887	40	40	0	1:1, same separators		
+765	sent_000888	45	45	0	1:1, same separators		
+766	sent_000889	30	30	0	1:1, same separators		
+767	sent_000890	45	45	0	1:1, same separators		
+768	sent_000891	26	26	0	1:1, same separators		
+769	sent_000892	43	43	0	1:1, same separators		
+770	sent_000893	36	36	0	1:1, same separators		
+771	sent_000894	28	28	0	1:1, same separators		
+772	sent_000895	40	40	0	1:1, same separators		
+773	sent_000896	40	40	1	1:1, same separators		
+774	sent_000897	38	38	1	1:1, same separators		
+775	sent_000898	45	45	0	1:1, same separators		
+776	sent_000899	53	53	0	1:1, same separators		
+777	sent_000900	42	42	0	1:1, same separators		
+778	sent_000901	45	45	1	1:1, same separators		
+779	sent_000903	43	43	0	1:1, same separators		
+780	sent_000905	53	53	2	1:1, same separators		
+781	sent_000906	35	35	0	1:1, same separators		
+782	sent_000907	47	47	0	1:1, same separators		
+783	sent_000908	39	39	1	1:1, same separators		
+784	sent_000909	48	48	2	1:1, same separators		
+785	sent_000910	39	39	0	1:1, same separators		
+786	sent_000911	48	48	0	1:1, same separators		
+787	sent_000912	43	43	0	1:1, same separators		
+788	sent_000913	43	43	1	1:1, same separators		
+789	sent_000914	46	46	2	1:1, same separators		
+790	sent_000915	43	43	0	1:1, same separators		
+791	sent_000916	35	35	0	1:1, same separators		
+792	sent_000917	36	36	3	1:1, same separators		
+793	sent_000918	48	48	2	1:1, same separators		
+794	sent_000919	52	52	2	1:1, same separators		
+795	sent_000920	40	40	2	1:1, same separators		
+796	sent_000921	35	35	0	1:1, same separators		
+797	sent_000922	37	37	1	1:1, same separators		
+798	sent_000923	46	46	0	1:1, same separators		
+799	sent_000924	38	38	0	1:1, same separators	12	
+800	sent_000925	43	43	2	1:1, same separators		
+801	sent_000926	51	51	2	1:1, same separators		
+802	sent_000927	45	45	0	1:1, same separators	29	
+803	sent_000928	47	47	0	1:1, same separators		
+804	sent_000929	50	50	0	1:1, same separators		
+805	sent_000930	36	36	0	1:1, same separators		
+806	sent_000931	30	30	0	1:1, same separators		
+807	sent_000932	43	43	0	1:1, same separators		The capitalized Russian archival title retains the distinct readings VLADENİYE and ZEMLYOY.
+808	sent_000933	43	43	1	1:1, same separators		
+809	sent_000934	41	41	1	1:1, same separators		
+810	sent_000935	39	39	0	1:1, same separators		
+811	sent_000936	42	42	0	1:1, same separators		The single-word collective-farm name does not distinguish Russian and Tatar on its own. The surrounding Tatar syntax permits the adapted Revolyutsiä.
+812	sent_000937	50	50	1	1:1, same separators		
+813	sent_000938	44	44	2	1:1, same separators		
+814	sent_000939	37	37	1	1:1, same separators		
+815	sent_000941	46	46	0	1:1, same separators	21	
+816	sent_000942	46	46	0	1:1, same separators		
+817	sent_000943	41	41	0	1:1, same separators		
+818	sent_000944	51	51	0	1:1, same separators	2,12	
+819	sent_000945	46	46	1	1:1, same separators		
+820	sent_000946	47	47	0	1:1, same separators		
+821	sent_000947	43	43	1	1:1, same separators		
+822	sent_000948	30	30	0	1:1, same separators		
+823	sent_000949	46	46	0	1:1, same separators		
+824	sent_000950	49	49	1	1:1, same separators		
+825	sent_000952	35	35	2	1:1, same separators		
+826	sent_000953	36	36	0	1:1, same separators		
+827	sent_000954	38	38	2	1:1, same separators		German-language toponyms Eşenau and Ramzau retain au, relevant to the mixed endings in row 718.
+828	sent_000955	45	45	0	1:1, same separators		
+829	sent_000956	45	45	0	1:1, same separators		
+830	sent_000957	44	44	0	1:1, same separators		
+831	sent_000958	41	41	1	1:1, same separators		
+832	sent_000959	34	34	10	1:1, same separators		
+833	sent_000960	30	30	0	1:1, same separators		
+834	sent_000961	35	35	1	1:1, same separators		
+835	sent_000962	37	37	0	1:1, same separators		
+836	sent_000964	37	37	1	1:1, same separators		
+837	sent_000965	45	45	0	1:1, same separators		
+838	sent_000966	32	32	0	1:1, same separators		
+839	sent_000967	38	38	0	1:1, same separators		
+840	sent_000968	35	35	1	1:1, same separators		
+841	sent_000969	53	53	0	1:1, same separators		
+842	sent_000970	53	53	1	1:1, same separators		
+843	sent_000972	36	36	2	1:1, same separators		
+844	sent_000973	50	50	0	1:1, same separators		
+845	sent_000974	61	61	0	1:1, same separators	30	
+846	sent_000975	45	45	2	1:1, same separators		
+847	sent_000976	35	35	0	1:1, same separators		
+848	sent_000978	37	37	1	1:1, same separators		
+849	sent_000979	52	52	3	1:1, same separators	34	
+850	sent_000980	48	48	0	1:1, same separators		
+851	sent_000981	33	33	0	1:1, same separators		
+852	sent_000982	38	38	0	1:1, same separators		
+853	sent_000983	40	40	0	1:1, same separators		
+854	sent_000984	43	43	0	1:1, same separators		
+855	sent_000985	39	39	6	1:1, same separators		
+856	sent_000986	52	52	0	1:1, same separators		
+857	sent_000987	39	39	0	1:1, same separators		
+858	sent_000988	47	47	2	1:1, same separators		All three street-name occurrences commemorate Marsel Sälimcanov and have the same Tatar personal-name reading.
+859	sent_000989	34	34	0	1:1, same separators		
+860	sent_000990	41	41	2	1:1, same separators		
+861	sent_000991	48	48	0	1:1, same separators		
+862	sent_000992	42	42	0	1:1, same separators		
+863	sent_000994	43	43	1	1:1, same separators		
+864	sent_000995	40	40	1	1:1, same separators		
+865	sent_000996	39	39	2	1:1, same separators		
+866	sent_000997	46	46	2	1:1, same separators		
+867	sent_000998	42	42	0	1:1, same separators		
+868	sent_000999	44	44	0	1:1, same separators		The named Tatar writer uses Yaqupov. Compare the unresolved k in rows 450 and 530 for different people.
+869	sent_001000	38	38	0	1:1, same separators		
+870	sent_001001	38	38	0	1:1, same separators		
+871	sent_001003	45	45	0	1:1, same separators		The card explicitly documents металллы → metallı, including overlap of the suffix and final consonants.
+872	sent_001004	41	41	0	1:1, same separators		
+873	sent_001005	45	45	0	1:1, same separators		
+874	sent_001006	43	43	0	1:1, same separators		
+875	sent_001008	24	24	1	1:1, same separators		
+876	sent_001009	32	32	3	1:1, same separators		
+877	sent_001010	41	41	0	1:1, same separators		
+878	sent_001011	47	47	5	1:1, same separators		
+879	sent_001012	41	41	0	1:1, same separators		
+880	sent_001013	39	39	0	1:1, same separators		
+881	sent_001014	36	36	0	1:1, same separators		
+882	sent_001015	54	54	0	1:1, same separators		
+883	sent_001016	38	38	0	1:1, same separators		
+884	sent_001017	34	34	0	1:1, same separators		
+885	sent_001018	50	50	0	1:1, same separators		Тәг[ал]әнең has three written alphabetic fragments with matching bracket boundaries. The split in Мәварәэ- … -ннәһер is also present on both sides.
+886	sent_001019	36	36	2	1:1, same separators		
+887	sent_001020	52	52	0	1:1, same separators		
+888	sent_001022	38	38	5	1:1, same separators		
+889	sent_001024	54	54	1	1:1, same separators		
+890	sent_001025	42	42	0	1:1, same separators		
+891	sent_001026	37	37	1	1:1, same separators		
+892	sent_001027	56	56	0	1:1, same separators		
+893	sent_001028	36	36	0	1:1, same separators		
+894	sent_001029	47	47	0	1:1, same separators		
+895	sent_001030	36	36	0	1:1, same separators		
+896	sent_001031	38	38	0	1:1, same separators		
+897	sent_001032	35	35	4	1:1, same separators		
+898	sent_001033	51	51	1	1:1, same separators		
+899	sent_001034	35	35	0	1:1, same separators		
+900	sent_001036	31	31	2	1:1, same separators		
+901	sent_001037	43	43	2	1:1, same separators		
+902	sent_001038	39	39	0	1:1, same separators		
+903	sent_001039	30	30	6	1:1, same separators		
+904	sent_001040	41	41	1	1:1, same separators		
+905	sent_001041	42	42	0	1:1, same separators		
+906	sent_001042	41	41	3	1:1, same separators	41	Arabic quotation checked unchanged word by word, counting each vocalized Arabic word once. The repeated Latin prayer is a separate transcription of the following Cyrillic.
+907	sent_001043	55	55	0	1:1, same separators		
+908	sent_001044	48	48	2	1:1, same separators		
+909	sent_001045	53	53	0	1:1, same separators		
+910	sent_001046	43	43	1	1:1, same separators		
+911	sent_001047	43	43	1	1:1, same separators		
+912	sent_001048	35	35	0	1:1, same separators		
+913	sent_001049	43	43	1	1:1, same separators		
+914	sent_001050	35	35	0	1:1, same separators		
+915	sent_001051	60	60	1	1:1, same separators		
+916	sent_001053	33	33	0	1:1, same separators		
+917	sent_001055	54	54	0	1:1, same separators		
+918	sent_001056	38	38	0	1:1, same separators		
+919	sent_001057	42	42	0	1:1, same separators		
+920	sent_001058	42	42	0	1:1, same separators		
+921	sent_001059	40	40	1	1:1, same separators		
+922	sent_001060	57	57	4	1:1, same separators		
+923	sent_001061	43	43	0	1:1, same separators		
+924	sent_001062	37	37	0	1:1, same separators		
+925	sent_001063	45	45	0	1:1, same separators		
+926	sent_001064	39	39	0	1:1, same separators		
+927	sent_001065	49	49	0	1:1, same separators		
+928	sent_001066	56	56	1	1:1, same separators		
+929	sent_001067	35	35	0	1:1, same separators		
+930	sent_001068	55	55	3	1:1, same separators		
+931	sent_001069	48	48	0	1:1, same separators		Both eight-year school compounds with ь give sigezyıllıq. This supports correcting both ъ variants in row 830.
+932	sent_001070	37	37	1	1:1, same separators		
+933	sent_001071	32	32	1	1:1, same separators		
+934	sent_001072	41	41	0	1:1, same separators		
+935	sent_001073	50	50	0	1:1, same separators		
+936	sent_001074	44	44	0	1:1, same separators		
+937	sent_001075	27	27	0	1:1, same separators		
+938	sent_001076	38	38	0	1:1, same separators		
+939	sent_001077	37	37	3	1:1, same separators		
+940	sent_001078	35	35	0	1:1, same separators		
+941	sent_001079	43	43	0	1:1, same separators		
+942	sent_001080	51	51	0	1:1, same separators		Nonstandard examples are contrasted with parenthesized literary spellings in a discussion of pronunciation. The variants are intentional.
+943	sent_001081	44	44	0	1:1, same separators		
+944	sent_001082	47	47	0	1:1, same separators		
+945	sent_001083	29	29	3	1:1, same separators		
+946	sent_001084	44	44	0	1:1, same separators		
+947	sent_001086	37	37	2	1:1, same separators		
+948	sent_001087	30	30	1	1:1, same separators		
+949	sent_001088	39	39	1	1:1, same separators		
+950	sent_001090	41	41	2	1:1, same separators		
+951	sent_001091	46	46	0	1:1, same separators		
+952	sent_001092	41	41	0	1:1, same separators		
+953	sent_001093	45	45	1	1:1, same separators		
+954	sent_001094	51	51	1	1:1, same separators		
+955	sent_001095	42	42	1	1:1, same separators		
+956	sent_001096	48	48	2	1:1, same separators		volʼtlı preserves stem-final softness. Compare the locative overlap in row 247.
+957	sent_001097	29	29	2	1:1, same separators		
+958	sent_001098	40	40	0	1:1, same separators		
+959	sent_001099	53	53	1	1:1, same separators		
+960	sent_001100	45	45	0	1:1, same separators		
+961	sent_001101	28	28	2	1:1, same separators		
+962	sent_001102	43	43	0	1:1, same separators		
+963	sent_001103	44	44	2	1:1, same separators		
+964	sent_001104	51	51	0	1:1, same separators		
+965	sent_001105	33	33	2	1:1, same separators	9	
+966	sent_001106	29	29	0	1:1, same separators		
+967	sent_001107	27	27	1	1:1, same separators		
+968	sent_001108	22	22	0	1:1, same separators		The old Russian printing-house title Имени Камиля Якуба uses the Russian genitive. The Tatar film title in row 999 has Qamil Yaqub.
+969	sent_001109	48	48	1	1:1, same separators		
+970	sent_001110	39	39	2	1:1, same separators		
+971	sent_001111	45	45	0	1:1, same separators		
+972	sent_001112	36	36	1	1:1, same separators		
+973	sent_001113	34	34	0	1:1, same separators		
+974	sent_001114	26	26	0	1:1, same separators		
+975	sent_001115	41	41	0	1:1, same separators		
+976	sent_001117	35	35	2	1:1, same separators		
+977	sent_001118	34	34	0	1:1, same separators		
+978	sent_001119	31	31	0	1:1, same separators		
+979	sent_001120	51	51	1	1:1, same separators		
+980	sent_001121	47	47	0	1:1, same separators		
+981	sent_001122	39	39	2	1:1, same separators		
+982	sent_001123	46	46	0	1:1, same separators		Both frequency labels use 50 Gs as explicitly required by the card. The magnetic unit mkTl is listed in its abbreviation index.
+983	sent_001124	41	41	0	1:1, same separators		
+984	sent_001125	37	37	0	1:1, same separators		
+985	sent_001126	47	47	2	1:1, same separators	15	
+986	sent_001127	49	49	1	1:1, same separators		
+987	sent_001128	46	46	2	1:1, same separators		
+988	sent_001129	57	57	0	1:1, same separators		
+989	sent_001130	37	37	2	1:1, same separators		
+990	sent_001131	43	43	0	1:1, same separators		
+991	sent_001132	32	32	0	1:1, same separators		
+992	sent_001133	44	44	2	1:1, same separators		
+993	sent_001134	43	43	1	1:1, same separators		
+994	sent_001135	48	48	0	1:1, same separators		
+995	sent_001136	40	40	0	1:1, same separators		
+996	sent_001137	39	39	0	1:1, same separators		
+997	sent_001138	34	34	0	1:1, same separators		
+998	sent_001139	40	40	0	1:1, same separators		
+999	sent_001140	35	35	0	1:1, same separators		
+1000	sent_001141	46	46	0	1:1, same separators		

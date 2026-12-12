@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "data/training.jsonl": "c01d05733ebd780f51c9a21ea85007d19188189b0cf79d42383afbdadea750ef",
+    "data/training.jsonl.manifest.json": "c01b683b5a0e6ae14ab6805d8b9fb5dcf796da238d97f4f9fe26af854ff533ab",
+    "data/zamanalif.sqlite": "ebf5530c7c832272aaa46c8c18cab7ea831b3d9a1297d64d43ed0306dffac662",
+    "DATASET_CARD.md": "6536607e9c5983bf801f7522db87b827a4b902b395263e52a1a154a5997d2a6a",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "export_rows": 29551,
+  "ordering": "1-based physical JSONL line. Ascending samples.id after eligibility and exact-pair deduplication (first ID wins). IDs have gaps.",
+  "rows": [
+    1001,
+    2000
+  ],
+  "ids": [
+    "sent_001142",
+    "sent_002205"
+  ],
+  "compared_to": "../inputs.json",
+  "changes": []
+}

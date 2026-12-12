@@ -1,0 +1,38 @@
+{
+  "batch": 5,
+  "batch_range": [
+    4001,
+    5000
+  ],
+  "status": "complete",
+  "completed_sentences": 1000,
+  "completed_range": [
+    4001,
+    5000
+  ],
+  "source_word_occurrences_checked": 40680,
+  "target_word_occurrences_checked": 40680,
+  "clear_correction_occurrences": 52,
+  "unresolved_spelling_occurrences": 72,
+  "unresolved_alignment": 0,
+  "next_row": 5001,
+  "next_id": "sent_005298",
+  "internal_hyphen_boundaries_checked": 623,
+  "next_findings_review_after_batch": 5,
+  "inputs": "inputs.json",
+  "coverage": "coverage.tsv",
+  "findings": "findings.tsv",
+  "reviewed_first_id": "sent_004281",
+  "reviewed_last_id": "sent_005297",
+  "verified_sqlite_pairs": 1000,
+  "unresolved_judgment_occurrences": 72,
+  "judgment_count_detail": "Includes one source-layout question at row 4573. Each occurrence counts once.",
+  "unresolved_source_layout_rows": [
+    4573
+  ],
+  "discretionary_breaks_accounted_for": 76,
+  "discretionary_breaks_preserved": 1,
+  "soft_hyphens": "soft_hyphens.tsv",
+  "five_batch_review_due": true,
+  "resume": "Review batches 1–5 with the user. On explicit authorization for batch 6, compare input hashes and reconcile any changes before row 5001."
+}

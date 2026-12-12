@@ -1,0 +1,85 @@
+{
+  "batch": 5,
+  "batch_range": [
+    4001,
+    5000
+  ],
+  "status": "complete",
+  "completed_sentences": 1000,
+  "completed_range": [
+    4001,
+    5000
+  ],
+  "source_word_occurrences_checked": 40680,
+  "target_word_occurrences_checked": 40680,
+  "clear_correction_occurrences": 52,
+  "unresolved_spelling_occurrences": 72,
+  "unresolved_alignment": 0,
+  "next_row": 5001,
+  "next_id": "sent_005298",
+  "internal_hyphen_boundaries_checked": 623,
+  "next_findings_review_after_batch": 5,
+  "inputs": "batch-5/inputs.json",
+  "coverage": "batch-5/coverage.tsv",
+  "findings": "batch-5/findings.tsv",
+  "reviewed_first_id": "sent_004281",
+  "reviewed_last_id": "sent_005297",
+  "verified_sqlite_pairs": 1000,
+  "unresolved_judgment_occurrences": 72,
+  "judgment_count_detail": "Includes one source-layout question at row 4573. Each occurrence counts once.",
+  "unresolved_source_layout_rows": [
+    4573
+  ],
+  "discretionary_breaks_accounted_for": 76,
+  "discretionary_breaks_preserved": 1,
+  "soft_hyphens": "batch-5/soft_hyphens.tsv",
+  "five_batch_review_due": true,
+  "resume": "J01 pending. Use current_baseline_sha256 for future comparisons. The original batch inputs and C01–C18 offsets refer to the prior release. Resume at row 5001 only on explicit authorization. Row 7653 still needs full review in batch 8.",
+  "completed_batches": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "batch_checkpoints": [
+    "batch-1-checkpoint.json",
+    "batch-2/checkpoint.json",
+    "batch-3/checkpoint.json",
+    "batch-4/checkpoint.json",
+    "batch-5/checkpoint.json"
+  ],
+  "five_batch_review": "batches-1-5.md",
+  "applied_since_baseline": [],
+  "current_review_group": "J01",
+  "export_regeneration": "C01–C18 released. Future exports require separate instruction. Compare subsequent changes against the C01–C18 release.",
+  "pending_review_occurrences": [],
+  "released_groups": [
+    "review-1-5/C01-applied.json",
+    "review-1-5/C02-applied.json",
+    "review-1-5/C03-applied.json",
+    "review-1-5/C04-applied.json",
+    "review-1-5/C05-applied.json",
+    "review-1-5/C06-applied.json",
+    "review-1-5/C07-applied.json",
+    "review-1-5/C08-applied.json",
+    "review-1-5/C09-applied.json",
+    "review-1-5/C10-applied.json",
+    "review-1-5/C11-applied.json",
+    "review-1-5/C12-applied.json",
+    "review-1-5/C13-applied.json",
+    "review-1-5/C14-applied.json",
+    "review-1-5/C15-applied.json",
+    "review-1-5/C16-applied.json",
+    "review-1-5/C17-applied.json",
+    "review-1-5/C18-applied.json"
+  ],
+  "current_release": "review-1-5/C01-C18-release.json",
+  "current_baseline_sha256": {
+    "data/training.jsonl": "f748fb92701004710d1189dbbaebb096460d09cc92a63995baeb386a617bbbfc",
+    "data/training.jsonl.manifest.json": "c01b683b5a0e6ae14ab6805d8b9fb5dcf796da238d97f4f9fe26af854ff533ab",
+    "data/zamanalif.sqlite": "93d9a99be4149c39512450c0adb6c2a5a217ad2053946ce2ed435c8da92a6a2f",
+    "DATASET_CARD.md": "6536607e9c5983bf801f7522db87b827a4b902b395263e52a1a154a5997d2a6a",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  }
+}

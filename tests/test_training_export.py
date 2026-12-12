@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 from tatar_preannotator.cli import main
 from tatar_preannotator.conflict_resolver import save_word_resolution
-from tatar_preannotator.contextual_review import ensure_contextual_review_schema
+from tatar_preannotator.contextual_review import ContextualReview, OccurrenceKey, ensure_contextual_review_schema
 from tatar_preannotator.conversion import PREFERRED_POLICY
 from tatar_preannotator.spelling_validation import (
     OCCURRENCE_SPELLING_EXCEPTIONS,
@@ -24,11 +24,72 @@ from tatar_preannotator.training_export import (
     _validate_resolved_sentence,
     export_training_dataset,
     parse_policy_overrides,
+    resolve_training_token,
 )
 from tatar_preannotator.word_export import load_reviewed_words, save_reviewed_word
 
 
 class TrainingExportTests(unittest.TestCase):
+    def test_title_case_russian_pronoun_requires_its_occurrence_review(self) -> None:
+        from tatar_preannotator.training_export import _SentenceRecord, _convert_sentence
+
+        sample_id = "sent_000181"
+        token = {"text": "Я", "label": "RL", "homonym": True}
+        tokens = [token] * 18
+        record = _SentenceRecord(sample_id, " ".join(["Я"] * len(tokens)), True, tokens)
+        reviews = {
+            OccurrenceKey(sample_id, index): ContextualReview(sample_id, index, "я", "Ya", "RL")
+            for index in (16, 17)
+        }
+        decisions = {"я": "contextual_homonym"}
+        approved = _convert_sentence(record, {}, reviews, PREFERRED_POLICY, decisions)
+        self.assertEqual(approved.text.split(), ["YÄ"] * 16 + ["Ya", "YÄ"])
+        self.assertIsNone(approved.capitalization_error)
+        unreviewed = _convert_sentence(record, {}, {}, PREFERRED_POLICY, decisions)
+        self.assertEqual(unreviewed.text.split(), ["YÄ"] * 18)
+
+    def test_reviewed_ocr_case_uses_the_projected_glyph_at_its_occurrence(self) -> None:
+        from tatar_preannotator.training_export import _SentenceRecord, _convert_sentence
+
+        source = "шул исәптәΗ комплекслы"
+        tokens = [{"text": word, "label": "N"} for word in source.split()]
+        reviews = {
+            OccurrenceKey("ocr", index): ContextualReview("ocr", index, word, latin, "N")
+            for index, (word, latin) in enumerate([
+                ("шул", "şul"), ("исәптән", "isäptän"), ("комплекслы", "komplekslı"),
+            ])
+        }
+        record = _SentenceRecord("ocr", source, True, tokens)
+        without_approval = _convert_sentence(record, {}, reviews, PREFERRED_POLICY, {})
+        self.assertIsNotNone(without_approval.capitalization_error)
+        with patch.dict(OCCURRENCE_SPELLING_EXCEPTIONS, {("ocr", 1, "исәптәΗ"): {"isäptän"}}):
+            approved = _convert_sentence(record, {}, reviews, PREFERRED_POLICY, {})
+        self.assertEqual(approved.text, "şul isäptän komplekslı")
+        self.assertIsNone(approved.capitalization_error)
+
+    def test_single_letter_requires_its_own_approved_review(self) -> None:
+        cases = [
+            ("sent_002941", 45, "я", "ya", "yä"),
+            ("sent_002580", 19, "у", "y", "u"),
+        ]
+        for sample_id, approved_index, source, reviewed, ordinary in cases:
+            token = {"text": source, "label": "N"}
+            for index, has_review, expected in [
+                (approved_index, True, reviewed),
+                (approved_index, False, ordinary),
+                (approved_index + 1, True, ordinary),
+            ]:
+                with self.subTest(source=source, index=index, has_review=has_review):
+                    reviews = {}
+                    if has_review:
+                        reviews[OccurrenceKey(sample_id, index)] = ContextualReview(
+                            sample_id, index, source, reviewed, "N",
+                        )
+                    result = resolve_training_token(
+                        sample_id, index, token, {}, reviews, PREFERRED_POLICY, {source: "contextual_homonym"},
+                    )
+                    self.assertEqual(result.text, expected)
+
     def test_export_uses_one_snapshot_across_a_committed_correction(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
@@ -230,7 +291,7 @@ class TrainingExportTests(unittest.TestCase):
             }])
 
     def test_reviewed_qa_spellings_keep_the_source_and_word_reading(self) -> None:
-        forms = (("Қызыл", "Qızıl"), ("чықыб", "çıqıb"), ("Қантка", "Kantqa"))
+        forms = (("Қызыл", "Qızıl"), ("чықыб", "çıqıb"), ("Қантка", "Kantqa"), ("лиқа", "liqa"))
         with tempfile.TemporaryDirectory() as tmpdir:
             root = Path(tmpdir)
             source = ", ".join(word for word, _ in forms) + "."

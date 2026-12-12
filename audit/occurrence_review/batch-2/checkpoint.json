@@ -1,0 +1,30 @@
+{
+  "batch": 2,
+  "batch_range": [
+    1001,
+    2000
+  ],
+  "status": "complete",
+  "completed_sentences": 1000,
+  "completed_range": [
+    1001,
+    2000
+  ],
+  "source_word_occurrences_checked": 42008,
+  "clear_correction_occurrences": 47,
+  "unresolved_spelling_occurrences": 72,
+  "unresolved_alignment": 0,
+  "next_row": 2001,
+  "next_id": "sent_002206",
+  "next_findings_review_after_batch": 5,
+  "reviewed_first_id": "sent_001142",
+  "reviewed_last_id": "sent_002205",
+  "verified_sqlite_pairs": 1000,
+  "target_word_occurrences_checked": 42008,
+  "internal_hyphen_boundaries_checked": 784,
+  "discretionary_breaks_accounted_for": 76,
+  "inputs": "inputs.json",
+  "findings": "findings.tsv",
+  "coverage": "coverage.tsv",
+  "resume": "Compare input hashes, then resume at next_row upon explicit request."
+}

@@ -1,0 +1,1001 @@
+row	id	source_words_checked	target_words_checked	internal_hyphens	alignment	open_word_numbers	context_note
+1001	sent_001142	50	50	0	1:1, same separators		
+1002	sent_001143	25	25	4	1:1, same separators		
+1003	sent_001144	36	36	1	1:1, same separators		
+1004	sent_001145	49	49	0	1:1, same separators		
+1005	sent_001146	40	40	0	1:1, same separators		
+1006	sent_001147	41	41	1	1:1, same separators		
+1007	sent_001148	45	45	0	1:1, same separators	29	
+1008	sent_001149	47	47	2	1:1, same separators		
+1009	sent_001150	39	39	2	1:1, same separators		Four source word breaks retained in the output: җөмләләр- нең, кисәкчә- ләрне, көчәйт -кечләр, бел -дерүчеләр.
+1010	sent_001151	42	42	1	1:1, same separators		
+1011	sent_001152	51	51	0	1:1, same separators		
+1012	sent_001153	51	51	1	1:1, same separators		
+1013	sent_001154	58	58	3	1:1, same separators		
+1014	sent_001155	30	30	1	1:1, same separators		
+1015	sent_001157	36	36	9	1:1, same separators		
+1016	sent_001159	47	47	0	1:1, same separators		
+1017	sent_001160	50	50	1	1:1, same separators		
+1018	sent_001161	48	48	1	1:1, same separators		
+1019	sent_001162	49	49	1	1:1, same separators	8	
+1020	sent_001163	43	43	2	1:1, same separators		
+1021	sent_001164	38	38	4	1:1, same separators		
+1022	sent_001165	37	37	2	1:1, same separators		
+1023	sent_001166	37	37	3	1:1, same separators		
+1024	sent_001167	53	53	0	1:1, same separators		
+1025	sent_001168	46	46	2	1:1, same separators		
+1026	sent_001169	51	51	3	1:1, same separators		
+1027	sent_001170	42	42	0	1:1, same separators		
+1028	sent_001171	43	43	0	1:1, same separators		
+1029	sent_001172	27	27	2	1:1, same separators		
+1030	sent_001173	43	43	1	1:1, same separators		
+1031	sent_001175	46	46	2	1:1, same separators		
+1032	sent_001176	37	37	2	1:1, same separators		
+1033	sent_001177	38	38	0	1:1, same separators		Якутлардан names gemstones here. Yakut- agrees with the card.
+1034	sent_001178	31	31	0	1:1, same separators		
+1035	sent_001179	41	41	3	1:1, same separators		
+1036	sent_001180	39	39	2	1:1, same separators		
+1037	sent_001181	40	40	0	1:1, same separators		
+1038	sent_001182	37	37	1	1:1, same separators		The page number 89 interrupts Галиәк- / бәрев in both strings.
+1039	sent_001183	28	28	0	1:1, same separators		
+1040	sent_001184	54	54	0	1:1, same separators		
+1041	sent_001185	43	43	0	1:1, same separators		
+1042	sent_001186	47	47	2	1:1, same separators		
+1043	sent_001187	46	46	0	1:1, same separators		
+1044	sent_001188	36	36	2	1:1, same separators		
+1045	sent_001189	59	59	0	1:1, same separators		
+1046	sent_001190	47	47	0	1:1, same separators		
+1047	sent_001191	37	37	1	1:1, same separators		
+1048	sent_001192	45	45	0	1:1, same separators		
+1049	sent_001193	42	42	0	1:1, same separators		
+1050	sent_001194	38	38	3	1:1, same separators		төшергәндәәниләрнең is joined in both strings.
+1051	sent_001195	35	35	0	1:1, same separators		
+1052	sent_001196	41	41	0	1:1, same separators		
+1053	sent_001197	43	43	1	1:1, same separators		
+1054	sent_001198	45	45	0	1:1, same separators		
+1055	sent_001199	46	46	1	1:1, same separators		
+1056	sent_001200	45	45	0	1:1, same separators		
+1057	sent_001201	47	47	0	1:1, same separators		
+1058	sent_001202	38	38	1	1:1, same separators		
+1059	sent_001203	57	57	2	1:1, same separators		
+1060	sent_001204	45	45	3	1:1, same separators		
+1061	sent_001205	44	44	0	1:1, same separators		
+1062	sent_001207	46	46	0	1:1, same separators	26	
+1063	sent_001208	30	30	0	1:1, same separators		
+1064	sent_001209	34	34	1	1:1, same separators		
+1065	sent_001210	32	32	3	1:1, same separators	20	
+1066	sent_001211	45	45	0	1:1, same separators		
+1067	sent_001212	45	45	0	1:1, same separators		
+1068	sent_001213	39	39	2	1:1, same separators		
+1069	sent_001214	35	35	6	1:1, same separators		
+1070	sent_001215	47	47	0	1:1, same separators		
+1071	sent_001216	28	28	0	1:1, same separators	4	
+1072	sent_001217	47	47	0	1:1, same separators		
+1073	sent_001218	41	41	1	1:1, same separators		
+1074	sent_001219	44	44	0	1:1, same separators		
+1075	sent_001220	54	54	0	1:1, same separators		
+1076	sent_001221	47	47	0	1:1, same separators		
+1077	sent_001222	40	40	0	1:1, same separators		
+1078	sent_001223	54	54	1	1:1, same separators		
+1079	sent_001224	40	40	0	1:1, same separators		
+1080	sent_001225	38	38	3	1:1, same separators	11,14	
+1081	sent_001226	46	46	0	1:1, same separators	7,31,41	
+1082	sent_001227	33	33	1	1:1, same separators		
+1083	sent_001228	49	49	1	1:1, same separators		Е. А. Фурцева uses compact personal initial Y per card.
+1084	sent_001229	53	53	1	1:1, same separators		
+1085	sent_001230	45	45	0	1:1, same separators		
+1086	sent_001231	44	44	1	1:1, same separators		
+1087	sent_001232	37	37	1	1:1, same separators		
+1088	sent_001233	53	53	0	1:1, same separators		
+1089	sent_001234	40	40	0	1:1, same separators		
+1090	sent_001235	34	34	2	1:1, same separators		
+1091	sent_001236	41	41	0	1:1, same separators		
+1092	sent_001237	49	49	0	1:1, same separators		
+1093	sent_001238	41	41	1	1:1, same separators		
+1094	sent_001239	44	44	2	1:1, same separators		
+1095	sent_001241	39	39	0	1:1, same separators		
+1096	sent_001243	41	41	2	1:1, same separators		
+1097	sent_001244	41	41	0	1:1, same separators		
+1098	sent_001245	33	33	0	1:1, same separators		
+1099	sent_001246	43	43	0	1:1, same separators		
+1100	sent_001247	43	43	0	1:1, same separators		
+1101	sent_001248	46	46	0	1:1, same separators		
+1102	sent_001249	30	30	0	1:1, same separators		
+1103	sent_001250	45	45	1	1:1, same separators	34	
+1104	sent_001251	26	26	0	1:1, same separators		
+1105	sent_001252	41	41	0	1:1, same separators		
+1106	sent_001253	46	46	0	1:1, same separators		
+1107	sent_001254	51	51	0	1:1, same separators		
+1108	sent_001255	37	37	0	1:1, same separators		
+1109	sent_001256	44	44	0	1:1, same separators		
+1110	sent_001257	42	42	0	1:1, same separators		
+1111	sent_001258	41	41	0	1:1, same separators		
+1112	sent_001259	42	42	0	1:1, same separators	4	
+1113	sent_001260	57	57	1	1:1, same separators		
+1114	sent_001261	44	44	0	1:1, same separators		
+1115	sent_001262	49	49	0	1:1, same separators		
+1116	sent_001263	34	34	0	1:1, same separators		
+1117	sent_001264	34	34	0	1:1, same separators		
+1118	sent_001265	43	43	1	1:1, same separators		
+1119	sent_001266	47	47	0	1:1, same separators		
+1120	sent_001267	41	41	0	1:1, same separators		
+1121	sent_001268	38	38	1	1:1, same separators		
+1122	sent_001269	39	39	0	1:1, same separators	4	
+1123	sent_001270	42	42	0	1:1, same separators		
+1124	sent_001271	37	37	0	1:1, same separators	4	
+1125	sent_001272	47	47	2	1:1, same separators		
+1126	sent_001273	44	44	0	1:1, same separators		
+1127	sent_001274	37	37	2	1:1, same separators		
+1128	sent_001275	44	44	0	1:1, same separators		
+1129	sent_001276	52	52	1	1:1, same separators		
+1130	sent_001277	52	52	2	1:1, same separators		
+1131	sent_001278	31	31	3	1:1, same separators		
+1132	sent_001279	49	49	1	1:1, same separators		
+1133	sent_001281	35	35	4	1:1, same separators		
+1134	sent_001282	44	44	1	1:1, same separators		
+1135	sent_001283	40	40	0	1:1, same separators	9,25	
+1136	sent_001284	47	47	0	1:1, same separators		
+1137	sent_001285	39	39	0	1:1, same separators		
+1138	sent_001287	47	47	0	1:1, same separators		Source joins, including әммаүтә and гадилегебелән, retained.
+1139	sent_001288	37	37	0	1:1, same separators		
+1140	sent_001289	34	34	1	1:1, same separators		
+1141	sent_001290	36	36	6	1:1, same separators		
+1142	sent_001291	48	48	2	1:1, same separators		
+1143	sent_001292	36	36	1	1:1, same separators		
+1144	sent_001293	48	48	6	1:1, same separators		
+1145	sent_001294	39	39	3	1:1, same separators		
+1146	sent_001295	54	54	1	1:1, same separators		
+1147	sent_001296	36	36	0	1:1, same separators		
+1148	sent_001297	45	45	0	1:1, same separators		
+1149	sent_001298	43	43	2	1:1, same separators		
+1150	sent_001299	41	41	0	1:1, same separators	23	
+1151	sent_001300	48	48	2	1:1, same separators		
+1152	sent_001301	45	45	2	1:1, same separators		
+1153	sent_001302	46	46	0	1:1, same separators		
+1154	sent_001303	43	43	0	1:1, same separators		
+1155	sent_001304	36	36	2	1:1, same separators		
+1156	sent_001305	49	49	1	1:1, same separators		
+1157	sent_001307	47	47	3	1:1, same separators		Printed line division са-лынд(ырып) retains the stem across its hyphen.
+1158	sent_001309	50	50	1	1:1, same separators		
+1159	sent_001310	29	29	0	1:1, same separators		OCR fragments ни and көмолекуляр separated by punctuation and a line break in both strings.
+1160	sent_001311	38	38	0	1:1, same separators		
+1161	sent_001312	34	34	0	1:1, same separators		
+1162	sent_001313	50	50	0	1:1, same separators		
+1163	sent_001314	33	33	2	1:1, same separators		
+1164	sent_001315	44	44	2	1:1, same separators		
+1165	sent_001316	51	51	1	1:1, same separators		
+1166	sent_001317	46	46	0	1:1, same separators		
+1167	sent_001318	36	36	0	1:1, same separators		
+1168	sent_001319	53	53	1	1:1, same separators		
+1169	sent_001320	51	51	2	1:1, same separators		
+1170	sent_001321	30	30	0	1:1, same separators		
+1171	sent_001322	45	45	0	1:1, same separators		
+1172	sent_001323	41	41	1	1:1, same separators		
+1173	sent_001324	42	42	0	1:1, same separators		
+1174	sent_001325	37	37	4	1:1, same separators		
+1175	sent_001326	38	38	1	1:1, same separators		
+1176	sent_001327	41	41	2	1:1, same separators		
+1177	sent_001328	44	44	1	1:1, same separators		
+1178	sent_001329	33	33	0	1:1, same separators		
+1179	sent_001330	47	47	0	1:1, same separators		
+1180	sent_001331	30	30	0	1:1, same separators		
+1181	sent_001332	44	44	2	1:1, same separators		
+1182	sent_001333	48	48	1	1:1, same separators		
+1183	sent_001334	49	49	3	1:1, same separators	1	
+1184	sent_001336	51	51	0	1:1, same separators		
+1185	sent_001337	58	58	1	1:1, same separators	43,50	
+1186	sent_001338	45	45	0	1:1, same separators		
+1187	sent_001339	45	45	1	1:1, same separators		
+1188	sent_001340	54	54	1	1:1, same separators		
+1189	sent_001341	56	56	0	1:1, same separators		
+1190	sent_001342	44	44	0	1:1, same separators		
+1191	sent_001343	36	36	0	1:1, same separators		
+1192	sent_001344	47	47	0	1:1, same separators		
+1193	sent_001345	40	40	0	1:1, same separators		
+1194	sent_001346	45	45	0	1:1, same separators		
+1195	sent_001347	43	43	1	1:1, same separators		
+1196	sent_001348	41	41	0	1:1, same separators		
+1197	sent_001349	37	37	0	1:1, same separators		
+1198	sent_001350	45	45	2	1:1, same separators		
+1199	sent_001351	35	35	2	1:1, same separators		Ежова names the Dinamo libero. Ежо́ва supports Yejova (https://ru.wikipedia.org/wiki/Ежова,_Елена_Игоревна).
+1200	sent_001352	40	40	1	1:1, same separators		
+1201	sent_001353	39	39	3	1:1, same separators		
+1202	sent_001354	40	40	4	1:1, same separators		
+1203	sent_001355	51	51	0	1:1, same separators	18,22	
+1204	sent_001356	35	35	0	1:1, same separators		
+1205	sent_001357	46	46	0	1:1, same separators		
+1206	sent_001358	39	39	0	1:1, same separators		
+1207	sent_001359	31	31	0	1:1, same separators		
+1208	sent_001360	37	37	3	1:1, same separators		
+1209	sent_001361	52	52	5	1:1, same separators		
+1210	sent_001362	36	36	2	1:1, same separators		
+1211	sent_001363	43	43	1	1:1, same separators		
+1212	sent_001364	49	49	0	1:1, same separators		
+1213	sent_001365	53	53	0	1:1, same separators		
+1214	sent_001366	40	40	0	1:1, same separators		
+1215	sent_001367	45	45	0	1:1, same separators		
+1216	sent_001369	44	44	0	1:1, same separators		
+1217	sent_001370	40	40	4	1:1, same separators		
+1218	sent_001372	35	35	0	1:1, same separators		
+1219	sent_001373	47	47	1	1:1, same separators		
+1220	sent_001374	42	42	1	1:1, same separators		
+1221	sent_001375	46	46	0	1:1, same separators		
+1222	sent_001376	43	43	4	1:1, same separators		
+1223	sent_001377	43	43	0	1:1, same separators		
+1224	sent_001378	47	47	0	1:1, same separators		
+1225	sent_001379	43	43	1	1:1, same separators		
+1226	sent_001380	36	36	3	1:1, same separators		
+1227	sent_001381	45	45	0	1:1, same separators		
+1228	sent_001382	35	35	0	1:1, same separators		
+1229	sent_001383	45	45	1	1:1, same separators		
+1230	sent_001384	51	51	2	1:1, same separators		
+1231	sent_001385	27	27	0	1:1, same separators		
+1232	sent_001386	43	43	0	1:1, same separators		
+1233	sent_001387	43	43	2	1:1, same separators		
+1234	sent_001388	47	47	0	1:1, same separators		
+1235	sent_001389	31	31	4	1:1, same separators		
+1236	sent_001390	43	43	1	1:1, same separators		
+1237	sent_001391	52	52	0	1:1, same separators		
+1238	sent_001392	37	37	2	1:1, same separators		
+1239	sent_001393	46	46	1	1:1, same separators		
+1240	sent_001395	45	45	1	1:1, same separators		
+1241	sent_001396	40	40	0	1:1, same separators		
+1242	sent_001397	43	43	3	1:1, same separators		шаxта- / лары and хаки- / мият preserve the source spacing and continue the same words.
+1243	sent_001399	50	50	1	1:1, same separators	44	
+1244	sent_001400	37	37	0	1:1, same separators		
+1245	sent_001401	55	55	0	1:1, same separators		
+1246	sent_001402	46	46	1	1:1, same separators		
+1247	sent_001403	29	29	0	1:1, same separators		
+1248	sent_001404	33	33	1	1:1, same separators		коллек-ция retains its printed break and s after the preceding consonant.
+1249	sent_001405	50	50	0	1:1, same separators		
+1250	sent_001406	40	40	0	1:1, same separators		
+1251	sent_001407	36	36	1	1:1, same separators		
+1252	sent_001408	48	48	0	1:1, same separators		
+1253	sent_001409	55	55	1	1:1, same separators		Arabic examples, catalogue reference and written historic letters retained. Each Arabic token matches exactly.
+1254	sent_001410	45	45	0	1:1, same separators		
+1255	sent_001411	55	55	1	1:1, same separators		
+1256	sent_001412	42	42	1	1:1, same separators		
+1257	sent_001413	57	57	0	1:1, same separators		
+1258	sent_001414	32	32	1	1:1, same separators		
+1259	sent_001416	41	41	0	1:1, same separators		
+1260	sent_001417	27	27	0	1:1, same separators		
+1261	sent_001418	39	39	1	1:1, same separators		
+1262	sent_001419	41	41	0	1:1, same separators		
+1263	sent_001421	49	49	0	1:1, same separators		
+1264	sent_001422	36	36	3	1:1, same separators	1	
+1265	sent_001423	46	46	0	1:1, same separators		
+1266	sent_001424	55	55	0	1:1, same separators		
+1267	sent_001425	43	43	1	1:1, same separators		
+1268	sent_001426	33	33	7	1:1, same separators		
+1269	sent_001427	43	43	2	1:1, same separators		
+1270	sent_001428	39	39	1	1:1, same separators		
+1271	sent_001429	51	51	0	1:1, same separators		
+1272	sent_001430	48	48	5	1:1, same separators		
+1273	sent_001431	50	50	5	1:1, same separators		Во-рошилов, Коз-лов, Фур-цева, пре-зидиумда and каршы-лыйлар retain their printing breaks.
+1274	sent_001432	58	58	1	1:1, same separators		
+1275	sent_001433	36	36	2	1:1, same separators		
+1276	sent_001434	48	48	1	1:1, same separators		
+1277	sent_001435	50	50	0	1:1, same separators		
+1278	sent_001436	43	43	1	1:1, same separators	17	
+1279	sent_001437	52	52	0	1:1, same separators		
+1280	sent_001438	49	49	1	1:1, same separators		
+1281	sent_001439	39	39	0	1:1, same separators		интеллектуальэшчәнлекне is one printed word with two lexical components, both present.
+1282	sent_001440	31	31	0	1:1, same separators		
+1283	sent_001442	43	43	0	1:1, same separators		
+1284	sent_001443	44	44	1	1:1, same separators	14	
+1285	sent_001444	44	44	2	1:1, same separators		
+1286	sent_001445	50	50	0	1:1, same separators		
+1287	sent_001446	41	41	0	1:1, same separators		
+1288	sent_001447	39	39	0	1:1, same separators		
+1289	sent_001448	49	49	1	1:1, same separators	4,20	
+1290	sent_001449	32	32	1	1:1, same separators		
+1291	sent_001450	42	42	0	1:1, same separators		
+1292	sent_001451	34	34	3	1:1, same separators		
+1293	sent_001452	36	36	0	1:1, same separators		
+1294	sent_001453	39	39	0	1:1, same separators		
+1295	sent_001454	29	29	0	1:1, same separators		
+1296	sent_001455	27	27	0	1:1, same separators		
+1297	sent_001456	41	41	2	1:1, same separators		
+1298	sent_001457	48	48	0	1:1, same separators		
+1299	sent_001458	46	46	2	1:1, same separators		
+1300	sent_001459	44	44	0	1:1, same separators		
+1301	sent_001460	44	44	1	1:1, same separators	41	
+1302	sent_001461	40	40	0	1:1, same separators		
+1303	sent_001462	39	39	0	1:1, same separators		
+1304	sent_001463	57	57	2	1:1, same separators		
+1305	sent_001464	42	42	0	1:1, same separators		
+1306	sent_001465	51	51	0	1:1, same separators		
+1307	sent_001466	50	50	0	1:1, same separators		
+1308	sent_001467	34	34	1	1:1, same separators		
+1309	sent_001468	45	45	2	1:1, same separators		
+1310	sent_001469	42	42	1	1:1, same separators		
+1311	sent_001470	50	50	2	1:1, same separators		
+1312	sent_001471	50	50	0	1:1, same separators		
+1313	sent_001472	30	30	0	1:1, same separators		
+1314	sent_001473	42	42	0	1:1, same separators	11	
+1315	sent_001474	45	45	0	1:1, same separators	5,20,32	
+1316	sent_001475	50	50	0	1:1, same separators		
+1317	sent_001477	42	42	0	1:1, same separators	10	
+1318	sent_001478	36	36	0	1:1, same separators		
+1319	sent_001479	39	39	0	1:1, same separators		
+1320	sent_001480	39	39	2	1:1, same separators		
+1321	sent_001481	30	30	1	1:1, same separators		
+1322	sent_001482	31	31	0	1:1, same separators		
+1323	sent_001483	41	41	2	1:1, same separators		
+1324	sent_001484	45	45	0	1:1, same separators		
+1325	sent_001485	38	38	2	1:1, same separators		
+1326	sent_001486	37	37	3	1:1, same separators		
+1327	sent_001487	51	51	0	1:1, same separators		
+1328	sent_001488	57	57	1	1:1, same separators		
+1329	sent_001489	29	29	0	1:1, same separators		
+1330	sent_001490	34	34	3	1:1 lexical, soft_hyphens.tsv lists discretionary breaks		All discretionary breaks removed in the target are enumerated in soft_hyphens.tsv. The visible break within публицистик remains.
+1331	sent_001491	42	42	0	1:1, same separators		
+1332	sent_001492	39	39	0	1:1, same separators		
+1333	sent_001493	41	41	1	1:1, same separators		
+1334	sent_001494	40	40	1	1:1, same separators		
+1335	sent_001495	31	31	2	1:1, same separators		
+1336	sent_001496	36	36	2	1:1, same separators		
+1337	sent_001497	35	35	0	1:1, same separators		
+1338	sent_001498	30	30	1	1:1, same separators		
+1339	sent_001499	36	36	0	1:1, same separators		
+1340	sent_001500	50	50	1	1:1, same separators		
+1341	sent_001501	44	44	0	1:1, same separators	26	
+1342	sent_001502	46	46	1	1:1, same separators		
+1343	sent_001503	45	45	0	1:1, same separators	27	
+1344	sent_001504	38	38	0	1:1, same separators		
+1345	sent_001505	44	44	0	1:1, same separators		
+1346	sent_001507	52	52	2	1:1, same separators		Source space inside йиб әргән and punctuation inside ха-тыңызны and эшләмә-гәнлектән reproduced.
+1347	sent_001508	50	50	1	1:1, same separators		
+1348	sent_001509	40	40	0	1:1, same separators	24	
+1349	sent_001510	46	46	3	1:1, same separators		
+1350	sent_001511	41	41	0	1:1, same separators		
+1351	sent_001512	59	59	1	1:1, same separators		
+1352	sent_001513	51	51	2	1:1, same separators		
+1353	sent_001514	42	42	0	1:1, same separators		
+1354	sent_001515	46	46	0	1:1, same separators		
+1355	sent_001516	43	43	0	1:1, same separators		
+1356	sent_001517	42	42	1	1:1, same separators		
+1357	sent_001518	46	46	1	1:1, same separators		
+1358	sent_001519	42	42	1	1:1, same separators		Сою-зы is a single printed hyphenated word; Союзы later in the same row confirms the component readings.
+1359	sent_001520	50	50	1	1:1, same separators		
+1360	sent_001521	41	41	1	1:1, same separators		
+1361	sent_001522	38	38	6	1:1, same separators		
+1362	sent_001523	46	46	1	1:1, same separators		
+1363	sent_001524	42	42	0	1:1, same separators		
+1364	sent_001525	52	52	0	1:1, same separators		
+1365	sent_001526	40	40	2	1:1, same separators		
+1366	sent_001527	59	59	2	1:1, same separators		
+1367	sent_001528	29	29	0	1:1, same separators		
+1368	sent_001529	52	52	0	1:1, same separators		
+1369	sent_001530	37	37	0	1:1, same separators		
+1370	sent_001531	44	44	0	1:1, same separators		
+1371	sent_001532	59	59	0	1:1, same separators		
+1372	sent_001533	46	46	1	1:1, same separators	29	
+1373	sent_001534	44	44	0	1:1, same separators		
+1374	sent_001535	43	43	1	1:1, same separators		
+1375	sent_001536	46	46	2	1:1, same separators		
+1376	sent_001537	48	48	0	1:1, same separators		
+1377	sent_001539	40	40	0	1:1, same separators		
+1378	sent_001540	45	45	0	1:1, same separators		
+1379	sent_001541	50	50	0	1:1, same separators		
+1380	sent_001542	54	54	2	1:1, same separators		The speech examples and the brackets distinguish written ж, й and җ; printed хва-лын and йеме-релү retained.
+1381	sent_001544	36	36	5	1:1, same separators		
+1382	sent_001545	49	49	0	1:1, same separators		
+1383	sent_001546	33	33	0	1:1, same separators		
+1384	sent_001547	42	42	0	1:1, same separators		
+1385	sent_001548	31	31	0	1:1, same separators		
+1386	sent_001549	39	39	1	1:1, same separators		үсте реп is split at a space on both sides; read together as үстереп.
+1387	sent_001550	44	44	0	1:1, same separators		
+1388	sent_001551	46	46	0	1:1, same separators		
+1389	sent_001552	41	41	0	1:1, same separators		
+1390	sent_001553	45	45	0	1:1, same separators	1	
+1391	sent_001554	45	45	0	1:1, same separators		
+1392	sent_001555	21	21	1	1:1, same separators		
+1393	sent_001556	43	43	1	1:1, same separators		
+1394	sent_001557	36	36	2	1:1, same separators		
+1395	sent_001558	47	47	2	1:1, same separators		
+1396	sent_001559	34	34	3	1:1, same separators	13,29,34	
+1397	sent_001560	28	28	3	1:1, same separators		
+1398	sent_001561	42	42	1	1:1, same separators		The last single-letter б is the end of the source excerpt and has a matching b.
+1399	sent_001562	44	44	6	1:1, same separators		
+1400	sent_001563	45	45	1	1:1, same separators		
+1401	sent_001564	45	45	0	1:1, same separators		
+1402	sent_001565	51	51	0	1:1, same separators		
+1403	sent_001566	34	34	0	1:1, same separators		
+1404	sent_001567	42	42	2	1:1, same separators		
+1405	sent_001568	32	32	0	1:1, same separators		
+1406	sent_001569	42	42	0	1:1, same separators		
+1407	sent_001570	44	44	0	1:1, same separators		
+1408	sent_001571	41	41	1	1:1, same separators		
+1409	sent_001572	45	45	0	1:1, same separators		
+1410	sent_001573	41	41	1	1:1, same separators		
+1411	sent_001574	30	30	0	1:1, same separators		
+1412	sent_001575	34	34	0	1:1, same separators		
+1413	sent_001576	47	47	0	1:1, same separators		
+1414	sent_001577	51	51	1	1:1, same separators		
+1415	sent_001578	35	35	1	1:1, same separators		
+1416	sent_001579	48	48	2	1:1, same separators		
+1417	sent_001580	47	47	0	1:1, same separators		
+1418	sent_001581	27	27	1	1:1, same separators		
+1419	sent_001582	35	35	0	1:1, same separators		
+1420	sent_001583	50	50	5	1:1, same separators		
+1421	sent_001584	39	39	2	1:1, same separators		
+1422	sent_001585	43	43	0	1:1, same separators	8	
+1423	sent_001586	34	34	0	1:1, same separators		
+1424	sent_001588	40	40	2	1:1, same separators		
+1425	sent_001589	45	45	0	1:1, same separators		
+1426	sent_001590	46	46	0	1:1, same separators		
+1427	sent_001591	44	44	0	1:1, same separators		All three consecutive/nearby счетта and one счеттагы correspond to occurrences in the source.
+1428	sent_001593	53	53	0	1:1, same separators		
+1429	sent_001594	36	36	0	1:1, same separators		
+1430	sent_001595	46	46	0	1:1, same separators		
+1431	sent_001596	45	45	0	1:1, same separators		
+1432	sent_001597	48	48	0	1:1, same separators	28	
+1433	sent_001598	48	48	1	1:1, same separators		
+1434	sent_001599	38	38	0	1:1, same separators		
+1435	sent_001600	48	48	1	1:1, same separators		
+1436	sent_001601	33	33	0	1:1, same separators		
+1437	sent_001602	39	39	1	1:1, same separators		
+1438	sent_001603	35	35	0	1:1, same separators		
+1439	sent_001604	40	40	0	1:1, same separators		
+1440	sent_001605	58	58	0	1:1, same separators		
+1441	sent_001606	22	22	0	1:1, same separators	12	
+1442	sent_001607	46	46	1	1:1, same separators		
+1443	sent_001609	42	42	4	1:1, same separators		
+1444	sent_001610	24	24	4	1:1, same separators		
+1445	sent_001611	45	45	0	1:1 lexical, soft_hyphens.tsv lists discretionary breaks		Дефо and ның and Конан- and Дойльның are separate tokens in both strings. Discretionary break joins are in soft_hyphens.tsv.
+1446	sent_001612	49	49	0	1:1, same separators		
+1447	sent_001613	42	42	0	1:1, same separators		
+1448	sent_001614	42	42	0	1:1, same separators		
+1449	sent_001616	48	48	1	1:1, same separators		
+1450	sent_001617	46	46	0	1:1, same separators		
+1451	sent_001618	29	29	1	1:1, same separators	2	
+1452	sent_001619	50	50	0	1:1, same separators		
+1453	sent_001620	27	27	0	1:1, same separators		
+1454	sent_001621	39	39	2	1:1, same separators		
+1455	sent_001622	47	47	2	1:1, same separators		
+1456	sent_001623	44	44	1	1:1, same separators		
+1457	sent_001624	44	44	1	1:1, same separators		
+1458	sent_001625	48	48	0	1:1, same separators		
+1459	sent_001626	42	42	0	1:1, same separators		
+1460	sent_001627	38	38	0	1:1, same separators		
+1461	sent_001628	47	47	0	1:1, same separators		
+1462	sent_001629	38	38	0	1:1, same separators		
+1463	sent_001631	44	44	1	1:1, same separators		The repeated Зур Күккүз payment appears twice in each string.
+1464	sent_001632	47	47	1	1:1, same separators		
+1465	sent_001633	35	35	0	1:1, same separators		
+1466	sent_001634	49	49	0	1:1, same separators		
+1467	sent_001636	31	31	1	1:1, same separators		
+1468	sent_001637	45	45	3	1:1, same separators		
+1469	sent_001638	35	35	0	1:1, same separators		
+1470	sent_001639	47	47	1	1:1, same separators		
+1471	sent_001640	44	44	0	1:1, same separators		
+1472	sent_001641	34	34	0	1:1, same separators		
+1473	sent_001642	42	42	0	1:1, same separators		
+1474	sent_001643	50	50	0	1:1, same separators		
+1475	sent_001645	35	35	0	1:1, same separators		
+1476	sent_001646	38	38	0	1:1, same separators		
+1477	sent_001647	46	46	1	1:1, same separators		
+1478	sent_001649	46	46	1	1:1, same separators		
+1479	sent_001651	44	44	0	1:1, same separators		
+1480	sent_001652	47	47	0	1:1, same separators		
+1481	sent_001653	51	51	1	1:1, same separators		
+1482	sent_001654	45	45	1	1:1, same separators		
+1483	sent_001655	42	42	0	1:1, same separators		
+1484	sent_001656	51	51	2	1:1, same separators		
+1485	sent_001657	62	62	0	1:1, same separators		
+1486	sent_001658	42	42	0	1:1, same separators		
+1487	sent_001659	32	32	0	1:1, same separators		күзаводы is a fused factory designation in the source; its letters are represented in küzavodı.
+1488	sent_001660	34	34	0	1:1, same separators		
+1489	sent_001661	38	38	1	1:1, same separators		
+1490	sent_001662	44	44	4	1:1, same separators		
+1491	sent_001663	54	54	0	1:1, same separators		
+1492	sent_001664	43	43	2	1:1, same separators		
+1493	sent_001665	41	41	2	1:1, same separators		
+1494	sent_001666	46	46	3	1:1, same separators		
+1495	sent_001667	47	47	0	1:1, same separators		
+1496	sent_001668	45	45	0	1:1, same separators		
+1497	sent_001669	50	50	0	1:1, same separators		
+1498	sent_001670	36	36	1	1:1, same separators		
+1499	sent_001671	41	41	0	1:1, same separators	13,32	
+1500	sent_001672	45	45	1	1:1, same separators	1	
+1501	sent_001673	23	23	2	1:1, same separators		
+1502	sent_001675	41	41	0	1:1, same separators		
+1503	sent_001676	36	36	1	1:1, same separators		
+1504	sent_001677	44	44	0	1:1, same separators		Поселения буенча is the card’s explicit mixed-context example.
+1505	sent_001678	19	19	1	1:1, same separators		
+1506	sent_001679	31	31	0	1:1, same separators		
+1507	sent_001680	54	54	1	1:1, same separators		
+1508	sent_001681	57	57	3	1:1, same separators		
+1509	sent_001682	44	44	3	1:1, same separators		
+1510	sent_001683	52	52	6	1:1, same separators		
+1511	sent_001684	10	10	0	1:1, same separators		
+1512	sent_001685	43	43	0	1:1, same separators		
+1513	sent_001686	44	44	0	1:1, same separators		
+1514	sent_001687	38	38	0	1:1, same separators		
+1515	sent_001688	40	40	0	1:1, same separators		Ял пурнӑҫӗ matches the card’s decision for this Chuvash newspaper title.
+1516	sent_001689	42	42	0	1:1, same separators		
+1517	sent_001690	42	42	4	1:1, same separators		
+1518	sent_001691	29	29	1	1:1, same separators		Алена names a young woman without evidence that she is called Алёна. Alena follows the card’s decision for unverified bearers. Сули-ковичның retains its printed break.
+1519	sent_001692	38	38	0	1:1, same separators		
+1520	sent_001694	33	33	2	1:1, same separators		
+1521	sent_001695	29	29	0	1:1, same separators		
+1522	sent_001696	35	35	0	1:1, same separators		
+1523	sent_001697	41	41	0	1:1, same separators		
+1524	sent_001698	52	52	2	1:1, same separators		The page number 7 interrupts чи- / геп. Both fragments and the numeral have counterparts.
+1525	sent_001699	36	36	0	1:1, same separators		
+1526	sent_001700	40	40	1	1:1, same separators		
+1527	sent_001701	52	52	0	1:1, same separators		
+1528	sent_001702	40	40	2	1:1, same separators		
+1529	sent_001703	44	44	2	1:1, same separators		
+1530	sent_001704	32	32	2	1:1, same separators		
+1531	sent_001705	44	44	0	1:1, same separators		
+1532	sent_001706	46	46	0	1:1, same separators		
+1533	sent_001707	47	47	0	1:1, same separators		
+1534	sent_001708	34	34	0	1:1, same separators		
+1535	sent_001709	41	41	0	1:1, same separators		
+1536	sent_001711	44	44	0	1:1, same separators		
+1537	sent_001712	35	35	0	1:1, same separators		
+1538	sent_001713	42	42	0	1:1, same separators		
+1539	sent_001714	30	30	1	1:1, same separators		
+1540	sent_001715	48	48	0	1:1, same separators		
+1541	sent_001716	38	38	0	1:1, same separators		
+1542	sent_001717	54	54	0	1:1, same separators		
+1543	sent_001718	52	52	0	1:1, same separators		
+1544	sent_001719	48	48	0	1:1, same separators		
+1545	sent_001720	37	37	0	1:1, same separators		
+1546	sent_001721	41	41	1	1:1, same separators		
+1547	sent_001722	37	37	0	1:1, same separators		
+1548	sent_001723	35	35	1	1:1, same separators		
+1549	sent_001724	37	37	1	1:1, same separators		
+1550	sent_001725	53	53	1	1:1, same separators		
+1551	sent_001726	49	49	0	1:1, same separators	43	
+1552	sent_001727	45	45	0	1:1, same separators		
+1553	sent_001728	34	34	1	1:1, same separators		
+1554	sent_001730	40	40	0	1:1, same separators		
+1555	sent_001731	44	44	0	1:1, same separators		
+1556	sent_001732	14	14	0	1:1, same separators		
+1557	sent_001733	50	50	0	1:1, same separators		
+1558	sent_001734	45	45	0	1:1, same separators		The excerpt ends inside униве; the target ends in the same position.
+1559	sent_001735	39	39	1	1:1, same separators		
+1560	sent_001736	53	53	1	1:1, same separators		
+1561	sent_001737	58	58	1	1:1, same separators		
+1562	sent_001738	46	46	1	1:1, same separators		
+1563	sent_001739	49	49	0	1:1, same separators		
+1564	sent_001740	33	33	0	1:1, same separators		
+1565	sent_001741	52	52	1	1:1, same separators		
+1566	sent_001742	37	37	0	1:1, same separators		
+1567	sent_001743	37	37	0	1:1, same separators		
+1568	sent_001744	51	51	1	1:1, same separators		
+1569	sent_001745	32	32	0	1:1, same separators		
+1570	sent_001746	48	48	0	1:1, same separators		
+1571	sent_001747	36	36	0	1:1, same separators		
+1572	sent_001748	54	54	2	1:1, same separators		
+1573	sent_001749	45	45	2	1:1, same separators		
+1574	sent_001750	43	43	0	1:1, same separators		
+1575	sent_001751	46	46	0	1:1, same separators		
+1576	sent_001752	48	48	1	1:1, same separators		LaTeX command names and Latin variable names retain their spelling.
+1577	sent_001753	42	42	0	1:1, same separators		Іурын, Нәҗипованәфиссүз are source joins, preserved in Latin.
+1578	sent_001754	37	37	0	1:1, same separators		
+1579	sent_001755	33	33	0	1:1, same separators		
+1580	sent_001756	51	51	0	1:1, same separators		
+1581	sent_001757	40	40	0	1:1, same separators		
+1582	sent_001758	32	32	0	1:1, same separators		
+1583	sent_001759	36	36	1	1:1, same separators		
+1584	sent_001760	46	46	0	1:1, same separators		
+1585	sent_001761	48	48	1	1:1, same separators		
+1586	sent_001762	42	42	1	1:1, same separators		
+1587	sent_001763	45	45	0	1:1, same separators		
+1588	sent_001765	57	57	0	1:1, same separators	46	
+1589	sent_001767	44	44	0	1:1, same separators		
+1590	sent_001768	47	47	0	1:1, same separators		
+1591	sent_001769	38	38	0	1:1, same separators		
+1592	sent_001770	47	47	9	1:1, same separators		Лу / мумба and ки / ләчәктә are space-split. тор / мышын is interrupted by a quote. Both printed Лумум-ба tokens retain their internal hyphen.
+1593	sent_001771	35	35	0	1:1, same separators		
+1594	sent_001772	47	47	0	1:1, same separators		
+1595	sent_001773	27	27	0	1:1, same separators		
+1596	sent_001774	47	47	0	1:1, same separators		
+1597	sent_001775	49	49	1	1:1, same separators	1	
+1598	sent_001776	39	39	0	1:1, same separators		
+1599	sent_001778	48	48	0	1:1, same separators		
+1600	sent_001780	31	31	0	1:1, same separators		
+1601	sent_001781	44	44	0	1:1, same separators		
+1602	sent_001782	32	32	1	1:1, same separators		
+1603	sent_001783	55	55	0	1:1, same separators		
+1604	sent_001784	36	36	2	1:1, same separators		
+1605	sent_001785	31	31	0	1:1, same separators		
+1606	sent_001786	33	33	1	1:1, same separators		
+1607	sent_001787	54	54	0	1:1, same separators		
+1608	sent_001788	27	27	1	1:1, same separators		
+1609	sent_001789	45	45	0	1:1, same separators		
+1610	sent_001791	40	40	0	1:1, same separators		эшле мәүче is split by a space on both sides.
+1611	sent_001792	49	49	3	1:1, same separators		
+1612	sent_001793	60	60	2	1:1, same separators		
+1613	sent_001795	39	39	0	1:1, same separators		
+1614	sent_001796	47	47	0	1:1, same separators		
+1615	sent_001798	46	46	1	1:1, same separators		
+1616	sent_001799	36	36	0	1:1, same separators		
+1617	sent_001800	39	39	0	1:1, same separators		
+1618	sent_001801	46	46	2	1:1, same separators		
+1619	sent_001802	53	53	0	1:1, same separators		
+1620	sent_001803	35	35	0	1:1, same separators		Joined мәгарифхезмәткәрләренеңһөнәри and үсешенеңчелтәр retain the same lexical components.
+1621	sent_001804	47	47	2	1:1, same separators		
+1622	sent_001805	33	33	1	1:1, same separators		
+1623	sent_001806	49	49	0	1:1, same separators		
+1624	sent_001807	43	43	2	1:1, same separators		
+1625	sent_001808	42	42	0	1:1, same separators		
+1626	sent_001809	46	46	0	1:1, same separators		
+1627	sent_001810	32	32	0	1:1, same separators		
+1628	sent_001811	38	38	0	1:1, same separators		
+1629	sent_001812	40	40	1	1:1, same separators		
+1630	sent_001813	38	38	0	1:1, same separators		
+1631	sent_001814	42	42	0	1:1, same separators		
+1632	sent_001815	47	47	0	1:1, same separators		
+1633	sent_001816	43	43	2	1:1, same separators		
+1634	sent_001817	41	41	1	1:1, same separators		
+1635	sent_001818	34	34	2	1:1, same separators		
+1636	sent_001819	46	46	1	1:1, same separators		
+1637	sent_001820	37	37	0	1:1, same separators		
+1638	sent_001821	24	24	1	1:1, same separators		
+1639	sent_001822	14	14	0	1:1, same separators		
+1640	sent_001824	36	36	1	1:1, same separators		
+1641	sent_001825	49	49	1	1:1, same separators		
+1642	sent_001826	51	51	1	1:1, same separators		
+1643	sent_001827	42	42	0	1:1, same separators		
+1644	sent_001828	47	47	1	1:1, same separators		
+1645	sent_001830	35	35	0	1:1, same separators		күзәнәк / ләр is split by a newline in both strings.
+1646	sent_001831	43	43	0	1:1, same separators		
+1647	sent_001832	52	52	0	1:1, same separators		
+1648	sent_001833	45	45	0	1:1, same separators		
+1649	sent_001834	36	36	0	1:1, same separators		
+1650	sent_001835	54	54	1	1:1, same separators		
+1651	sent_001836	37	37	0	1:1, same separators	26	
+1652	sent_001837	43	43	9	1:1, same separators		
+1653	sent_001838	43	43	0	1:1, same separators		
+1654	sent_001839	37	37	1	1:1, same separators		
+1655	sent_001840	41	41	0	1:1, same separators	35	
+1656	sent_001841	48	48	1	1:1, same separators		КәлиләвәДимнә joins title, conjunction and name; Газәл / и splits the name. Both match the Cyrillic boundaries.
+1657	sent_001842	44	44	0	1:1, same separators		
+1658	sent_001843	36	36	1	1:1, same separators		
+1659	sent_001844	42	42	1	1:1, same separators		
+1660	sent_001845	52	52	0	1:1, same separators		
+1661	sent_001846	48	48	0	1:1, same separators		
+1662	sent_001847	58	58	0	1:1, same separators		
+1663	sent_001848	40	40	0	1:1, same separators		
+1664	sent_001849	38	38	2	1:1, same separators		
+1665	sent_001850	42	42	0	1:1, same separators		
+1666	sent_001851	41	41	8	1:1, same separators		
+1667	sent_001852	46	46	0	1:1, same separators		
+1668	sent_001853	43	43	1	1:1, same separators		
+1669	sent_001854	44	44	0	1:1, same separators		
+1670	sent_001855	32	32	0	1:1, same separators		
+1671	sent_001856	57	57	0	1:1, same separators		
+1672	sent_001857	44	44	0	1:1, same separators		
+1673	sent_001858	39	39	0	1:1, same separators		
+1674	sent_001859	48	48	0	1:1, same separators		
+1675	sent_001860	39	39	0	1:1, same separators		
+1676	sent_001861	39	39	0	1:1, same separators	1,24,39	
+1677	sent_001862	35	35	0	1:1, same separators		
+1678	sent_001863	34	34	2	1:1, same separators		
+1679	sent_001864	40	40	1	1:1, same separators		
+1680	sent_001865	52	52	0	1:1, same separators		те- атрлары, кысаларын- да, Та- тар and би- насында retain source whitespace. музыкаль- драма has a compound boundary.
+1681	sent_001867	44	44	0	1:1, same separators		
+1682	sent_001868	27	27	1	1:1, same separators		
+1683	sent_001869	52	52	0	1:1, same separators		
+1684	sent_001870	40	40	1	1:1, same separators		
+1685	sent_001871	36	36	2	1:1, same separators		
+1686	sent_001872	42	42	0	1:1, same separators		Нәкъ → Näq in the emphatic phrase Нәкъ менә биредә.
+1687	sent_001873	40	40	0	1:1, same separators		
+1688	sent_001874	46	46	3	1:1, same separators		
+1689	sent_001875	42	42	1	1:1, same separators		
+1690	sent_001877	53	53	1	1:1, same separators		
+1691	sent_001878	39	39	0	1:1, same separators		
+1692	sent_001879	45	45	0	1:1, same separators		
+1693	sent_001880	27	27	0	1:1, same separators		
+1694	sent_001883	39	39	2	1:1, same separators		якла- шырга retains the source break; suffix read with its verb.
+1695	sent_001884	36	36	1	1:1, same separators		
+1696	sent_001885	49	49	0	1:1, same separators		
+1697	sent_001886	36	36	0	1:1, same separators		
+1698	sent_001887	39	39	1	1:1, same separators		
+1699	sent_001888	51	51	0	1:1, same separators		
+1700	sent_001889	48	48	5	1:1, same separators		
+1701	sent_001890	55	55	0	1:1, same separators		
+1702	sent_001891	34	34	2	1:1, same separators		
+1703	sent_001892	44	44	0	1:1, same separators		
+1704	sent_001893	24	24	0	1:1, same separators		
+1705	sent_001894	46	46	0	1:1, same separators		
+1706	sent_001895	40	40	0	1:1, same separators		
+1707	sent_001896	26	26	1	1:1, same separators		
+1708	sent_001897	38	38	0	1:1, same separators		
+1709	sent_001899	38	38	2	1:1, same separators		Болгария names the modern state represented by its delegation; contrast the historical title at 1301.
+1710	sent_001900	41	41	0	1:1, same separators		
+1711	sent_001901	37	37	1	1:1, same separators		
+1712	sent_001902	38	38	0	1:1, same separators		
+1713	sent_001903	56	56	0	1:1, same separators		
+1714	sent_001904	27	27	0	1:1, same separators		
+1715	sent_001905	39	39	1	1:1, same separators		
+1716	sent_001906	43	43	0	1:1, same separators		
+1717	sent_001907	52	52	2	1:1, same separators		
+1718	sent_001909	37	37	0	1:1, same separators		
+1719	sent_001910	44	44	1	1:1, same separators		
+1720	sent_001911	52	52	0	1:1, same separators		
+1721	sent_001912	41	41	1	1:1, same separators		
+1722	sent_001913	45	45	1	1:1, same separators		
+1723	sent_001914	33	33	2	1:1, same separators		
+1724	sent_001916	51	51	0	1:1, same separators		
+1725	sent_001917	43	43	0	1:1, same separators		
+1726	sent_001918	51	51	2	1:1, same separators		
+1727	sent_001919	38	38	0	1:1, same separators		
+1728	sent_001920	35	35	4	1:1, same separators		
+1729	sent_001921	37	37	0	1:1, same separators		
+1730	sent_001922	46	46	0	1:1, same separators		
+1731	sent_001923	38	38	0	1:1, same separators		
+1732	sent_001924	46	46	0	1:1, same separators		
+1733	sent_001925	41	41	9	1:1, same separators		
+1734	sent_001926	41	41	0	1:1, same separators		
+1735	sent_001927	42	42	0	1:1, same separators		
+1736	sent_001928	36	36	0	1:1, same separators		
+1737	sent_001929	44	44	2	1:1, same separators		
+1738	sent_001930	38	38	0	1:1, same separators		
+1739	sent_001931	44	44	2	1:1, same separators		
+1740	sent_001932	47	47	3	1:1, same separators	15	
+1741	sent_001933	44	44	0	1:1, same separators		
+1742	sent_001934	42	42	0	1:1, same separators		The full street name spells out Ğabdraxman Äpsälämov twice; confirms Ğ for the novelist’s initial at 1353.
+1743	sent_001935	39	39	2	1:1, same separators		
+1744	sent_001936	44	44	1	1:1, same separators		
+1745	sent_001937	38	38	3	1:1, same separators		
+1746	sent_001938	47	47	1	1:1, same separators		
+1747	sent_001939	42	42	0	1:1, same separators		
+1748	sent_001940	43	43	0	1:1, same separators		
+1749	sent_001941	44	44	1	1:1, same separators		
+1750	sent_001942	41	41	1	1:1, same separators		
+1751	sent_001943	38	38	0	1:1, same separators		
+1752	sent_001944	47	47	0	1:1, same separators		
+1753	sent_001945	51	51	1	1:1, same separators		
+1754	sent_001946	47	47	0	1:1, same separators		
+1755	sent_001947	45	45	1	1:1, same separators		
+1756	sent_001948	39	39	0	1:1, same separators	36	
+1757	sent_001949	33	33	0	1:1, same separators		
+1758	sent_001950	39	39	3	1:1, same separators		
+1759	sent_001951	43	43	0	1:1, same separators		
+1760	sent_001952	48	48	1	1:1, same separators		
+1761	sent_001954	41	41	0	1:1, same separators		
+1762	sent_001955	35	35	0	1:1, same separators		
+1763	sent_001956	37	37	0	1:1, same separators		
+1764	sent_001957	39	39	1	1:1, same separators		
+1765	sent_001958	44	44	2	1:1, same separators		
+1766	sent_001959	36	36	1	1:1, same separators		
+1767	sent_001961	41	41	1	1:1, same separators		
+1768	sent_001962	44	44	0	1:1, same separators		
+1769	sent_001963	30	30	0	1:1, same separators		
+1770	sent_001964	43	43	0	1:1, same separators		
+1771	sent_001965	54	54	0	1:1, same separators	53	
+1772	sent_001966	39	39	0	1:1, same separators		
+1773	sent_001967	46	46	0	1:1, same separators	44	
+1774	sent_001968	49	49	0	1:1, same separators		
+1775	sent_001969	30	30	0	1:1, same separators		
+1776	sent_001970	26	26	0	1:1, same separators		
+1777	sent_001971	28	28	0	1:1, same separators		
+1778	sent_001972	42	42	0	1:1, same separators		
+1779	sent_001973	49	49	0	1:1, same separators		
+1780	sent_001974	43	43	0	1:1, same separators		
+1781	sent_001975	29	29	0	1:1, same separators		
+1782	sent_001976	43	43	0	1:1, same separators		
+1783	sent_001977	43	43	0	1:1, same separators		
+1784	sent_001978	43	43	0	1:1, same separators		
+1785	sent_001979	41	41	1	1:1, same separators	35	
+1786	sent_001980	38	38	0	1:1, same separators		
+1787	sent_001981	51	51	2	1:1, same separators		
+1788	sent_001982	40	40	0	1:1, same separators		
+1789	sent_001983	46	46	6	1:1, same separators		
+1790	sent_001984	47	47	0	1:1, same separators		
+1791	sent_001985	46	46	1	1:1, same separators		
+1792	sent_001986	43	43	1	1:1, same separators		
+1793	sent_001987	26	26	0	1:1, same separators		
+1794	sent_001988	45	45	0	1:1, same separators		
+1795	sent_001989	41	41	2	1:1, same separators		
+1796	sent_001990	37	37	0	1:1, same separators		
+1797	sent_001991	42	42	0	1:1, same separators		
+1798	sent_001992	42	42	4	1:1, same separators		
+1799	sent_001993	39	39	0	1:1, same separators		
+1800	sent_001994	39	39	0	1:1, same separators		
+1801	sent_001995	41	41	0	1:1, same separators	19	
+1802	sent_001996	49	49	0	1:1, same separators		
+1803	sent_001997	42	42	0	1:1, same separators		
+1804	sent_001998	39	39	4	1:1, same separators		
+1805	sent_001999	29	29	1	1:1, same separators		
+1806	sent_002000	49	49	0	1:1, same separators		
+1807	sent_002001	44	44	1	1:1, same separators		
+1808	sent_002002	38	38	1	1:1, same separators		
+1809	sent_002003	51	51	1	1:1, same separators		
+1810	sent_002004	37	37	1	1:1, same separators		
+1811	sent_002005	38	38	2	1:1, same separators		
+1812	sent_002006	40	40	0	1:1, same separators		
+1813	sent_002007	34	34	0	1:1, same separators		
+1814	sent_002008	47	47	4	1:1, same separators		
+1815	sent_002009	38	38	0	1:1, same separators		
+1816	sent_002010	36	36	0	1:1, same separators		
+1817	sent_002011	43	43	1	1:1, same separators	28	
+1818	sent_002012	36	36	2	1:1, same separators		
+1819	sent_002013	45	45	0	1:1, same separators		
+1820	sent_002014	46	46	1	1:1, same separators		
+1821	sent_002015	53	53	1	1:1, same separators		
+1822	sent_002016	42	42	0	1:1, same separators		
+1823	sent_002017	40	40	0	1:1, same separators		
+1824	sent_002018	40	40	0	1:1, same separators		Үгез- Елга is spaced in both strings; each place-name component checked separately.
+1825	sent_002019	50	50	1	1:1, same separators		
+1826	sent_002020	38	38	0	1:1, same separators		Firğawn in the Moses narrative supports examining the ğ of the pharaoh word in row 1341; the source vowels differ.
+1827	sent_002021	42	42	1	1:1, same separators		
+1828	sent_002022	33	33	0	1:1, same separators		
+1829	sent_002023	46	46	0	1:1, same separators		
+1830	sent_002024	38	38	1	1:1, same separators		
+1831	sent_002025	41	41	1	1:1, same separators		
+1832	sent_002026	40	40	0	1:1, same separators		
+1833	sent_002027	42	42	0	1:1, same separators		
+1834	sent_002028	59	59	0	1:1, same separators		
+1835	sent_002030	43	43	0	1:1, same separators		
+1836	sent_002031	35	35	0	1:1, same separators		
+1837	sent_002033	45	45	0	1:1, same separators		
+1838	sent_002034	51	51	2	1:1, same separators		
+1839	sent_002035	57	57	1	1:1, same separators		
+1840	sent_002036	33	33	0	1:1, same separators		
+1841	sent_002037	48	48	1	1:1, same separators		
+1842	sent_002038	37	37	0	1:1, same separators		
+1843	sent_002039	51	51	1	1:1, same separators		
+1844	sent_002040	45	45	2	1:1, same separators		
+1845	sent_002041	47	47	0	1:1, same separators		
+1846	sent_002042	51	51	2	1:1, same separators		
+1847	sent_002043	27	27	0	1:1, same separators		
+1848	sent_002044	47	47	1	1:1, same separators		
+1849	sent_002045	51	51	0	1:1, same separators		
+1850	sent_002046	44	44	1	1:1, same separators		
+1851	sent_002047	50	50	0	1:1, same separators		
+1852	sent_002048	38	38	1	1:1, same separators		
+1853	sent_002049	41	41	2	1:1, same separators		
+1854	sent_002050	43	43	1	1:1, same separators		
+1855	sent_002051	34	34	0	1:1 lexical, soft_hyphens.tsv lists discretionary breaks		Discretionary breaks are listed by character offset and rejoined before counting words. The normalized form статьяның has a spelling finding.
+1856	sent_002052	35	35	0	1:1, same separators		
+1857	sent_002053	45	45	0	1:1, same separators		
+1858	sent_002054	30	30	6	1:1, same separators		
+1859	sent_002055	46	46	0	1:1, same separators		
+1860	sent_002056	33	33	1	1:1, same separators		
+1861	sent_002057	48	48	0	1:1, same separators		
+1862	sent_002058	41	41	2	1:1, same separators		
+1863	sent_002059	30	30	0	1:1, same separators		
+1864	sent_002060	48	48	1	1:1, same separators		кыйммәтle has an already-Latin suffix; checked both scripts within the single occurrence.
+1865	sent_002061	37	37	0	1:1, same separators		
+1866	sent_002062	34	34	0	1:1, same separators		
+1867	sent_002063	42	42	2	1:1, same separators		
+1868	sent_002064	49	49	2	1:1, same separators		
+1869	sent_002065	34	34	0	1:1, same separators		
+1870	sent_002066	47	47	0	1:1, same separators		
+1871	sent_002067	37	37	0	1:1, same separators		
+1872	sent_002068	34	34	0	1:1, same separators		
+1873	sent_002070	40	40	1	1:1, same separators		
+1874	sent_002071	33	33	0	1:1, same separators		
+1875	sent_002072	37	37	2	1:1, same separators		
+1876	sent_002074	41	41	0	1:1, same separators	25	
+1877	sent_002075	46	46	0	1:1, same separators		
+1878	sent_002076	32	32	0	1:1, same separators		
+1879	sent_002077	40	40	1	1:1, same separators		
+1880	sent_002078	50	50	1	1:1, same separators		
+1881	sent_002079	46	46	5	1:1, same separators		Mixed-script formula has already-Latin w/u and historical Cyrillic ғ/қ. The components remain aligned.
+1882	sent_002081	34	34	1	1:1, same separators		
+1883	sent_002082	40	40	2	1:1, same separators		
+1884	sent_002083	44	44	0	1:1, same separators		
+1885	sent_002084	45	45	0	1:1, same separators		
+1886	sent_002085	45	45	0	1:1, same separators		
+1887	sent_002086	40	40	2	1:1, same separators		
+1888	sent_002087	42	42	0	1:1, same separators		
+1889	sent_002088	32	32	1	1:1, same separators		
+1890	sent_002089	35	35	0	1:1, same separators		
+1891	sent_002090	52	52	0	1:1, same separators		
+1892	sent_002091	59	59	0	1:1, same separators	6	
+1893	sent_002092	41	41	0	1:1, same separators		
+1894	sent_002094	46	46	2	1:1, same separators		
+1895	sent_002095	44	44	0	1:1, same separators		
+1896	sent_002097	39	39	0	1:1, same separators		
+1897	sent_002098	39	39	1	1:1, same separators		
+1898	sent_002099	37	37	2	1:1, same separators		
+1899	sent_002100	49	49	0	1:1, same separators		
+1900	sent_002101	42	42	0	1:1, same separators		
+1901	sent_002102	46	46	1	1:1, same separators		
+1902	sent_002103	42	42	1	1:1, same separators		
+1903	sent_002104	31	31	1	1:1, same separators		
+1904	sent_002105	43	43	0	1:1, same separators		
+1905	sent_002106	41	41	1	1:1, same separators		
+1906	sent_002107	52	52	0	1:1, same separators		
+1907	sent_002108	42	42	0	1:1, same separators		
+1908	sent_002109	32	32	1	1:1, same separators		
+1909	sent_002110	49	49	0	1:1, same separators		
+1910	sent_002112	49	49	1	1:1, same separators		
+1911	sent_002113	53	53	0	1:1, same separators		
+1912	sent_002114	36	36	0	1:1, same separators	35	
+1913	sent_002115	39	39	1	1:1, same separators		
+1914	sent_002116	43	43	0	1:1, same separators		
+1915	sent_002117	50	50	1	1:1, same separators		
+1916	sent_002118	45	45	1	1:1, same separators		
+1917	sent_002119	37	37	0	1:1, same separators		
+1918	sent_002120	42	42	1	1:1, same separators		
+1919	sent_002121	36	36	0	1:1, same separators		
+1920	sent_002122	37	37	0	1:1, same separators		
+1921	sent_002124	41	41	1	1:1, same separators		
+1922	sent_002125	26	26	0	1:1, same separators		
+1923	sent_002127	36	36	0	1:1, same separators		
+1924	sent_002128	35	35	1	1:1, same separators		
+1925	sent_002129	50	50	0	1:1, same separators		
+1926	sent_002130	29	29	0	1:1, same separators		
+1927	sent_002131	46	46	0	1:1, same separators		
+1928	sent_002132	33	33	0	1:1, same separators		
+1929	sent_002133	49	49	1	1:1, same separators		
+1930	sent_002134	56	56	2	1:1, same separators		
+1931	sent_002135	37	37	0	1:1, same separators		
+1932	sent_002136	54	54	0	1:1, same separators		
+1933	sent_002137	46	46	0	1:1, same separators		
+1934	sent_002138	37	37	2	1:1, same separators	22,28	
+1935	sent_002139	38	38	2	1:1, same separators		
+1936	sent_002140	49	49	0	1:1, same separators		The source gap in турыдан- туры remains.
+1937	sent_002141	39	39	1	1:1, same separators		
+1938	sent_002142	39	39	0	1:1, same separators		
+1939	sent_002143	48	48	1	1:1, same separators		
+1940	sent_002144	37	37	0	1:1, same separators		
+1941	sent_002145	38	38	0	1:1, same separators		
+1942	sent_002146	38	38	0	1:1, same separators		
+1943	sent_002147	29	29	0	1:1, same separators		
+1944	sent_002148	36	36	1	1:1, same separators		
+1945	sent_002149	45	45	7	1:1, same separators		
+1946	sent_002150	42	42	1	1:1, same separators		
+1947	sent_002151	37	37	1	1:1, same separators		
+1948	sent_002152	37	37	0	1:1, same separators		
+1949	sent_002153	45	45	0	1:1, same separators		
+1950	sent_002154	49	49	0	1:1, same separators		
+1951	sent_002155	45	45	2	1:1, same separators		
+1952	sent_002156	34	34	0	1:1, same separators		
+1953	sent_002157	50	50	0	1:1, same separators		
+1954	sent_002158	48	48	0	1:1, same separators		
+1955	sent_002159	35	35	0	1:1, same separators		
+1956	sent_002160	43	43	0	1:1, same separators		
+1957	sent_002161	43	43	2	1:1, same separators		
+1958	sent_002162	37	37	0	1:1, same separators		
+1959	sent_002163	49	49	1	1:1, same separators		
+1960	sent_002164	40	40	0	1:1, same separators		
+1961	sent_002165	47	47	0	1:1, same separators		
+1962	sent_002166	32	32	1	1:1, same separators		
+1963	sent_002167	41	41	0	1:1, same separators	30	
+1964	sent_002168	46	46	1	1:1, same separators		
+1965	sent_002169	53	53	0	1:1, same separators		
+1966	sent_002170	38	38	0	1:1, same separators		
+1967	sent_002171	36	36	0	1:1, same separators		
+1968	sent_002172	42	42	0	1:1, same separators		
+1969	sent_002173	47	47	0	1:1, same separators		The joined source авылҗирлегендә and авылҗирлеге have both components in their Latin forms; later авыл җирлеге is spaced on both sides.
+1970	sent_002174	43	43	0	1:1, same separators		
+1971	sent_002175	36	36	0	1:1, same separators		
+1972	sent_002176	40	40	0	1:1, same separators		
+1973	sent_002177	44	44	1	1:1, same separators		
+1974	sent_002178	40	40	0	1:1, same separators		
+1975	sent_002179	35	35	1	1:1, same separators		
+1976	sent_002180	44	44	1	1:1, same separators		
+1977	sent_002181	46	46	0	1:1, same separators		
+1978	sent_002182	44	44	0	1:1, same separators		
+1979	sent_002183	38	38	1	1:1, same separators		
+1980	sent_002184	41	41	0	1:1, same separators		
+1981	sent_002185	26	26	1	1:1, same separators		
+1982	sent_002186	35	35	1	1:1, same separators		
+1983	sent_002187	52	52	0	1:1, same separators		
+1984	sent_002188	39	39	0	1:1, same separators		
+1985	sent_002189	49	49	2	1:1, same separators		
+1986	sent_002190	43	43	0	1:1, same separators		
+1987	sent_002191	40	40	0	1:1, same separators		
+1988	sent_002193	46	46	0	1:1, same separators		
+1989	sent_002194	46	46	2	1:1, same separators		
+1990	sent_002195	46	46	0	1:1, same separators		
+1991	sent_002196	29	29	0	1:1, same separators		
+1992	sent_002197	41	41	2	1:1, same separators		
+1993	sent_002198	45	45	0	1:1, same separators		
+1994	sent_002199	29	29	1	1:1, same separators	17	
+1995	sent_002200	37	37	2	1:1, same separators		
+1996	sent_002201	47	47	0	1:1, same separators		
+1997	sent_002202	39	39	1	1:1, same separators	6	
+1998	sent_002203	42	42	0	1:1, same separators		
+1999	sent_002204	47	47	2	1:1, same separators		
+2000	sent_002205	32	32	1	1:1, same separators		
