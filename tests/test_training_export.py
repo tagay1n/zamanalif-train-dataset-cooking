@@ -59,10 +59,112 @@ class TrainingExportTests(unittest.TestCase):
                     "select text from samples where id='sent_004861'"
                 ).fetchone(), (text,))
 
+    def test_unrelated_articles_exclusion_requires_exact_source_and_id(self) -> None:
+        from tatar_preannotator.training_export import _excluded_source_layout, _SentenceRecord
+
+        text = (
+            "Әмма алар котылгысыз сәбәпләр түгел: комбайнны бер культурадан икенчесенә көйләү "
+            "технология нигезендә берничә сәгать белән генә исәпләнә торган эш һәм аны "
+            "вакытнадерен белүчеләр таң яктысында башлап, башактан иртәнге чык кипкәндә "
+            "төгәллиләр: яшьләргә махсус курслар оештырып, осталык\n"
+            "«Татарский» ат заводы ындырыннан Куйбышев кабул итү пунктына ике көнгә "
+            "9 рейс ясап, 162 тонна ашлык чыгарган."
+        )
+        self.assertTrue(_excluded_source_layout(_SentenceRecord("sent_008221", text, True, [])))
+        self.assertFalse(_excluded_source_layout(_SentenceRecord("sent_004861", text, True, [])))
+        corrected = text.replace("вакытнадерен", "вакыт кадерен")
+        self.assertFalse(_excluded_source_layout(_SentenceRecord("sent_008221", corrected, True, [])))
+
     def test_reviewed_spellings_are_limited_to_their_occurrences(self) -> None:
         for sample, index, source, target in (
+            ("sent_005526", 22, "Железновка", "Jeleznovqa"),
+            ("sent_007454", 25, "Третьяковка", "Tretyakovqa"),
+            ("sent_007888", 29, "Купка", "Kupqa"),
+            ("sent_008053", 20, "МЕРЕЦКОВКА", "MERETSKOVQA"),
+            ("sent_008167", 34, "швабка", "şvabqa"),
+            ("sent_017828", 18, "МЕРЕЦКОВКА", "MERETSKOVQA"),
+            ("sent_003896", 21, "асфальтта", "asfalʼta"),
+            ("sent_005915", 27, "активрак", "aktivraq"),
+            ("sent_007947", 7, "активлашкан", "aktivlaşqan"),
+            ("sent_009351", 13, "активлаштырачак", "aktivlaştıraçaq"),
+            ("sent_009650", 20, "инсульттан", "insulʼtan"),
+            ("sent_028323", 37, "активрак", "aktivraq"),
+            ("sent_004226", 17, "ендә", "endä"),
+            ("sent_008091", 5, "ен", "en"),
+            ("sent_009507", 42, "ерлек", "erlek"),
+            ("sent_009756", 15, "е", "e"),
+            ("sent_009756", 31, "е", "e"),
+            ("sent_012085", 44, "е", "e"),
+            ("sent_012085", 47, "е", "e"),
+            ("sent_012085", 50, "е", "e"),
+            ("sent_012085", 53, "е", "e"),
+            ("sent_028053", 7, "ендә", "endä"),
+            ("sent_006064", 22, "яш", "yäş"),
+            ("sent_009496", 20, "яш", "yäş"),
+            ("sent_009496", 34, "яш", "yäş"),
+            ("sent_016141", 27, "Яш", "Yäş"),
+            ("sent_016141", 35, "Яш", "Yäş"),
+            ("sent_007534", 3, "меңъеллык", "meñyıllıq"),
+            ("sent_011362", 17, "күпъеллык", "küpyıllıq"),
+            ("sent_015525", 4, "күпеллык", "küpyıllıq"),
+            ("sent_025042", 27, "өчъеллык", "öçyıllıq"),
+            ("sent_005435", 36, "тапшыруяки", "tapşıruyäki"),
+            ("sent_007987", 11, "бу\xadен\xadча", "buyınça"),
+            ("sent_007987", 18, "бу\xadен\xadча", "buyınça"),
+            ("sent_007987", 30, "бу\xadен\xadча", "buyınça"),
+            ("sent_008129", 3, "әл-асляф", "äl-asläf"),
+            ("sent_008129", 6, "әл-ахляф", "äl-axläf"),
+            ("sent_020059", 8, "тудырсаяки", "tudırsayäki"),
+            ("sent_007427", 43, "авбзацында", "avbzasında"),
+            ("sent_010042", 10, "суперлига", "superliga"),
+            ("sent_010264", 36, "нәкь", "näq"),
+            ("sent_021201", 40, "авбзацында", "avbzasında"),
+            ("sent_026289", 39, "авбзацында", "avbzasında"),
+            ("sent_005368", 17, "Булуге-л-гарәб", "Buluğe-l-ğaräb"),
+            ("sent_005599", 44, "мәгнәсе", "mäğnäse"),
+            ("sent_006269", 9, "сагәт", "sağät"),
+            ("sent_006269", 33, "сагәт", "sağät"),
+            ("sent_006789", 8, "гәнһәә", "ğänhää"),
+            ("sent_006789", 15, "гәнһү", "ğänhü"),
+            ("sent_006789", 30, "гәнһү", "ğänhü"),
+            ("sent_006789", 38, "гәнһү", "ğänhü"),
+            ("sent_008279", 29, "гәләс-саләәһ", "ğäläs-salääh"),
+            ("sent_008279", 38, "гәләл-фәләәһ", "ğäläl-fälääh"),
+            ("sent_008515", 2, "Җамигь", "Camiğ"),
+            ("sent_008569", 0, "Җәмагәт", "Cämağät"),
+            ("sent_008569", 26, "җәмагәт", "cämağät"),
+            ("sent_008569", 29, "җәмагәт", "cämağät"),
+            ("sent_015095", 22, "мәгьлумат-телекоммуникация", "mäğlumat-telekommunikatsiä"),
+            ("sent_019598", 32, "гәләс-саләәһ", "ğäläs-salääh"),
+            ("sent_026231", 7, "сагәт", "sağät"),
+            ("sent_006119", 26, "изъяснительные", "izyasnitelʼnıye"),
+            ("sent_007189", 23, "Сортсемовощь", "Sortsemovoşç"),
+            ("sent_007340", 21, "таифәләре", "taʼifäläre"),
+            ("sent_007372", 18, "ләй-йүәххируллаһү", "läy-yüʼäxxirullahü"),
+            ("sent_007372", 21, "җәә-ә", "cää-ʼä"),
+            ("sent_007763", 32, "таэмин", "taʼmin"),
+            ("sent_008363", 20, "кәбаир", "käbaʼir"),
+            ("sent_009051", 43, "әл-Маидә", "äl-Maʼidä"),
+            ("sent_018785", 52, "сволочь", "svoloç"),
+            ("sent_006745", 35, "ИНСПЕКЦИЯ", "İNSPEKTSİYA"),
+            ("sent_008358", 12, "дирекция", "direktsiya"),
+            ("sent_008639", 29, "энциклопедия", "entsiklopediya"),
+            ("sent_010466", 3, "Энциклопедия", "Entsiklopediya"),
+            ("sent_010466", 23, "энциклопедия", "entsiklopediya"),
+            ("sent_006018", 14, "Концепт", "Kontsept"),
+            ("sent_007499", 31, "охраняемую", "oxranyayemuyu"),
             ("sent_000838", 8, "ОЛАУ", "OLAU"),
             ("sent_002638", 25, "Олау", "Olau"),
+            ("sent_005570", 17, "ПИЛЛАУ", "PİLLAU"),
+            ("sent_006938", 1, "Кокчетауда", "Kokçetawda"),
+            ("sent_005684", 8, "Килдебәкавыл", "Kildebäkawıl"),
+            ("sent_005684", 15, "Килдебәкавыл", "Kildebäkawıl"),
+            ("sent_027146", 26, "Килдебәкавыл", "Kildebäkawıl"),
+            ("sent_027146", 36, "Килдебәкавыл", "Kildebäkawıl"),
+            ("sent_005690", 19, "ОХОЧАЕ", "OXOÇAYE"),
+            ("sent_005690", 23, "ОХОЧАЕ", "OXOÇAYE"),
+            ("sent_008001", 32, "Язкилдедән", "Yazkildedän"),
+            ("sent_009960", 14, "Шлезвиг-Голштиниядә", "Şlezvig-Golştiniädä"),
             ("sent_003276", 14, "Ганҗәви", "Gancäwi"),
             ("sent_003851", 16, "Еубасс", "Yeubass"),
             ("sent_004766", 41, "Люьлюьә", "Luʼluʼa"),
@@ -72,15 +174,61 @@ class TrainingExportTests(unittest.TestCase):
             ("sent_001269", 3, "Тәүфыйкъ", "Täwfıyq"),
             ("sent_001278", 14, "әл-Кәмали", "äl-Qämali"),
             ("sent_003316", 49, "Кәмали", "Qämali"),
+            ("sent_005494", 21, "әл-Кәмали", "äl-Qämali"),
+            ("sent_019700", 14, "Кәмали", "Qämali"),
+            ("sent_007030", 21, "Гиниятуллович", "Ğiniätulloviç"),
+            ("sent_011026", 17, "Гиниятуллинга", "Ğiniätullinğa"),
+            ("sent_007126", 3, "Гәбдрәхим", "Ğäbdräxim"),
+            ("sent_003924", 37, "Нугаев", "Nuğayev"),
+            ("sent_005560", 39, "Енукидзе", "Yenukidze"),
+            ("sent_005608", 9, "Ястребилов", "Yastrebilov"),
+            ("sent_006549", 12, "Ергобәкнең", "Yergobäkneñ"),
+            ("sent_007226", 16, "Сюняев", "Syunyayev"),
+            ("sent_007881", 30, "Ерлан", "Yerlan"),
+            ("sent_008251", 26, "Саляева", "Salyayeva"),
+            ("sent_008566", 7, "Нугаев", "Nuğayev"),
+            ("sent_009032", 14, "Яндекс", "Yandeks"),
+            ("sent_009410", 11, "Яшина", "Yaşina"),
+            ("sent_009864", 28, "Сюняев", "Syunyayev"),
+            ("sent_012027", 30, "Нугаев", "Nuğayev"),
+            ("sent_018174", 29, "Нугаев", "Nuğayev"),
+            ("sent_020651", 8, "Нугаев", "Nuğayev"),
             ("sent_003088", 32, "ХӘСИЯНОВ", "XÄSİANOV"),
             ("sent_003148", 12, "Фомичев", "Fomiçov"),
             ("sent_004682", 23, "Демин", "Dyomin"),
             ("sent_005120", 23, "маневрда", "manyovrda"),
+            ("sent_005398", 8, "Лихачев", "Lixaçov"),
+            ("sent_005624", 27, "Макаенок", "Makayonok"),
+            ("sent_005909", 6, "Озерный", "Ozyornıy"),
+            ("sent_006122", 17, "керлинг", "kyorling"),
+            ("sent_006530", 6, "Юкачева", "Yukaçova"),
+            ("sent_006877", 9, "Толкачев", "Tolkaçov"),
+            ("sent_007133", 40, "Щербачев", "Şçerbaçov"),
+            ("sent_007772", 8, "Буденный", "Budyonnıy"),
+            ("sent_007986", 34, "Демин", "Dyomin"),
+            ("sent_008003", 23, "Толкачев", "Tolkaçov"),
+            ("sent_008580", 16, "Буденный", "Budyonnıy"),
+            ("sent_008945", 8, "Глезденевка", "Glezdenyovqa"),
+            ("sent_008953", 18, "Чекмарев", "Çekmaryov"),
+            ("sent_009246", 0, "Буденный", "Budyonnıy"),
+            ("sent_009843", 22, "Моченов", "Moçonov"),
+            ("sent_011113", 14, "Буденный", "Budyonnıy"),
+            ("sent_012021", 1, "Лихачев", "Lixaçov"),
+            ("sent_014750", 16, "Буденный", "Budyonnıy"),
+            ("sent_017669", 10, "Буденный", "Budyonnıy"),
+            ("sent_019723", 0, "Буденный", "Budyonnıy"),
+            ("sent_019901", 20, "Буденный", "Budyonnıy"),
+            ("sent_020239", 4, "Глезденев", "Glezdenyov"),
+            ("sent_021592", 16, "Буденный", "Budyonnıy"),
+            ("sent_021812", 12, "Буденный", "Budyonnıy"),
+            ("sent_022094", 40, "Буденный", "Budyonnıy"),
             ("sent_000188", 25, "талябиһа", "taläbiha"),
             ("sent_000844", 27, "ля", "lä"),
             ("sent_000859", 9, "ляихә", "läʼixä"),
             ("sent_001225", 10, "кауля", "qawlä"),
             ("sent_001836", 25, "ляихәләремез", "läʼixäläremez"),
+            ("sent_005723", 28, "ляихәләрнең", "läʼixälärneñ"),
+            ("sent_012332", 1, "ляихәләрнең", "läʼixälärneñ"),
             ("sent_000073", 21, "җәә-ә", "cää-ʼä"),
             ("sent_000944", 11, "гәләйһиссәләм", "ğäläyhissäläm"),
             ("sent_001042", 18, "сүү-ә", "süü-ʼä"),
@@ -105,6 +253,208 @@ class TrainingExportTests(unittest.TestCase):
             ("sent_001283", 24, "ОС", "OC"),
             ("sent_001337", 39, "В", "B"),
             ("sent_001337", 46, "АВ", "AB"),
+            ("sent_001348", 38, "Н", "H"),
+            ("sent_006084", 33, "С", "C"),
+            ("sent_006274", 43, "в", "b"),
+            ("sent_006274", 45, "с", "c"),
+            ("sent_007282", 1, "у", "y"),
+            ("sent_007282", 13, "у", "y"),
+            ("sent_007282", 19, "Оху", "Oxy"),
+            ("sent_007282", 26, "у", "y"),
+            ("sent_007493", 37, "сәг", "säğ"),
+            ("sent_007893", 4, "с", "c"),
+            ("sent_008577", 14, "сәг", "säğ"),
+            ("sent_008708", 27, "рх", "px"),
+            ("sent_008808", 38, "е", "e"),
+            ("sent_009037", 8, "е", "e"),
+            ("sent_009339", 24, "Н", "H"),
+            ("sent_009808", 16, "у", "y"),
+            ("sent_010288", 2, "сәг", "säğ"),
+            ("sent_011936", 6, "у", "y"),
+            ("sent_011936", 25, "у", "y"),
+            ("sent_011936", 39, "у", "y"),
+            ("sent_012789", 29, "у", "y"),
+            ("sent_018241", 12, "сәг", "säğ"),
+            ("sent_020764", 16, "у", "y"),
+            ("sent_020764", 21, "у", "y"),
+            ("sent_020764", 26, "у", "y"),
+            ("sent_021042", 44, "сәг", "säğ"),
+            ("sent_021265", 38, "сәг.тән", "säğ.tän"),
+            ("sent_023105", 18, "сәг", "säğ"),
+            ("sent_025388", 18, "сәг", "säğ"),
+            ("sent_028412", 16, "е", "e"),
+            ("sent_000342", 13, "Гайнан", "Ğaynan"),
+            ("sent_001245", 16, "Гайнан", "Ğaynan"),
+            ("sent_001849", 15, "Гайнанов", "Ğaynanov"),
+            ("sent_002014", 1, "Авзалованың", "Awzalovanıñ"),
+            ("sent_002395", 13, "Гайнан", "Ğaynan"),
+            ("sent_002606", 10, "Гайнан", "Ğaynan"),
+            ("sent_003632", 19, "Авзаловалардан", "Awzalovalardan"),
+            ("sent_004563", 29, "Гайнан", "Ğaynan"),
+            ("sent_005815", 0, "Гайнан", "Ğaynan"),
+            ("sent_006277", 24, "Гайнан", "Ğaynan"),
+            ("sent_009745", 0, "Гайнан", "Ğaynan"),
+            ("sent_010206", 30, "Гайнанов", "Ğaynanov"),
+            ("sent_010954", 14, "Гайнан", "Ğaynan"),
+            ("sent_011782", 6, "Гайнан", "Ğaynan"),
+            ("sent_015134", 31, "Гайнан", "Ğaynan"),
+            ("sent_024519", 3, "Гайнанов", "Ğaynanov"),
+            ("sent_025937", 14, "Гайнан", "Ğaynan"),
+            ("sent_006113", 31, "Еланчик", "Yelançik"),
+            ("sent_006506", 2, "Гай", "Ğay"),
+            ("sent_007158", 41, "Форуги", "Foruği"),
+            ("sent_009057", 26, "Карлыбаев", "Qarlıbayev"),
+            ("sent_000511", 23, "Мәсгүдә", "Mäsğüdä"),
+            ("sent_003370", 21, "Тукаев", "Tuqayev"),
+            ("sent_005935", 19, "Тукаев", "Tuqayev"),
+            ("sent_008530", 44, "Әбделхалик", "Äbdelxaliq"),
+            ("sent_008724", 30, "Мәсгүдә", "Mäsğüdä"),
+            ("sent_008778", 45, "Әл-Әләк", "Äl-Äläq"),
+            ("sent_009352", 1, "Гүбәйдә", "Ğübäydä"),
+            ("sent_016269", 23, "Мәсгүдә", "Mäsğüdä"),
+            ("sent_003154", 21, "Гимадетдин", "Ğimadetdin"),
+            ("sent_006729", 29, "Вафеева", "Wafeyeva"),
+            ("sent_007289", 34, "Канкаев", "Qanqayev"),
+            ("sent_009072", 29, "Гимадутдинов", "Ğimadutdinov"),
+            ("sent_009086", 24, "Гайсовна", "Ğaysovna"),
+            ("sent_006633", 5, "Хаммаршельдның", "Xammarşolʼdnıñ"),
+            ("sent_007346", 5, "берзенцейтунг", "byorzentseytung"),
+            ("sent_012675", 14, "Хаммаршельд", "Xammarşolʼd"),
+            ("sent_008055", 10, "Алена", "Alyona"),
+            ("sent_008055", 11, "Семкина", "Syomkina"),
+            ("sent_015838", 38, "Нефедов", "Nefyodov"),
+            ("sent_003426", 14, "планерчыларның", "planyorçılarnıñ"),
+            ("sent_005846", 26, "планерны", "planyornı"),
+            ("sent_007974", 3, "Верхне-Тепловский", "Verxne-Tyoplovskiy"),
+            ("sent_008691", 7, "планер", "planyor"),
+            ("sent_008989", 8, "Товкалевка", "Tovkalevqa"),
+            ("sent_013075", 25, "планерчылар", "planyorçılar"),
+            ("sent_009397", 15, "Березовские", "Beryozovskiye"),
+            ("sent_000670", 24, "автоцистернасын", "avtosisternasın"),
+            ("sent_001453", 35, "автоцистерналар", "avtosisternalar"),
+            ("sent_003379", 17, "автоцистернаны", "avtosisternanı"),
+            ("sent_003849", 20, "автоцистернасын", "avtosisternasın"),
+            ("sent_006346", 15, "автоцистерналар", "avtosisternalar"),
+            ("sent_007361", 28, "автоцистернасы", "avtosisternası"),
+            ("sent_008971", 43, "крючогын", "kryuçogın"),
+            ("sent_013489", 31, "автоцистерналар", "avtosisternalar"),
+            ("sent_013528", 31, "автоцистерна", "avtosisterna"),
+            ("sent_014516", 26, "автоцистернасын", "avtosisternasın"),
+            ("sent_016939", 20, "автоцистернасын", "avtosisternasın"),
+            ("sent_018779", 32, "автоцистерналар", "avtosisternalar"),
+            ("sent_002517", 7, "гуяки", "guyäki"),
+            ("sent_006337", 28, "гәмбәр", "ğämbär"),
+            ("sent_006621", 9, "гуяки", "guyäki"),
+            ("sent_007174", 36, "Таблиги-Җәмаат", "Tabliği-Cämaat"),
+            ("sent_007897", 34, "тәкдим", "täqdim"),
+            ("sent_008589", 11, "тәкдимнәре", "täqdimnäre"),
+            ("sent_008891", 9, "гәвами", "ğäwami"),
+            ("sent_008891", 19, "гәвами", "ğäwami"),
+            ("sent_009062", 22, "мөгәллимә", "möğällimä"),
+            ("sent_009074", 7, "гуяки", "guyäki"),
+            ("sent_009233", 7, "шөгелләнә", "şöğellänä"),
+            ("sent_009414", 1, "тәкдим", "täqdim"),
+            ("sent_009527", 39, "гәед", "ğäyed"),
+            ("sent_009590", 34, "факиһлар", "faqihlar"),
+            ("sent_010050", 3, "шөгелләрдә", "şöğellärdä"),
+            ("sent_012150", 34, "мөгәллимә", "möğällimä"),
+            ("sent_012917", 10, "шөгелендә", "şöğelendä"),
+            ("sent_012997", 9, "гуяки", "guyäki"),
+            ("sent_014893", 7, "мөгәллимнәр", "möğällimnär"),
+            ("sent_019322", 2, "Пәйгәмбәребезнең", "Päyğämbärebezneñ"),
+            ("sent_028670", 48, "тәкдим", "täqdim"),
+            ("sent_006459", 16, "гаскорләре", "ğaskorläre"),
+            ("sent_009432", 5, "Ишекагабаш", "İşekağabaş"),
+            ("sent_000033", 5, "билгелеүне", "bilgelewne"),
+            ("sent_000033", 11, "билгелеү", "bilgelew"),
+            ("sent_000033", 14, "исеплеү", "iseplew"),
+            ("sent_000033", 16, "түлеү", "tülew"),
+            ("sent_000033", 29, "деүлет", "dewlet"),
+            ("sent_000033", 37, "билгелеү", "bilgelew"),
+            ("sent_000033", 39, "түлеү", "tülew"),
+            ("sent_000452", 5, "дөүлөт", "döwlöt"),
+            ("sent_001623", 37, "түлеү", "tülew"),
+            ("sent_001840", 2, "деүләткә", "dewlätkä"),
+            ("sent_002799", 24, "билеүге", "bilewge"),
+            ("sent_002799", 37, "беялеү", "beyälew"),
+            ("sent_005405", 44, "Робагыять", "Robağıyät"),
+            ("sent_005621", 28, "төгөллөүгө", "tögöllöwgö"),
+            ("sent_006086", 19, "түлеү", "tülew"),
+            ("sent_006194", 6, "дэүлэт", "dewlet"),
+            ("sent_006711", 19, "Алияровның", "Aliarovnıñ"),
+            ("sent_008900", 32, "үтэү", "ütew"),
+            ("sent_009566", 4, "үтеү", "ütew"),
+            ("sent_012886", 18, "түлеүнең", "tülewneñ"),
+            ("sent_013683", 30, "гэүдөләнеше", "gewdöläneşe"),
+            ("sent_017715", 5, "яшеү", "yäşew"),
+            ("sent_017715", 15, "түлеү", "tülew"),
+            ("sent_017715", 18, "деүлет", "dewlet"),
+            ("sent_017715", 26, "түлеү", "tülew"),
+            ("sent_018521", 36, "үгэүдән", "ügewdän"),
+            ("sent_020936", 35, "дөүлөтенең", "döwlöteneñ"),
+            ("sent_022558", 34, "езерлеүне", "ezerlewne"),
+            ("sent_025774", 20, "деүләт", "dewlät"),
+            ("sent_027111", 1, "яшеү", "yäşew"),
+            ("sent_027111", 9, "түлеү", "tülew"),
+            ("sent_027111", 16, "яшеү", "yäşew"),
+            ("sent_027111", 19, "яшеү", "yäşew"),
+            ("sent_029899", 5, "билгелеү", "bilgelew"),
+            ("sent_029899", 7, "исеплеү", "iseplew"),
+            ("sent_029899", 17, "деүлет", "dewlet"),
+            ("sent_029899", 25, "билгелеү", "bilgelew"),
+            ("sent_029899", 27, "түлеүне", "tülewne"),
+            ("sent_005037", 28, "риязият", "riyaziät"),
+            ("sent_005325", 17, "нояберендә", "noyäberendä"),
+            ("sent_005500", 3, "Я-а", "Ya-a"),
+            ("sent_005544", 24, "хабярляре", "xabärläre"),
+            ("sent_006589", 11, "муафәкыять", "muafäqıyät"),
+            ("sent_006850", 10, "риязият", "riyaziät"),
+            ("sent_009251", 0, "еге", "ege"),
+            ("sent_011535", 19, "ноябере", "noyäbere"),
+            ("sent_011743", 20, "нояберендә", "noyäberendä"),
+            ("sent_012702", 0, "Риязат", "Riyazat"),
+            ("sent_012702", 23, "риязат", "riyazat"),
+            ("sent_012702", 38, "риязаттыр", "riyazattır"),
+            ("sent_014745", 18, "нояберендә", "noyäberendä"),
+            ("sent_017720", 12, "нояберндәге", "noyäberndäge"),
+            ("sent_019997", 20, "нояберендәге", "noyäberendäge"),
+            ("sent_025417", 32, "нояберендәге", "noyäberendäge"),
+            ("sent_006257", 56, "гаип", "ğaʼip"),
+            ("sent_007271", 14, "Тәнаих", "Tänaʼix"),
+            ("sent_008106", 17, "халь", "xäl"),
+            ("sent_009841", 30, "гаиб", "ğaʼib"),
+            ("sent_006483", 11, "Р", "P"),
+            ("sent_006483", 13, "Р2", "P2"),
+            ("sent_005968", 5, "КИУ", "QİU"),
+            ("sent_006659", 0, "Ү-зыян", "Y-zıyan"),
+            ("sent_011164", 0, "Ү-зыян", "Y-zıyan"),
+            ("sent_007148", 23, "КИУ", "QİU"),
+            ("sent_007356", 9, "БМКӘКБ", "BMQÄKB"),
+            ("sent_010060", 8, "КИУ", "QİU"),
+            ("sent_008781", 0, "е", "e"),
+            ("sent_014764", 0, "е", "e"),
+            ("sent_016457", 0, "е", "e"),
+            ("sent_026098", 0, "е", "e"),
+            ("sent_029206", 0, "е", "e"),
+            ("sent_005511", 5, "Шмарев", "Şmaryov"),
+            ("sent_015477", 44, "Шмарев", "Şmaryov"),
+            ("sent_008357", 34, "Тархановка", "Tarxanovqa"),
+            ("sent_008357", 42, "Сәхаповка", "Säxapovqa"),
+            ("sent_006700", 21, "Кузьмичева", "Kuzʼmiçova"),
+            ("sent_008706", 7, "Рогачев", "Rogaçov"),
+            ("sent_009103", 10, "Кузьмичева", "Kuzʼmiçova"),
+            ("sent_009108", 6, "Сычев", "Sıçov"),
+            ("sent_014183", 8, "Сычев", "Sıçov"),
+            ("sent_017208", 30, "Кузьмичева", "Kuzʼmiçova"),
+            ("sent_018549", 12, "Кузьмичева", "Kuzʼmiçova"),
+            ("sent_023927", 11, "Кузьмичева", "Kuzʼmiçova"),
+            ("sent_004907", 17, "В.Г.Тимирясов", "V.Ğ.Timiryasov"),
+            ("sent_006065", 53, "ЯД", "YD"),
+            ("sent_008382", 12, "Со", "Co"),
+            ("sent_005447", 32, "я", "ya"),
+            ("sent_008619", 40, "я", "ya"),
+            ("sent_008810", 18, "я", "ya"),
+            ("sent_013458", 19, "я", "ya"),
             ("sent_003493", 21, "л-өлкәгә", "n-ölkägä"),
             ("sent_004390", 3, "ж", "c"),
             ("sent_000377", 8, "Касаев", "Qasayev"),
@@ -117,24 +467,43 @@ class TrainingExportTests(unittest.TestCase):
                 self.assertFalse(is_approved_spelling("other", index, source, target))
         self.assertFalse(is_approved_spelling("sent_003851", 16, "Еубасс", "Kuzbass"))
         self.assertFalse(is_approved_spelling("sent_000377", 8, "Касай", "Qasayev"))
+        self.assertFalse(is_approved_spelling("sent_008989", 8, "Товкалевка", "Tovkalyovqa"))
 
     def test_title_case_russian_pronoun_requires_its_occurrence_review(self) -> None:
         from tatar_preannotator.training_export import _SentenceRecord, _convert_sentence
 
-        sample_id = "sent_000181"
         token = {"text": "Я", "label": "RL", "homonym": True}
-        tokens = [token] * 18
-        record = _SentenceRecord(sample_id, " ".join(["Я"] * len(tokens)), True, tokens)
-        reviews = {
-            OccurrenceKey(sample_id, index): ContextualReview(sample_id, index, "я", "Ya", "RL")
-            for index in (16, 17)
-        }
         decisions = {"я": "contextual_homonym"}
-        approved = _convert_sentence(record, {}, reviews, PREFERRED_POLICY, decisions)
-        self.assertEqual(approved.text.split(), ["YÄ"] * 16 + ["Ya", "YÄ"])
-        self.assertIsNone(approved.capitalization_error)
-        unreviewed = _convert_sentence(record, {}, {}, PREFERRED_POLICY, decisions)
-        self.assertEqual(unreviewed.text.split(), ["YÄ"] * 18)
+        for sample_id, position in (("sent_000181", 16), ("sent_005806", 7), ("sent_008619", 36)):
+            with self.subTest(sample=sample_id):
+                tokens = [token] * (position + 2)
+                record = _SentenceRecord(sample_id, " ".join(["Я"] * len(tokens)), True, tokens)
+                reviews = {
+                    OccurrenceKey(sample_id, i): ContextualReview(sample_id, i, "я", "Ya", "RL")
+                    for i in (position, position + 1)
+                }
+                approved = _convert_sentence(record, {}, reviews, PREFERRED_POLICY, decisions)
+                self.assertEqual(approved.text.split(), ["YÄ"] * position + ["Ya", "YÄ"])
+                self.assertIsNone(approved.capitalization_error)
+                unreviewed = _convert_sentence(record, {}, {}, PREFERRED_POLICY, decisions)
+                self.assertEqual(unreviewed.text.split(), ["YÄ"] * len(tokens))
+
+    def test_title_case_damaged_place_requires_its_occurrence_review(self) -> None:
+        from tatar_preannotator.training_export import _SentenceRecord, _convert_sentence
+
+        sample = "sent_005500"
+        source = "Я-а"
+        tokens = [{"text": source, "label": "N"}] * 5
+        record = _SentenceRecord(sample, " ".join([source] * 5), True, tokens)
+        reviews = {
+            OccurrenceKey(sample, i): ContextualReview(sample, i, "я-а", "Ya-a", "N")
+            for i in (3, 4)
+        }
+        result = _convert_sentence(record, {}, reviews, PREFERRED_POLICY, {})
+        self.assertEqual(result.text.split(), ["YÄ-a"] * 3 + ["Ya-a", "YA-a"])
+        self.assertIsNone(result.capitalization_error)
+        original = _convert_sentence(record, {}, {}, PREFERRED_POLICY, {})
+        self.assertEqual(original.text.split(), ["YÄ-a"] * 5)
 
     def test_reviewed_ocr_case_uses_the_projected_glyph_at_its_occurrence(self) -> None:
         from tatar_preannotator.training_export import _SentenceRecord, _convert_sentence
@@ -177,6 +546,20 @@ class TrainingExportTests(unittest.TestCase):
                         sample_id, index, token, {}, reviews, PREFERRED_POLICY, {source: "contextual_homonym"},
                     )
                     self.assertEqual(result.text, expected)
+
+    def test_projection_point_requires_matching_review_and_label(self) -> None:
+        sample = "sent_006483"
+        for index, source, expected in (
+            (11, "Р", "P"), (13, "Р2", "P2"), (13, "Р3", "R3"), (14, "Р2", "R2"),
+        ):
+            with self.subTest(index=index, source=source):
+                token = {"text": source, "label": "U"}
+                reviews = {OccurrenceKey(sample, index): ContextualReview(sample, index, "р", "P", "RL")}
+                for ctx, target in ((reviews, expected), ({}, source.replace("Р", "R"))):
+                    result = resolve_training_token(
+                        sample, index, token, {}, ctx, PREFERRED_POLICY, {"р": "contextual_homonym"},
+                    )
+                    self.assertEqual(result.text, target)
 
     def test_export_uses_one_snapshot_across_a_committed_correction(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:

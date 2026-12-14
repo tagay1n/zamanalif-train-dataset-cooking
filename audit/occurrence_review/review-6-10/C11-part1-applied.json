@@ -1,0 +1,262 @@
+{
+  "group": "C11",
+  "part": 1,
+  "batches": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "status": "applied to SQLite, export deferred",
+  "backup": "data/zamanalif.before-audit-20261213T100014-681eca4a.sqlite",
+  "baseline_export_sha256": "ab159e5cf4d1224fb43196552c3297a10589ad7233e6554ad88efe44aea6aa4c",
+  "baseline_manifest_sha256": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+  "sqlite_before_sha256": "701a42f5a375f7928f1bf462773e90d0a66ec7af1e72c67266df033ec837c6b2",
+  "sqlite_after_sha256": "c6b52daeb2c61c2cc6042db41ac1c9c80a4fc9892aab969d8a9b03325bc31566",
+  "approved_changes": [
+    {
+      "export_row": 5712,
+      "sample_id": "sent_006018",
+      "word_number": 15,
+      "token_index": 14,
+      "source": "Концепт",
+      "source_offset": 110,
+      "target_offset": 109,
+      "source_token": "Концепт",
+      "zamanalif_dsl": "kontsept",
+      "before": "Konsept",
+      "after": "Kontsept",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "5c9398a89dbcff4e8aeb65086ce01c5da86a967899343fee58c3e03ea21b0708",
+      "expected_target_sha256": "79538b8c6e9119b6aedbfaadae034344ceeb3c1146374ab7450ea220730e35ab"
+    },
+    {
+      "export_row": 7173,
+      "sample_id": "sent_007499",
+      "word_number": 32,
+      "token_index": 31,
+      "source": "охраняемую",
+      "source_offset": 291,
+      "target_offset": 296,
+      "source_token": "охраняемую",
+      "zamanalif_dsl": "oxranyayemuyu",
+      "before": "oxranyaemuyu",
+      "after": "oxranyayemuyu",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "5fea96e9a2a87d0d8824a365862e5c2e8376413ede4d43d9deb7213db93c73fe",
+      "expected_target_sha256": "c13b672b24aff084d5b646377cbe8eadb962368ca71dd270c6669b81e12ba7af"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 6819,
+      "word_number": 38,
+      "sample_id": "sent_007141",
+      "scope": "ledger",
+      "source": "концепта",
+      "current": "konsepta",
+      "proposed": "kontsepta",
+      "case": 2,
+      "reason": "User chose to keep the current spelling in this numbered case."
+    },
+    {
+      "export_row": 6705,
+      "word_number": 28,
+      "sample_id": "sent_007024",
+      "scope": "ledger",
+      "source": "цех",
+      "current": "sex",
+      "proposed": "tsex",
+      "case": 3,
+      "reason": "User chose to keep the current spelling in this numbered case."
+    },
+    {
+      "export_row": 7173,
+      "word_number": 19,
+      "sample_id": "sent_007499",
+      "scope": "ledger",
+      "source": "конфиденциального",
+      "current": "konfidensialʼnogo",
+      "proposed": "konfidentsialʼnogo",
+      "case": 4,
+      "reason": "User chose to keep the current spelling in this numbered case."
+    },
+    {
+      "export_row": 17309,
+      "word_number": 26,
+      "sample_id": "sent_017725",
+      "scope": "supplemental",
+      "source": "конфиденциального",
+      "current": "konfidensialʼnogo",
+      "proposed": "konfidentsialʼnogo",
+      "case": 4,
+      "reason": "User chose to keep the current spelling in this numbered case."
+    },
+    {
+      "export_row": 20963,
+      "word_number": 2,
+      "sample_id": "sent_021394",
+      "scope": "supplemental",
+      "source": "цех",
+      "current": "sex",
+      "proposed": "tsex",
+      "case": 6,
+      "reason": "User chose to keep the current spelling in this numbered case."
+    }
+  ],
+  "pending_occurrences": [
+    {
+      "export_row": 5147,
+      "word_number": 33,
+      "sample_id": "sent_005447",
+      "scope": "ledger",
+      "source": "я",
+      "current": "yä",
+      "proposed": "ya"
+    },
+    {
+      "export_row": 5501,
+      "word_number": 8,
+      "sample_id": "sent_005806",
+      "scope": "ledger",
+      "source": "Я",
+      "current": "YÄ",
+      "proposed": "Ya"
+    },
+    {
+      "export_row": 5697,
+      "word_number": 21,
+      "sample_id": "sent_006003",
+      "scope": "ledger",
+      "source": "наследие",
+      "current": "nasledie",
+      "proposed": "naslediye"
+    },
+    {
+      "export_row": 6203,
+      "word_number": 31,
+      "sample_id": "sent_006515",
+      "scope": "ledger",
+      "source": "Путешествие",
+      "current": "Puteşestvie",
+      "proposed": "Puteşestviye"
+    },
+    {
+      "export_row": 6692,
+      "word_number": 30,
+      "sample_id": "sent_007011",
+      "scope": "ledger",
+      "source": "окисление",
+      "current": "okislenie",
+      "proposed": "okisleniye"
+    },
+    {
+      "export_row": 7913,
+      "word_number": 20,
+      "sample_id": "sent_008253",
+      "scope": "ledger",
+      "source": "мировоззрение",
+      "current": "mirovozzrenie",
+      "proposed": "mirovozzreniye"
+    },
+    {
+      "export_row": 8272,
+      "word_number": 37,
+      "sample_id": "sent_008619",
+      "scope": "ledger",
+      "source": "Я",
+      "current": "YÄ",
+      "proposed": "Ya"
+    },
+    {
+      "export_row": 8272,
+      "word_number": 41,
+      "sample_id": "sent_008619",
+      "scope": "ledger",
+      "source": "я",
+      "current": "yä",
+      "proposed": "ya"
+    },
+    {
+      "export_row": 8463,
+      "word_number": 19,
+      "sample_id": "sent_008810",
+      "scope": "ledger",
+      "source": "я",
+      "current": "yä",
+      "proposed": "ya"
+    },
+    {
+      "export_row": 8897,
+      "word_number": 39,
+      "sample_id": "sent_009247",
+      "scope": "ledger",
+      "source": "Подсознание",
+      "current": "Podsoznanie",
+      "proposed": "Podsoznaniye"
+    },
+    {
+      "export_row": 9750,
+      "word_number": 26,
+      "sample_id": "sent_010112",
+      "scope": "ledger",
+      "source": "нашествие",
+      "current": "naşestvie",
+      "proposed": "naşestviye"
+    },
+    {
+      "export_row": 9952,
+      "word_number": 14,
+      "sample_id": "sent_010314",
+      "scope": "ledger",
+      "source": "Открытие",
+      "current": "Otkrıtie",
+      "proposed": "Otkrıtiye"
+    },
+    {
+      "export_row": 12309,
+      "word_number": 14,
+      "sample_id": "sent_012693",
+      "scope": "supplemental",
+      "source": "Открытие",
+      "current": "Otkrıtie",
+      "proposed": "Otkrıtiye"
+    },
+    {
+      "export_row": 13065,
+      "word_number": 20,
+      "sample_id": "sent_013458",
+      "scope": "supplemental",
+      "source": "я",
+      "current": "yä",
+      "proposed": "ya"
+    },
+    {
+      "export_row": 18695,
+      "word_number": 22,
+      "sample_id": "sent_019118",
+      "scope": "supplemental",
+      "source": "Путешествие",
+      "current": "Puteşestvie",
+      "proposed": "Puteşestviye"
+    },
+    {
+      "export_row": 18695,
+      "word_number": 29,
+      "sample_id": "sent_019118",
+      "scope": "supplemental",
+      "source": "принятие",
+      "current": "prinyatie",
+      "proposed": "prinyatiye"
+    }
+  ],
+  "supplemental_occurrences": [],
+  "implementation": "2 occurrence-specific contextual reviews. Preserved original text, spacing, punctuation and word-wide records. Applied only cases 1 and 5 from the six-case discussion of Russian ц and vowel glides. Kept cases 2, 3, 4 and 6 unchanged. Other C11 topics remain untouched.",
+  "validation": "After reopening SQLite, all 263 complete C01–C11 sentences matched the original sources and 293 expected substitutions. Verified 18 additional unchanged sentences, the SQLite quick check and unchanged export and manifest hashes.",
+  "next_export_check": "Compare all rows and fields to the baseline using cumulative approved occurrences and offsets. Apply substitutions within each baseline target from right to left."
+}

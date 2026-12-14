@@ -1,0 +1,264 @@
+{
+  "status": "Verified against the saved pre-C01 export and 19 application records for batches 6–10.",
+  "verified_utc": "2026-12-13T11:29:32.174420+00:00",
+  "previous_release": "review-1-5/J10-followup-release.json",
+  "baseline_backup": "data/before-C01-C18-ab159e5cf4d1",
+  "baseline_sha256": {
+    "data/training.jsonl": "ab159e5cf4d1224fb43196552c3297a10589ad7233e6554ad88efe44aea6aa4c",
+    "data/training.jsonl.manifest.json": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+    "data/zamanalif.sqlite": "bd856f2dbfd798e0a85274966f88ae9f12c9639e02d2498ca968d0a11bf22f49",
+    "DATASET_CARD.md": "c3723d4f66ebea5310299d60f821c4fd289fbafd48805c0c8ec0921855d1f41e",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "release_sha256": {
+    "data/training.jsonl": "e51e701a707cb1a3992babce9e26d5deba261e88c93cf795f59448c367a5538b",
+    "data/training.jsonl.manifest.json": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+    "data/zamanalif.sqlite": "8b6cc0e583dca97f298a3813226d9d63e48667b8c59abd8b194a0006462dfece",
+    "DATASET_CARD.md": "c3723d4f66ebea5310299d60f821c4fd289fbafd48805c0c8ec0921855d1f41e",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "expected_export_sha256": "e51e701a707cb1a3992babce9e26d5deba261e88c93cf795f59448c367a5538b",
+  "approval_log_sha256": {
+    "C01-applied.json": "4caac33aca82c27f5145a9899c151dc6e41e25c0b7adc490dcb661c08c66c14f",
+    "C02-applied.json": "ebefa4f7b322e209783f66fa04444364c028b520d0541b6d29a2d3fc8de2fad1",
+    "C03-applied.json": "237ddd7562aa0d09f8253382db8dd6c32018203575f07b3ca506a5455baa2f0c",
+    "C04-applied.json": "ccd52d9b0977eb3f518293a4c52b86f16f640ba955ca598b1c521ba77a521706",
+    "C05-applied.json": "c9d635aa315e09be4241c09cb0e3fe8e9f653087df25794b78157c52e8f0d2ca",
+    "C06-applied.json": "743517d3db463f13eead27c2f5045e206dfa8a6e8d4f68a84952672813454c01",
+    "C07-applied.json": "013272d16465c7ed5bf254d682c038add3477d307d2ebeb69f3e4214079e111f",
+    "C08-applied.json": "c6b0ee22ec23dab388f9884ff78a21f75ebdbfd74b378cca8564e76f6f7eb487",
+    "C09-applied.json": "3f76c4ae5353fdfaf724267ccf047a5d653df95388308eec60348cb289ee66e2",
+    "C10-applied.json": "3ea52d90f4aba22c24277f8d2354a7d63fb49cbefcb9ca6e165682506a20415e",
+    "C11-part1-applied.json": "61d210ecc4d3f9d19e37f7dcd520584005d3b33ffafada8694292ce7fe7de1a9",
+    "C12-applied.json": "71b40e2a8d875161d91d0ef8a1557bd50c60367abc9b41e51df41b2f660be4a1",
+    "C13-applied.json": "5a597f6818ee62ecf341765ed97319b49964e7e5747b61ef4b40726982c0cf54",
+    "C14-applied.json": "712034e6efc4bc5a00971d225f3150bb06c4173705debb72682c4f831d1a476a",
+    "C15-applied.json": "fb8d8d37e3c6ebc1200c91c35274ef6b766e6abc6df5fd8efffb345c22867d4a",
+    "C16-applied.json": "1c9c919dceaa7c5f26a5f20384a02b7515c7b1c9fd1d333e11f864f5ce82ba8c",
+    "C17-applied.json": "714ea03ae5d5c291a9f0e2ef28208002e95169a7d1b16505ab4ee19c50a40de4",
+    "C18-applied.json": "521f7ec21328704f8bf88dd0f7cf2ff8107235a50fbc911d9ffda0e22e93d3f8",
+    "C11-part2-applied.json": "2f88f256f58dcc8b310d2a486afe2a15f36226b6ef09fa0142423cf633fa397d"
+  },
+  "substitutions": "C01-C18-substitutions.tsv",
+  "substitutions_sha256": "561a77dc7c9dd8ae4d6439453250b9e1ab60f50956664086c54a618bddbb10e4",
+  "ordering": "1-based physical JSONL line. Ascending samples.id after eligibility and exact-pair deduplication (first ID wins). IDs have gaps.",
+  "export_rows": 29550,
+  "changed_rows": 501,
+  "unchanged_rows_byte_identical": 29049,
+  "approved_substitutions": 563,
+  "approved_source_repairs": 17,
+  "source_rows": [
+    5699,
+    6540,
+    6736,
+    6789,
+    7101,
+    7197,
+    7451,
+    7735,
+    13020,
+    14791,
+    21344,
+    22186,
+    22378,
+    22839,
+    25845,
+    26050,
+    27375
+  ],
+  "latin_only_changed_rows": 484,
+  "edits_per_changed_row": {
+    "1": 453,
+    "2": 38,
+    "3": 6,
+    "4": 4
+  },
+  "changed_rows_by_range": {
+    "1–4999": 22,
+    "5000–9999": 231,
+    "10000–29550": 248
+  },
+  "retained_occurrences_checked": 101,
+  "unchanged_J01_comparison_occurrences": 59,
+  "unchanged_open_findings_in_changed_rows": [
+    {
+      "export_row": 5704,
+      "sample_id": "sent_006010",
+      "source": "мытъ",
+      "source_offset": 145,
+      "latin": "mıtʼ",
+      "baseline_target_offset": 146,
+      "release_target_offset": 146
+    },
+    {
+      "export_row": 5712,
+      "sample_id": "sent_006018",
+      "source": "Сагдеева",
+      "source_offset": 168,
+      "latin": "Sağdeyeva",
+      "baseline_target_offset": 167,
+      "release_target_offset": 168
+    },
+    {
+      "export_row": 5848,
+      "sample_id": "sent_006155",
+      "source": "Карле",
+      "source_offset": 19,
+      "latin": "Karle",
+      "baseline_target_offset": 19,
+      "release_target_offset": 19
+    },
+    {
+      "export_row": 6187,
+      "sample_id": "sent_006499",
+      "source": "ба",
+      "source_offset": 5,
+      "latin": "ba",
+      "baseline_target_offset": 5,
+      "release_target_offset": 5
+    },
+    {
+      "export_row": 6203,
+      "sample_id": "sent_006515",
+      "source": "ал-Гарнати",
+      "source_offset": 257,
+      "latin": "al-Ğarnati",
+      "baseline_target_offset": 259,
+      "release_target_offset": 260
+    },
+    {
+      "export_row": 6321,
+      "sample_id": "sent_006633",
+      "source": "үтерелүе-Хаммаршельдның",
+      "source_offset": 36,
+      "latin": "üterelüe-Xammarşelʼdnıñ",
+      "baseline_target_offset": 36,
+      "release_target_offset": 36
+    },
+    {
+      "export_row": 7183,
+      "sample_id": "sent_007509",
+      "source": "чернорезец",
+      "source_offset": 153,
+      "latin": "çernorezes",
+      "baseline_target_offset": 156,
+      "release_target_offset": 157
+    },
+    {
+      "export_row": 7197,
+      "sample_id": "sent_007523",
+      "source": "Гаспралы",
+      "source_offset": 148,
+      "latin": "Ğaspralı",
+      "baseline_target_offset": 151,
+      "release_target_offset": 151
+    },
+    {
+      "export_row": 7430,
+      "sample_id": "sent_007763",
+      "source": "леан",
+      "source_offset": 87,
+      "latin": "lean",
+      "baseline_target_offset": 87,
+      "release_target_offset": 87
+    },
+    {
+      "export_row": 7451,
+      "sample_id": "sent_007784",
+      "source": "Урняк-Кумяк",
+      "source_offset": 55,
+      "latin": "Urnyaq-Qumyaq",
+      "baseline_target_offset": 55,
+      "release_target_offset": 55
+    },
+    {
+      "export_row": 7767,
+      "sample_id": "sent_008106",
+      "source": "халь",
+      "source_offset": 142,
+      "latin": "xalʼ",
+      "baseline_target_offset": 143,
+      "release_target_offset": 143
+    },
+    {
+      "export_row": 8230,
+      "sample_id": "sent_008577",
+      "source": "МкВ",
+      "source_offset": 108,
+      "latin": "MkV",
+      "baseline_target_offset": 110,
+      "release_target_offset": 110
+    },
+    {
+      "export_row": 8230,
+      "sample_id": "sent_008577",
+      "source": "Бк",
+      "source_offset": 240,
+      "latin": "Bk",
+      "baseline_target_offset": 244,
+      "release_target_offset": 244
+    },
+    {
+      "export_row": 8702,
+      "sample_id": "sent_009051",
+      "source": "Знче",
+      "source_offset": 330,
+      "latin": "Znçe",
+      "baseline_target_offset": 328,
+      "release_target_offset": 329
+    },
+    {
+      "export_row": 9458,
+      "sample_id": "sent_009815",
+      "source": "Бушуев",
+      "source_offset": 245,
+      "latin": "Buşuyev",
+      "baseline_target_offset": 247,
+      "release_target_offset": 247
+    }
+  ],
+  "unexpected_rows": 0,
+  "missing_approved_changes": 0,
+  "unexpected_target_changes": 0,
+  "unexpected_source_changes": 0,
+  "id_or_order_changes": 0,
+  "manifest_byte_identical": true,
+  "manifest": {
+    "effective_policy": {
+      "E_GLIDE": "glide",
+      "FIGYL_STEM": "pdf",
+      "IJTIMAGIY_STEM": "antat",
+      "KAGAZ_STEM": "pdf",
+      "MASHGUL_STEM": "pdf",
+      "MOSTAQIL": "antat",
+      "SHIGYR_STEM": "pdf",
+      "YA": "ya"
+    },
+    "overrides": {},
+    "counts": {
+      "annotated_sentences": 29884,
+      "tatar_sentences": 29557,
+      "non_tatar_sentences_ignored": 327,
+      "exported_sentences": 29550,
+      "duplicate_pairs": 6,
+      "skipped_not_ready_sentences": 0,
+      "excluded_source_layout": 1
+    },
+    "skipped_by_reason": {
+      "excluded_source_layout": 1
+    }
+  },
+  "method": "Replayed approved changes at original offsets from right to left, verifying every intermediate sentence hash and SQLite hash transition. Compared all generated JSONL lines as exact UTF-8 bytes against the expected result. A second check walked each changed field left to right, verifying every replacement and every prefix, intervening segment and suffix. No ignored whitespace or Unicode normalization. Verified each source against SQLite and checked database integrity with quick_check.",
+  "coordinates": "Rows and word numbers use the original one-based baseline. Character offsets are zero-based Unicode code points in the indicated version. The TSV has one row per Latin substitution, with the original and released Cyrillic spans on that row for all 17 paired repairs.",
+  "coverage": "These changes include 263 ledger findings (260 clear, two from J01 and one from S01) and 300 parallel occurrences. The first 9,999 exported pairs have full review coverage. Supplemental occurrences do not advance coverage. Resume review with the ten remaining J01 findings.",
+  "reproducibility": {
+    "tool": "tools/verify_training_export.py",
+    "result": "An independent SQLite snapshot reproduced the expected JSONL and manifest byte for byte. The CLI export from a separate snapshot also matched both files."
+  },
+  "unit_tests": {
+    "passed": 562,
+    "skipped": 4,
+    "failed": 0,
+    "skipped_reason": "Legacy E_GLIDE tests in test_labelstudio_import.py."
+  }
+}

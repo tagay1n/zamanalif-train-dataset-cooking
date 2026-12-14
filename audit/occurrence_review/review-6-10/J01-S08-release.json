@@ -1,0 +1,153 @@
+{
+  "status": "Verified against the saved pre-J01 export and 26 group records and one SQLite duplicate follow-up. Every output byte including field order, separators, line endings and manifest matches the independently reconstructed result.",
+  "verified_utc": "2026-12-14T09:24:12.961992+00:00",
+  "previous_release": "review-6-10/C01-C18-release.json",
+  "baseline_backup": "data/before-J01-S08-e51e701a707c",
+  "baseline_sha256": {
+    "data/training.jsonl": "e51e701a707cb1a3992babce9e26d5deba261e88c93cf795f59448c367a5538b",
+    "data/training.jsonl.manifest.json": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+    "data/zamanalif.sqlite": "8b6cc0e583dca97f298a3813226d9d63e48667b8c59abd8b194a0006462dfece",
+    "DATASET_CARD.md": "8ba7b61e0fd0a4cfb2768085d81d8ce67427622a3595ec26ac8e3a1c98479cee",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "release_sha256": {
+    "data/training.jsonl": "494f038c424a01f72eea98abe656c8fbd67c4fc46e4258d78e14a6a01e3fb901",
+    "data/training.jsonl.manifest.json": "ecb51f3db44c21e1943a92e9abf69d84d127d353011ad9d59727e663e08f26ed",
+    "data/zamanalif.sqlite": "9cd35944c14cc2958eebfb05a3a739660371b09f75cd5714cb6ad63f5596b44f",
+    "DATASET_CARD.md": "8ba7b61e0fd0a4cfb2768085d81d8ce67427622a3595ec26ac8e3a1c98479cee",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "expected_export_sha256": "494f038c424a01f72eea98abe656c8fbd67c4fc46e4258d78e14a6a01e3fb901",
+  "expected_manifest_sha256": "ecb51f3db44c21e1943a92e9abf69d84d127d353011ad9d59727e663e08f26ed",
+  "approval_log_sha256": {
+    "J01-applied.json": "33c2215da477ed711e472905ab2bc291f65857748cb0080ab4e93a622746f6a1",
+    "J02-applied.json": "ac830baf20ab3063671841fe95c07f0a74cefcd4011d8c66300df6aa23579321",
+    "J03-applied.json": "54d513a7be2824c0f10dd759120f57d59aa3a80580d21ea11da3f5b32c2ff21d",
+    "J04-applied.json": "0253afc2fea4af5bc38aece75d36fb7731a1edbc5c9220c904cb13423dd3d960",
+    "J05-applied.json": "463d2f6c7512e310ade6d113f5d8c8125367f4756d25e0a8290be307beca1bd2",
+    "J06-applied.json": "3899eb45bd77bd9439f3dc00cc245ca912214579832611a3feafcd64ced31d71",
+    "J07-applied.json": "309cdc11c744ed41e3dbdb2e0712218970733103010a68d820c8faf5713d535a",
+    "J08-applied.json": "226231698ba537c6ba3f75874b6ca6e9c3a2e21fad532ef09856f2b24c51aa4a",
+    "J09-applied.json": "64b1045ea33c47d09e5e86bdaeed69ec3c0902471880c865dabc9a28fd5db237",
+    "J10-applied.json": "35f7af8793a945b947c99e57d2c69ea4184d1ac3b8b94378c8fa0144b87eead9",
+    "J11-applied.json": "c7253ee454e1ba27010f4aac8ae1ebd2fd7e0dc38e572fd1302cce1da562886f",
+    "J12-applied.json": "eed15fe1afc89ff559146bf3da773495b42e00240c7e779bd14bb45cdc12ca79",
+    "J13-applied.json": "35d11c3961ca4edd520cbc8afab84533db8bad2df38f96e87f6f3d75868ca10d",
+    "J14-applied.json": "60892a65600cd448190454d5485133e4acb153933175d9841095c46c53ab45ae",
+    "J15-applied.json": "ad5d0d166752039303ee30e85525683300cecf4caba3b6e602255786cbd37fe8",
+    "J16-applied.json": "6082fbfe2b4a24e3144c009b50c2def882a176ed2c21506156aa56912b05b7db",
+    "J17-applied.json": "6dbfdef94d33e00527a3a675703c7250bcaf4742c103dd6436b795dd626e79f8",
+    "J18-applied.json": "8b0cce2a4f3f1f9bedafba5308476cdc1e2aff38960c848e08e1e6d82d7cfadb",
+    "S01-applied.json": "1fda0fc84b0acdfd8a44cd4338a4260e928210e55d8e2c1241decf76e7c56618",
+    "S02-applied.json": "7bada5ce82a491f6d2272b0d23adbd55bcbe9cf967dfa00f2c2283428048fd4e",
+    "S03-applied.json": "1a279f73112b79311bd6c09f27593b2d42361c94edb9a978a6103b4e61aed83e",
+    "S04-applied.json": "68b3507d6bf4887da85d64115d17c62a3c27594ed7c29fe25c486c5949015640",
+    "S05-applied.json": "acb05dff9ee286f94a7fd80faab27de7c5c7716ebff296d4822263ebc753178c",
+    "S06-applied.json": "935f6a877f58aeb9a2f6daede3f5006866443abd53586a1bbdaf5fdfb2378ca0",
+    "S07-applied.json": "8f4712994496ea9d166d8b83b4fe048e16f9e429362751b259485135e4b188ae",
+    "S08-applied.json": "c0b2642a8781ec0d5d4cfed42e7ee3bdcfe10c67389b9847e1fec6999408a910",
+    "J18-duplicate-applied.json": "4b12bf595057bd5e51e173d0cbcb98dca78ac9d3f4a57742c3c81b857f43f16e"
+  },
+  "substitutions": "J01-S08-substitutions.tsv",
+  "substitutions_sha256": "296e343a09b4da4266f25ea07353223ea63ba09e31afc7714a57b96bda054dbe",
+  "decisions_sha256": "551c2675b09168f83b80dbf8883977b2d1b269c4e2c9c7d67f629623a03beb4e",
+  "ordering": "1-based physical JSONL line in ascending samples.id. The first eligible ID wins when both strings are identical.",
+  "baseline_rows": 29550,
+  "export_rows": 29546,
+  "applied_edits": 474,
+  "applied_pairs": 355,
+  "applied_latin_changes": 452,
+  "applied_source_changes": 197,
+  "retained_changed_rows": 354,
+  "retained_latin_only_rows": 237,
+  "retained_source_only_rows": 11,
+  "retained_both_fields_rows": 106,
+  "unchanged_rows_byte_identical": 29192,
+  "removed_rows": 4,
+  "new_rows": 0,
+  "unexpected_differences": 0,
+  "excluded_pairs": [
+    {
+      "export_row": 7882,
+      "sample_id": "sent_008221",
+      "word_numbers": [
+        22,
+        36
+      ],
+      "source_sha256": "5ffb730e1dc7b9086d8a1e5ba503c0f300b4a7884cd0f786f3828f15fdecf61c",
+      "reason": "Unrelated fragments joined at осталык. Preserve the record and skip only the exact ID and source hash."
+    }
+  ],
+  "new_duplicates": [
+    {
+      "keep_row": 8624,
+      "keep_id": "sent_008972",
+      "omit_row": 15612,
+      "omit_id": "sent_016019"
+    },
+    {
+      "keep_row": 6047,
+      "keep_id": "sent_006358",
+      "omit_row": 26493,
+      "omit_id": "sent_026937"
+    },
+    {
+      "keep_row": 7345,
+      "keep_id": "sent_007675",
+      "omit_row": 9758,
+      "omit_id": "sent_010120"
+    }
+  ],
+  "changed_then_deduplicated_rows": [
+    9758
+  ],
+  "manifest": {
+    "effective_policy": {
+      "E_GLIDE": "glide",
+      "FIGYL_STEM": "pdf",
+      "IJTIMAGIY_STEM": "antat",
+      "KAGAZ_STEM": "pdf",
+      "MASHGUL_STEM": "pdf",
+      "MOSTAQIL": "antat",
+      "SHIGYR_STEM": "pdf",
+      "YA": "ya"
+    },
+    "overrides": {},
+    "counts": {
+      "annotated_sentences": 29884,
+      "tatar_sentences": 29557,
+      "non_tatar_sentences_ignored": 327,
+      "exported_sentences": 29546,
+      "duplicate_pairs": 9,
+      "skipped_not_ready_sentences": 0,
+      "excluded_source_layout": 2
+    },
+    "skipped_by_reason": {
+      "excluded_source_layout": 2
+    }
+  },
+  "reviewed_pairs_in_current_export": 9997,
+  "next_row": 9998,
+  "next_id": "sent_010362",
+  "ledger": {
+    "corrected": 492,
+    "retained": 81,
+    "excluded": 2,
+    "pending": 0
+  },
+  "from_batch_10_inputs": {
+    "baseline_sha256": "ab159e5cf4d1224fb43196552c3297a10589ad7233e6554ad88efe44aea6aa4c",
+    "method": "Replayed both substitution ledgers in succession using original character offsets, verified the three duplicate pairs, omitted the excluded ID and compared both full JSONL files byte for byte.",
+    "retained_changed": 838,
+    "retained_identical": 28708,
+    "removed": 4,
+    "unexpected": 0
+  },
+  "reproducibility": "tools/verify_training_export.py independently reproduced all 29546 rows and the manifest byte for byte from a temporary SQLite snapshot.",
+  "tests": {
+    "unittest_discover": 569,
+    "skipped": 4,
+    "failures": 0,
+    "errors": 0
+  }
+}

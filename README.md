@@ -1,6 +1,6 @@
 # Tatar Cyrillic to Zamanalif
 
-The local training export contains 29,550 parallel sentence pairs. Each JSONL record has an `id`, a Cyrillic source and its reviewed Zamanalif spelling. The dataset card explains the conversion policy, deliberate departures from the reference, and decisions the reference leaves open. [Hugging Face release](https://huggingface.co/datasets/yasalma/tt-cyrillic-to-latin-zamanalif) · [Dataset card](DATASET_CARD.md)
+The local training export contains 29,546 parallel sentence pairs. Each JSONL record has an `id`, a Cyrillic source and its reviewed Zamanalif spelling. The dataset card explains the conversion policy, deliberate departures from the reference, and decisions the reference leaves open. [Hugging Face release](https://huggingface.co/datasets/yasalma/tt-cyrillic-to-latin-zamanalif) · [Dataset card](DATASET_CARD.md)
 
 ## Reproduce the release
 

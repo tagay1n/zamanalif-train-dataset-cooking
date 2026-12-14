@@ -1,0 +1,7 @@
+row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
+7101	sent_007427	39	345	бнчы	354	bnçı	6нчы	6nçı
+7197	sent_007523	37	286	3.Рәмиев	291	3.Rämiev	З.Рәмиев	Z.Rämiev
+7451	sent_007784	9	78	За, Глазово	81	Za, Glazovo	3а, Глазово	3a, Glazovo
+7535	sent_007870	56	362	да1	364	da1	да!	da!
+7535	sent_007870	62	389	чыксын I	391	çıqsın I	чыксын!	çıqsın!
+7947	sent_008287	18	153	IK	156	IK	1 K	1 K

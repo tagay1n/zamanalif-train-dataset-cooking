@@ -1,0 +1,79 @@
+{
+  "group": "J10-followup",
+  "baseline_sha256": {
+    "data/training.jsonl": "7b0683b85d8b37f5e189b91fa4dfc5038079bb44652b0c5a1d92fd679791d198",
+    "data/training.jsonl.manifest.json": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+    "data/zamanalif.sqlite": "621205d1f8b93055ead3dd0c0e015abf2f7b9ae826ff2de822a54af10934fa8e",
+    "DATASET_CARD.md": "9f12334af6e7d673db7c3a63c41549b6f858bac376a6342fb838484ff274cbde",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "baseline_backup": "data/before-J10-followup-7b0683b85d8b",
+  "sqlite_after_sha256": "bd856f2dbfd798e0a85274966f88ae9f12c9639e02d2498ca968d0a11bf22f49",
+  "approved_changes": [
+    {
+      "export_row": 5419,
+      "sample_id": "sent_005723",
+      "word_number": 28,
+      "token_index": 28,
+      "source": "ляихәләрнең",
+      "before": "läixälärneñ",
+      "after": "läʼixälärneñ",
+      "source_offset": 207,
+      "target_offset": 209,
+      "insert_at": 211,
+      "origin": "N",
+      "context": "Printing and distributing several draft versions."
+    },
+    {
+      "export_row": 11948,
+      "sample_id": "sent_012332",
+      "word_number": 2,
+      "token_index": 1,
+      "source": "ляихәләрнең",
+      "before": "läixälärneñ",
+      "after": "läʼixälärneñ",
+      "source_offset": 3,
+      "target_offset": 3,
+      "insert_at": 5,
+      "origin": "N",
+      "context": "Three proposals on the creation of the Idel-Ural region."
+    }
+  ],
+  "expected_export_sha256": "ab159e5cf4d1224fb43196552c3297a10589ad7233e6554ad88efe44aea6aa4c",
+  "status": "Applied and verified against the previous J01–S04 export",
+  "verified_utc": "2026-12-12T16:17:21.841223+00:00",
+  "previous_release": "review-1-5/J01-S04-release.json",
+  "reason": "Both occurrences denote proposals or drafts. Under §35(a) and the J10 historical spelling decision, the stem läʼixä retains its hamza before the plural and genitive endings.",
+  "evidence": [
+    "judgment.md#j10",
+    "../../../DATASET_CARD.md#historical-loans-and-prayers",
+    "https://islamansiklopedisi.org.tr/layiha"
+  ],
+  "coordinates": "Rows and word numbers are one-based. SQLite token indices and character offsets are zero-based. The first sentence has a separate numeric token.",
+  "verification": {
+    "rows": 29550,
+    "changed_rows": [
+      5419,
+      11948
+    ],
+    "unchanged_rows": 29548,
+    "changes": "One U+02BC insertion per target. IDs, order, Cyrillic, all other bytes and the complete manifest match the baseline.",
+    "database": "Compared all 13 tables. Only two new contextual reviews. SQLite quick_check passed.",
+    "family_counts": {
+      "läʼixä": 5,
+      "läʼixäse": 2,
+      "läʼixäne": 1,
+      "läʼixäläremez": 1,
+      "läʼixälärneñ": 2
+    },
+    "independent_check": "tools/verify_training_export.py reproduced the expected JSONL and manifest from a temporary SQLite snapshot."
+  },
+  "coverage": "Two word reviews only. Neither sentence counts as completed. Resume at row 5000, sent_005298.",
+  "release_sha256": {
+    "data/training.jsonl": "ab159e5cf4d1224fb43196552c3297a10589ad7233e6554ad88efe44aea6aa4c",
+    "data/training.jsonl.manifest.json": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+    "data/zamanalif.sqlite": "bd856f2dbfd798e0a85274966f88ae9f12c9639e02d2498ca968d0a11bf22f49",
+    "DATASET_CARD.md": "c3723d4f66ebea5310299d60f821c4fd289fbafd48805c0c8ec0921855d1f41e",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  }
+}

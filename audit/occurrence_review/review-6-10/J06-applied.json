@@ -1,0 +1,304 @@
+{
+  "group": "J06",
+  "batches": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "status": "applied in SQLite, export deferred",
+  "backup": "data/zamanalif.before-audit-20261213T143628-db5c236c.sqlite",
+  "baseline_export_sha256": "e51e701a707cb1a3992babce9e26d5deba261e88c93cf795f59448c367a5538b",
+  "baseline_manifest_sha256": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+  "sqlite_before_sha256": "00e0352988a84290b9df6c71200a2f70c19d75aae86e67f99c179d2d78794c25",
+  "sqlite_after_sha256": "eccb11406ec7734b2009060611de5263fbaee43af435d4542229d805860832ef",
+  "approved_changes": [
+    {
+      "export_row": 6321,
+      "sample_id": "sent_006633",
+      "word_number": 5,
+      "token_index": 5,
+      "source": "үтерелүе-Хаммаршельдның",
+      "source_offset": 36,
+      "target_offset": 36,
+      "source_token": "Хаммаршельдның",
+      "zamanalif_dsl": "xammarşolʼdnıñ",
+      "before": "üterelüe-Xammarşelʼdnıñ",
+      "after": "üterelüe-Xammarşolʼdnıñ",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "scope": "ledger",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "295c338a5b84a64a23f7c5a06da1e751a25e499c4e209f73838f9b1d9b3c89fd",
+      "expected_target_sha256": "8ca545c281b8b3f36b18583b78e5cd213d1b091f1ebc23215d53e52f8aadc806"
+    },
+    {
+      "export_row": 7021,
+      "sample_id": "sent_007346",
+      "word_number": 6,
+      "token_index": 5,
+      "source": "берзенцейтунг",
+      "source_offset": 46,
+      "target_offset": 46,
+      "source_token": "берзенцейтунг",
+      "zamanalif_dsl": "byorzentseytung",
+      "before": "berzentseytung",
+      "after": "byorzentseytung",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "scope": "ledger",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "44b9a0695ecdfa37248e56812089aa2094c35954654145374bb60abf38a9e0aa",
+      "expected_target_sha256": "4243e013580e4ee6c7f1b72b6ebb034de731c93decb7ac18bb376da1f9a288db"
+    },
+    {
+      "export_row": 12291,
+      "sample_id": "sent_012675",
+      "word_number": 15,
+      "token_index": 14,
+      "source": "Хаммаршельд",
+      "source_offset": 121,
+      "target_offset": 121,
+      "source_token": "Хаммаршельд",
+      "zamanalif_dsl": "xammarşolʼd",
+      "before": "Xammarşelʼd",
+      "after": "Xammarşolʼd",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "scope": "supplemental",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "4cffafb8f0edca97388f37085df3b72463872b51fc6a9a8f4efcc40eb209e09b",
+      "expected_target_sha256": "e0976297d26e333e968dbf7ba9e278a2d1a4a1f8bbe47d44f5bef626d9bdd6c4"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 35,
+      "sample_id": "sent_000055",
+      "word_number": 15,
+      "source": "Герингның",
+      "current": "Geringnıñ",
+      "reason": "Hermann Göring in the Tatar genitive. Keep -nıñ. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 1219,
+      "sample_id": "sent_001373",
+      "word_number": 1,
+      "source": "Геринг",
+      "current": "Gering",
+      "reason": "Hermann Göring in historical accounts of industry and party finances. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 1541,
+      "sample_id": "sent_001716",
+      "word_number": 2,
+      "source": "Герингның",
+      "current": "Geringnıñ",
+      "reason": "Hermann Göring in the Tatar genitive. Keep -nıñ. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 1541,
+      "sample_id": "sent_001716",
+      "word_number": 5,
+      "source": "Геринг",
+      "current": "Gering",
+      "reason": "This second surname belongs to the relative Herbert. Both names are rendered in the same Russian spelling in one sentence. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 3824,
+      "sample_id": "sent_004098",
+      "word_number": 24,
+      "source": "Королева",
+      "current": "Korolyova",
+      "reason": "Different initials and a separately identified award recipient with confirmed ё.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 5020,
+      "sample_id": "sent_005318",
+      "word_number": 6,
+      "source": "Королев",
+      "current": "Korolev",
+      "reason": "The matching regional gas project places both lists in the Yuzhny district of Mamadysh. It prints Королева between Мухутдинова and Короленко without initials or a title. No evidence that this is the academician in 19501. Keep both readings together.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 5151,
+      "sample_id": "sent_005451",
+      "word_number": 6,
+      "source": "Геринг",
+      "current": "Gering",
+      "reason": "Hermann Göring in the account of Austrian industry. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 6923,
+      "sample_id": "sent_007248",
+      "word_number": 6,
+      "source": "Королев",
+      "current": "Korolev",
+      "reason": "The matching regional gas project places both lists in the Yuzhny district of Mamadysh. It prints Королева between Мухутдинова and Короленко without initials or a title. No evidence that this is the academician in 19501. Keep both readings together.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 7381,
+      "sample_id": "sent_007712",
+      "word_number": 29,
+      "source": "Королев",
+      "current": "Korolev",
+      "reason": "П. К. Королев, accountant at the Kalinin collective farm. No independent confirmation of Королёв for this person. Retain e provisionally.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 8342,
+      "sample_id": "sent_008689",
+      "word_number": 3,
+      "source": "Королева",
+      "current": "Koroleva",
+      "reason": "Т. Королева in the 13 лет Октября farm roster has no verified dotted reading. The prior decision for Е. А. Королева in 3824 concerns a different woman.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 8342,
+      "sample_id": "sent_008689",
+      "word_number": 19,
+      "source": "Левина",
+      "current": "Levina",
+      "reason": "Н. Левина in the Kalinin farm roster. Neither the initial nor the farm name resolves Левина versus Лёвина. Preserve e provisionally.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 9492,
+      "sample_id": "sent_009849",
+      "word_number": 32,
+      "source": "Королев",
+      "current": "Korolev",
+      "reason": "Николай Валентинович, metrology engineer. No independent confirmation of Королёв for this person. Retain e provisionally.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 9657,
+      "sample_id": "sent_010018",
+      "word_number": 31,
+      "source": "Королев",
+      "current": "Korolev",
+      "reason": "Федор Никитич, election commission member. Fyodor does not establish a dotted vowel in his surname. No independent confirmation of Королёв for this person. Retain e provisionally.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 9662,
+      "sample_id": "sent_010023",
+      "word_number": 24,
+      "source": "Геринг",
+      "current": "Gering",
+      "reason": "The industrial concern bears the same man’s name. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 12486,
+      "sample_id": "sent_012871",
+      "word_number": 23,
+      "source": "Королева",
+      "current": "Koroleva",
+      "reason": "Татьяна Константиновна in a list of deputies. The initial Т. in 8342 alone cannot establish that these are the same person.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 17408,
+      "sample_id": "sent_017824",
+      "word_number": 13,
+      "source": "Геринг",
+      "current": "Gering",
+      "reason": "Hermann Göring in historical accounts of industry and party finances. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 17558,
+      "sample_id": "sent_017974",
+      "word_number": 20,
+      "source": "Королевка",
+      "current": "Korolyovqa",
+      "reason": "A different official in the dative. Existing yo differs from the three personal names under review. This row provides no independent evidence for them. Its own reading remains to be assessed in its batch.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 19461,
+      "sample_id": "sent_019890",
+      "word_number": 7,
+      "source": "Геринг",
+      "current": "Gering",
+      "reason": "Hermann Göring in historical accounts of industry and party finances. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 19461,
+      "sample_id": "sent_019890",
+      "word_number": 40,
+      "source": "Герингның",
+      "current": "Geringnıñ",
+      "reason": "Hermann Göring in the Tatar genitive. Keep -nıñ. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 19501,
+      "sample_id": "sent_019930",
+      "word_number": 21,
+      "source": "Королев",
+      "current": "Korolyov",
+      "reason": "The Naberezhnye Chelny route explicitly says Академик Королев урамы. The card confirms this reading. Separate location from 5020 and 6923.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 19846,
+      "sample_id": "sent_020276",
+      "word_number": 12,
+      "source": "Герингның",
+      "current": "Geringnıñ",
+      "reason": "Hermann Göring in the Tatar genitive. Keep -nıñ. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 24190,
+      "sample_id": "sent_024631",
+      "word_number": 13,
+      "source": "Королевның",
+      "current": "Korolyovnıñ",
+      "reason": "П. М. Королев, village head. The initials differ from those of the accountant at 7381. This comparison does not establish a general surname rule or complete the later review.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 27226,
+      "sample_id": "sent_027670",
+      "word_number": 18,
+      "source": "Герингның",
+      "current": "Geringnıñ",
+      "reason": "Hermann Göring in the Tatar genitive. Keep -nıñ. Conventional Russian Ге́ринг competes with Гёринг. Preserve the Russian reading in this historical prose. German ö alone does not settle it.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 27308,
+      "sample_id": "sent_027752",
+      "word_number": 35,
+      "source": "Королеваны",
+      "current": "Korolevanı",
+      "reason": "Галина Владимировна, a different bearer with the Tatar accusative. No basis to transfer the reading from 3824.",
+      "ledger_finding": false
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 12291,
+      "word_number": 15,
+      "sample_id": "sent_012675"
+    }
+  ],
+  "implementation": "Inserted three contextual reviews with unchanged origins and added three position-specific validation entries. In row 6321 only the second token in the hyphenated word changes. Two ledger changes, one parallel change and nine retained findings. No word-wide changes.",
+  "validation": "After reopening SQLite, all 70 affected pairs matched the baseline with 74 Latin substitutions and one source correction. Verified 24 retained occurrences including 21 additional unchanged rows, SQLite quick check and unchanged export and manifest hashes.",
+  "next_export_check": "Use baseline offsets right to left within each field. For each change with source_after, replace source by source_after at source_offset in the Cyrillic field. Apply before to after at target_offset in the Latin field for every change across all groups."
+}

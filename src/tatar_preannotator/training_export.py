@@ -179,13 +179,17 @@ class _SentenceRecord:
     tokens: list[dict]
 
 
+# Interleaved newspaper columns (S04) and unrelated article fragments (S06).
+_EXCLUDED_LAYOUT_SHA256 = {
+    "sent_004861": "96d015f58e996ebf8d474b74eafa776e0ad52066cf811c0ef71058eec5373f56",
+    "sent_008221": "5ffb730e1dc7b9086d8a1e5ba503c0f300b4a7884cd0f786f3828f15fdecf61c",
+}
+
+
 def _excluded_source_layout(record: _SentenceRecord) -> bool:
-    # S04: interleaved newspaper columns. A corrected text or reused ID stays eligible.
-    return (
-        record.sample_id == "sent_004861"
-        and sha256(record.text.encode("utf-8")).hexdigest()
-        == "96d015f58e996ebf8d474b74eafa776e0ad52066cf811c0ef71058eec5373f56"
-    )
+    # A corrected text or reused ID stays eligible.
+    expected = _EXCLUDED_LAYOUT_SHA256.get(record.sample_id)
+    return expected is not None and sha256(record.text.encode("utf-8")).hexdigest() == expected
 
 
 @dataclass(frozen=True)
@@ -665,9 +669,11 @@ def _cased_letters(value: str) -> str:
 
 
 def _approved_letter_titlecase(sample_id: str, index: int, source: str, target: str) -> bool:
-    # A one-letter word such as Russian Я can open a sentence in title case.
+    # A single capital can represent a word (Я) or a damaged first component (Я-а).
+    first = source.partition("-")[0]
+    rendered = target.partition("-")[0]
     return (
-        len(source) == 1 and source.isupper() and len(target) > 1 and target.istitle()
+        len(first) == 1 and first.isupper() and len(rendered) > 1 and rendered.istitle()
         and target in OCCURRENCE_SPELLING_EXCEPTIONS.get((sample_id, index, source), ())
     )
 
@@ -900,11 +906,14 @@ def resolve_training_token(
         and text.isupper()
         and contextual.zamanalif_dsl == "y"
     )
-    # A single letter may be a printed word fragment or a coordinate symbol.
+    # A coordinate label may have a numeric suffix (Р2). The review covers the
+    # letter, while the occurrence approval must match the complete label.
     reviewed_single_letter = (
-        len(text) == 1
-        and contextual is not None
-        and contextual.zamanalif_dsl in OCCURRENCE_SPELLING_EXCEPTIONS.get((sample_id, token_index, text), ())
+        contextual is not None
+        and (len(text) == 1 or text[1:].isdecimal())
+        and contextual.zamanalif_dsl + text[1:] in OCCURRENCE_SPELLING_EXCEPTIONS.get(
+            (sample_id, token_index, text), (),
+        )
     )
     if origin_independent_homonym and not (compact_initial or reviewed_single_letter):
         dsl = branches.native_dsl

@@ -1,0 +1,305 @@
+{
+  "group": "J08",
+  "batches": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "status": "applied in SQLite, export deferred",
+  "backup": "data/zamanalif.before-audit-20261213T145125-a9a64b12.sqlite",
+  "baseline_export_sha256": "e51e701a707cb1a3992babce9e26d5deba261e88c93cf795f59448c367a5538b",
+  "baseline_manifest_sha256": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+  "sqlite_before_sha256": "2242e2868b7e49ddd61363696df4f29cacaae3188980773f114883ad70f56e99",
+  "sqlite_after_sha256": "9bf409b3ab72eaef449b4a0fa123ec202325ebcaf546521692ae538345eb7314",
+  "approved_changes": [
+    {
+      "export_row": 6394,
+      "sample_id": "sent_006707",
+      "word_number": 15,
+      "token_index": 14,
+      "source": "Кузовлевны",
+      "source_offset": 108,
+      "target_offset": 108,
+      "source_token": "Кузовлевны",
+      "zamanalif_dsl": "kuzovlevnı",
+      "before": "Kuzovlyovnı",
+      "after": "Kuzovlevnı",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "scope": "ledger",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "0e4cc7fe5bf4f32403711b6d51a46e73b04aa439bda332f905abaaca165558de",
+      "expected_target_sha256": "a43abbce8b46caa06fe0c017053bb461fd7ec8f5647a44b62240bf5f086d0957"
+    },
+    {
+      "export_row": 7717,
+      "sample_id": "sent_008055",
+      "word_number": 11,
+      "token_index": 10,
+      "source": "Алена",
+      "source_offset": 83,
+      "target_offset": 84,
+      "source_token": "Алена",
+      "zamanalif_dsl": "alyona",
+      "before": "Alena",
+      "after": "Alyona",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "scope": "ledger",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "40eccca4c251f5a0cea72f3241ce7b96e3168aa8bf34e0e54d44da41b094fd99",
+      "expected_target_sha256": "c4b2ed51b378e93ef0523ecbb9a974b814fdd92bcf8e73af7ce575124c73c7a8"
+    },
+    {
+      "export_row": 7717,
+      "sample_id": "sent_008055",
+      "word_number": 12,
+      "token_index": 11,
+      "source": "Семкина",
+      "source_offset": 89,
+      "target_offset": 90,
+      "source_token": "Семкина",
+      "zamanalif_dsl": "syomkina",
+      "before": "Semkina",
+      "after": "Syomkina",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "scope": "ledger",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "40eccca4c251f5a0cea72f3241ce7b96e3168aa8bf34e0e54d44da41b094fd99",
+      "expected_target_sha256": "c4b2ed51b378e93ef0523ecbb9a974b814fdd92bcf8e73af7ce575124c73c7a8"
+    },
+    {
+      "export_row": 15433,
+      "sample_id": "sent_015838",
+      "word_number": 39,
+      "token_index": 38,
+      "source": "Нефедов",
+      "source_offset": 327,
+      "target_offset": 329,
+      "source_token": "Нефедов",
+      "zamanalif_dsl": "nefyodov",
+      "before": "Nefedov",
+      "after": "Nefyodov",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "scope": "supplemental",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "7cf529c737d80b3848a0e80ae031a354a4c216f52925ff73cc8492d786442edb",
+      "expected_target_sha256": "57497730a65e65938e6434ca912d61157fefe9be5658218e765874045e4f46e2"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 438,
+      "sample_id": "sent_000534",
+      "word_number": 28,
+      "source": "Карасевта",
+      "current": "Karasevta",
+      "reason": "Петр Никифоров at a market. Different bearer. No independent evidence for 5564 or 9283.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 773,
+      "sample_id": "sent_000896",
+      "word_number": 26,
+      "source": "Бушуев",
+      "current": "Buşuyev",
+      "reason": "Николай Артемович in the Победа farm list. No confirmed connection to the consultant at 9458.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 848,
+      "sample_id": "sent_000978",
+      "word_number": 28,
+      "source": "Карасев",
+      "current": "Karasev",
+      "reason": "Kirov factory worker in Leningrad. Different bearer. No independent evidence for 5564 or 9283.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 924,
+      "sample_id": "sent_001062",
+      "word_number": 4,
+      "source": "Семочкина",
+      "current": "Semoçkina",
+      "reason": "Same Торбеево official Айсылу Мәхмүт кызы discussing the same address. The district council lists her with е. The initial syllable remains uncertain. This surname is distinct from Семкина.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 1518,
+      "sample_id": "sent_001691",
+      "word_number": 25,
+      "source": "Алена",
+      "current": "Alena",
+      "reason": "Different person in a literary passage. The two reports on the Chelyabinsk correspondent cannot establish her pronunciation.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 1614,
+      "sample_id": "sent_001796",
+      "word_number": 42,
+      "source": "Кузовлев",
+      "current": "Kuzovlev",
+      "reason": "В. П. Кузовлев, language teaching researcher. Different initials and occupation, so this is a spelling comparison only.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 3954,
+      "sample_id": "sent_004233",
+      "word_number": 22,
+      "source": "Бушуева",
+      "current": "Buşuyeva",
+      "reason": "Светлана Анатольевна in education administration. No confirmed connection to the consultant at 9458.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 5405,
+      "sample_id": "sent_005709",
+      "word_number": 15,
+      "source": "Алешков",
+      "current": "Aleşkov",
+      "reason": "Both committee lists identify the poet Николай Петрович Алешков by his fellow members. The Writers’ Union and Tatarica print е. No confirmation of ё found for him.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 5564,
+      "sample_id": "sent_005869",
+      "word_number": 17,
+      "source": "Карасева",
+      "current": "Karaseva",
+      "reason": "The teacher in Шоңгаты is listed without initials. Neither the other teachers nor the carpenter in 9283 establish her pronunciation.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 5952,
+      "sample_id": "sent_006261",
+      "word_number": 24,
+      "source": "Лепешкина",
+      "current": "Lepeşkina",
+      "reason": "The name Лепёшкин is attested, but the election commission member Елена Васильевна cannot be linked to a dotted spelling. Keep e provisionally.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 6182,
+      "sample_id": "sent_006494",
+      "word_number": 33,
+      "source": "Семочкина",
+      "current": "Semoçkina",
+      "reason": "Same Торбеево official Айсылу Мәхмүт кызы discussing the same address. The district council lists her with е. The initial syllable remains uncertain. This surname is distinct from Семкина.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 6849,
+      "sample_id": "sent_007171",
+      "word_number": 12,
+      "source": "Царевны",
+      "current": "Tsarevnı",
+      "reason": "The sergeant presented with a watch is unnamed beyond the surname. No personal evidence for ё. Preserve the accusative ending.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 6941,
+      "sample_id": "sent_007266",
+      "word_number": 12,
+      "source": "Царев",
+      "current": "Tsaryov",
+      "reason": "The actor Михаил Царев is a different person. His yo does not establish the sergeant’s pronunciation.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 7133,
+      "sample_id": "sent_007459",
+      "word_number": 40,
+      "source": "Алена",
+      "current": "Alyona",
+      "reason": "Road safety report. The inspector’s given name has separate dotted evidence in the card.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 7141,
+      "sample_id": "sent_007467",
+      "word_number": 15,
+      "source": "Гусарев",
+      "current": "Gusarev",
+      "reason": "The Bondyug communications office chief is listed without initials. The separate Соловьев nearby cannot establish this surname’s vowel.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 7202,
+      "sample_id": "sent_007528",
+      "word_number": 48,
+      "source": "Нефедов",
+      "current": "Nefedov",
+      "reason": "The deputy party committee secretary has initials И. А. The election official Андрей Александрович at 15433 is a different man. Retain e pending evidence for И. А.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 9283,
+      "sample_id": "sent_009637",
+      "word_number": 11,
+      "source": "Карасев",
+      "current": "Karasev",
+      "reason": "The carpenter Геннадий Васильевич is named in a passage about teaching work skills. No independent match confirming ё for this bearer.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 9458,
+      "sample_id": "sent_009815",
+      "word_number": 29,
+      "source": "Бушуев",
+      "current": "Buşuyev",
+      "reason": "Research staff list without initials. No evidence establishing Бушуёв for the consultant. Preserve the existing glide and e.",
+      "ledger_finding": true
+    },
+    {
+      "export_row": 12169,
+      "sample_id": "sent_012553",
+      "word_number": 9,
+      "source": "Карасев",
+      "current": "Karasev",
+      "reason": "A graduate researcher at the Timiryazev Academy. Different bearer. No independent evidence for 5564 or 9283.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 16402,
+      "sample_id": "sent_016812",
+      "word_number": 17,
+      "source": "Алешков",
+      "current": "Aleşkov",
+      "reason": "Both committee lists identify the poet Николай Петрович Алешков by his fellow members. The Writers’ Union and Tatarica print е. No confirmation of ё found for him.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 16635,
+      "sample_id": "sent_017045",
+      "word_number": 22,
+      "source": "Бушуев",
+      "current": "Buşuyev",
+      "reason": "Н. Бушуев, tractor brigade leader. No confirmed connection to the consultant at 9458.",
+      "ledger_finding": false
+    },
+    {
+      "export_row": 16937,
+      "sample_id": "sent_017347",
+      "word_number": 37,
+      "source": "Алена",
+      "current": "Alyona",
+      "reason": "Road safety report. The inspector’s given name has separate dotted evidence in the card.",
+      "ledger_finding": false
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 15433,
+      "word_number": 39,
+      "sample_id": "sent_015838"
+    }
+  ],
+  "implementation": "Inserted four contextual reviews with unchanged origins and added three position-specific validation entries. Three ledger changes, one parallel change and nine retained findings. No word-wide changes.",
+  "validation": "After reopening SQLite, all 81 affected pairs matched the baseline with 86 Latin substitutions and one source correction. Verified 22 retained occurrences including 22 additional unchanged rows, SQLite quick check and unchanged export and manifest hashes.",
+  "next_export_check": "Use baseline offsets right to left within each field. For each change with source_after, replace source by source_after at source_offset in the Cyrillic field. Apply before to after at target_offset in the Latin field for every change across all groups."
+}

@@ -1,0 +1,9 @@
+row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
+6110	sent_006422	41	321	(15.36 6.)	325	(15.36 6.)	(15.36 б.)	(15.36 b.)
+6187	sent_006499	1	5	ба кәгазь	5	ba qäğaz	6а кәгазь	6a qäğaz
+6540	sent_006858	9	74	ЗА	76	ZA	3А	3A
+6687	sent_007006	2	10	ба кәгазендә	10	ba qäğazendä	6а кәгазендә	6a qäğazendä
+6687	sent_007006	2	54	306	54	306	30б	30b
+6687	sent_007006	2	144	226	145	226	22б	22b
+6789	sent_007111	9	69	б номерлы	69	b nomerlı	6 номерлы	6 nomerlı
+6974	sent_007299	44	365	[8, 6.199]	372	[8, 6.199]	[8, б.199]	[8, b.199]

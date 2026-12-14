@@ -1,0 +1,23 @@
+{
+  "sha256": {
+    "data/training.jsonl": "ab159e5cf4d1224fb43196552c3297a10589ad7233e6554ad88efe44aea6aa4c",
+    "data/training.jsonl.manifest.json": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+    "data/zamanalif.sqlite": "bd856f2dbfd798e0a85274966f88ae9f12c9639e02d2498ca968d0a11bf22f49",
+    "DATASET_CARD.md": "c3723d4f66ebea5310299d60f821c4fd289fbafd48805c0c8ec0921855d1f41e",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "export_rows": 29550,
+  "ordering": "1-based physical JSONL line. Ascending samples.id after eligibility and exact-pair deduplication (first ID wins). IDs have gaps.",
+  "rows": [
+    8000,
+    8999
+  ],
+  "ids": [
+    "sent_008342",
+    "sent_009349"
+  ],
+  "compared_to": "../batch-8/inputs.json",
+  "changes": [],
+  "since_batch_8": "All five hashes unchanged. Resume at the next physical row after sent_008341.",
+  "sqlite": "samples.id and text joined to preannotation_state.sample_id (annotated, tatar=1), tokens_json, reviewed_words, word_resolutions, contextual_reviews and manifest policy."
+}

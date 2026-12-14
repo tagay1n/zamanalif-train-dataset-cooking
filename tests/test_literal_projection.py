@@ -22,6 +22,42 @@ class LiteralProjectionTests(unittest.TestCase):
         unrelated = "К(П)ФУ VOIGES ΟΠ TACC XYIII XYII [y] Μ.Χ. ΦΑΠ Α.Π. Ф30 (/V)"
         self.assertEqual(literal_source_view(unrelated), unrelated)
 
+    def test_reviewed_mixed_scripts_preserve_offsets_and_unrelated_uses(self):
+        for source, expected in (
+            ("MTC бухгалтериясеннән", "MTS бухгалтериясеннән"),
+            ("CCCP Совнаркомы", "SSSR Совнаркомы"),
+            ("TACCP мәгариф", "TASSR мәгариф"),
+            ("TACСРда авыл хуҗалыгы", "TASСРда авыл хуҗалыгы"),
+            ('"THB"да реклама', '"TNV"да реклама'),
+            ("ΡΦ ΧΤΦΑ ТТБ", "RF XTFA ТТБ"),
+            ("B Хәбисламов, Комаров B. И.", "W Хәбисламов, Комаров V. И."),
+            ("Тюкенеев H. H.", "Тюкенеев N. N."),
+            ("C. Сүнчәләй, H. Думави", "S. Сүнчәләй, N. Думави"),
+            ("документлар:\nT/c", "документлар:\nT/s"),
+            ("Тенишев, 1987, c.135-137", "Тенишев, 1987, s.135-137"),
+            ("Öztürk həm Taylan", "Öztürk häm Taylan"),
+            ("həp агрегатка", "här агрегатка"),
+            ("һəp категориясе", "här категориясе"),
+            ("балдызга һəp дүртәүләребездән", "балдызга här дүртәүләребездән"),
+            ("юмартлык, cабырлык", "юмартлык, sабырлык"),
+            ("мәгънәле cүз ул", "мәгънәле sүз ул"),
+            ("Конгоның ΜΗΛΛΗ герое", "Конгоның MİLLİ герое"),
+            ("cy башнялары", "su башнялары"),
+            ("cy җайланмалары", "su җайланмалары"),
+            ("бишмәт BƏ алъяпкычының", "бишмәт WÄ алъяпкычының"),
+            ("канәгатьләнерлек, BƏ бер-берен", "канәгатьләнерлек, WÄ бер-берен"),
+            ("галәйһи BƏ сәлләм", "галәйһи WÄ сәлләм"),
+            ("Cовет чоры", "Sовет чоры"),
+        ):
+            with self.subTest(source=source):
+                actual = literal_source_view(source)
+                self.assertEqual(actual, expected)
+                self.assertEqual(len(actual), len(source))
+                self.assertEqual(literal_source_view(actual), actual)
+        other = "MTC CCCP TACCP THB T/c C. H. B. Smith, həm, һəp дүртәүләребездән"
+        other += " BƏ, cy, ΜΗΛΛΗ, cүз, cабырлык"
+        self.assertEqual(literal_source_view(other), other)
+
     def test_reviewed_initials_and_quotations_keep_source_offsets(self):
         for source, expected in (
             ("Раtrie rесоnnassainte", "Patrie reconnassainte"),
@@ -31,6 +67,7 @@ class LiteralProjectionTests(unittest.TestCase):
             ("Климов A. C. (", "Климов A. S. ("),
             ("Любов C. H., Максимов H. M.", "Любов S. N., Максимов N. M."),
             ("Моисеев E. B., Сабатеева H. П.", "Моисеев Y. V., Сабатеева N. П."),
+            ("Л. E. Кертман", "Л. Y. Кертман"),
             ("H. B. Гогольнең", "N. V. Гогольнең"),
             ("P. Вәлиева, M. X. Вәлиев", "R. Вәлиева, M. X. Вәлиев"),
             ("Ф. P. Шәй-хиева, P. A. Юсуповка", "Ф. R. Шәй-хиева, R. A. Юсуповка"),

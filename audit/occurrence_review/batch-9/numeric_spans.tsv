@@ -1,0 +1,5 @@
+row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
+8223	sent_008570	20	124	Ф. и. 0.	127	F. i. 0.	Ф. и. о.	F. i. o.
+8285	sent_008632	28	252	Восток-б	258	Vostok-b	Восток-6	Vostok-6
+8556	sent_008903	43	322	ЗК26	327	ZK26	3К26	3K26
+8702	sent_009051	47	330	Знче	328	Znçe	3нче	3nçe

@@ -1,0 +1,1362 @@
+{
+  "group": "S06",
+  "batches": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "status": "applied in SQLite and export code, export deferred",
+  "backup": "data/zamanalif.before-audit-20261214T085559-f91800dd.sqlite",
+  "baseline_export_sha256": "e51e701a707cb1a3992babce9e26d5deba261e88c93cf795f59448c367a5538b",
+  "baseline_manifest_sha256": "f93dcc796531821ba30e95d67ed03c7302ac8419b2113dfea9456b211f2eec55",
+  "sqlite_before_sha256": "0a6533b9fa57e2f6a3011caeda7327e2d7429a27ee421f87185bbcc0458e2bef",
+  "sqlite_after_sha256": "3aa1edcf7610e2b02c2920ab4daee9479fa85690d20fc39fe3465ef7edfaf69f",
+  "approved_changes": [
+    {
+      "export_row": 6047,
+      "sample_id": "sent_006358",
+      "word_number": 24,
+      "word_end": 24,
+      "ledger_word": 24,
+      "token_index": 23,
+      "source": "өченсчеи",
+      "source_offset": 201,
+      "target_offset": 207,
+      "source_token": "өченсчеи",
+      "source_after": "өчен счет",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "өченсчеи"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "өчен",
+          "label": "N"
+        },
+        {
+          "text": "счет",
+          "label": "RL"
+        }
+      ],
+      "new_token_indices": [
+        23,
+        24
+      ],
+      "before": "öçensçei",
+      "after": "öçen sçot",
+      "origin": [
+        "N",
+        "RL"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "024c92819e853043776493bf38de9db841ffc2aeead12426600d3d74268d3780",
+      "baseline_source_sha256": "b400d822c09f9c33ff1fd83b3fb67ebe65e600a7c197ce24cd05dcddc625edb3",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "Invoice for the compensation payment. Matches all of 26493 after this change. Compare 14884. The omission of ё is supported by счет in these parallels. The two records become one exported pair.",
+      "evidence": "",
+      "expected_source_sha256": "d9dd08e404267371986197525f61a22e8800330b25d45481dfa59e3fbf3d999d",
+      "expected_target_sha256": "574d384076057801359fb3f1dc1f96d00746f7f92bf50d12742576cfbae70910"
+    },
+    {
+      "export_row": 7989,
+      "sample_id": "sent_008331",
+      "word_number": 1,
+      "word_end": 1,
+      "ledger_word": null,
+      "token_index": 0,
+      "source": "Бетепсоюз",
+      "source_offset": 0,
+      "target_offset": 0,
+      "source_token": "Бетепсоюз",
+      "source_after": "Бөтенсоюз",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "Бетепсоюз"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "Бөтенсоюз",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        0
+      ],
+      "before": "Betepsoyuz",
+      "after": "Bötensoyuz",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "d740831cbd39b792be47f752eb9aba519397c73e036df61fa5f0aec16961caae",
+      "baseline_source_sha256": "f028371ff5ffdd3759b500288d402b2a1fb07ee97fbd1a1a9e14850643e5d295",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The All-Union exhibition. Compare 20305. The parallel Russian report confirms the meaning, the Tatar spellings are reconstructions. Preserve Һәр and all unlisted text.",
+      "evidence": "https://elib.uraic.ru/bitstream/123456789/11639/1/0011686.pdf#page=2",
+      "expected_source_sha256": "033040bd6cf9a03cef21a62cf6cab92c8853cdf02dd3eee73577e93665079883",
+      "expected_target_sha256": "08f484ce1394332966fa5634920d5be41a480b83a809504938bedbf2a55c10c0"
+    },
+    {
+      "export_row": 7989,
+      "sample_id": "sent_008331",
+      "word_number": 4,
+      "word_end": 4,
+      "ledger_word": 4,
+      "token_index": 3,
+      "source": "күргәзмәсеиде",
+      "source_offset": 24,
+      "target_offset": 25,
+      "source_token": "күргәзмәсеиде",
+      "source_after": "күргәзмәсендә",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "күргәзмәсеиде"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "күргәзмәсендә",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        3
+      ],
+      "before": "kürgäzmäseide",
+      "after": "kürgäzmäsendä",
+      "origin": [
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "d740831cbd39b792be47f752eb9aba519397c73e036df61fa5f0aec16961caae",
+      "baseline_source_sha256": "f028371ff5ffdd3759b500288d402b2a1fb07ee97fbd1a1a9e14850643e5d295",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The participant takes a locative complement. Compare 20305 and 23798. The parallel Russian report confirms the meaning, the Tatar spellings are reconstructions. Preserve Һәр and all unlisted text.",
+      "evidence": "https://elib.uraic.ru/bitstream/123456789/11639/1/0011686.pdf#page=2",
+      "expected_source_sha256": "033040bd6cf9a03cef21a62cf6cab92c8853cdf02dd3eee73577e93665079883",
+      "expected_target_sha256": "08f484ce1394332966fa5634920d5be41a480b83a809504938bedbf2a55c10c0"
+    },
+    {
+      "export_row": 7989,
+      "sample_id": "sent_008331",
+      "word_number": 11,
+      "word_end": 11,
+      "ledger_word": null,
+      "token_index": 10,
+      "source": "олгасы",
+      "source_offset": 86,
+      "target_offset": 88,
+      "source_token": "олгасы",
+      "source_after": "елгасы",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "олгасы"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "елгасы",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        10
+      ],
+      "before": "olğası",
+      "after": "yılğası",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "d740831cbd39b792be47f752eb9aba519397c73e036df61fa5f0aec16961caae",
+      "baseline_source_sha256": "f028371ff5ffdd3759b500288d402b2a1fb07ee97fbd1a1a9e14850643e5d295",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The farm is on the Oka River. The parallel Russian report confirms the meaning, the Tatar spellings are reconstructions. Preserve Һәр and all unlisted text.",
+      "evidence": "https://elib.uraic.ru/bitstream/123456789/11639/1/0011686.pdf#page=2",
+      "expected_source_sha256": "033040bd6cf9a03cef21a62cf6cab92c8853cdf02dd3eee73577e93665079883",
+      "expected_target_sha256": "08f484ce1394332966fa5634920d5be41a480b83a809504938bedbf2a55c10c0"
+    },
+    {
+      "export_row": 7989,
+      "sample_id": "sent_008331",
+      "word_number": 14,
+      "word_end": 14,
+      "ledger_word": null,
+      "token_index": 13,
+      "source": "Стазин",
+      "source_offset": 114,
+      "target_offset": 116,
+      "source_token": "Стазин",
+      "source_after": "Сталин",
+      "prior_tokens": [
+        {
+          "label": "RL",
+          "text": "Стазин"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "Сталин",
+          "label": "RL"
+        }
+      ],
+      "new_token_indices": [
+        13
+      ],
+      "before": "Stazin",
+      "after": "Stalin",
+      "origin": [
+        "RL"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "d740831cbd39b792be47f752eb9aba519397c73e036df61fa5f0aec16961caae",
+      "baseline_source_sha256": "f028371ff5ffdd3759b500288d402b2a1fb07ee97fbd1a1a9e14850643e5d295",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The parallel report identifies the collective farm named for Stalin. The parallel Russian report confirms the meaning, the Tatar spellings are reconstructions. Preserve Һәр and all unlisted text.",
+      "evidence": "https://elib.uraic.ru/bitstream/123456789/11639/1/0011686.pdf#page=2",
+      "expected_source_sha256": "033040bd6cf9a03cef21a62cf6cab92c8853cdf02dd3eee73577e93665079883",
+      "expected_target_sha256": "08f484ce1394332966fa5634920d5be41a480b83a809504938bedbf2a55c10c0"
+    },
+    {
+      "export_row": 7989,
+      "sample_id": "sent_008331",
+      "word_number": 23,
+      "word_end": 23,
+      "ledger_word": null,
+      "token_index": 23,
+      "source": "жатештерү",
+      "source_offset": 187,
+      "target_offset": 189,
+      "source_token": "жатештерү",
+      "source_after": "җитештерү",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "жатештерү"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "җитештерү",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        23
+      ],
+      "before": "jateşterü",
+      "after": "citeşterü",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "d740831cbd39b792be47f752eb9aba519397c73e036df61fa5f0aec16961caae",
+      "baseline_source_sha256": "f028371ff5ffdd3759b500288d402b2a1fb07ee97fbd1a1a9e14850643e5d295",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "Milk production per 100 hectares. Compare 113. The parallel Russian report confirms the meaning, the Tatar spellings are reconstructions. Preserve Һәр and all unlisted text.",
+      "evidence": "https://elib.uraic.ru/bitstream/123456789/11639/1/0011686.pdf#page=2",
+      "expected_source_sha256": "033040bd6cf9a03cef21a62cf6cab92c8853cdf02dd3eee73577e93665079883",
+      "expected_target_sha256": "08f484ce1394332966fa5634920d5be41a480b83a809504938bedbf2a55c10c0"
+    },
+    {
+      "export_row": 7989,
+      "sample_id": "sent_008331",
+      "word_number": 26,
+      "word_end": 26,
+      "ledger_word": null,
+      "token_index": 26,
+      "source": "едкәсендә",
+      "source_offset": 212,
+      "target_offset": 215,
+      "source_token": "едкәсендә",
+      "source_after": "өлкәсендә",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "едкәсендә"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "өлкәсендә",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        26
+      ],
+      "before": "yedkäsendä",
+      "after": "ölkäsendä",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "d740831cbd39b792be47f752eb9aba519397c73e036df61fa5f0aec16961caae",
+      "baseline_source_sha256": "f028371ff5ffdd3759b500288d402b2a1fb07ee97fbd1a1a9e14850643e5d295",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The region of the capital. Compare 84. The parallel Russian report confirms the meaning, the Tatar spellings are reconstructions. Preserve Һәр and all unlisted text.",
+      "evidence": "https://elib.uraic.ru/bitstream/123456789/11639/1/0011686.pdf#page=2",
+      "expected_source_sha256": "033040bd6cf9a03cef21a62cf6cab92c8853cdf02dd3eee73577e93665079883",
+      "expected_target_sha256": "08f484ce1394332966fa5634920d5be41a480b83a809504938bedbf2a55c10c0"
+    },
+    {
+      "export_row": 7989,
+      "sample_id": "sent_008331",
+      "word_number": 34,
+      "word_end": 34,
+      "ledger_word": null,
+      "token_index": 34,
+      "source": "исәплоно",
+      "source_offset": 276,
+      "target_offset": 281,
+      "source_token": "исәплоно",
+      "source_after": "исәпләнә",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "исәплоно"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "исәпләнә",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        34
+      ],
+      "before": "isäplono",
+      "after": "isäplänä",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "d740831cbd39b792be47f752eb9aba519397c73e036df61fa5f0aec16961caae",
+      "baseline_source_sha256": "f028371ff5ffdd3759b500288d402b2a1fb07ee97fbd1a1a9e14850643e5d295",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The farm is considered a leader. Compare 2561. The parallel Russian report confirms the meaning, the Tatar spellings are reconstructions. Preserve Һәр and all unlisted text.",
+      "evidence": "https://elib.uraic.ru/bitstream/123456789/11639/1/0011686.pdf#page=2",
+      "expected_source_sha256": "033040bd6cf9a03cef21a62cf6cab92c8853cdf02dd3eee73577e93665079883",
+      "expected_target_sha256": "08f484ce1394332966fa5634920d5be41a480b83a809504938bedbf2a55c10c0"
+    },
+    {
+      "export_row": 8014,
+      "sample_id": "sent_008357",
+      "word_number": 18,
+      "word_end": 20,
+      "ledger_word": 20,
+      "token_index": 17,
+      "source": "тирән деньясының тотрыклы-рына",
+      "source_offset": 129,
+      "target_offset": 133,
+      "source_token": "тирән деньясының тотрыклы-рына",
+      "source_after": "төрек дөньясының игътибарына",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "тирән"
+        },
+        {
+          "label": "N",
+          "text": "деньясының"
+        },
+        {
+          "label": "N",
+          "text": "тотрыклы-рына"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "төрек",
+          "label": "N"
+        },
+        {
+          "text": "дөньясының",
+          "label": "N"
+        },
+        {
+          "text": "игътибарына",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        17,
+        18,
+        19
+      ],
+      "before": "tirän denyasınıñ totrıqlı-rına",
+      "after": "törek dönyasınıñ iğtibarına",
+      "origin": [
+        "N",
+        "N",
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "8ab441e90d13e95263a6b67e73d2e6074b74e0681de86e4d5466045d068029d2",
+      "baseline_source_sha256": "85bfc2cd13e3424804d041c597ece709578a3ccd03f9b58f3f68d2b93f107c2e",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The intended audience is the Turkic world. Same source ID and dedication in 19451. Keep the distinct opening Газиз халкының.",
+      "evidence": "https://okn.tatarstan.ru/file/pub/pub_1768122.pdf#page=9",
+      "expected_source_sha256": "344356c0109410c744c99ca0761b057979522ec5589bb9668452a7a85765dae2",
+      "expected_target_sha256": "89827a4333d684d8f60bec2dd58d5f07214634f5e43837dfa3caa910d6bfceed"
+    },
+    {
+      "export_row": 8014,
+      "sample_id": "sent_008357",
+      "word_number": 24,
+      "word_end": 26,
+      "ledger_word": null,
+      "token_index": 23,
+      "source": "аның исеменә китерелгән",
+      "source_offset": 178,
+      "target_offset": 181,
+      "source_token": "аның исеменә китерелгән",
+      "source_after": "таныту мөмкинлеген",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "аның"
+        },
+        {
+          "label": "N",
+          "text": "исеменә"
+        },
+        {
+          "label": "N",
+          "text": "китерелгән"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "таныту",
+          "label": "N"
+        },
+        {
+          "text": "мөмкинлеген",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        23,
+        24
+      ],
+      "before": "anıñ isemenä kiterelgän",
+      "after": "tanıtu mömkinlegen",
+      "origin": [
+        "N",
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "8ab441e90d13e95263a6b67e73d2e6074b74e0681de86e4d5466045d068029d2",
+      "baseline_source_sha256": "85bfc2cd13e3424804d041c597ece709578a3ccd03f9b58f3f68d2b93f107c2e",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The following биргән takes мөмкинлеген as its object. Same source ID and dedication in 19451. Keep the distinct opening Газиз халкының.",
+      "evidence": "https://okn.tatarstan.ru/file/pub/pub_1768122.pdf#page=9",
+      "expected_source_sha256": "344356c0109410c744c99ca0761b057979522ec5589bb9668452a7a85765dae2",
+      "expected_target_sha256": "89827a4333d684d8f60bec2dd58d5f07214634f5e43837dfa3caa910d6bfceed"
+    },
+    {
+      "export_row": 8014,
+      "sample_id": "sent_008357",
+      "word_number": 33,
+      "word_end": 33,
+      "ledger_word": null,
+      "token_index": 32,
+      "source": "Индус",
+      "source_offset": 259,
+      "target_offset": 262,
+      "source_token": "Индус",
+      "source_after": "Илдус",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "Индус"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "Илдус",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        31
+      ],
+      "before": "İndus",
+      "after": "İldus",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "8ab441e90d13e95263a6b67e73d2e6074b74e0681de86e4d5466045d068029d2",
+      "baseline_source_sha256": "85bfc2cd13e3424804d041c597ece709578a3ccd03f9b58f3f68d2b93f107c2e",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The parallel gives the full name Илдус Габдрахман улы Тарханов. Same source ID and dedication in 19451. Keep the distinct opening Газиз халкының.",
+      "evidence": "https://okn.tatarstan.ru/file/pub/pub_1768122.pdf#page=9",
+      "expected_source_sha256": "344356c0109410c744c99ca0761b057979522ec5589bb9668452a7a85765dae2",
+      "expected_target_sha256": "89827a4333d684d8f60bec2dd58d5f07214634f5e43837dfa3caa910d6bfceed"
+    },
+    {
+      "export_row": 8014,
+      "sample_id": "sent_008357",
+      "word_number": 36,
+      "word_end": 36,
+      "ledger_word": null,
+      "token_index": 35,
+      "source": "Таһировка",
+      "source_offset": 280,
+      "target_offset": 283,
+      "source_token": "Таһировка",
+      "source_after": "Тархановка",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "Таһировка"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "Тархановка",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        34
+      ],
+      "before": "Tahirovqa",
+      "after": "Tarxanovqa",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "8ab441e90d13e95263a6b67e73d2e6074b74e0681de86e4d5466045d068029d2",
+      "baseline_source_sha256": "85bfc2cd13e3424804d041c597ece709578a3ccd03f9b58f3f68d2b93f107c2e",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The cabinet roster identifies the minister as И. Г. Тарханов. Keep the Tatar dative. Same source ID and dedication in 19451. Keep the distinct opening Газиз халкының.",
+      "evidence": "https://okn.tatarstan.ru/file/pub/pub_1768122.pdf#page=9",
+      "expected_source_sha256": "344356c0109410c744c99ca0761b057979522ec5589bb9668452a7a85765dae2",
+      "expected_target_sha256": "89827a4333d684d8f60bec2dd58d5f07214634f5e43837dfa3caa910d6bfceed"
+    },
+    {
+      "export_row": 8092,
+      "sample_id": "sent_008436",
+      "word_number": 26,
+      "word_end": 26,
+      "ledger_word": 26,
+      "token_index": 25,
+      "source": "олкодоказанышлары",
+      "source_offset": 212,
+      "target_offset": 214,
+      "source_token": "олкодоказанышлары",
+      "source_after": "өлкәдә казанышлары",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "олкодоказанышлары"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "өлкәдә",
+          "label": "N"
+        },
+        {
+          "text": "казанышлары",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        25,
+        26
+      ],
+      "before": "olkodoqazanışları",
+      "after": "ölkädä qazanışları",
+      "origin": [
+        "N",
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "9fd87d544751bbd0a4995f786fb80876edc2c9f64465408a728abbdd9ad823c5",
+      "baseline_source_sha256": "8ce0d22691d0844719ead7dfad88410087f05546d794d606d09f1d6380256690",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "tentative",
+      "reason": "The list describes achievements in other fields. Recover ө, ә and the word boundary with no added suffixes. The original could not be located. Боек remains for S07.",
+      "evidence": "",
+      "expected_source_sha256": "60c9812dc9f8be7f90d28b68417837173f6a462f3443f59dde92d4466e351d88",
+      "expected_target_sha256": "0162ac0acc4e78726516519e7a3eb1f99989e273562f78869e0c545432b109e3"
+    },
+    {
+      "export_row": 8624,
+      "sample_id": "sent_008972",
+      "word_number": 36,
+      "word_end": 36,
+      "ledger_word": 36,
+      "token_index": 35,
+      "source": "бурычлыКозлар",
+      "source_offset": 269,
+      "target_offset": 274,
+      "source_token": "бурычлыКозлар",
+      "source_after": "бурычлылар",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "бурычлыКозлар"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "бурычлылар",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        35
+      ],
+      "before": "burıçlıQozlar",
+      "after": "burıçlılar",
+      "origin": [
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "bb2d7b9adbbf60b86595e0e61f21d1ab7559cf63b10d2eb415ceff3ed3692c5f",
+      "baseline_source_sha256": "7a4979b35528d2a7ba0d8ca8e00836ecd9fcefc861b38d5daa3c1e81a4b7547f",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The plural predicate ends the sentence. Row 15612 has the same source ID and is identical after this repair. No separate word Козлар. Leave unrelated OCR noise intact.",
+      "evidence": "",
+      "expected_source_sha256": "912ef017bf3a3566b82809f6147346db57667a09a0ac3c3a5a4614b98315e28a",
+      "expected_target_sha256": "d31d28c62d058ca0bdbc5e879137179ffb432f5ca94b8e2e9a85092d019f4357"
+    },
+    {
+      "export_row": 9006,
+      "sample_id": "sent_009356",
+      "word_number": 39,
+      "word_end": 39,
+      "ledger_word": 39,
+      "token_index": 38,
+      "source": "үсешүзгәрешендә",
+      "source_offset": 311,
+      "target_offset": 310,
+      "source_token": "үсешүзгәрешендә",
+      "source_after": "үсеш-үзгәрешендә",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "үсешүзгәрешендә"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "үсеш-үзгәрешендә",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        38
+      ],
+      "before": "üseşüzgäreşendä",
+      "after": "üseş-üzgäreşendä",
+      "origin": [
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "09d32d534d0b167af691154cc22d8e2d67a7ff044c38b4aaaf6032cda9aa5242",
+      "baseline_source_sha256": "04222fffb73245590768b0df53b966324119cc8d2a5fbb89b56de8c56e4ffcc3",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "Coordinate pair үсеш and үзгәреш with the ending on the second member. Compare 7367 and 8880.",
+      "evidence": "",
+      "expected_source_sha256": "bdcc6af1c6c811514ee1f48c371247ba1415a9fb712f99cfd7b4a785c2d48f86",
+      "expected_target_sha256": "0893c0eeae38533bc678e9f31c9aec4200775dbcdd618e6ed65841afe29b18f8"
+    },
+    {
+      "export_row": 9721,
+      "sample_id": "sent_010082",
+      "word_number": 28,
+      "word_end": 28,
+      "ledger_word": 28,
+      "token_index": 27,
+      "source": "үзүзеннән",
+      "source_offset": 205,
+      "target_offset": 208,
+      "source_token": "үзүзеннән",
+      "source_after": "үз-үзеннән",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "үзүзеннән"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "үз-үзеннән",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        27
+      ],
+      "before": "üzüzennän",
+      "after": "üz-üzennän",
+      "origin": [
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "b9634a12e45cc231410329a48c5224e4a007c4207d7bd5cdf50c42720cc1f245",
+      "baseline_source_sha256": "1e931b682858a4ee6dfb372b9e159998bdc05ebdb0c578cb8191c1207ddef340",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The cleric is dissatisfied with himself. Compare the repeated reflexive in 4695, 9157, 10846 and 27590.",
+      "evidence": "",
+      "expected_source_sha256": "bc6614e5d0f0f778c477c11a1c154b97e30893d02a8ea50346e2bd34645d50d3",
+      "expected_target_sha256": "2f636af8b03d09154120c61e1e921ecc9d67e240a1c778f9a1d95ac1bf1d5e7d"
+    },
+    {
+      "export_row": 9757,
+      "sample_id": "sent_010119",
+      "word_number": 43,
+      "word_end": 43,
+      "ledger_word": 43,
+      "token_index": 42,
+      "source": "горефгадәтләренә",
+      "source_offset": 361,
+      "target_offset": 362,
+      "source_token": "горефгадәтләренә",
+      "source_after": "гореф-гадәтләренә",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "горефгадәтләренә"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "гореф-гадәтләренә",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        42
+      ],
+      "before": "ğorefğadätlärenä",
+      "after": "ğoref-ğadätlärenä",
+      "origin": [
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "331762b62eff057ffc9b2fb46883953d42be4f4b7d15ced4c544649f09df2198",
+      "baseline_source_sha256": "9c468c4aeeee09ae2cda7cbfcd7a2f5076f013065c64f437fabff09a16002904",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "Paired noun гореф and гадәт with the ending on the second member. Compare 3121 and 7364. Preserve unrelated теллләрдә under the printed-typo policy.",
+      "evidence": "",
+      "expected_source_sha256": "6d09a1c238e881dea8e0bf081d833a5b2bdacc2d03c9058669c1c7f856224e11",
+      "expected_target_sha256": "044f36e6db73d6574b98d52df725f7defcc0f5a1c7b26caa2a31ea0c34473436"
+    },
+    {
+      "export_row": 9803,
+      "sample_id": "sent_010165",
+      "word_number": 4,
+      "word_end": 4,
+      "ledger_word": 4,
+      "token_index": 3,
+      "source": "саклаучыларныңикенчесе-әти",
+      "source_offset": 24,
+      "target_offset": 24,
+      "source_token": "саклаучыларныңикенчесе-әти",
+      "source_after": "саклаучыларның икенчесе-әти",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "саклаучыларныңикенчесе-әти"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "саклаучыларның",
+          "label": "N"
+        },
+        {
+          "text": "икенчесе-әти",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        3,
+        4
+      ],
+      "before": "saqlawçılarnıñikençese-äti",
+      "after": "saqlawçılarnıñ ikençese-äti",
+      "origin": [
+        "N",
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "d5793e5f527bd3e02b0daab75e60043babd1be4c40bf30c43d4b63a8baea5e80",
+      "baseline_source_sha256": "b858184b617c3042ec14535b3fb7fb1874c86fc40f94fb0a8409f4e7243f2ad6",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "Genitive precedes the ordinal. Keep the unspaced printed dash before әти, consistent with Ата-тормыш and Әти-гаиләдә.",
+      "evidence": "",
+      "expected_source_sha256": "c92ad3213f5942b3f21292fc23a2c7788abbb0fe21f900b9aeba936a5730ef76",
+      "expected_target_sha256": "52f73dda282a0904097af29a2f6bd1f3fea25f4efdbd685b59b7f38f19e9439e"
+    },
+    {
+      "export_row": 9803,
+      "sample_id": "sent_010165",
+      "word_number": 43,
+      "word_end": 43,
+      "ledger_word": 43,
+      "token_index": 42,
+      "source": "кайгыртыргатуры",
+      "source_offset": 309,
+      "target_offset": 310,
+      "source_token": "кайгыртыргатуры",
+      "source_after": "кайгыртырга туры",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "кайгыртыргатуры"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "кайгыртырга",
+          "label": "N"
+        },
+        {
+          "text": "туры",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        43,
+        44
+      ],
+      "before": "qayğırtırğaturı",
+      "after": "qayğırtırğa turı",
+      "origin": [
+        "N",
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "d5793e5f527bd3e02b0daab75e60043babd1be4c40bf30c43d4b63a8baea5e80",
+      "baseline_source_sha256": "b858184b617c3042ec14535b3fb7fb1874c86fc40f94fb0a8409f4e7243f2ad6",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The infinitive ends before the two-word predicate туры килә. Preserve all surrounding punctuation.",
+      "evidence": "",
+      "expected_source_sha256": "c92ad3213f5942b3f21292fc23a2c7788abbb0fe21f900b9aeba936a5730ef76",
+      "expected_target_sha256": "52f73dda282a0904097af29a2f6bd1f3fea25f4efdbd685b59b7f38f19e9439e"
+    },
+    {
+      "export_row": 9862,
+      "sample_id": "sent_010224",
+      "word_number": 41,
+      "word_end": 41,
+      "ledger_word": 41,
+      "token_index": 43,
+      "source": "сана-ын",
+      "source_offset": 289,
+      "target_offset": 293,
+      "source_token": "сана-ын",
+      "source_after": "санавын",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "сана-ын"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "санавын",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        43
+      ],
+      "before": "sana-ın",
+      "after": "sanawın",
+      "origin": [
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "b1459edd6cb7c538c4a25d9634439ab4c2d815ab9d0aa3a51b45801bcb364f5d",
+      "baseline_source_sha256": "dcc9d625b800255345ea768b9d5e09a4e2be5e238542bfaf25d31b41ec125608",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "дип санавын белдереп is parallel to дип санавын in 15457, 23701 and 25511. Recover в at the break.",
+      "evidence": "",
+      "expected_source_sha256": "8987115d30e3fd0d559a3aadce7d6c8f7431959a574878fb008af78bc10e7053",
+      "expected_target_sha256": "719e8c5f471491e6ec431b363607fb6fee99971f43692822989334785287edce"
+    },
+    {
+      "export_row": 9889,
+      "sample_id": "sent_010251",
+      "word_number": 13,
+      "word_end": 17,
+      "ledger_word": null,
+      "token_index": 12,
+      "source": "магнит кырына тәэсир итеп, анда ",
+      "source_offset": 101,
+      "target_offset": 101,
+      "source_token": "магнит кырына тәэсир итеп анда",
+      "source_after": "",
+      "prior_tokens": [
+        {
+          "label": "RL",
+          "text": "магнит"
+        },
+        {
+          "label": "N",
+          "text": "кырына"
+        },
+        {
+          "label": "N",
+          "text": "тәэсир"
+        },
+        {
+          "label": "N",
+          "text": "итеп"
+        },
+        {
+          "label": "N",
+          "text": "анда"
+        }
+      ],
+      "corrected_tokens": [],
+      "new_token_indices": [],
+      "before": "magnit qırına täʼsir itep, anda ",
+      "after": "",
+      "origin": [],
+      "scope": "supplemental",
+      "baseline_target_sha256": "35e7c531e62652ecbcf40bf6a2eb910c4556393864a535ddd43fc67ee6f47831",
+      "baseline_source_sha256": "2e2ab1700cf4a693c3d9873df588fda3d4ae5bb1385aaf0542987a7ab29d4bad",
+      "implementation": "source and matching annotation span",
+      "change": "remove repeated span",
+      "confidence": "high",
+      "reason": "Delete only the second occurrence of магнит кырына тәэсир итеп, анда plus its following space. The indexed Tatar astronomy text contains one occurrence.",
+      "evidence": "https://ru.djvu.online/file/ABEv5IgxfkOtd",
+      "expected_source_sha256": "ba7e70bb85daeb00084029832420e35fb5d3717aeca43704cc66fcdd6f06eeff",
+      "expected_target_sha256": "933284866888016b972d2b7c21462fbb9254b8e3eef94c28946416b37e1b7ee9"
+    },
+    {
+      "export_row": 9889,
+      "sample_id": "sent_010251",
+      "word_number": 19,
+      "word_end": 19,
+      "ledger_word": 19,
+      "token_index": 18,
+      "source": "өермәләреттудыра",
+      "source_offset": 140,
+      "target_offset": 140,
+      "source_token": "өермәләреттудыра",
+      "source_after": "өермәләре тудыра",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "өермәләреттудыра"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "өермәләре",
+          "label": "N"
+        },
+        {
+          "text": "тудыра",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        13,
+        14
+      ],
+      "before": "öyermälärettudıra",
+      "after": "öyermäläre tudıra",
+      "origin": [
+        "N",
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "35e7c531e62652ecbcf40bf6a2eb910c4556393864a535ddd43fc67ee6f47831",
+      "baseline_source_sha256": "2e2ab1700cf4a693c3d9873df588fda3d4ae5bb1385aaf0542987a7ab29d4bad",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The textbook separates the object from тудыра with one т at the start of the verb.",
+      "evidence": "https://ru.djvu.online/file/ABEv5IgxfkOtd",
+      "expected_source_sha256": "ba7e70bb85daeb00084029832420e35fb5d3717aeca43704cc66fcdd6f06eeff",
+      "expected_target_sha256": "933284866888016b972d2b7c21462fbb9254b8e3eef94c28946416b37e1b7ee9"
+    },
+    {
+      "export_row": 9947,
+      "sample_id": "sent_010309",
+      "word_number": 26,
+      "word_end": 27,
+      "ledger_word": null,
+      "token_index": 25,
+      "source": "Д - ов",
+      "source_offset": 223,
+      "target_offset": 226,
+      "source_token": "Д ов",
+      "source_after": "Д-ов",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "Д"
+        },
+        {
+          "label": "RL",
+          "text": "ов"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "Д-ов",
+          "label": "RL"
+        }
+      ],
+      "new_token_indices": [
+        25
+      ],
+      "before": "D - ov",
+      "after": "D-ov",
+      "origin": [
+        "RL"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "644370836a32f27b636b57ea77e27ea3ad22fff043e5e9e889a553301dee131a",
+      "baseline_source_sha256": "85435f16180d3e29ffdd82e64330d4d9a13f868131e27d5124078adb4ec5ad98",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The paired addressees use abbreviated surnames. Close the spaces around the existing hyphen in Д - ов. Retain the Tatar construction with иптәшләргә.",
+      "evidence": "https://lkprf.ru/library/4487.html",
+      "expected_source_sha256": "bb3e561b4bd48def688031e55b54e07b23d40c003b4139bba3f3e2ff45b6d593",
+      "expected_target_sha256": "a3099ee719518d8fb616a073f543480e10b7682f9a66dd319d5526e382584808"
+    },
+    {
+      "export_row": 9947,
+      "sample_id": "sent_010309",
+      "word_number": 28,
+      "word_end": 29,
+      "ledger_word": 28,
+      "token_index": 27,
+      "source": "Ме рт",
+      "source_offset": 231,
+      "target_offset": 234,
+      "source_token": "Ме рт",
+      "source_after": "Ме-рт",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "Ме"
+        },
+        {
+          "label": "U",
+          "text": "рт"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "Ме-рт",
+          "label": "RL"
+        }
+      ],
+      "new_token_indices": [
+        26
+      ],
+      "before": "Me rt",
+      "after": "Me-rt",
+      "origin": [
+        "RL"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "644370836a32f27b636b57ea77e27ea3ad22fff043e5e9e889a553301dee131a",
+      "baseline_source_sha256": "85435f16180d3e29ffdd82e64330d4d9a13f868131e27d5124078adb4ec5ad98",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The same list in the preface gives Ме-рт in the Russian dative. Restore the internal hyphen without expanding the name or importing a Russian ending.",
+      "evidence": "https://lkprf.ru/library/4487.html",
+      "expected_source_sha256": "bb3e561b4bd48def688031e55b54e07b23d40c003b4139bba3f3e2ff45b6d593",
+      "expected_target_sha256": "a3099ee719518d8fb616a073f543480e10b7682f9a66dd319d5526e382584808"
+    },
+    {
+      "export_row": 9980,
+      "sample_id": "sent_010342",
+      "word_number": 10,
+      "word_end": 10,
+      "ledger_word": 10,
+      "token_index": 9,
+      "source": "уточен",
+      "source_offset": 84,
+      "target_offset": 85,
+      "source_token": "уточен",
+      "source_after": "үтәү өчен",
+      "prior_tokens": [
+        {
+          "label": "RL",
+          "text": "уточен"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "үтәү",
+          "label": "N"
+        },
+        {
+          "text": "өчен",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        9,
+        10
+      ],
+      "before": "utoçen",
+      "after": "ütäw öçen",
+      "origin": [
+        "N",
+        "N"
+      ],
+      "scope": "ledger",
+      "baseline_target_sha256": "312b6dccbe9d79ed57fc2842090740d23a9de8c896d1bfd51b8d1689ab4efc36",
+      "baseline_source_sha256": "48a27efb6064a1da531ea5bab28912b16873e4468bbc592ada358c8d1c9e8b64",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "tentative",
+      "reason": "The party decisions supply the object of үтәү. Compare карарларын үтәү өчен in 9649, 10170 and 12066. No exact text located. Other readings such as үтәр өчен are possible. Keep Сампгулапи.",
+      "evidence": "",
+      "expected_source_sha256": "29d50d95b525649091b201638a7c8ecd9ff1ff09c41e5dc816480baa7f9383f1",
+      "expected_target_sha256": "9d5b30be7be31f7f658fe84dc2e4479311a178c5dc9a306a06f3579605214362"
+    },
+    {
+      "export_row": 9980,
+      "sample_id": "sent_010342",
+      "word_number": 11,
+      "word_end": 11,
+      "ledger_word": null,
+      "token_index": 10,
+      "source": "масса-кулем",
+      "source_offset": 91,
+      "target_offset": 92,
+      "source_token": "масса-кулем",
+      "source_after": "масса-күләм",
+      "prior_tokens": [
+        {
+          "label": "U",
+          "text": "масса-кулем"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "масса-күләм",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        11
+      ],
+      "before": "massa-kulem",
+      "after": "massa-küläm",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "312b6dccbe9d79ed57fc2842090740d23a9de8c896d1bfd51b8d1689ab4efc36",
+      "baseline_source_sha256": "48a27efb6064a1da531ea5bab28912b16873e4468bbc592ada358c8d1c9e8b64",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "The series of public events is described by масса-күләм. Preserve the hyphen. Compare 10401, 18617 and 23299.",
+      "evidence": "",
+      "expected_source_sha256": "29d50d95b525649091b201638a7c8ecd9ff1ff09c41e5dc816480baa7f9383f1",
+      "expected_target_sha256": "9d5b30be7be31f7f658fe84dc2e4479311a178c5dc9a306a06f3579605214362"
+    },
+    {
+      "export_row": 9980,
+      "sample_id": "sent_010342",
+      "word_number": 22,
+      "word_end": 22,
+      "ledger_word": null,
+      "token_index": 21,
+      "source": "жоелдерү",
+      "source_offset": 184,
+      "target_offset": 185,
+      "source_token": "жоелдерү",
+      "source_after": "җәелдерү",
+      "prior_tokens": [
+        {
+          "label": "N",
+          "text": "жоелдерү"
+        }
+      ],
+      "corrected_tokens": [
+        {
+          "text": "җәелдерү",
+          "label": "N"
+        }
+      ],
+      "new_token_indices": [
+        22
+      ],
+      "before": "joyılderü",
+      "after": "cäyelderü",
+      "origin": [
+        "N"
+      ],
+      "scope": "supplemental",
+      "baseline_target_sha256": "312b6dccbe9d79ed57fc2842090740d23a9de8c896d1bfd51b8d1689ab4efc36",
+      "baseline_source_sha256": "48a27efb6064a1da531ea5bab28912b16873e4468bbc592ada358c8d1c9e8b64",
+      "implementation": "source and matching annotation span",
+      "change": "both",
+      "confidence": "high",
+      "reason": "киң җәелдерү describes the expansion of lecture activity. Compare 3245, 3647 and 9408.",
+      "evidence": "",
+      "expected_source_sha256": "29d50d95b525649091b201638a7c8ecd9ff1ff09c41e5dc816480baa7f9383f1",
+      "expected_target_sha256": "9d5b30be7be31f7f658fe84dc2e4479311a178c5dc9a306a06f3579605214362"
+    }
+  ],
+  "retained_occurrences": [],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 7989,
+      "word_number": 1,
+      "sample_id": "sent_008331"
+    },
+    {
+      "export_row": 7989,
+      "word_number": 11,
+      "sample_id": "sent_008331"
+    },
+    {
+      "export_row": 7989,
+      "word_number": 14,
+      "sample_id": "sent_008331"
+    },
+    {
+      "export_row": 7989,
+      "word_number": 23,
+      "sample_id": "sent_008331"
+    },
+    {
+      "export_row": 7989,
+      "word_number": 26,
+      "sample_id": "sent_008331"
+    },
+    {
+      "export_row": 7989,
+      "word_number": 34,
+      "sample_id": "sent_008331"
+    },
+    {
+      "export_row": 8014,
+      "word_number": 24,
+      "sample_id": "sent_008357"
+    },
+    {
+      "export_row": 8014,
+      "word_number": 33,
+      "sample_id": "sent_008357"
+    },
+    {
+      "export_row": 8014,
+      "word_number": 36,
+      "sample_id": "sent_008357"
+    },
+    {
+      "export_row": 9889,
+      "word_number": 13,
+      "sample_id": "sent_010251"
+    },
+    {
+      "export_row": 9947,
+      "word_number": 26,
+      "sample_id": "sent_010309"
+    },
+    {
+      "export_row": 9980,
+      "word_number": 11,
+      "sample_id": "sent_010342"
+    },
+    {
+      "export_row": 9980,
+      "word_number": 22,
+      "sample_id": "sent_010342"
+    }
+  ],
+  "excluded_pairs": [
+    {
+      "export_row": 7882,
+      "sample_id": "sent_008221",
+      "word_numbers": [
+        22,
+        36
+      ],
+      "source_sha256": "5ffb730e1dc7b9086d8a1e5ba503c0f300b4a7884cd0f786f3828f15fdecf61c",
+      "reason": "Unrelated fragments joined at осталык. Preserve the record and skip only the exact ID and source hash."
+    }
+  ],
+  "expected_duplicates": [
+    {
+      "keep_row": 8624,
+      "keep_id": "sent_008972",
+      "omit_row": 15612,
+      "omit_id": "sent_016019"
+    },
+    {
+      "keep_row": 6047,
+      "keep_id": "sent_006358",
+      "omit_row": 26493,
+      "omit_id": "sent_026937"
+    }
+  ],
+  "implementation": "27 paired repairs in 13 sentences. Cases 12 and 13 include tentative readings. Replaced the minister approval and shifted the unchanged Сәхаповка approval for sent_008357. The exclusion of sent_008221 covers two findings. Retained all three records that would leave the export.",
+  "validation": "Compared SQLite against the backup. Only 13 source rows and their 13 annotation records changed. Reversed the approved edits exactly. Reopened and checked 325 changed pairs and four controls. All 29,550 baseline IDs match their expected SQLite source. SQLite quick check passed. Export and manifest hashes unchanged.",
+  "next_export_check": "Use baseline offsets right to left within each field. For each change with source_after, replace source by source_after at source_offset in the Cyrillic field. Apply before to after at target_offset in the Latin field for every change across all groups. Use stable IDs to check the omitted layout and the two later duplicate IDs. Expected count 29547. Next unreviewed ID sent_010362 would be at row 9999."
+}
