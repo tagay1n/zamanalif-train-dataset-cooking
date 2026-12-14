@@ -10,9 +10,16 @@ class LiteralProjectionTests(unittest.TestCase):
             ("(TACC) Минск паровоз", "(TASS) Минск паровоз"),
             ("XYIII, XYII, XIX гасырларда", "XVIII, XVII, XIX гасырларда"),
             ("[е/э], [y], [ү]", "[е/э], [u], [ү]"),
+            ("[й] авазы, [y] һәм [а] авазлары", "[й] авазы, [u] һәм [а] авазлары"),
+            ("лексик мәгънәсе 2.1 3 H 1", "лексик мәгънәсе 2.1 3 N 1"),
+            ("Сүз төркемнәре 4.1 4 H 1", "Сүз төркемнәре 4.1 4 N 1"),
+            ("Орфоэпик нормалар 9.1 2 H 1", "Орфоэпик нормалар 9.1 2 N 1"),
+            ("Лексик нормалар 9.2 3 H 1", "Лексик нормалар 9.2 3 N 1"),
+            ("Грамматик нормалар 9.3 4 H 1", "Грамматик нормалар 9.3 4 N 1"),
             ("Зарифуллина Μ.Χ.", "Зарифуллина M.X."),
             ("Клянчино ΦΑΠ", "Клянчино FAP"),
             ("Советлар Союзы Герое Α.Π.", "Советлар Союзы Герое A.P."),
+            ("Гыйльметдинов, Α.Π.", "Гыйльметдинов, A.P."),
         ):
             with self.subTest(source=source):
                 actual = literal_source_view(source)
@@ -20,6 +27,7 @@ class LiteralProjectionTests(unittest.TestCase):
                 self.assertEqual(len(actual), len(source))
                 self.assertEqual(literal_source_view(actual), actual)
         unrelated = "К(П)ФУ VOIGES ΟΠ TACC XYIII XYII [y] Μ.Χ. ΦΑΠ Α.Π. Ф30 (/V)"
+        unrelated += " 2.1 3 H 1 [y] һәм [а]"
         self.assertEqual(literal_source_view(unrelated), unrelated)
 
     def test_reviewed_mixed_scripts_preserve_offsets_and_unrelated_uses(self):
@@ -27,6 +35,10 @@ class LiteralProjectionTests(unittest.TestCase):
             ("MTC бухгалтериясеннән", "MTS бухгалтериясеннән"),
             ("CCCP Совнаркомы", "SSSR Совнаркомы"),
             ("TACCP мәгариф", "TASSR мәгариф"),
+            ("TP мөселманнары", "TR мөселманнары"),
+            ("МКУ TP AMP", "МКУ TR AMR"),
+            ("TP КоАП", "TR КоАП"),
+            ("хезмәтнең TP идарәсе", "хезмәтнең TR идарәсе"),
             ("TACСРда авыл хуҗалыгы", "TASСРда авыл хуҗалыгы"),
             ('"THB"да реклама', '"TNV"да реклама'),
             ("ΡΦ ΧΤΦΑ ТТБ", "RF XTFA ТТБ"),
@@ -42,6 +54,22 @@ class LiteralProjectionTests(unittest.TestCase):
             ("юмартлык, cабырлык", "юмартлык, sабырлык"),
             ("мәгънәле cүз ул", "мәгънәле sүз ул"),
             ("Конгоның ΜΗΛΛΗ герое", "Конгоның MİLLİ герое"),
+            ("COBET АЗЕЕВСКОГО", "SOVET АЗЕЕВСКОГО"),
+            ("COBET Нижнеалькеевского", "SOVET Нижнеалькеевского"),
+            ("һәp төрле", "här төрле"),
+            ("hәp төрле", "här төрле"),
+            ("hәp эшченең", "här эшченең"),
+            ("hәp гражданнан", "här гражданнан"),
+            ("һәp әгъзасына", "här әгъзасына"),
+            ("ǝ иҗтимагый", "ä иҗтимагый"),
+            ("ǝ инвесторлар", "ä инвесторлар"),
+            ("ǝ Россия Федерациясе территориясенә", "ä Россия Федерациясе территориясенә"),
+            ("ǝ фольклор", "ä фольклор"),
+            ("ǝ ревизия", "ä ревизия"),
+            ("формалаштырылган copay", "формалаштырылган soraw"),
+            ("copay биргәч", "soraw биргәч"),
+            ("сopay кергән", "soraw кергән"),
+            ("9 ae эчендә", "9 ае эчендә"),
             ("cy башнялары", "su башнялары"),
             ("cy җайланмалары", "su җайланмалары"),
             ("бишмәт BƏ алъяпкычының", "бишмәт WÄ алъяпкычының"),
@@ -55,6 +83,8 @@ class LiteralProjectionTests(unittest.TestCase):
                 self.assertEqual(len(actual), len(source))
                 self.assertEqual(literal_source_view(actual), actual)
         other = "MTC CCCP TACCP THB T/c C. H. B. Smith, həm, һəp дүртәүләребездән"
+        other += " ǝ, COBET, hәp, һәp, 9 ae, copay, сopay"
+        other += " TP AMP, TP, AMP"
         other += " BƏ, cy, ΜΗΛΛΗ, cүз, cабырлык"
         self.assertEqual(literal_source_view(other), other)
 
@@ -68,6 +98,9 @@ class LiteralProjectionTests(unittest.TestCase):
             ("Любов C. H., Максимов H. M.", "Любов S. N., Максимов N. M."),
             ("Моисеев E. B., Сабатеева H. П.", "Моисеев Y. V., Сабатеева N. П."),
             ("Л. E. Кертман", "Л. Y. Кертман"),
+            ("E. A. Фурцева", "Y. A. Фурцева"),
+            ("P.P. Шәмсетдинова", "R.R. Шәмсетдинова"),
+            ("P. Фәйзуллинның", "R. Фәйзуллинның"),
             ("H. B. Гогольнең", "N. V. Гогольнең"),
             ("P. Вәлиева, M. X. Вәлиев", "R. Вәлиева, M. X. Вәлиев"),
             ("Ф. P. Шәй-хиева, P. A. Юсуповка", "Ф. R. Шәй-хиева, R. A. Юсуповка"),
@@ -82,6 +115,7 @@ class LiteralProjectionTests(unittest.TestCase):
                 self.assertEqual(len(actual), len(source))
                 self.assertEqual(literal_source_view(actual), actual)
         unrelated = "Токранов И. 3. H. B. Smith, E. coli, Aca, may, Коmms"
+        unrelated += " E. A. Smith, P.P. Smith, P. Smith"
         self.assertEqual(literal_source_view(unrelated), unrelated)
 
     def test_reviewed_ocr_lookalikes_keep_token_offsets(self):

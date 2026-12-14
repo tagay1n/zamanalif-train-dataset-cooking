@@ -1,0 +1,5 @@
+row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
+14620	sent_015023	46	288	6ер	288	6yır	бер	ber
+14633	sent_015036	18	144	10л	145	10l	Юл	Yul
+14638	sent_015041	9	67	2 декабрендәге	68	2 dekäbrendäge	25 декабрендәге	25 dekäbrendäge
+14744	sent_015147	29	274	12пунктындагы	275	12punktındağı	12 пунктындагы	12 punktındağı

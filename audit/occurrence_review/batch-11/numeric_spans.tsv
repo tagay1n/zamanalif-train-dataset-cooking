@@ -1,0 +1,4 @@
+row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
+10155	sent_010521	34	202	һ.6.	202	h.6.	һ.б.	h.b.
+10334	sent_010702	36	326	4.1130.2013	329	4.1130.2013	4.13130.2013	4.13130.2013
+10755	sent_011128	2	13	Р3	13	R3	РЗ	RZ
