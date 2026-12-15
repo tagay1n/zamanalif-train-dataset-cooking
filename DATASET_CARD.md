@@ -16,7 +16,7 @@ configs:
 
 # Tatar Cyrillic to Zamanalif
 
-This dataset contains **29,516 parallel sentence pairs** for converting written Tatar from Cyrillic to Zamanalif. The selection emphasizes words whose Latin spelling depends on context.
+This dataset contains **29,515 parallel sentence pairs** for converting written Tatar from Cyrillic to Zamanalif. The selection emphasizes words whose Latin spelling depends on context.
 
 ## Dataset structure
 
@@ -42,9 +42,18 @@ This record shows the source spacing inside the parentheses and the Latin forms 
 
 The source corpus contains Tatar text extracted from EPUB and PDF documents. Sampling favored context-sensitive letters and mixed-vowel words, filtered obvious extraction artifacts and limited the contribution of each document. [Upstream dataset](https://huggingface.co/datasets/yasalma/tt-structured-content)
 
-Gemini supplied sentence and token annotations. Rules handled predictable forms. Human reviewers resolved ambiguous spellings in context and shared them across compatible inflections. Export checks covered word alignment, spelling, capitalization, punctuation, spacing and digits. The word-by-word review covered 15,000 pairs across successive releases. [Batches 1–5](audit/occurrence_review/batches-1-5.md) covered 207,801 source word occurrences, [batches 6–10](audit/occurrence_review/batches-6-10.md) covered 202,933 and [batches 11–15](audit/occurrence_review/batches-11-15.md) covered 203,163. These counts precede repairs.
+Gemini supplied sentence and token annotations. Rules handled predictable forms. Human reviewers resolved ambiguous spellings in context and shared them across compatible inflections. Export checks covered word alignment, spelling, capitalization, punctuation, spacing and digits.
 
-The first **14,994 pairs** in this release have had a full word-by-word review. Of the 15,000 reviewed sentences, two were excluded for layout damage and four became duplicates of earlier pairs. Comparisons elsewhere covered individual occurrences only. [Review decisions](audit/occurrence_review/review-11-15/README.md) · [Release verification](audit/occurrence_review/review-11-15/OCR-S-final-release.json)
+The word-by-word review covered **20,000 distinct sentence IDs** and **815,661 source word occurrences** across successive releases. The counts reflect the text at review time. We counted the repeat review of batches 16–20 once.
+
+| Review | Sentence pairs | Source word occurrences |
+|---|---:|---:|
+| [Batches 1–5](audit/occurrence_review/batches-1-5.md) | 5,000 | 207,801 |
+| [Batches 6–10](audit/occurrence_review/batches-6-10.md) | 5,000 | 202,933 |
+| [Batches 11–15](audit/occurrence_review/batches-11-15.md) | 5,000 | 203,163 |
+| [Batches 16–20](audit/occurrence_review/repeat-16-20/README.md) | 5,000 | 201,764 |
+
+The first **19,993 pairs** in this release have had a full word-by-word review. Of the 20,000 reviewed sentences, three were excluded for layout damage and four became duplicates of earlier pairs. Elsewhere we checked individual occurrences for comparison. [Review decisions](audit/occurrence_review/repeat-16-20/index.md) · [Release verification](audit/occurrence_review/repeat-16-20/RC01-RX01-release.json)
 
 ## Privacy protection
 
@@ -368,8 +377,10 @@ Two lecture announcements use `БИО-ЯМР → BİO-YAMR`. The Russian abbrevi
 | `ГМЧ` | гаммәви-мәгълүмат чаралары | `ĞMÇ` with `Ğ` from `ğammäwi`. |
 | `ГӨКҺАӘДП` | The first word, `гомер`, supplies Ğ. The target retains the printed Ә even though the corresponding word in the passage is `мөһим`. | `ĞÖKHAÄDP` |
 | `ГТХКһәмЯКТИК` | emergency and fire-safety commission abbreviations joined by `һәм` | `ĞTXKhämYQTİK` |
+| `ГХ` | `гадәттән тыш хәл` and the parallel Russian `ЧС` identify an emergency in `sent_019999`. The two printed initials are preserved. | `ĞX`, alongside `ГТХ → ĞTX` when all three letters appear. |
 | `ЕС` | Европа Советы in the Congress of Local and Regional Authorities passage and Европа Союзы in the Russia–EU plenary title | `YS` |
 | `ҖК`, `ҖКның` | Җинаять кодексы, Җир кодексы or җирлекара китапханәсе, depending on the passage | `CK`, `CKnıñ`. [Context and evidence](audit/occurrence_review/review-11-15/source-review.md#s03) |
+| `ҖЭҮ-1` | җылылык электр үзәге in the Kazan tariff notice (`sent_019309`). The source now has initial `Җ` in place of `Ж`. | `CEÜ-1`. [Tariff evidence](audit/occurrence_review/repeat-16-20/index.md#L448) |
 | `КДТУ-КАИ` | Казан дәүләт техник университеты — Казан авиация институты | `QDTU-QAİ` from `Qazan` in both names. |
 | `КҖП` | күптармаклы җитештерү предприятиесе | `KCP` |
 | `КИУ` | [Казан ислам университеты](https://tatar-inform.tatar/news/kazanda-xv-yakupov-ukulary-uzdy-5929300) in the passages about the Quran training centre, teachers and rector | `QİU` from `Qazan`. |
@@ -424,6 +435,7 @@ The reviewed passages preserve the periods and spacing of each form. In the edit
 | Printed source | Zamanalif |
 |---|---|
 | `акад.` | `akad.` |
+| `б.` | `b.` (бит, page, §91) |
 | `б. э.` | `b. e.` |
 | `б.э.к.` | `b.e.k.` |
 | `доц.` | `dots.` |
@@ -554,7 +566,7 @@ The index lists Cyrillic bases for mixed-script lookalikes where the context ide
 | `ГУ` | `GU` |
 | `ГУЛАГ` | `GULAG` |
 | `ГУМ` | `GUM` |
-| `ГХ` | `GX` |
+| `ГХ` | `ĞX` |
 | `ГХАТ` | `GXAT` |
 | `ГЭС` | `GES` |
 | `Гкал` | `Gkal` |
@@ -984,6 +996,7 @@ The index lists Cyrillic bases for mixed-script lookalikes where the context ide
 | `ҖК` | `CK` |
 | `ҖММИ` | `CMMİ` |
 | `ҖЧҖ` | `CÇC` |
+| `ҖЭҮ` | `CEÜ` |
 | `ҖҮФХИ` | `CÜFXİ` |
 | `ҮК` | `ÜK` |
 | `ҮКК` | `ÜKK` |
@@ -994,7 +1007,7 @@ The index lists Cyrillic bases for mixed-script lookalikes where the context ide
 
 ## Contextual spelling decisions
 
-The examples below come from the first fifteen batches of the occurrence review. Where the draft allows more than one reading, the examples show how we chose the training target. Sentence IDs refer to the JSONL records and remain stable when row numbers change.
+The examples below come from the first twenty batches of the occurrence review and related comparisons. Where the draft allows more than one reading, the examples show how we chose the training target. Sentence IDs refer to the JSONL records and remain stable when row numbers change.
 
 ### Russian wording inside Tatar prose
 
@@ -1006,8 +1019,9 @@ Identify the smallest phrase whose language is clear. A Russian adjective agreei
 | A Tatar suffix on an institutional term | `Собраниенең → Sobranieneñ`, `Собраниегә → Sobraniegä` and `оппозициянең → oppozitsiäneñ` keep compact `ie` and `iä`. Bare `Собрание → Sobranie` also occurs in running Tatar. |
 | A Tatar suffix **outside** a Russian title | In `sent_002363`, `«Собрание законодательства Российской Федерации»да → «Sobraniye zakonodatelʼstva Rossiyskoy Federatsii»da`. The ending `-да` attaches to the complete title. The words inside retain their Russian readings. |
 | The same name in two titles | The Russian adjective in `Литературная Россия → Literaturnaya Rossiya` identifies the language of the newspaper title. The exhibition title `Россия - минем тарихым → Rossiä - minem tarixım` uses Tatar grammar. [Title comparison](audit/occurrence_review/review-11-15/clear.md#c09) |
-| Russian forms within a Tatar sentence | The gloss `денежное содержание` gives `soderjaniye` for the noun. The newspaper title `Казанские ведомости` begins with `Kazanskiye`. In `sent_013040`, the intact Russian adjective `ценностных → tsennostnıx` retains initial `ts` alongside Tatar `ориентирларны`. Compare the adapted gloss `бәя (цена) → bäyä (sena)` (§37). [Nouns](audit/occurrence_review/review-11-15/clear.md#c07) · [Adjectives](audit/occurrence_review/review-11-15/clear.md#c08) · [Russian ц](audit/occurrence_review/review-11-15/clear.md#c09) |
-| Headings and quoted words | The Russian budget heading gives `Наименование → Naimenovaniye`. An intact Russian adjective retains initial `ts` in `цельной каннан → tselʼnoy qannan`. In `Шахтинецлар → Şaxtineslar`, the stem ends in `s` before Tatar `-lar` (§37). [Examples in context](audit/occurrence_review/review-11-15/judgment.md#j08) |
+| Russian forms within a Tatar sentence | The gloss `денежное содержание` gives `soderjaniye` for the noun. The newspaper title `Казанские ведомости` begins with `Kazanskiye`. In `почтовым отправлением → poçtovım otpravleniyem` the words agree in Russian. The gloss in `Мәгънә (значение) → Mäğnä (znaçeniye)` also has a glide. [Russian wording](audit/occurrence_review/repeat-16-20/index.md#L79) |
+| Mixed phrases with `ц` | An isolated Russian ending does not force `ts`. We use `ценностных ориентирларны → sennostnıx orientirlarnı` in `sent_013040` and `цельной каннан → selʼnoy qannan` in `sent_014203`. These decisions supersede two earlier readings. In similar mixed wording, `целевом → selevom`, `абзацом → abzasom` and `абзаце → abzase` follow the stem rule (§37). In `Шахтинецлар → Şaxtineslar`, the stem ends in `s` before Tatar `-lar`. [Revised examples](audit/occurrence_review/repeat-16-20/RC06-applied.json) · [Retained readings](audit/occurrence_review/repeat-16-20/RC06-retained.json) |
+| Agreement and local context | The Russian budget heading gives `Наименование → Naimenovaniye`. In `sent_016946`, Tatar `ачык` directly modifies `оскорбления → oskorbleniä`. We kept the compact ending even though the parallel Russian text uses a plural. [Mixed phrases](audit/occurrence_review/repeat-16-20/index.md#L252) |
 | Russian plural endings | Distinguish `-ие` in `Исторические → İstoriçeskiye` and `проживавшие → projivavşiye` from `-ые` in `Строительные → Stroitelʼnıye`. The vowel before `ye` follows the source. |
 | Names integrated into Tatar narration | `Великие Луки шәһәрендә → Velikie Luki şähärendä` has compact `ie`. The Russian address has `Верхние Шипки → Verxniye Şipki`. In Tatar prose the given names `Мария → Mariä` and `Евгения → Yevgeniä` keep `iä`. |
 
@@ -1026,6 +1040,8 @@ Language can affect the whole stem. The bilingual school listing in `sent_000485
 | A surname or a settlement | In `sent_000696` the addressee is Рожков, so `Рожковка → Rojkovqa` has the Tatar dative after `v`. The final `ка` belongs to the place name in `Демидовка → Demidovka`. [Datives](audit/occurrence_review/review-1-5/clear.md#c01) |
 | Identical consonants at a suffix boundary | In `инсульттан → insulʼtan`, the mark belongs to `л` and §65 reduces the two hard `т` sounds to one. In `ть + т` we retain the marked soft stem consonant and the suffix consonant (§35). [Cluster endings](audit/occurrence_review/review-6-10/clear.md#c02) · [Soft stems](audit/occurrence_review/review-6-10/judgment.md#j11) |
 | The start of a borrowed component | In `автоцистерна` we treat `цистерна` as a separate stem for §37. All reviewed inflections start with `avtosisterna-`. The same boundary gives `бензоцистернасын → benzosisternasın`. [Compound examples](audit/occurrence_review/review-11-15/clear.md#c06) · [Compound and suffix decisions](audit/occurrence_review/review-6-10/judgment.md#j11) |
+| Dates with and without a space | Both `11 еннән → 11 ennän` and `11еннән → 11ennän` refer to the eleventh day of a month. Preserve the spacing in each source. [Dates and datives](audit/occurrence_review/repeat-16-20/index.md#L24) |
+| The meaning of `диван` | A literary collection gives `Диван → Diwan`, including `диваны → diwanı` in the Tatar title of Goethe’s work. In `sent_003826` someone sits on a sofa, giving `диванга → divanğa`. [Literary examples](audit/occurrence_review/repeat-16-20/index.md#L540) |
 
 The glide in `тәүфикъ → täwfiq` and `тәүфыйк → täwfıyq` stays the same while the written vowels differ. The ditch noun keeps `k` and `w` in `канаулар → kanawlar` and `канау-траншеялар → kanaw-tranşeyalar`. [Glides and vowel sequences](audit/occurrence_review/review-11-15/judgment.md#j10)
 
@@ -1034,6 +1050,8 @@ A written boundary can fall inside a stem. In `sent_012721`, `Республи- 
 The function of the ending determines the spelling of `-ка`. In an address to the minister, `Кравцовка → Kravtsovqa` marks the recipient. The athlete’s patronymic `Максимовичка → Maksimoviçqa` and the fortress name `Осовецка → Osovetsqa` also take the Tatar dative. In `Острув-Мазовецка → Ostruv-Mazovetska` the final `ка` belongs to the place name. [Datives and name endings](audit/occurrence_review/review-11-15/clear.md#c01)
 
 In spelling lessons, the sound under discussion can determine the Latin form of an isolated letter. In `sent_010753` the first Я represents a back-vowel reading (`YA`) and the second a front-vowel reading (`YÄ`). The Russian letter list in `sent_012212` gives `я, ю, е → ya, yu, ye`. [Letter names and teaching examples](audit/occurrence_review/review-11-15/judgment.md#j13)
+
+Two phonetics passages illustrate the role of context (§§19–20). In `sent_019586`, `[к] һәм [къ] → [k] häm [q]` contrasts the two sounds. In `sent_019783`, the author lists sounds described as absent from Russian. There we infer `[к] → [q]` alongside `[ғ] → [ğ]`. [Phonetic labels](audit/occurrence_review/repeat-16-20/index.md#L449)
 
 ### Names and uncertain pronunciations
 
@@ -1048,6 +1066,9 @@ An identified person or place helps locate pronunciation evidence. We give parti
 - **Personal names.** Tatar Latin usage supports `Памук → Pamuk` for the novelist. The review retained `Акбаш → Aqbaş`, `Албайрак → Albayraq` and provisionally `Коҗакаплан → Qocaqaplan`. The authors’ Turkish spellings alone cannot settle their Tatar readings. Similarly, the reviewed `Валиев → Valiev` and `Вәлиев → Wäliev` retain distinct written forms. [Turkish surnames](audit/occurrence_review/review-1-5/clear.md#c13) · [Валиев](audit/occurrence_review/review-1-5/judgment.md#j01-open)
 - **Initial е.** We retained `Ерсубай → Yırsubay`, `Ерукай → Yıruqay`, `Енгалычевка → Yınğalıçevqa`, `Енборисов → Yınborisov` and `Енбаев → Yınbayev`. The evidence leaves the choice between `Yı` and `Ye` uncertain. [Place names](audit/occurrence_review/review-1-5/judgment.md#j02) · [Family names](audit/occurrence_review/review-1-5/judgment.md#j04)
 - **Retained variation.** In `sent_004672`, `Фәүриягә → Fäüriägä` and `Фәүриянең → Fäwriäneñ` refer to the same woman. Both readings were retained. The suffix does not predict the choice of `ü` or `w`. [Review record](audit/occurrence_review/review-1-5/judgment.md#j01)
+- **Place names in different spellings.** The municipal passages give `Елабуга → Yelabuga` alongside the Tatar form `Алабуга → Alabuğa` elsewhere. `Кугеш → Kugeş` and `Күгеш → Kügeş` preserve the written vowel. [Place names](audit/occurrence_review/repeat-16-20/index.md#L273)
+- **Baltic region and fleet.** The approved spellings are `Балтык → Baltıq` and `Балтыйк → Baltıyq`. Both keep final `q`. Only the second form has `й → y`. The decision for `Балтыйк` came after export. The verified 29,515-pair file still has `Baltıyk` in 18 places across 16 sentences. SQLite has `Baltıyq` for the next export. [Affected occurrences](audit/occurrence_review/repeat-16-20/Baltic-applied.json)
+- **Surname stems and endings.** The three references to Суфиян Поварисов use `Powarisov`, including `Поварисовның → Powarisovnıñ`. The personal name Поварис supports stem `w`, while the surname ending keeps `v` (§§30–31). The same distinction appears in `Салаватова → Salawatova`, `Девлекамова → Dewlekamova` and `Девликамовлар → Dewlikamovlar`. In `sent_017006` we retain `Вәлиди → Wälidi` in Tatar prose and `Валиди → Validi` in the bibliography. [Name evidence and limits](audit/occurrence_review/repeat-16-20/index.md#L347)
 
 ### Historical loans and prayers
 
@@ -1056,6 +1077,8 @@ In `sent_004766`, both marks in `Люьлюьә → Luʼluʼa` represent hamza (
 In recitation, preserve the written lengths and boundaries around hamza, as in `җәә-ә → cää-ʼä` and `сүү-ә → süü-ʼä`. For ostentation, the stem ends in compact `рия → riä` (§33), giving `риялы → riälı` and `риясыз → riäsız` even with back-vowel suffixes. The distinct stem `риязат → riyazat` has an internal glide. [Prayer and lexical examples](audit/occurrence_review/review-1-5/judgment.md#j11)
 
 The hamza separates the two vowels in `бинаән → binaʼän` (§35). Historical spellings can omit a sign or use a different one while keeping the same consonant reading, as in `иглан → iğlan` and `мәгьлүм → mäğlüm`. The prayer formula `гәләйһиссәләм → ğäläyhissäläm` keeps its written first vowel. [Learned words and prayers](audit/occurrence_review/review-11-15/clear.md#c03)
+
+In `sent_019598` both calls use `Хәййә → Xäyyä`. The Arabic حَيَّ supports a doubled `y` without a hamza. The Arabic text stays in place. In the reviewed name `Гаид → Ğaʼid`, the apostrophe represents hamza (§35). [Prayer and name evidence](audit/occurrence_review/repeat-16-20/index.md#L211)
 
 ### Script confusion and source repairs
 
@@ -1082,6 +1105,11 @@ In batches 11–15 we kept printed lookalikes when the context established the i
 The [verified release for batches 11–15, groups C01–C15](audit/occurrence_review/review-11-15/C01-C15-release.json) changed 190 occurrences in 164 pairs. Two source repairs restored `хатын-кызларга` and `Мифтахов` while keeping their existing Latin readings. Six repairs affected both fields, giving four instances of `3нче → 3nçe` and two of `(IV) → (IV)` in a passage about carbon dioxide. In `sent_026990`, the reference to part 3 is an editorial inference from parallel wording. All sentence IDs and their order stayed the same. [Exact changes](audit/occurrence_review/review-11-15/C01-C15-substitutions.tsv)
 
 The [subsequent release](audit/occurrence_review/review-11-15/OCR-S-final-release.json) applied [1,199 approved changes](audit/occurrence_review/review-11-15/OCR-S-final-substitutions.tsv) to 823 sentence IDs. The export keeps the earliest eligible ID for each exact pair. It omitted [30 additional duplicates](audit/occurrence_review/review-11-15/OCR-S-final-duplicates.tsv), including four of those 823 edited IDs. Of the 29,516 retained pairs, 819 changed and 28,697 matched the previous export byte for byte.
+
+The [batches 16–20 release](audit/occurrence_review/repeat-16-20/RC01-RX01-release.json) includes [219 approved edits](audit/occurrence_review/repeat-16-20/RC01-RX01-substitutions.tsv) across 195 pairs, including comparisons outside those batches. Of these pairs, 146 changed only in Latin, 11 only in Cyrillic and 38 in both scripts. The export excludes one more record, `sent_018695`, because interleaved newspaper columns separated stems from their endings. The record remains in SQLite. The other 29,320 retained pairs matched the previous export byte for byte.
+
+- **Recoverable boundaries.** In `sent_018168` the source now reads `тәкъдим итәргә → täqdim itärgä` after a misplaced space split the verb. In `sent_025572`, `тәгдим → täğdim` preserves the shorter printed spelling. The phrase about a teacher’s proposed plan supports the consonant heard in `тәгьдим → täğdim`. [Boundaries](audit/occurrence_review/repeat-16-20/RC10-applied.json) · [Comparison](audit/occurrence_review/repeat-16-20/RX01-applied.json)
+- **Digits and letters.** The citations in `sent_014673` and `sent_019737` now have `б.97 → b.97` and `б.95 → b.95`. Published parallels establish the page numbers. Section 91 gives the abbreviation. The final `З. → Z.` in `sent_018126` is inferred from the list of officials. In `sent_020161` the grade number cannot be recovered reliably, so `Янчы → Yançı` remains. [Citation and initial evidence](audit/occurrence_review/repeat-16-20/index.md#L519) · [Page 97](audit/occurrence_review/repeat-16-20/index.md#L547)
 
 ## Intended uses and limitations
 

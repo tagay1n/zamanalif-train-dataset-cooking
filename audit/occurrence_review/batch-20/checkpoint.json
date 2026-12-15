@@ -1,0 +1,41 @@
+{
+  "batch": 20,
+  "batch_range": [
+    18995,
+    19994
+  ],
+  "status": "complete",
+  "completed_sentences": 1000,
+  "completed_range": [
+    18995,
+    19994
+  ],
+  "source_word_occurrences_checked": 40177,
+  "target_word_occurrences_checked": 40177,
+  "internal_hyphen_boundaries_checked": 448,
+  "clear_correction_occurrences": 8,
+  "unresolved_spelling_occurrences": 4,
+  "unresolved_judgment_occurrences": 4,
+  "unresolved_alignment": 0,
+  "reviewed_first_id": "sent_019432",
+  "reviewed_last_id": "sent_020439",
+  "verified_sqlite_pairs": 1000,
+  "next_row": 19995,
+  "next_id": "sent_020440",
+  "next_findings_review_after_batch": 20,
+  "finding_rows": 8,
+  "clear_correction_rows": 6,
+  "judgment_rows": 3,
+  "unresolved_source_layout_rows": [
+    19159,
+    19341
+  ],
+  "discretionary_breaks_accounted_for": 0,
+  "discretionary_breaks_preserved": 0,
+  "updated_utc": "2026-12-15T00:53:23.067431+00:00",
+  "inputs": "batch-20/inputs.json",
+  "coverage": "batch-20/coverage.tsv",
+  "findings": "batch-20/findings.tsv",
+  "soft_hyphens": "batch-20/soft_hyphens.tsv",
+  "summary": "batch-20/summary.md"
+}

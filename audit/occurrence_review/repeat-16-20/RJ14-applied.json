@@ -1,0 +1,328 @@
+{
+  "group": "RJ14",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T095654-9448e2cd.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "9448e2cd5346d82508b6934f167755c7bc945f9b886d1df821a38a4dba259713",
+  "sqlite_after_sha256": "0495452d99d54b620915f4057d9b0bd2105cef4a9e0a4dca2b868598b88f77ba",
+  "approved_changes": [
+    {
+      "export_row": 15179,
+      "sample_id": "sent_015586",
+      "word_number": 4,
+      "token_index": 3,
+      "token_index_after": 3,
+      "source": "Анрель",
+      "source_after": "Апрель",
+      "source_offset": 22,
+      "target_offset": 21,
+      "source_token": "Анрель",
+      "source_token_after": "Апрель",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Анрель"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Апрель"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Anrelʼ",
+      "after": "Aprel",
+      "field": "both",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "bc97d02713aeed060e289beaa087b53a11e40548bd3eba50c4743201841f64a9",
+      "baseline_target_sha256": "677d53f04d26dce62f73c26c3183060f709551495aab4077129c4e7e912a8f53",
+      "scope": "RJ14",
+      "expected_source_sha256": "f2c5bf3b8a36a72b766165263f9370c59cf0a552e86e178afefdfe8fe7ce810a",
+      "expected_target_sha256": "7d2d8e9c03b94becfe157a09dd7dfc55ec5b0c9eb18d5967875a0c5620d94784"
+    },
+    {
+      "export_row": 17737,
+      "sample_id": "sent_018161",
+      "word_number": 7,
+      "token_index": 6,
+      "token_index_after": 6,
+      "source": "җиңел-жицел",
+      "source_after": "җиңел-җиңел",
+      "source_offset": 37,
+      "target_offset": 39,
+      "source_token": "җиңел-жицел",
+      "source_token_after": "җиңел-җиңел",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "җиңел-жицел"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "җиңел-җиңел"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "ciñel-jitsel",
+      "after": "ciñel-ciñel",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "71be1514005abd7935dcd171923d090e59f8e4021b41278244af6fe624c57835",
+      "baseline_target_sha256": "bd9cab4bf2c37b1d5bbdd2e12c4d3a6c127467aec922b0c6dd34a16e8e633129",
+      "scope": "RJ14",
+      "expected_source_sha256": "3997340baff346f75d25caff8489a16c75d7f8968d7bc5880af323ab81d4c465",
+      "expected_target_sha256": "10a540548593a288bac8c0145eb733131bf7fdbb698148823889668dc343b27b"
+    },
+    {
+      "export_row": 18068,
+      "sample_id": "sent_018495",
+      "word_number": 31,
+      "token_index": 30,
+      "token_index_after": 30,
+      "source": "еч",
+      "source_after": "өч",
+      "source_offset": 256,
+      "target_offset": 259,
+      "source_token": "еч",
+      "source_token_after": "өч",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "еч"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "өч"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "yıç",
+      "after": "öç",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "e5f932d1eca1ebabd947276386eb5e6ec2986ff60b00db6c46b389620a5707a2",
+      "baseline_target_sha256": "4a9496d0971d18b2fdc3ad77b4d9a1b5bfedd05295b52b42261f79bd9fb91d01",
+      "scope": "RJ14",
+      "expected_source_sha256": "1734fd81f18f05c866df22fcf0788413be20329bd3889d315de5df0b3e083dea",
+      "expected_target_sha256": "b2193db1d3438a51b5ef13d9dc825913b22542492ce23b039edd6b8a87939a2a"
+    },
+    {
+      "export_row": 18534,
+      "sample_id": "sent_018965",
+      "word_number": 13,
+      "token_index": 12,
+      "token_index_after": 12,
+      "source": "каң",
+      "source_after": "киң",
+      "source_offset": 97,
+      "target_offset": 97,
+      "source_token": "каң",
+      "source_token_after": "киң",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "каң"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "киң"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "qañ",
+      "after": "kiñ",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "18ead4d080ea6f559c250cef0cb4aef8541c31e33307fbc40cce7ba076b489f6",
+      "baseline_target_sha256": "bfdc22ebd55f71453542ec8c94d14a1310a7aca327c95de99077d528c321c945",
+      "scope": "RJ14",
+      "expected_source_sha256": "bc8adc47a57760ea8142554b8421f2718b637f2ff5209958e93359ef1f3a1764",
+      "expected_target_sha256": "e4a6fca2ce6d9d6004deaa8aaa37dcc840587db2b56e5d32ed6727646e0d27b6"
+    },
+    {
+      "export_row": 18624,
+      "sample_id": "sent_019057",
+      "word_number": 1,
+      "token_index": 0,
+      "token_index_after": 0,
+      "source": "Тынычлыкин",
+      "source_after": "Тынычлыкны",
+      "source_offset": 0,
+      "target_offset": 0,
+      "source_token": "Тынычлыкин",
+      "source_token_after": "Тынычлыкны",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Тынычлыкин"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Тынычлыкны"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Tınıçlıkin",
+      "after": "Tınıçlıqnı",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "cbe52424bf30f96ee4aead2d1c65d7904662ead38ac2932f1d223d9c1c5022e3",
+      "baseline_target_sha256": "5f2b04de982c7d289038cc1abe0c0964726ab49ef69dae7b91979fea745a8f15",
+      "scope": "RJ14",
+      "expected_source_sha256": "8ba5fa4984e4435c2b56d194c03fd6dadb79c66857330b45339949634a38c044",
+      "expected_target_sha256": "4b1624cf9ddd8edf3a74fd45d434ec2299ffcc71754b5695626676c0f650fbaf"
+    },
+    {
+      "export_row": 18624,
+      "sample_id": "sent_019057",
+      "word_number": 16,
+      "token_index": 15,
+      "token_index_after": 15,
+      "source": "кицайтелган",
+      "source_after": "киңәйтелгән",
+      "source_offset": 130,
+      "target_offset": 134,
+      "source_token": "кицайтелган",
+      "source_token_after": "киңәйтелгән",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "кицайтелган"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "киңәйтелгән"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "kitsaytelğan",
+      "after": "kiñäytelgän",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "cbe52424bf30f96ee4aead2d1c65d7904662ead38ac2932f1d223d9c1c5022e3",
+      "baseline_target_sha256": "5f2b04de982c7d289038cc1abe0c0964726ab49ef69dae7b91979fea745a8f15",
+      "scope": "RJ14",
+      "expected_source_sha256": "8ba5fa4984e4435c2b56d194c03fd6dadb79c66857330b45339949634a38c044",
+      "expected_target_sha256": "4b1624cf9ddd8edf3a74fd45d434ec2299ffcc71754b5695626676c0f650fbaf"
+    },
+    {
+      "export_row": 18958,
+      "sample_id": "sent_019395",
+      "word_number": 6,
+      "token_index": 5,
+      "token_index_after": 5,
+      "source": "берлошкон",
+      "source_after": "берләшкән",
+      "source_offset": 34,
+      "target_offset": 34,
+      "source_token": "берлошкон",
+      "source_token_after": "берләшкән",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "берлошкон"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "берләшкән"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "berloşqon",
+      "after": "berläşkän",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "a08d681b9e7044a02d35fad93e8d5c71a8ed37f53d039e53a67934dd962e2528",
+      "baseline_target_sha256": "ce9d8dfdbc0368709d8dc74ee53d19a34670720bc7a2b690892bce6a1fea1243",
+      "scope": "RJ14",
+      "expected_source_sha256": "13a7886c3986c619b51de9cfdaaae8f907ce37bf9cdbc13f1ae635b436bdb129",
+      "expected_target_sha256": "02a7bc9bad3765156b60c224017062a492160ab3bdf174b2fe9dedba9095275e"
+    },
+    {
+      "export_row": 28329,
+      "sample_id": "sent_028808",
+      "word_number": 31,
+      "token_index": 30,
+      "token_index_after": 30,
+      "source": "еч",
+      "source_after": "өч",
+      "source_offset": 256,
+      "target_offset": 258,
+      "source_token": "еч",
+      "source_token_after": "өч",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "еч"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "өч"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "yıç",
+      "after": "öç",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "17193a8ea2fb4cf4baeadb3fb818d81f4a22236a3f49a0188ba89e353283de39",
+      "baseline_target_sha256": "d0a9e33cdb3c1fb072330c4d883219dab04b9ec35a476e22ebb93dbde5674da3",
+      "scope": "supplemental",
+      "expected_source_sha256": "1f16a1a6dd536e373926a072691ead860c63242e86057bdfa70459548c591806",
+      "expected_target_sha256": "d12004df0882ee258716b5aac0925f31fc27a92e2a12e0aea2a8d0c8a5535342"
+    }
+  ],
+  "retained_occurrences": [],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 28329,
+      "sample_id": "sent_028808",
+      "word_number": 31
+    }
+  ],
+  "implementation": "Eight approved source and Latin spans across seven pairs. Includes both occurrences of өч at rows 18068 and 28329. Preserved кене and көне respectively, all hyphens, and unrelated OCR fragments in the historical passages.",
+  "validation_exceptions": [],
+  "validation": "Checked 183 full pairs inside the transaction and after commit. SQLite quick_check and backup comparison passed. Verified nine comparison pairs including каң at 4882. All 29,516 baseline pairs remain distinct after replay. 33 literal projection and 86 training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T09:56:54.408716+00:00"
+}

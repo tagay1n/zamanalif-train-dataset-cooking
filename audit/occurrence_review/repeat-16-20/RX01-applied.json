@@ -1,0 +1,370 @@
+{
+  "group": "RX01",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T100619-3c62ce13.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "3c62ce130c574d17599b85a3677c6fc05a01ee50f6de38da9ef544535718fc5a",
+  "sqlite_after_sha256": "57f7ef229cea5e57a6710667007b147f9f304421800546bbff10d257f9a127fe",
+  "approved_changes": [
+    {
+      "export_row": 1103,
+      "sample_id": "sent_001250",
+      "word_number": 32,
+      "token_index": 31,
+      "token_index_after": 31,
+      "source": "диваны",
+      "source_after": "диваны",
+      "source_offset": 269,
+      "target_offset": 272,
+      "source_token": "диваны",
+      "source_token_after": "диваны",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "диваны"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "диваны"
+        }
+      ],
+      "zamanalif_dsl": "diwanı",
+      "before": "divanı",
+      "after": "diwanı",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "c546add883a7621c88cba6ec79c837c9ff942b52dc89b277a680371fe2d1d073",
+      "baseline_target_sha256": "c12246f43da0bebabd1b80fcf95e27fdcd749a2739f5847e4e9d23c681cbc4b9",
+      "scope": "RX01",
+      "expected_source_sha256": "c546add883a7621c88cba6ec79c837c9ff942b52dc89b277a680371fe2d1d073",
+      "expected_target_sha256": "f913844326f8fd0ae9f8b6bf7ac0cb94eca956e49d19b46dd0ddfbd075dfd868"
+    },
+    {
+      "export_row": 6421,
+      "sample_id": "sent_006736",
+      "word_number": 11,
+      "token_index": 10,
+      "token_index_after": 10,
+      "source": "Салаватова",
+      "source_after": "Салаватова",
+      "source_offset": 79,
+      "target_offset": 80,
+      "source_token": "Салаватова",
+      "source_token_after": "Салаватова",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Салаватова"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Салаватова"
+        }
+      ],
+      "zamanalif_dsl": "salawatova",
+      "before": "Salavatova",
+      "after": "Salawatova",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "34d99d88e867bb568decdbb33a5691a24f81706d8384d04293edf03983058b53",
+      "baseline_target_sha256": "cf15fa822855c00df1cc1dd9e0c959173b4f0c744a8fb7dcb0b63b527a1508cd",
+      "scope": "RX01",
+      "expected_source_sha256": "34d99d88e867bb568decdbb33a5691a24f81706d8384d04293edf03983058b53",
+      "expected_target_sha256": "8a2b05f5b721f4bf259ac1a8c6f8cd52ee95e3107b9dc9b23c7c485dbe385879"
+    },
+    {
+      "export_row": 14268,
+      "sample_id": "sent_014673",
+      "word_number": 40,
+      "token_index": null,
+      "token_index_after": 40,
+      "source": "6",
+      "source_after": "б",
+      "source_offset": 307,
+      "target_offset": 310,
+      "source_token": null,
+      "source_token_after": "б",
+      "old_tokens": [],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "б"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "6",
+      "after": "b",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": null,
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "956721bd7180b1822324d3a6114bd37286298fc697f18e03a651b97ec7101198",
+      "baseline_target_sha256": "c256b6365467114cd934b9e669494799c3379de6df2bb3b6ce7603a54aa44517",
+      "scope": "RX01",
+      "expected_source_sha256": "b545e45fda1e50f7f45381f25d46be072370249917924f91ca4efdfda4f5692d",
+      "expected_target_sha256": "4e8f0063a0619b7b3f175674728a8f5d747729b6b1f8b7bcafd46c674cad7738"
+    },
+    {
+      "export_row": 21909,
+      "sample_id": "sent_022359",
+      "word_number": 14,
+      "token_index": 13,
+      "token_index_after": 13,
+      "source": "Курса",
+      "source_after": "Курса",
+      "source_offset": 94,
+      "target_offset": 94,
+      "source_token": "Курса",
+      "source_token_after": "Курса",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Курса"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Курса"
+        }
+      ],
+      "zamanalif_dsl": "qursa",
+      "before": "Kursa",
+      "after": "Qursa",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "c8b52d0f4672dae5b105bf5823fd193535bee3804a63ca4ffcd5f9c03984c793",
+      "baseline_target_sha256": "af63006cf5ea6153aa87c4b7eb0823e78bd06c6136525e59d04fb309d49e0173",
+      "scope": "RX01",
+      "expected_source_sha256": "c8b52d0f4672dae5b105bf5823fd193535bee3804a63ca4ffcd5f9c03984c793",
+      "expected_target_sha256": "7251b3fae2cf3d9d10d918ccef30220a5d65c390d90e9bbd2a8617335c01e89c"
+    },
+    {
+      "export_row": 24613,
+      "sample_id": "sent_025082",
+      "word_number": 26,
+      "token_index": 24,
+      "token_index_after": 24,
+      "source": "Властенең",
+      "source_after": "Властенең",
+      "source_offset": 224,
+      "target_offset": 225,
+      "source_token": "Властенең",
+      "source_token_after": "Властенең",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Властенең"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Властенең"
+        }
+      ],
+      "zamanalif_dsl": "vlasteneñ",
+      "before": "Vlastenıñ",
+      "after": "Vlasteneñ",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "af85fdea3bba33cda730c4f1750cd957c1a49880e85cfb75bf054cdb23a5a2af",
+      "baseline_target_sha256": "f0ffd8580261e5ed13cc1c0be6e0a93d60802aa229378abebfb3aa02cb4e1acf",
+      "scope": "RX01",
+      "expected_source_sha256": "af85fdea3bba33cda730c4f1750cd957c1a49880e85cfb75bf054cdb23a5a2af",
+      "expected_target_sha256": "9b2510b342b37dc6d93b2eb8c9f983e3026444a7b80f41e512a84b1b9e2033b5"
+    },
+    {
+      "export_row": 25102,
+      "sample_id": "sent_025572",
+      "word_number": 15,
+      "token_index": 14,
+      "token_index_after": 14,
+      "source": "тәгдим",
+      "source_after": "тәгдим",
+      "source_offset": 124,
+      "target_offset": 126,
+      "source_token": "тәгдим",
+      "source_token_after": "тәгдим",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "тәгдим"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "тәгдим"
+        }
+      ],
+      "zamanalif_dsl": "täğdim",
+      "before": "tägdim",
+      "after": "täğdim",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "6ff3336b45deab5a075f9e92b9be729b0f874bb79a6b2962d03d36723bd732e8",
+      "baseline_target_sha256": "f713b5a57a42b023e547ddc5bf7b83b642ebb046500ee3cf4a4e443befafa86d",
+      "scope": "RX01",
+      "expected_source_sha256": "6ff3336b45deab5a075f9e92b9be729b0f874bb79a6b2962d03d36723bd732e8",
+      "expected_target_sha256": "63e878b740f4892a7f9dd2c17fffb4f61400c114331544c3b06dbeb1cecc8361"
+    },
+    {
+      "export_row": 28548,
+      "sample_id": "sent_029031",
+      "word_number": 33,
+      "token_index": 32,
+      "token_index_after": 32,
+      "source": "Диван",
+      "source_after": "Диван",
+      "source_offset": 218,
+      "target_offset": 221,
+      "source_token": "Диван",
+      "source_token_after": "Диван",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Диван"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Диван"
+        }
+      ],
+      "zamanalif_dsl": "diwan",
+      "before": "Divan",
+      "after": "Diwan",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "d3af4bd10af1b7409afc1e4c3bf96cb82372563adf0e65cfca0ba80bee099d05",
+      "baseline_target_sha256": "65e5c814cd27e40af0407f60f7d63abac0e8277d1973a37a8072656a00fcefaf",
+      "scope": "RX01",
+      "expected_source_sha256": "d3af4bd10af1b7409afc1e4c3bf96cb82372563adf0e65cfca0ba80bee099d05",
+      "expected_target_sha256": "273d402ef44350679fdbee57b044941990f072f8a468a4a62428213b976d258a"
+    },
+    {
+      "export_row": 29113,
+      "sample_id": "sent_029596",
+      "word_number": 11,
+      "token_index": 10,
+      "token_index_after": 10,
+      "source": "Курса",
+      "source_after": "Курса",
+      "source_offset": 77,
+      "target_offset": 77,
+      "source_token": "Курса",
+      "source_token_after": "Курса",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Курса"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Курса"
+        }
+      ],
+      "zamanalif_dsl": "qursa",
+      "before": "Kursa",
+      "after": "Qursa",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "47a07089f9b0fc260048df7143adea2cf29941b8753707c0eac5f7096364faca",
+      "baseline_target_sha256": "4f122a20fda8d30687fb5207f6426f697bb178a9f5367ef91a2bd5e8ee2c5a9c",
+      "scope": "RX01",
+      "expected_source_sha256": "47a07089f9b0fc260048df7143adea2cf29941b8753707c0eac5f7096364faca",
+      "expected_target_sha256": "9084fd2d3679e1097f1cc6d2eae56fccf353f71ddf7990ceeff9d5175b270e75"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 406,
+      "sample_id": "sent_000498",
+      "word_number": 19,
+      "token_index": 19,
+      "source": "Балтык",
+      "current": "Baltıq",
+      "scope": "RX01",
+      "decision": "retain",
+      "reason": "Keep final q for Балтык by explicit decision."
+    },
+    {
+      "export_row": 1249,
+      "sample_id": "sent_001405",
+      "word_number": 3,
+      "token_index": 2,
+      "source": "Балтык",
+      "current": "Baltıq",
+      "scope": "RX01",
+      "decision": "retain",
+      "reason": "Keep final q for Балтык by explicit decision."
+    },
+    {
+      "export_row": 22588,
+      "sample_id": "sent_023046",
+      "word_number": 7,
+      "token_index": 6,
+      "source": "Волонтер",
+      "current": "Volonter",
+      "scope": "RX01",
+      "decision": "retain",
+      "reason": "French association name."
+    },
+    {
+      "export_row": 29303,
+      "sample_id": "sent_029786",
+      "word_number": 27,
+      "token_index": 27,
+      "source": "Г",
+      "current": "Ğ",
+      "scope": "RX01",
+      "decision": "retain",
+      "reason": "No reliable expansion of Г.М."
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [],
+  "excluded_occurrences": [],
+  "implementation": "Seven occurrence-specific Latin corrections and one paired citation repair. Appended б in place of the previously unannotated digit at 14268. Kept Baltıq at 406 and 1249 by explicit decision, leaving Балтыйк → Baltıyk unchanged. Kept Volonter and Ğ.M. Only the exact тәгдим occurrence needs a validation exception.",
+  "validation_exceptions": [
+    [
+      "sent_025572",
+      14,
+      "тәгдим",
+      "täğdim"
+    ]
+  ],
+  "validation": "Checked 195 full pairs inside the transaction and after commit. SQLite quick_check and backup comparison passed. Verified twelve additional control pairs, all four retained readings and the previously excluded record. Of the baseline IDs, only sent_018695 matches the layout exclusion. The other 29,515 pairs remain distinct after replay. 33 literal projection and 87 training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Omit only sent_018695. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T10:06:19.736703+00:00"
+}

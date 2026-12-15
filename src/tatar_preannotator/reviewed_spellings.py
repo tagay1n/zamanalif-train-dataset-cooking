@@ -2106,6 +2106,48 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Ambulance class labels B and C, batches 16–20, RC08.
+    ("sent_016116", 15, "В"): {"B"},
+    ("sent_016116", 17, "С"): {"C"},
+    # Omitted ё in surnames and hamza in саир, batches 16–20, RC05.
+    ("sent_000861", 27, "Феглер"): {"Fyogler"},
+    ("sent_016457", 21, "Фомичевны"): {"Fomiçovnı"},
+    ("sent_016681", 38, "саир"): {"saʼir"},
+    ("sent_016900", 8, "Феглерга"): {"Fyoglerğa"},
+    ("sent_020386", 7, "Алферов"): {"Alfyorov"},
+    # Surname glides, Yakir and the Bashkir spelling Бураҡаева, batches 16–20, RC04.
+    ("sent_015620", 22, "Золкарняева-урта"): {"Zolkarnyayeva-urta"},
+    ("sent_015828", 29, "Якир"): {"Yakir"},
+    ("sent_017103", 0, "Пуряев"): {"Puryayev"},
+    ("sent_017734", 1, "Буракаева"): {"Buraqayeva"},
+    # Final q in мовафик and the qüät stem in §20, batches 16–20, RC03.
+    ("sent_016396", 35, "мовафик"): {"mowafiq"},
+    ("sent_017716", 18, "күәтләү"): {"qüätläw"},
+    ("sent_022074", 41, "күәтле"): {"qüätle"},
+    ("sent_024713", 36, "күәтен"): {"qüäten"},
+    # The teacher's proposed plan uses the same stem as тәгьдим, RX01.
+    ("sent_025572", 14, "тәгдим"): {"täğdim"},
+    # Calendar suffix after 11 and datives of two award recipients, batches 16–20, RC02.
+    ("sent_015661", 2, "еннән"): {"ennän"},
+    ("sent_016579", 7, "Макасеевка"): {"Makaseyevqa"},
+    ("sent_016579", 11, "Ошурковка"): {"Oşurkovqa"},
+    ("sent_019967", 16, "11еннән"): {"11ennän"},
+    # Tatar suffixes on loans and calendar variants with written е, batches 16–20, RC01.
+    ("sent_009259", 20, "пассивлашкан"): {"passivlaşqan"},
+    ("sent_017580", 13, "акционерлашкан"): {"aksionerlaşqan"},
+    ("sent_017774", 16, "октяберендә"): {"oktäberendä"},
+    ("sent_019674", 19, "интенсиврак"): {"intensivraq"},
+    ("sent_020218", 10, "акционерлашкан"): {"aksionerlaşqan"},
+    ("sent_020320", 20, "октяберендә"): {"oktäberendä"},
+    ("sent_022895", 30, "декаберендәге"): {"dekäberendäge"},
+    ("sent_023309", 16, "октяберендәге"): {"oktäberendäge"},
+    ("sent_023595", 40, "декаберенә"): {"dekäberenä"},
+    ("sent_024043", 20, "декаберендә"): {"dekäberendä"},
+    ("sent_025190", 37, "декаберндәге"): {"dekäberndäge"},
+    ("sent_027640", 40, "декаберенә"): {"dekäberenä"},
+    ("sent_027736", 35, "октяберенә"): {"oktäberenä"},
+    ("sent_029419", 22, "механикалашкан"): {"mexanikalaşqan"},
+    ("sent_029919", 40, "декаберенә"): {"dekäberenä"},
     # Tatar personal names and patronymics, batches 11–15, J01.
     ("sent_000656", 20, "Халик"): {"Xaliq"},
     ("sent_003308", 19, "Халик"): {"Xaliq"},
@@ -2135,6 +2177,8 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_012172", 20, "Дернберг"): {"Dyornberg"},
     ("sent_004343", 12, "Савгачево"): {"Savgaçovo"},
     ("sent_007129", 10, "Савгачево"): {"Savgaçovo"},
+    ("sent_002002", 1, "Усачевның"): {"Usaçovnıñ"},
+    ("sent_020400", 15, "дыморефулер"): {"dımorefulyor"},
     ("sent_013658", 0, "Чернышевка"): {"Çernışovka"},
     ("sent_013658", 6, "Чернышевка"): {"Çernışovka"},
     ("sent_013658", 23, "Чернышевка"): {"Çernışovka"},
@@ -2161,7 +2205,10 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_013543", 5, "тәүфыйк"): {"täwfıyq"},
     ("sent_013755", 19, "Тәүфикъ"): {"Täwfiq"},
     ("sent_014951", 12, "канауларны"): {"kanawlarnı"},
-    ("sent_015661", 23, "тәүфикъ-һидаятькә"): {"täwfiq-hidayatkä"},
+    ("sent_006345", 11, "һидаят"): {"hidayät"},
+    ("sent_015545", 22, "Мотыйгия"): {"Motıyğiä"},
+    ("sent_015661", 23, "тәүфикъ-һидаятькә"): {"täwfiq-hidayätkä"},
+    ("sent_028795", 19, "һидаять"): {"hidayät"},
     ("sent_016720", 1, "Тәүфыйк"): {"Täwfıyq"},
     ("sent_018503", 32, "Тәүфыйк"): {"Täwfıyq"},
     ("sent_018846", 19, "Тәүфикъ"): {"Täwfiq"},
@@ -2196,7 +2243,37 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_004488", 23, "куптавышлы"): {"kuptawışlı"},
     ("sent_004700", 0, "е"): {"e"},
     ("sent_004984", 11, "е"): {"e"},
+    # Keep both written vowels of the family name and use g in -gildiev-.
+    ("sent_006325", 13, "Дәүлэтгильдиевләр"): {"Däwletgildievlär"},
+    ("sent_006325", 32, "Дәүләтгильдиевләр"): {"Däwlätgildievlär"},
+    ("sent_020279", 16, "Дәүләтгильдиевләр"): {"Däwlätgildievlär"},
+    # The scholar's name appears in the sentence and its citation.
+    ("sent_016026", 3, "Тагиева"): {"Tağieva"},
+    ("sent_016026", 41, "Тагиева"): {"Tağieva"},
+    # The editor's initial is attached to the surname in this credit.
+    ("sent_016327", 16, "Г.Шәрәфетдинов"): {"Ğ.Şäräfetdinov"},
+    # Tatar name stems use w here. The surname and patronymic endings keep v.
+    ("sent_004224", 5, "С.Поварисовның"): {"S.Powarisovnıñ"},
+    ("sent_016210", 23, "Девликамовлар"): {"Dewlikamovlar"},
+    ("sent_017385", 30, "Василович"): {"Wasiloviç"},
+    ("sent_018212", 13, "Девлекамова"): {"Dewlekamova"},
+    # The Nogai writers İsa and Suyun share the Qapayev stem.
+    ("sent_001573", 19, "Капаевның"): {"Qapayevnıñ"},
+    ("sent_015995", 31, "Капаевның"): {"Qapayevnıñ"},
+    ("sent_018728", 1, "Капаевның"): {"Qapayevnıñ"},
+    ("sent_025771", 14, "Капаевның"): {"Qapayevnıñ"},
+    ("sent_010823", 48, "Шәфикович"): {"Şäfiqoviç"},
+    ("sent_018340", 16, "Сөндюк"): {"Söndyük"},
+    # The printed Russian place name Елабуга retains Yel- and g.
+    ("sent_006510", 9, "Елабуга"): {"Yelabuga"},
+    ("sent_018306", 12, "Елабуга"): {"Yelabuga"},
+    ("sent_028673", 7, "Елабуга"): {"Yelabuga"},
+    # Tatar surname stems keep initial W before the Russian surname ending.
+    ("sent_020084", 5, "Ваһановның"): {"Wahanovnıñ"},
+    ("sent_026890", 16, "Ваһаповның"): {"Wahapovnıñ"},
     # Medial hamza and consonants in historical loans and personal names.
+    ("sent_006450", 23, "гаид"): {"ğaʼid"},
+    ("sent_019193", 31, "Гаид"): {"Ğaʼid"},
     ("sent_000066", 32, "саир"): {"saʼir"},
     ("sent_000066", 42, "гаид"): {"ğaʼid"},
     ("sent_000288", 10, "таваифе"): {"tawaʼife"},
@@ -2699,6 +2776,7 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_016708", 17, "җәмагәтчелегенең"): {"cämağätçelegeneñ"},
     ("sent_017840", 9, "сагәт"): {"sağät"},
     ("sent_019598", 32, "гәләс-саләәһ"): {"ğäläs-salääh"},
+    ("sent_019598", 44, "гәләл-фәләәһ"): {"ğäläl-fälääh"},
     ("sent_019632", 19, "җәмагәт"): {"cämağät"},
     ("sent_020096", 4, "җәмагәтләштерү"): {"cämağätläşterü"},
     ("sent_020914", 36, "сагәтне"): {"sağätne"},
@@ -3702,8 +3780,8 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_009906", 24, "Сбц"): {"sbs"},
     ("sent_021134", 0, "РЦ"): {"rs"},
     ("sent_025317", 0, "РЦ"): {"rs"},
-    # This Russian-form modifier is embedded in a Tatar phrase.
-    ("sent_013040", 22, "ценностных"): {"tsennostnıx"},
+    # The adjective before ориентирларны takes the adapted initial s (RC06).
+    ("sent_013040", 22, "ценностных"): {"sennostnıx"},
     # The Russian participle retains the glide in -яе-.
     ("sent_007499", 31, "охраняемую"): {"oxranyayemuyu"},
     # Repairing the genitive ending preserves the Russian stem Moskva.

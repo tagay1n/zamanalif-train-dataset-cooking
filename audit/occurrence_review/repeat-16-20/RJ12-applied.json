@@ -1,0 +1,520 @@
+{
+  "group": "RJ12",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite and literal projections. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T094829-67f1a63c.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "67f1a63c5b0e4450f5b29a805cbf2b9546ce76726bce2ed0449a309f377d4d40",
+  "sqlite_after_sha256": "7f8efeb3a18678fb548b6c0ef1cee8963f035302171e463659504968e2f1ae80",
+  "approved_changes": [
+    {
+      "export_row": 1380,
+      "sample_id": "sent_001542",
+      "word_number": 9,
+      "token_index": 8,
+      "token_index_after": 8,
+      "source": "ж",
+      "source_after": "җ",
+      "source_offset": 58,
+      "target_offset": 58,
+      "source_token": "ж",
+      "source_token_after": "җ",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "ж"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "җ"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "j",
+      "after": "c",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "d361cedf4286e7f965cf462a759c48b563fb18038013c96a1758381c92050054",
+      "baseline_target_sha256": "a82ec1d02dfba75b8f2b4f45e779e484c0acd132239a0028ee2327251fdd92f0",
+      "scope": "supplemental",
+      "expected_source_sha256": "9a85ba43b97dd9465cee5ea90aa31c8282b80f0c720ab0930c7f6e83d29ab0dd",
+      "expected_target_sha256": "a7dd1817a37bf64fadb1a875c9300b9c24c9fd5afddaf92f5ae0176b35b537d0"
+    },
+    {
+      "export_row": 7323,
+      "sample_id": "sent_007653",
+      "word_number": 5,
+      "token_index": 4,
+      "token_index_after": 4,
+      "source": "ж",
+      "source_after": "җ",
+      "source_offset": 35,
+      "target_offset": 35,
+      "source_token": "ж",
+      "source_token_after": "җ",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ж"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "җ"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "j",
+      "after": "c",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "3a9f97eac9d1237877572768373ad464a4f9915cf258ec8c9ae0ff9e30e075ea",
+      "baseline_target_sha256": "95465a130d6c73d9d63143ba23b5cab40f375d54cb08456fd8a90598c4e910c2",
+      "scope": "supplemental",
+      "expected_source_sha256": "e405424bba8b811b473a42d31be54b036ab42f6ac7ffe0cc6cd542e3db186f4f",
+      "expected_target_sha256": "0b0d800cdf69d83cca5b7cd49b6e7f6e4503e6be58decf81f6c1e9d5fa810696"
+    },
+    {
+      "export_row": 7323,
+      "sample_id": "sent_007653",
+      "word_number": 22,
+      "token_index": 21,
+      "token_index_after": 21,
+      "source": "ж-ләштерү",
+      "source_after": "җ-ләштерү",
+      "source_offset": 147,
+      "target_offset": 148,
+      "source_token": "ж-ләштерү",
+      "source_token_after": "җ-ләштерү",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ж-ләштерү"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "җ-ләштерү"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "j-läşterü",
+      "after": "c-läşterü",
+      "field": "both",
+      "origin": "U",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "3a9f97eac9d1237877572768373ad464a4f9915cf258ec8c9ae0ff9e30e075ea",
+      "baseline_target_sha256": "95465a130d6c73d9d63143ba23b5cab40f375d54cb08456fd8a90598c4e910c2",
+      "scope": "supplemental",
+      "expected_source_sha256": "e405424bba8b811b473a42d31be54b036ab42f6ac7ffe0cc6cd542e3db186f4f",
+      "expected_target_sha256": "0b0d800cdf69d83cca5b7cd49b6e7f6e4503e6be58decf81f6c1e9d5fa810696"
+    },
+    {
+      "export_row": 7323,
+      "sample_id": "sent_007653",
+      "word_number": 28,
+      "token_index": 27,
+      "token_index_after": 27,
+      "source": "ж",
+      "source_after": "җ",
+      "source_offset": 191,
+      "target_offset": 192,
+      "source_token": "ж",
+      "source_token_after": "җ",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ж"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "җ"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "j",
+      "after": "c",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "3a9f97eac9d1237877572768373ad464a4f9915cf258ec8c9ae0ff9e30e075ea",
+      "baseline_target_sha256": "95465a130d6c73d9d63143ba23b5cab40f375d54cb08456fd8a90598c4e910c2",
+      "scope": "supplemental",
+      "expected_source_sha256": "e405424bba8b811b473a42d31be54b036ab42f6ac7ffe0cc6cd542e3db186f4f",
+      "expected_target_sha256": "0b0d800cdf69d83cca5b7cd49b6e7f6e4503e6be58decf81f6c1e9d5fa810696"
+    },
+    {
+      "export_row": 12372,
+      "sample_id": "sent_012760",
+      "word_number": 24,
+      "token_index": 23,
+      "token_index_after": 23,
+      "source": "ж",
+      "source_after": "җ",
+      "source_offset": 200,
+      "target_offset": 201,
+      "source_token": "ж",
+      "source_token_after": "җ",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ж"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "җ"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "j",
+      "after": "c",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "40c3a06b5eb73af173541fc2778471b4b6051d1783049a3e92fe3ab312dbf364",
+      "baseline_target_sha256": "1db85d50fb3ad9b8058c827d360639715d15380422c6fafa84f7654340c12525",
+      "scope": "supplemental",
+      "expected_source_sha256": "e3db0d8e27593ec44c4b0ec626ba366ee62fed0bb8a6538e8c9e32c7a2f32096",
+      "expected_target_sha256": "3bf4cff1c9bfad5e1bf7b749d336483f5c5fe230ab4e3c17f37b3e5eebe2c90f"
+    },
+    {
+      "export_row": 16550,
+      "sample_id": "sent_016966",
+      "word_number": 23,
+      "token_index": 22,
+      "token_index_after": 22,
+      "source": "ҮҚҚ",
+      "source_after": "ҮКК",
+      "source_offset": 203,
+      "target_offset": 206,
+      "source_token": "ҮҚҚ",
+      "source_token_after": "ҮКК",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ҮҚҚ"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "ҮКК"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "ÜKK",
+      "after": "ÜKK",
+      "field": "source",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "4d1cf4a40a2d15829deeb08f2c956a673c36e1955acc2867649d06501babcb58",
+      "baseline_target_sha256": "c7465f061dbf46ad1cc51332564318c3dc20e21069269c7208c6f03e9637bb3b",
+      "scope": "RJ12",
+      "expected_source_sha256": "62cafe1aca0818d0e46b9544e550d115b997130dcbf73696e2a5734369e2e2da",
+      "expected_target_sha256": "c7465f061dbf46ad1cc51332564318c3dc20e21069269c7208c6f03e9637bb3b"
+    },
+    {
+      "export_row": 18249,
+      "sample_id": "sent_018678",
+      "word_number": 25,
+      "token_index": null,
+      "token_index_after": null,
+      "source": "В",
+      "source_after": "В",
+      "source_offset": 222,
+      "target_offset": 224,
+      "source_token": null,
+      "source_token_after": null,
+      "old_tokens": [],
+      "new_tokens": [],
+      "zamanalif_dsl": null,
+      "before": "V",
+      "after": "B",
+      "field": "target",
+      "origin": null,
+      "previous_origin": null,
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "8c700a9b569cf5af2fc914092e5fbc8b54200fcf6d2b875f1c9c901d5631b66c",
+      "baseline_target_sha256": "1af41ae278aa1a7cdda7fd2940bfca3f607139fcbcf9f361a2dc627da03e6952",
+      "scope": "RJ12",
+      "expected_source_sha256": "8c700a9b569cf5af2fc914092e5fbc8b54200fcf6d2b875f1c9c901d5631b66c",
+      "expected_target_sha256": "22e1568f4b147bcd3d7c7cf33bf8d96cdde01c1384823de31d8562477e759d65"
+    },
+    {
+      "export_row": 18249,
+      "sample_id": "sent_018678",
+      "word_number": 35,
+      "token_index": null,
+      "token_index_after": null,
+      "source": "В1",
+      "source_after": "В1",
+      "source_offset": 301,
+      "target_offset": 304,
+      "source_token": null,
+      "source_token_after": null,
+      "old_tokens": [],
+      "new_tokens": [],
+      "zamanalif_dsl": null,
+      "before": "V1",
+      "after": "B1",
+      "field": "target",
+      "origin": null,
+      "previous_origin": null,
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "8c700a9b569cf5af2fc914092e5fbc8b54200fcf6d2b875f1c9c901d5631b66c",
+      "baseline_target_sha256": "1af41ae278aa1a7cdda7fd2940bfca3f607139fcbcf9f361a2dc627da03e6952",
+      "scope": "RJ12",
+      "expected_source_sha256": "8c700a9b569cf5af2fc914092e5fbc8b54200fcf6d2b875f1c9c901d5631b66c",
+      "expected_target_sha256": "22e1568f4b147bcd3d7c7cf33bf8d96cdde01c1384823de31d8562477e759d65"
+    },
+    {
+      "export_row": 18875,
+      "sample_id": "sent_019309",
+      "word_number": 12,
+      "token_index": 11,
+      "token_index_after": 11,
+      "source": "ЖЭҮ-1",
+      "source_after": "ҖЭҮ-1",
+      "source_offset": 110,
+      "target_offset": 112,
+      "source_token": "ЖЭҮ-1",
+      "source_token_after": "ҖЭҮ-1",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ЖЭҮ-1"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "ҖЭҮ-1"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JEÜ-1",
+      "after": "CEÜ-1",
+      "field": "both",
+      "origin": "U",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "d8e2a59aa3b020a19fb5bd01dac83b2d424fbc9f294dbf51c62c10e19c1793b1",
+      "baseline_target_sha256": "5f2cc36cc0ebe6cdd141a6e67e9ec84055c5c1a31d7537c831ee0e70bbd5ede9",
+      "scope": "RJ12",
+      "expected_source_sha256": "65ee31e5cf06292dc64ab366bd1eec64f03f29aad46177afa52fc74608dff1c6",
+      "expected_target_sha256": "89942b5de4824f88a4355acae5b78e9e820e49d73a6df401745013b79b98b2d5"
+    },
+    {
+      "export_row": 18879,
+      "sample_id": "sent_019313",
+      "word_number": 1,
+      "token_index": 1,
+      "token_index_after": 1,
+      "source": "с-алынган",
+      "source_after": "с-алынган",
+      "source_offset": 3,
+      "target_offset": 3,
+      "source_token": "с-алынган",
+      "source_token_after": "с-алынган",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "с-алынган"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "с-алынган"
+        }
+      ],
+      "zamanalif_dsl": "s-alınğan",
+      "before": "c-alınğan",
+      "after": "s-alınğan",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "7bceedb80654c6e7a3e85fd230cce1e6e31a2b6831dc05f158f27d6404f7d5a1",
+      "baseline_target_sha256": "4a4182fe7225abd05a56a718a664fad91cbde94f58505f199db4793d44da2431",
+      "scope": "RJ12",
+      "expected_source_sha256": "7bceedb80654c6e7a3e85fd230cce1e6e31a2b6831dc05f158f27d6404f7d5a1",
+      "expected_target_sha256": "5abf18fcd7ca842cabe11180d01ebe3ebbee64ab5c80a7b551564a7101b756af"
+    },
+    {
+      "export_row": 19341,
+      "sample_id": "sent_019783",
+      "word_number": 37,
+      "token_index": 36,
+      "token_index_after": 36,
+      "source": "к",
+      "source_after": "к",
+      "source_offset": 275,
+      "target_offset": 278,
+      "source_token": "к",
+      "source_token_after": "к",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "к"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "к"
+        }
+      ],
+      "zamanalif_dsl": "q",
+      "before": "k",
+      "after": "q",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": {
+        "sample_id": "sent_019783",
+        "token_index": 36,
+        "normalized_word": "к",
+        "zamanalif_dsl": "k",
+        "origin": "N"
+      },
+      "baseline_source_sha256": "a279794010b83456d2ec2d92a3cd145b24627cab87da45d66d8f2e2e3475308b",
+      "baseline_target_sha256": "b9192c5142021d21ee90ee4c7cdc0cc749e99a6cf07351f00635fc43edc2405d",
+      "scope": "RJ12",
+      "expected_source_sha256": "758b8d40b74e45cf32a20749425dc7d95a2791404c0a23160baca85818a63e60",
+      "expected_target_sha256": "d30f426941ed97b95dbc5e90cf9faf88ee3d4e0f717312ec20cff400bcdc8f51"
+    },
+    {
+      "export_row": 19341,
+      "sample_id": "sent_019783",
+      "word_number": 41,
+      "token_index": 40,
+      "token_index_after": 40,
+      "source": "ж",
+      "source_after": "җ",
+      "source_offset": 295,
+      "target_offset": 298,
+      "source_token": "ж",
+      "source_token_after": "җ",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "ж"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "җ"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "j",
+      "after": "c",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "a279794010b83456d2ec2d92a3cd145b24627cab87da45d66d8f2e2e3475308b",
+      "baseline_target_sha256": "b9192c5142021d21ee90ee4c7cdc0cc749e99a6cf07351f00635fc43edc2405d",
+      "scope": "RJ12",
+      "expected_source_sha256": "758b8d40b74e45cf32a20749425dc7d95a2791404c0a23160baca85818a63e60",
+      "expected_target_sha256": "d30f426941ed97b95dbc5e90cf9faf88ee3d4e0f717312ec20cff400bcdc8f51"
+    },
+    {
+      "export_row": 19556,
+      "sample_id": "sent_019999",
+      "word_number": 40,
+      "token_index": 39,
+      "token_index_after": 39,
+      "source": "ГХ",
+      "source_after": "ГХ",
+      "source_offset": 332,
+      "target_offset": 339,
+      "source_token": "ГХ",
+      "source_token_after": "ГХ",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "ГХ"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "ГХ"
+        }
+      ],
+      "zamanalif_dsl": "ğx",
+      "before": "GX",
+      "after": "ĞX",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "44e1d93383cabebfc5fbdd1157e1a62ca9eb403885fbbbb3e31f6edfcddc7b34",
+      "baseline_target_sha256": "7b18fa356ac9768c30ebef6503ecba24971fee180c8264a9682ff39f98e5bf1d",
+      "scope": "RJ12",
+      "expected_source_sha256": "44e1d93383cabebfc5fbdd1157e1a62ca9eb403885fbbbb3e31f6edfcddc7b34",
+      "expected_target_sha256": "fbd951372f52219bd3795e11c41a7530f970d55a64ce897615c0ac7a96731020"
+    }
+  ],
+  "retained_occurrences": [],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 1380,
+      "sample_id": "sent_001542",
+      "word_number": 9
+    },
+    {
+      "export_row": 7323,
+      "sample_id": "sent_007653",
+      "word_number": 5
+    },
+    {
+      "export_row": 7323,
+      "sample_id": "sent_007653",
+      "word_number": 22
+    },
+    {
+      "export_row": 7323,
+      "sample_id": "sent_007653",
+      "word_number": 28
+    },
+    {
+      "export_row": 12372,
+      "sample_id": "sent_012760",
+      "word_number": 24
+    }
+  ],
+  "implementation": "Eight source spans in six sentences, three contextual readings and two inspection labels outside tokens in the literal projection rules. Includes five approved dialect comparisons from earlier batches.",
+  "card_followup": "Update ГХ to ĞX for the emergency abbreviation and add ҖЭҮ → CEÜ at the next approved card refresh.",
+  "validation_exceptions": [],
+  "validation": "Checked 170 full pairs inside the transaction and after commit. SQLite quick_check and backup comparison passed. Checked nine comparison pairs including distinct [ж] and [к] readings. All 29,516 baseline pairs remain distinct after replay. 33 literal projection and 86 training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T09:48:29.813619+00:00"
+}

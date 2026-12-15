@@ -1,0 +1,177 @@
+{
+  "group": "RJ11",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T094125-42cb4af5.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "42cb4af5afd1904052afdd885636c1ddfb2c49cec188c1a31bbb82368d9ae8bb",
+  "sqlite_after_sha256": "67f1a63c5b0e4450f5b29a805cbf2b9546ce76726bce2ed0449a309f377d4d40",
+  "approved_changes": [
+    {
+      "export_row": 17331,
+      "sample_id": "sent_017754",
+      "word_number": 10,
+      "token_index": 9,
+      "token_index_after": 9,
+      "source": "К",
+      "source_after": "К",
+      "source_offset": 58,
+      "target_offset": 57,
+      "source_token": "К",
+      "source_token_after": "К",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "К"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "К"
+        }
+      ],
+      "zamanalif_dsl": "k",
+      "before": "Q",
+      "after": "K",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": {
+        "sample_id": "sent_017754",
+        "token_index": 9,
+        "normalized_word": "к",
+        "zamanalif_dsl": "q",
+        "origin": "N"
+      },
+      "baseline_source_sha256": "1607c16e9ae618bbedd73a445ab2247747d9cdc60d87e339655c69cf9c97e530",
+      "baseline_target_sha256": "12bb0fb8ed74dba53040385ccb24d1d39a077bf2c0b1f66dfb2594f32d6462cf",
+      "scope": "RJ11",
+      "expected_source_sha256": "d60036e96cdd5f2fc982453d85a53859c5320516e081aa58513b4816aab90998",
+      "expected_target_sha256": "c2bfe7976502a3d01a59b00b143a902934040388d43ceb7ab13c23e23807edf1"
+    },
+    {
+      "export_row": 17331,
+      "sample_id": "sent_017754",
+      "word_number": 19,
+      "token_index": 18,
+      "token_index_after": 18,
+      "source": "К",
+      "source_after": "К",
+      "source_offset": 129,
+      "target_offset": 128,
+      "source_token": "К",
+      "source_token_after": "К",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "К"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "К"
+        }
+      ],
+      "zamanalif_dsl": "k",
+      "before": "Q",
+      "after": "K",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": {
+        "sample_id": "sent_017754",
+        "token_index": 18,
+        "normalized_word": "к",
+        "zamanalif_dsl": "q",
+        "origin": "N"
+      },
+      "baseline_source_sha256": "1607c16e9ae618bbedd73a445ab2247747d9cdc60d87e339655c69cf9c97e530",
+      "baseline_target_sha256": "12bb0fb8ed74dba53040385ccb24d1d39a077bf2c0b1f66dfb2594f32d6462cf",
+      "scope": "RJ11",
+      "expected_source_sha256": "d60036e96cdd5f2fc982453d85a53859c5320516e081aa58513b4816aab90998",
+      "expected_target_sha256": "c2bfe7976502a3d01a59b00b143a902934040388d43ceb7ab13c23e23807edf1"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 17521,
+      "sample_id": "sent_017944",
+      "word_number": 11,
+      "token_index": 10,
+      "source": "К",
+      "current": "Q"
+    },
+    {
+      "export_row": 18011,
+      "sample_id": "sent_018438",
+      "word_number": 31,
+      "token_index": 30,
+      "source": "В",
+      "current": "W"
+    },
+    {
+      "export_row": 18251,
+      "sample_id": "sent_018680",
+      "word_number": 3,
+      "token_index": 2,
+      "source": "В",
+      "current": "W"
+    },
+    {
+      "export_row": 18710,
+      "sample_id": "sent_019144",
+      "word_number": 28,
+      "token_index": 28,
+      "source": "К",
+      "current": "K"
+    },
+    {
+      "export_row": 18778,
+      "sample_id": "sent_019212",
+      "word_number": 18,
+      "token_index": 17,
+      "source": "К",
+      "current": "Q"
+    },
+    {
+      "export_row": 18778,
+      "sample_id": "sent_019212",
+      "word_number": 20,
+      "token_index": 19,
+      "source": "Г",
+      "current": "Ğ"
+    },
+    {
+      "export_row": 19424,
+      "sample_id": "sent_019866",
+      "word_number": 14,
+      "token_index": 13,
+      "source": "Г",
+      "current": "Ğ"
+    },
+    {
+      "export_row": 19424,
+      "sample_id": "sent_019866",
+      "word_number": 33,
+      "token_index": 32,
+      "source": "Г",
+      "current": "Ğ"
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [],
+  "implementation": "Updated both K initials from Q to K in row 17331. The complete expected hash includes the earlier two C initials. No changes to sample texts or token annotations.",
+  "validation_exceptions": [],
+  "validation": "Checked 161 full pairs inside the transaction and after commit. SQLite quick_check and backup comparison passed. All eight retained occurrences verified. All 29,516 baseline pairs remain distinct after replay. 32 literal projection and 86 training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T09:41:25.396205+00:00"
+}

@@ -1,0 +1,393 @@
+{
+  "group": "RJ02",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T050328-c6ac69d9.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "c6ac69d903076852ac12fd00319decb9738351972a50fd85e3f771a218b7f3ed",
+  "sqlite_after_sha256": "572939367a2e74c2d9ce03046d653ea630c7ba50c2eb5a0fa0200284e6b1e285",
+  "approved_changes": [
+    {
+      "export_row": 2720,
+      "sample_id": "sent_002963",
+      "word_number": 23,
+      "token_index": 22,
+      "token_index_after": 22,
+      "source": "Ваһапова",
+      "source_after": "Ваһапова",
+      "source_offset": 186,
+      "target_offset": 186,
+      "source_token": "Ваһапова",
+      "source_token_after": "Ваһапова",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Ваһапова"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Ваһапова"
+        }
+      ],
+      "zamanalif_dsl": "wahapova",
+      "before": "Vahapova",
+      "after": "Wahapova",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "062ac764b9caf909aacb7ffb398099b201feb6e66f825fe869d40f5262b1c6e8",
+      "baseline_target_sha256": "735411ccea5888ec7ebc58e985adb44e89ffa431afded79fa7dceec145838cc2",
+      "scope": "supplemental",
+      "expected_source_sha256": "062ac764b9caf909aacb7ffb398099b201feb6e66f825fe869d40f5262b1c6e8",
+      "expected_target_sha256": "561796138f6fcfc61311ab6504fdece764ec9e0a1a7b72038cba393c4676f98e"
+    },
+    {
+      "export_row": 3478,
+      "sample_id": "sent_003740",
+      "word_number": 13,
+      "token_index": 12,
+      "token_index_after": 12,
+      "source": "Мәүлетов",
+      "source_after": "Мәүлетов",
+      "source_offset": 113,
+      "target_offset": 114,
+      "source_token": "Мәүлетов",
+      "source_token_after": "Мәүлетов",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Мәүлетов"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Мәүлетов"
+        }
+      ],
+      "zamanalif_dsl": "mäwletov",
+      "before": "Mäületov",
+      "after": "Mäwletov",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "f2b81e037250bc0bbe98a34435c62c7adf9ff36fb77e34016a2f4c727a28155d",
+      "baseline_target_sha256": "ed1e1673738512e080a2f68f7c86361defbf9ab8d19127aefe457b86f3f133a0",
+      "scope": "supplemental",
+      "expected_source_sha256": "f2b81e037250bc0bbe98a34435c62c7adf9ff36fb77e34016a2f4c727a28155d",
+      "expected_target_sha256": "2b2f58708262a5a28adfe611ee27a625191d0f3f7ccce3efe9890a6182b5a928"
+    },
+    {
+      "export_row": 6138,
+      "sample_id": "sent_006450",
+      "word_number": 24,
+      "token_index": 23,
+      "token_index_after": 23,
+      "source": "гаид",
+      "source_after": "гаид",
+      "source_offset": 189,
+      "target_offset": 188,
+      "source_token": "гаид",
+      "source_token_after": "гаид",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "гаид"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "гаид"
+        }
+      ],
+      "zamanalif_dsl": "ğaʼid",
+      "before": "ğaid",
+      "after": "ğaʼid",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "c759e7d88babea9de35c0911584b78b1e66f7b86356994559c1e32de1d8d0be6",
+      "baseline_target_sha256": "a3c52553c8ca4093c5cc4722ba83de2fcc91a46fd2543ccf3e7f877f9d8bc440",
+      "scope": "supplemental",
+      "expected_source_sha256": "c759e7d88babea9de35c0911584b78b1e66f7b86356994559c1e32de1d8d0be6",
+      "expected_target_sha256": "af8cbb084b4c60a5d952b8804b82998a1dd6895fa4e72d5937b523f01e6be9d3"
+    },
+    {
+      "export_row": 17888,
+      "sample_id": "sent_018314",
+      "word_number": 14,
+      "token_index": 13,
+      "token_index_after": 13,
+      "source": "Мәүлетов",
+      "source_after": "Мәүлетов",
+      "source_offset": 122,
+      "target_offset": 125,
+      "source_token": "Мәүлетов",
+      "source_token_after": "Мәүлетов",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Мәүлетов"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "Мәүлетов"
+        }
+      ],
+      "zamanalif_dsl": "mäwletov",
+      "before": "Mäületov",
+      "after": "Mäwletov",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "afd523c6e59c052aa30c38bb0f9dcb00f278ba962dc80b7aabeada5c297c7663",
+      "baseline_target_sha256": "9c81649546b2de80a32990be58a3dd9d7abc1402cdd6d5f77fc4ca7987b91c7a",
+      "scope": "RJ02",
+      "expected_source_sha256": "afd523c6e59c052aa30c38bb0f9dcb00f278ba962dc80b7aabeada5c297c7663",
+      "expected_target_sha256": "42fcb34c5a9f28aa8528edc4177f5b7268e2bfc59578f08fc957bb94f09ccc32"
+    },
+    {
+      "export_row": 18759,
+      "sample_id": "sent_019193",
+      "word_number": 32,
+      "token_index": 31,
+      "token_index_after": 31,
+      "source": "Гаид",
+      "source_after": "Гаид",
+      "source_offset": 269,
+      "target_offset": 273,
+      "source_token": "Гаид",
+      "source_token_after": "Гаид",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Гаид"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Гаид"
+        }
+      ],
+      "zamanalif_dsl": "ğaʼid",
+      "before": "Ğaid",
+      "after": "Ğaʼid",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "20ffa467a4b5092588884c4c37441267bb8dd02ed35cb9e88d1124c519ffc02b",
+      "baseline_target_sha256": "a0943128ed1298938eb79a4d95f20d0a8eb1d0e5b0058911c5a22ac7015758bf",
+      "scope": "RJ02",
+      "expected_source_sha256": "20ffa467a4b5092588884c4c37441267bb8dd02ed35cb9e88d1124c519ffc02b",
+      "expected_target_sha256": "b2c4c2ca7effe0b86d3e414c3cd9c21d68d63f6509f9004c49f2a35f04e3d407"
+    },
+    {
+      "export_row": 19159,
+      "sample_id": "sent_019598",
+      "word_number": 32,
+      "token_index": 31,
+      "token_index_after": 31,
+      "source": "Хәй’йә",
+      "source_after": "Хәййә",
+      "source_offset": 222,
+      "target_offset": 225,
+      "source_token": "Хәй’йә",
+      "source_token_after": "Хәййә",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Хәй’йә"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Хәййә"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Xäyʼyä",
+      "after": "Xäyyä",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "9a938d315ba7d3059c321f04575911df534920bb092c0b450bd7dcb4aae97727",
+      "baseline_target_sha256": "be80c3cbc94709c0c2357842fd9a14b6c49c1775fd77489b8b8fbb5503d48688",
+      "scope": "RJ02",
+      "expected_source_sha256": "55f441f0e8fc79f495cc3569e0ea184416c70dd658991cfac4e72b9a45002dbc",
+      "expected_target_sha256": "38d0aa58cacd0a803d68918f4beb8e407e8e5b8fb605d4628f21b6d930f841ce"
+    },
+    {
+      "export_row": 19640,
+      "sample_id": "sent_020084",
+      "word_number": 6,
+      "token_index": 5,
+      "token_index_after": 5,
+      "source": "Ваһановның",
+      "source_after": "Ваһановның",
+      "source_offset": 41,
+      "target_offset": 41,
+      "source_token": "Ваһановның",
+      "source_token_after": "Ваһановның",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Ваһановның"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Ваһановның"
+        }
+      ],
+      "zamanalif_dsl": "wahanovnıñ",
+      "before": "Vahanovnıñ",
+      "after": "Wahanovnıñ",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "f670d932d073c0c3fd93a06c8fa0e535ede9accb25aec26ffba50c544e5526b5",
+      "baseline_target_sha256": "a2e747cd991e99c2f81d8445023857471c68c641a5d52dbc88a8ac17eca74128",
+      "scope": "RJ02",
+      "expected_source_sha256": "f670d932d073c0c3fd93a06c8fa0e535ede9accb25aec26ffba50c544e5526b5",
+      "expected_target_sha256": "13ed27f5793a6f482d5a09fe1283216cb60dd489ee2606a7f0521f01b0aa6266"
+    },
+    {
+      "export_row": 26418,
+      "sample_id": "sent_026890",
+      "word_number": 17,
+      "token_index": 16,
+      "token_index_after": 16,
+      "source": "Ваһаповның",
+      "source_after": "Ваһаповның",
+      "source_offset": 120,
+      "target_offset": 120,
+      "source_token": "Ваһаповның",
+      "source_token_after": "Ваһаповның",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Ваһаповның"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Ваһаповның"
+        }
+      ],
+      "zamanalif_dsl": "wahapovnıñ",
+      "before": "Vahapovnıñ",
+      "after": "Wahapovnıñ",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "d427f5b7e2ebe1f80461497b1904570ec1ec335b57764f7622cf29bfd484a25f",
+      "baseline_target_sha256": "5c2a261af1b20fd36b31e76fed04ff08d36fca4649bf8a44e2ef5388ef30f111",
+      "scope": "supplemental",
+      "expected_source_sha256": "d427f5b7e2ebe1f80461497b1904570ec1ec335b57764f7622cf29bfd484a25f",
+      "expected_target_sha256": "9922637e0c67d2bfe9dcffb06a3c9047029dac002df24583c7cc20b599bcf6c4"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 16344,
+      "sample_id": "sent_016760",
+      "word_number": 11,
+      "token_index": 10,
+      "source": "Багаутдинов",
+      "current": "Bağautdinov"
+    },
+    {
+      "export_row": 16662,
+      "sample_id": "sent_017078",
+      "word_number": 32,
+      "token_index": 31,
+      "source": "Баһаутдинова",
+      "current": "Bahautdinova"
+    },
+    {
+      "export_row": 18239,
+      "sample_id": "sent_018668",
+      "word_number": 31,
+      "token_index": 30,
+      "source": "үстеүгә",
+      "current": "üsteügä"
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 2720,
+      "sample_id": "sent_002963",
+      "word_number": 23
+    },
+    {
+      "export_row": 3478,
+      "sample_id": "sent_003740",
+      "word_number": 13
+    },
+    {
+      "export_row": 6138,
+      "sample_id": "sent_006450",
+      "word_number": 24
+    },
+    {
+      "export_row": 26418,
+      "sample_id": "sent_026890",
+      "word_number": 17
+    }
+  ],
+  "implementation": "Seven target-only decisions plus one paired repair of the first call Хәй’йә in row 19159. Both Arabic phrases and the later RC10 repair are unchanged.",
+  "validation_exceptions": [
+    [
+      "sent_006450",
+      23,
+      "гаид",
+      "ğaʼid"
+    ],
+    [
+      "sent_019193",
+      31,
+      "Гаид",
+      "Ğaʼid"
+    ],
+    [
+      "sent_020084",
+      5,
+      "Ваһановның",
+      "Wahanovnıñ"
+    ],
+    [
+      "sent_026890",
+      16,
+      "Ваһаповның",
+      "Wahapovnıñ"
+    ]
+  ],
+  "validation": "Checked 115 full pairs inside the transaction and after commit. SQLite quick_check and backup comparison passed. Only the approved sample text and matching annotation at 19159 changed, plus seven new contextual reviews. No duplicate sources created. All 29,516 baseline pairs remain distinct after replay. 32 literal projection and 86 training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T05:03:28.189289+00:00"
+}

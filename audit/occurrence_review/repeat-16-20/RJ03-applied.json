@@ -1,0 +1,184 @@
+{
+  "group": "RJ03",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T050723-57293936.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "572939367a2e74c2d9ce03046d653ea630c7ba50c2eb5a0fa0200284e6b1e285",
+  "sqlite_after_sha256": "6b72fb6e31eaa5ff2c7ee671c1e633b98003c96d28ca3efc19b7bdaa19e65b0b",
+  "approved_changes": [
+    {
+      "export_row": 1808,
+      "sample_id": "sent_002002",
+      "word_number": 2,
+      "token_index": 1,
+      "token_index_after": 1,
+      "source": "Усачевның",
+      "source_after": "Усачевның",
+      "source_offset": 14,
+      "target_offset": 14,
+      "source_token": "Усачевның",
+      "source_token_after": "Усачевның",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Усачевның"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Усачевның"
+        }
+      ],
+      "zamanalif_dsl": "usaçovnıñ",
+      "before": "Usaçevnıñ",
+      "after": "Usaçovnıñ",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "e74da688cf18bf598f194c7187baefef2190aea2d7b4dd620d56cf17600d4ae9",
+      "baseline_target_sha256": "957e58107061817de96af3909cf7b913aa4ff40210f7921ffeaeef39232d98a4",
+      "scope": "supplemental",
+      "expected_source_sha256": "e74da688cf18bf598f194c7187baefef2190aea2d7b4dd620d56cf17600d4ae9",
+      "expected_target_sha256": "aec4f8c0ffd01a5e08e3b514a44d6d4146a78e7a7ee2ae0666e30b60e9d96d43"
+    },
+    {
+      "export_row": 19955,
+      "sample_id": "sent_020400",
+      "word_number": 16,
+      "token_index": 15,
+      "token_index_after": 15,
+      "source": "дыморефулер",
+      "source_after": "дыморефулер",
+      "source_offset": 131,
+      "target_offset": 136,
+      "source_token": "дыморефулер",
+      "source_token_after": "дыморефулер",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "дыморефулер"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "дыморефулер"
+        }
+      ],
+      "zamanalif_dsl": "dımorefulyor",
+      "before": "dımorefuler",
+      "after": "dımorefulyor",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "0fbaca4860b1f131eccad8c71eac857d3693d5f16a094c8df6cc70cb20c5259a",
+      "baseline_target_sha256": "451deee7e903efd5efd4e236ebba256468536e2181c13fd007c0e1cb5bbcffba",
+      "scope": "RJ03",
+      "expected_source_sha256": "0fbaca4860b1f131eccad8c71eac857d3693d5f16a094c8df6cc70cb20c5259a",
+      "expected_target_sha256": "00592f3b6b8d29437ae5528b25177ca0e4474502baaf5dc983351f9e3d4c6a6c"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 15264,
+      "sample_id": "sent_015672",
+      "word_number": 1,
+      "token_index": 0,
+      "source": "Аксенова",
+      "current": "Aksenova"
+    },
+    {
+      "export_row": 15366,
+      "sample_id": "sent_015776",
+      "word_number": 4,
+      "token_index": 3,
+      "source": "Слюсарев",
+      "current": "Slyusarev"
+    },
+    {
+      "export_row": 15428,
+      "sample_id": "sent_015838",
+      "word_number": 39,
+      "token_index": 38,
+      "source": "Нефедов",
+      "current": "Nefyodov"
+    },
+    {
+      "export_row": 16358,
+      "sample_id": "sent_016774",
+      "word_number": 12,
+      "token_index": 11,
+      "source": "Ковалева",
+      "current": "Kovaleva"
+    },
+    {
+      "export_row": 16396,
+      "sample_id": "sent_016812",
+      "word_number": 17,
+      "token_index": 16,
+      "source": "Алешков",
+      "current": "Aleşkov"
+    },
+    {
+      "export_row": 16471,
+      "sample_id": "sent_016887",
+      "word_number": 15,
+      "token_index": 14,
+      "source": "УСАЧЕВ",
+      "current": "USAÇEV"
+    },
+    {
+      "export_row": 16719,
+      "sample_id": "sent_017135",
+      "word_number": 34,
+      "token_index": 33,
+      "source": "Чернышев",
+      "current": "Çernışev"
+    },
+    {
+      "export_row": 19053,
+      "sample_id": "sent_019491",
+      "word_number": 1,
+      "token_index": 0,
+      "source": "Чернышева",
+      "current": "Çernışeva"
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 1808,
+      "sample_id": "sent_002002",
+      "word_number": 2
+    }
+  ],
+  "implementation": "Two contextual Latin corrections for omitted ё, including the general at row 1808. The election commissioner at 16471 keeps USAÇEV. No source or annotation edits.",
+  "validation_exceptions": [
+    [
+      "sent_002002",
+      1,
+      "Усачевның",
+      "Usaçovnıñ"
+    ],
+    [
+      "sent_020400",
+      15,
+      "дыморефулер",
+      "dımorefulyor"
+    ]
+  ],
+  "validation": "Checked 117 full pairs inside the transaction and after commit. SQLite quick_check and backup comparison passed. Only two contextual reviews were added. All eight retained pairs checked unchanged. No duplicate sources created. All 29,516 baseline pairs remain distinct after replay. 32 literal projection and 86 training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T05:07:23.571136+00:00"
+}

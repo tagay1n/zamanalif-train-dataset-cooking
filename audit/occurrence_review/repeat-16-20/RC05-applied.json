@@ -1,0 +1,173 @@
+{
+  "group": "RC05",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T043232-f157519a.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "f157519ae915a97dd155c6ae25c2905a82d1480f8611f6553951a17c864ef70b",
+  "sqlite_after_sha256": "1bbbbd520617474c549dda717c45d238670932e6a0b96107667f15dcad4a429d",
+  "approved_changes": [
+    {
+      "export_row": 16043,
+      "sample_id": "sent_016457",
+      "word_number": 22,
+      "token_index": 21,
+      "source": "Фомичевны",
+      "source_offset": 188,
+      "target_offset": 189,
+      "source_token": "Фомичевны",
+      "zamanalif_dsl": "fomiçovnı",
+      "before": "Fomiçevnı",
+      "after": "Fomiçovnı",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "ca5212a69f557451fb5e39bdd8f8df4fa06bcf3ebf6e6d537f843b7dba1ec40a",
+      "baseline_source_sha256": "7e69a6aeb907ea17dd92ea05c05a6028797fb4fcd2cd4091e674e71a7c91a16a",
+      "scope": "RC05",
+      "expected_source_sha256": "7e69a6aeb907ea17dd92ea05c05a6028797fb4fcd2cd4091e674e71a7c91a16a",
+      "expected_target_sha256": "7f258f160236efeb589b25c8ab8eb7effba9cd2ab7d1ab505278012d98bb2dc1"
+    },
+    {
+      "export_row": 16265,
+      "sample_id": "sent_016681",
+      "word_number": 39,
+      "token_index": 38,
+      "source": "саир",
+      "source_offset": 285,
+      "target_offset": 289,
+      "source_token": "саир",
+      "zamanalif_dsl": "saʼir",
+      "before": "sair",
+      "after": "saʼir",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "53d29040012360b2cf9b7322cc9fbdfdcc63fcd124c8b4f7df2fd111da87f259",
+      "baseline_source_sha256": "66475ef60c484abf37a2b8a7ffdbad6a32c62b9908bac12539cab6927e630940",
+      "scope": "RC05",
+      "expected_source_sha256": "66475ef60c484abf37a2b8a7ffdbad6a32c62b9908bac12539cab6927e630940",
+      "expected_target_sha256": "347e4f239da44df677d916a4383bdfd39b19c96b24d5305ae3d585097da5f6f7"
+    },
+    {
+      "export_row": 16484,
+      "sample_id": "sent_016900",
+      "word_number": 9,
+      "token_index": 8,
+      "source": "Феглерга",
+      "source_offset": 59,
+      "target_offset": 59,
+      "source_token": "Феглерга",
+      "zamanalif_dsl": "fyoglerğa",
+      "before": "Feglerğa",
+      "after": "Fyoglerğa",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "f792d2a60df3dd58b999ceb51510c04a3f5e1a25655ad6bfa98663a5abafb0f5",
+      "baseline_source_sha256": "09f1b035ec78e08aeb41fad6bda4b8153a55879f773cd771f05bc31fab079a3c",
+      "scope": "RC05",
+      "expected_source_sha256": "09f1b035ec78e08aeb41fad6bda4b8153a55879f773cd771f05bc31fab079a3c",
+      "expected_target_sha256": "8b1ba3d9e8e76f59f01fddbe4c13311a9d59286ea067e14f7cdf6c9ec4072bc6"
+    },
+    {
+      "export_row": 19941,
+      "sample_id": "sent_020386",
+      "word_number": 9,
+      "token_index": 7,
+      "source": "Алферов",
+      "source_offset": 47,
+      "target_offset": 47,
+      "source_token": "Алферов",
+      "zamanalif_dsl": "alfyorov",
+      "before": "Alferov",
+      "after": "Alfyorov",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "e5e44fbdaf3f66742cab7dd0552deb83d728d03e26ea4415e388403729691d6c",
+      "baseline_source_sha256": "2e145445d5de4eab8f872deaf29e1f580d8aa52d45a9409c9ba9ebd120701190",
+      "scope": "RC05",
+      "expected_source_sha256": "2e145445d5de4eab8f872deaf29e1f580d8aa52d45a9409c9ba9ebd120701190",
+      "expected_target_sha256": "035620d008e52a784badbb9a9d76df58fd3205546eab7e66872988fea17a2367"
+    },
+    {
+      "export_row": 741,
+      "sample_id": "sent_000861",
+      "word_number": 28,
+      "token_index": 27,
+      "source": "Феглер",
+      "source_offset": 208,
+      "target_offset": 208,
+      "source_token": "Феглер",
+      "zamanalif_dsl": "fyogler",
+      "before": "Fegler",
+      "after": "Fyogler",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "a2ba1152245e3f043b945e359343b8f236daf28f46683b33b1a8ec763b5265f6",
+      "baseline_source_sha256": "2812c964dda5a0339bcf8f7fa46cfae2cbfd4761ef28f4558d5209d5683ab367",
+      "scope": "supplemental",
+      "expected_source_sha256": "2812c964dda5a0339bcf8f7fa46cfae2cbfd4761ef28f4558d5209d5683ab367",
+      "expected_target_sha256": "baf85989ea09cdae55e9f3c1ca36ccf5f57f3c6fb5a11eaeea71c1cced6d606d"
+    }
+  ],
+  "retained_occurrences": [],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 741,
+      "sample_id": "sent_000861",
+      "word_number": 28
+    }
+  ],
+  "implementation": "Occurrence-specific contextual reviews retain the previous origins. All five validation approvals are restricted to the listed token positions.",
+  "validation_exceptions": [
+    [
+      "sent_000861",
+      27,
+      "Феглер",
+      "Fyogler"
+    ],
+    [
+      "sent_016457",
+      21,
+      "Фомичевны",
+      "Fomiçovnı"
+    ],
+    [
+      "sent_016681",
+      38,
+      "саир",
+      "saʼir"
+    ],
+    [
+      "sent_016900",
+      8,
+      "Феглерга",
+      "Fyoglerğa"
+    ],
+    [
+      "sent_020386",
+      7,
+      "Алферов",
+      "Alfyorov"
+    ]
+  ],
+  "validation": "Checked 56 full pairs (55 affected cumulatively and the unchanged Михаил Павлович Фомичев at 27411) inside the transaction and after commit. SQLite quick_check and backup comparison passed. Only the expected contextual reviews were added. Source text and annotation tokens unchanged. Training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T04:32:32.514133+00:00"
+}

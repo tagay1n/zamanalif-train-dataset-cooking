@@ -1,0 +1,88 @@
+{
+  "status": "complete",
+  "next_row": 19994,
+  "next_id": "sent_020440",
+  "completed_sentences": 5000,
+  "source_words_checked": 201764,
+  "inputs": "inputs.json",
+  "target_words_checked": 201764,
+  "internal_hyphens": 2410,
+  "completed_range": [
+    14995,
+    19994
+  ],
+  "clear": 74,
+  "judgment": 140,
+  "new_findings": 144,
+  "unresolved_alignment": 0,
+  "coverage": "coverage.tsv",
+  "findings": "findings.tsv",
+  "updated_utc": "2026-12-15T10:17:08.535886+00:00",
+  "verified_sqlite_pairs": 5000,
+  "affected_sentences": 182,
+  "rechecked": 70,
+  "new_clear": 37,
+  "new_judgment": 107,
+  "comparisons": "comparisons.tsv",
+  "comparison_only": {
+    "clear": 30,
+    "judgment": 34,
+    "retain": 1
+  },
+  "summary": "README.md",
+  "review_order": "index.md",
+  "pending_review": false,
+  "current_review_group": null,
+  "applied_since_baseline": [
+    "Baltic-applied.json"
+  ],
+  "remaining_in_range": 0,
+  "retained_since_baseline": [],
+  "approved_changes": 219,
+  "changed_sentences": 195,
+  "excluded_ids": [
+    "sent_018695"
+  ],
+  "expected_export_rows": 29515,
+  "pending_comparison_occurrences": [],
+  "current_comparison_group": null,
+  "comparison_decisions": {
+    "approved_changes": 56,
+    "retained_occurrences": 9
+  },
+  "remaining_comparisons": 0,
+  "release": "RC01-RX01-release.json",
+  "release_rows": 29515,
+  "next_row_at_scan": 19995,
+  "released_groups": [
+    "RC01-applied.json",
+    "RC02-applied.json",
+    "RC03-applied.json",
+    "RC04-applied.json",
+    "RC05-applied.json",
+    "RC06-applied.json",
+    "RC07-applied.json",
+    "RC08-applied.json",
+    "RC09-applied.json",
+    "RC10-applied.json",
+    "RJ01-applied.json",
+    "RJ02-applied.json",
+    "RJ03-applied.json",
+    "RJ05-applied.json",
+    "RJ06-applied.json",
+    "RJ07-applied.json",
+    "RJ08-applied.json",
+    "RJ09-applied.json",
+    "RJ10-applied.json",
+    "RJ11-applied.json",
+    "RJ12-applied.json",
+    "RJ13-applied.json",
+    "RJ14-applied.json",
+    "RJ15-applied.json",
+    "RX01-applied.json"
+  ],
+  "retained_groups": [
+    "RC06-retained.json",
+    "RJ04-retained.json"
+  ]
+}

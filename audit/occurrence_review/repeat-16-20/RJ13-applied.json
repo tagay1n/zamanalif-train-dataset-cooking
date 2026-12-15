@@ -1,0 +1,267 @@
+{
+  "group": "RJ13",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T095209-7f8efeb3.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "7f8efeb3a18678fb548b6c0ef1cee8963f035302171e463659504968e2f1ae80",
+  "sqlite_after_sha256": "9448e2cd5346d82508b6934f167755c7bc945f9b886d1df821a38a4dba259713",
+  "approved_changes": [
+    {
+      "export_row": 15737,
+      "sample_id": "sent_016150",
+      "word_number": 9,
+      "token_index": 8,
+      "token_index_after": 8,
+      "source": "Қаринтиясен",
+      "source_after": "Каринтиясен",
+      "source_offset": 60,
+      "target_offset": 62,
+      "source_token": "Қаринтиясен",
+      "source_token_after": "Каринтиясен",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Қаринтиясен"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Каринтиясен"
+        }
+      ],
+      "zamanalif_dsl": "karintiäsen",
+      "before": "Karintiäsen",
+      "after": "Karintiäsen",
+      "field": "source",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "08d546c99672a24415f7bf857530a5ce4196825bdc39df086600d7e91e184412",
+      "baseline_target_sha256": "9efa52d1870bdafe6143c64313a7e2f896cd268504816f7ea450f29e6e298374",
+      "scope": "RJ13",
+      "expected_source_sha256": "ece3334d5428761f13ddb55c412b072321f18ee31e4f7d9da3525552862ac6ea",
+      "expected_target_sha256": "9efa52d1870bdafe6143c64313a7e2f896cd268504816f7ea450f29e6e298374"
+    },
+    {
+      "export_row": 15965,
+      "sample_id": "sent_016378",
+      "word_number": 31,
+      "token_index": 30,
+      "token_index_after": 30,
+      "source": "қухмистерлар",
+      "source_after": "кухмистерлар",
+      "source_offset": 269,
+      "target_offset": 271,
+      "source_token": "қухмистерлар",
+      "source_token_after": "кухмистерлар",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "қухмистерлар"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "кухмистерлар"
+        }
+      ],
+      "zamanalif_dsl": "kuxmisterlar",
+      "before": "kuxmisterlar",
+      "after": "kuxmisterlar",
+      "field": "source",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "26d735b70fbb45c03861cdf31369d7baa64c9de3b440843d2c3b6ed3f5e13698",
+      "baseline_target_sha256": "f76f1a54f0d3f464f8ffdab01fccc03edccad29029504235c984bfaf55559242",
+      "scope": "RJ13",
+      "expected_source_sha256": "7f76287f8216691343199d755e3063b40033172eab04b1aa9a729a0b93ae79b0",
+      "expected_target_sha256": "f76f1a54f0d3f464f8ffdab01fccc03edccad29029504235c984bfaf55559242"
+    },
+    {
+      "export_row": 16566,
+      "sample_id": "sent_016982",
+      "word_number": 24,
+      "token_index": 23,
+      "token_index_after": 23,
+      "source": "Қаспий",
+      "source_after": "Каспий",
+      "source_offset": 197,
+      "target_offset": 197,
+      "source_token": "Қаспий",
+      "source_token_after": "Каспий",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Қаспий"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Каспий"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Kaspiy",
+      "after": "Kaspiy",
+      "field": "source",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "e17508b1ae26467c0d5c010e97d07f75e516d3e4de15e175846cf6061e4511fb",
+      "baseline_target_sha256": "08f6ffa5fc1c6eef91028b2ae18e6f2d3195ddcb26ab4f59cb4fc953dffeaa76",
+      "scope": "RJ13",
+      "expected_source_sha256": "044851aaf80bed34f4b7e1a0206ccc9ab4467cf64174967f0d627e8a3549e068",
+      "expected_target_sha256": "08f6ffa5fc1c6eef91028b2ae18e6f2d3195ddcb26ab4f59cb4fc953dffeaa76"
+    },
+    {
+      "export_row": 16990,
+      "sample_id": "sent_017407",
+      "word_number": 41,
+      "token_index": 40,
+      "token_index_after": 40,
+      "source": "теоретиқ",
+      "source_after": "теоретик",
+      "source_offset": 307,
+      "target_offset": 310,
+      "source_token": "теоретиқ",
+      "source_token_after": "теоретик",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "теоретиқ"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "теоретик"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "teoretik",
+      "after": "teoretik",
+      "field": "source",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "08b20dfc4bc3a9c468ecdd85747872eed469031fde2599873aa65e5628bb7d25",
+      "baseline_target_sha256": "d9d353e25f2a97789c667f2c2c17deceead75b5f5fa918cbbdfb1f4648bf34fc",
+      "scope": "RJ13",
+      "expected_source_sha256": "fd5b20090a6417d673573bdcce75356658fb3c4ff921dc90701d4fff84929e84",
+      "expected_target_sha256": "d9d353e25f2a97789c667f2c2c17deceead75b5f5fa918cbbdfb1f4648bf34fc"
+    },
+    {
+      "export_row": 17050,
+      "sample_id": "sent_017469",
+      "word_number": 8,
+      "token_index": 8,
+      "token_index_after": 8,
+      "source": "Красноселҗский",
+      "source_after": "Красносельский",
+      "source_offset": 71,
+      "target_offset": 71,
+      "source_token": "Красноселҗский",
+      "source_token_after": "Красносельский",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Красноселҗский"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Красносельский"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Krasnoselcskiy",
+      "after": "Krasnoselʼskiy",
+      "field": "both",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "a2736677b4fc04b3d48eb5e189aea7286fd09b43a44e811bd02c91762e8528ba",
+      "baseline_target_sha256": "3fe93a7506abf4736de4a73bc2ee3579cb47c06b59992a16ade8554b613642cd",
+      "scope": "RJ13",
+      "expected_source_sha256": "538fbde6ac751cb7800f3e7f683f7ac9bf8c1e6dca01fc71bf54fb071f4b3bba",
+      "expected_target_sha256": "3bc9aa21ac67be67d855416ecf43bd7f326af56f8f4ff7f03ab107858a55749d"
+    },
+    {
+      "export_row": 18553,
+      "sample_id": "sent_018985",
+      "word_number": 16,
+      "token_index": 15,
+      "token_index_after": 15,
+      "source": "руҳланган",
+      "source_after": "рухланган",
+      "source_offset": 118,
+      "target_offset": 120,
+      "source_token": "руҳланган",
+      "source_token_after": "рухланган",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "руҳланган"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "рухланган"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "ruxlanğan",
+      "after": "ruxlanğan",
+      "field": "source",
+      "origin": "U",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "e9b78c975db5ed6730df61bd5cf00a449527f58832f290cac7455e6af6ea83ad",
+      "baseline_target_sha256": "331aaeaf202090d329e57b63a7ad1cf5c1b34c410bef31190f51ef6954d78086",
+      "scope": "RJ13",
+      "expected_source_sha256": "d640327cbfbbc401a7a4b3bde9d28048abd2ad103ec77c61a0a2371d69da7d07",
+      "expected_target_sha256": "331aaeaf202090d329e57b63a7ad1cf5c1b34c410bef31190f51ef6954d78086"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 12885,
+      "sample_id": "sent_013281",
+      "word_number": 24,
+      "token_index": 20,
+      "source": "copay",
+      "current": "soraw",
+      "scope": "comparison"
+    },
+    {
+      "export_row": 17252,
+      "sample_id": "sent_017674",
+      "word_number": 22,
+      "token_index": 21,
+      "source": "copay",
+      "current": "soraw",
+      "scope": "RJ13"
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [],
+  "implementation": "Repaired one Cyrillic character in each of six samples and corresponding tokens. Preserved the approved Latin spellings through contextual readings for Каринтиясен and кухмистерлар. Only the settlement name in 17050 changed in Latin. Retained both copay readings from C13.",
+  "validation_exceptions": [],
+  "validation": "Checked 176 full pairs inside the transaction and after commit. SQLite quick_check and backup comparison passed. Verified both copay occurrences and eleven comparison pairs. All 29,516 baseline pairs remain distinct after replay. 33 literal projection and 86 training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T09:52:09.735362+00:00"
+}

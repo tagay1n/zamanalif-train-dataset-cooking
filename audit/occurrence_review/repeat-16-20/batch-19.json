@@ -1,0 +1,27 @@
+{
+  "batch": 19,
+  "status": "complete",
+  "rows": [
+    17995,
+    18994
+  ],
+  "ids": [
+    "sent_018422",
+    "sent_019431"
+  ],
+  "inputs": "inputs.json",
+  "coverage": "coverage.tsv",
+  "findings": "findings.tsv",
+  "sentences": 1000,
+  "source_words_checked": 40352,
+  "target_words_checked": 40352,
+  "internal_hyphens": 473,
+  "clear": 13,
+  "judgment": 33,
+  "prior_queue": 16,
+  "rechecked": 16,
+  "new": 30,
+  "affected_sentences": 39,
+  "next_row": 18995,
+  "next_id": "sent_019432"
+}

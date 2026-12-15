@@ -179,10 +179,11 @@ class _SentenceRecord:
     tokens: list[dict]
 
 
-# Interleaved newspaper columns (S04) and unrelated article fragments (S06).
+# Interleaved newspaper columns (S04, RJ15) and unrelated article fragments (S06).
 _EXCLUDED_LAYOUT_SHA256 = {
     "sent_004861": "96d015f58e996ebf8d474b74eafa776e0ad52066cf811c0ef71058eec5373f56",
     "sent_008221": "5ffb730e1dc7b9086d8a1e5ba503c0f300b4a7884cd0f786f3828f15fdecf61c",
+    "sent_018695": "f774c5b79b244c430bdbecc473627ec61ccde5c8a87e2795bcb4d3e637c8e099",
 }
 
 

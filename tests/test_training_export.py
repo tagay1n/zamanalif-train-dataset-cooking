@@ -75,8 +75,57 @@ class TrainingExportTests(unittest.TestCase):
         corrected = text.replace("вакытнадерен", "вакыт кадерен")
         self.assertFalse(_excluded_source_layout(_SentenceRecord("sent_008221", corrected, True, [])))
 
+    def test_interleaved_farm_reports_require_exact_source_and_id(self) -> None:
+        from tatar_preannotator.training_export import _excluded_source_layout, _SentenceRecord
+
+        text = (
+            "Һәр көнне кыр-Шул ук номерда колхозның га 20-шәр центнер чәчү-1 кварталда "
+            "дәүләткә 45 баш лек чыгаралар. дуңгыз симертей тапшыруы, Газета чәчү темпый "
+            "көчәй-май аенда тапшыру өчен тагын түгэ комачаулык итүче кимче-25 баш дуңгыз "
+            "спмертелүе ой-лекләрне күрсәткән һәм гаепле те-ләрне тәнкыйтьләгән. ло."
+        )
+        self.assertTrue(_excluded_source_layout(_SentenceRecord("sent_018695", text, True, [])))
+        self.assertFalse(_excluded_source_layout(_SentenceRecord("other", text, True, [])))
+        corrected = "Һәр көнне кырга 20-шәр центнер чәчүлек чыгаралар."
+        self.assertFalse(_excluded_source_layout(_SentenceRecord("sent_018695", corrected, True, [])))
+
     def test_reviewed_spellings_are_limited_to_their_occurrences(self) -> None:
         for sample, index, source, target in (
+            ("sent_016116", 15, "В", "B"),
+            ("sent_016116", 17, "С", "C"),
+            ("sent_000861", 27, "Феглер", "Fyogler"),
+            ("sent_016457", 21, "Фомичевны", "Fomiçovnı"),
+            ("sent_016681", 38, "саир", "saʼir"),
+            ("sent_016900", 8, "Феглерга", "Fyoglerğa"),
+            ("sent_020386", 7, "Алферов", "Alfyorov"),
+            ("sent_015620", 22, "Золкарняева-урта", "Zolkarnyayeva-urta"),
+            ("sent_015828", 29, "Якир", "Yakir"),
+            ("sent_017103", 0, "Пуряев", "Puryayev"),
+            ("sent_017734", 1, "Буракаева", "Buraqayeva"),
+            ("sent_016396", 35, "мовафик", "mowafiq"),
+            ("sent_017716", 18, "күәтләү", "qüätläw"),
+            ("sent_022074", 41, "күәтле", "qüätle"),
+            ("sent_024713", 36, "күәтен", "qüäten"),
+            ("sent_025572", 14, "тәгдим", "täğdim"),
+            ("sent_015661", 2, "еннән", "ennän"),
+            ("sent_016579", 7, "Макасеевка", "Makaseyevqa"),
+            ("sent_016579", 11, "Ошурковка", "Oşurkovqa"),
+            ("sent_019967", 16, "11еннән", "11ennän"),
+            ("sent_009259", 20, "пассивлашкан", "passivlaşqan"),
+            ("sent_017580", 13, "акционерлашкан", "aksionerlaşqan"),
+            ("sent_017774", 16, "октяберендә", "oktäberendä"),
+            ("sent_019674", 19, "интенсиврак", "intensivraq"),
+            ("sent_020218", 10, "акционерлашкан", "aksionerlaşqan"),
+            ("sent_020320", 20, "октяберендә", "oktäberendä"),
+            ("sent_022895", 30, "декаберендәге", "dekäberendäge"),
+            ("sent_023309", 16, "октяберендәге", "oktäberendäge"),
+            ("sent_023595", 40, "декаберенә", "dekäberenä"),
+            ("sent_024043", 20, "декаберендә", "dekäberendä"),
+            ("sent_025190", 37, "декаберндәге", "dekäberndäge"),
+            ("sent_027640", 40, "декаберенә", "dekäberenä"),
+            ("sent_027736", 35, "октяберенә", "oktäberenä"),
+            ("sent_029419", 22, "механикалашкан", "mexanikalaşqan"),
+            ("sent_029919", 40, "декаберенә", "dekäberenä"),
             ("sent_000656", 20, "Халик", "Xaliq"),
             ("sent_003308", 19, "Халик", "Xaliq"),
             ("sent_004609", 1, "Әнвәрович", "Änwäroviç"),
@@ -102,6 +151,8 @@ class TrainingExportTests(unittest.TestCase):
             ("sent_012172", 20, "Дернберг", "Dyornberg"),
             ("sent_004343", 12, "Савгачево", "Savgaçovo"),
             ("sent_007129", 10, "Савгачево", "Savgaçovo"),
+            ("sent_002002", 1, "Усачевның", "Usaçovnıñ"),
+            ("sent_020400", 15, "дыморефулер", "dımorefulyor"),
             ("sent_013658", 0, "Чернышевка", "Çernışovka"),
             ("sent_013658", 6, "Чернышевка", "Çernışovka"),
             ("sent_013658", 23, "Чернышевка", "Çernışovka"),
@@ -128,7 +179,33 @@ class TrainingExportTests(unittest.TestCase):
             ("sent_013543", 5, "тәүфыйк", "täwfıyq"),
             ("sent_013755", 19, "Тәүфикъ", "Täwfiq"),
             ("sent_014951", 12, "канауларны", "kanawlarnı"),
-            ("sent_015661", 23, "тәүфикъ-һидаятькә", "täwfiq-hidayatkä"),
+            ("sent_006345", 11, "һидаят", "hidayät"),
+            ("sent_015545", 22, "Мотыйгия", "Motıyğiä"),
+            ("sent_015661", 23, "тәүфикъ-һидаятькә", "täwfiq-hidayätkä"),
+            ("sent_028795", 19, "һидаять", "hidayät"),
+            ("sent_006450", 23, "гаид", "ğaʼid"),
+            ("sent_019193", 31, "Гаид", "Ğaʼid"),
+            ("sent_020084", 5, "Ваһановның", "Wahanovnıñ"),
+            ("sent_026890", 16, "Ваһаповның", "Wahapovnıñ"),
+            ("sent_006510", 9, "Елабуга", "Yelabuga"),
+            ("sent_018306", 12, "Елабуга", "Yelabuga"),
+            ("sent_028673", 7, "Елабуга", "Yelabuga"),
+            ("sent_001573", 19, "Капаевның", "Qapayevnıñ"),
+            ("sent_015995", 31, "Капаевның", "Qapayevnıñ"),
+            ("sent_018728", 1, "Капаевның", "Qapayevnıñ"),
+            ("sent_025771", 14, "Капаевның", "Qapayevnıñ"),
+            ("sent_010823", 48, "Шәфикович", "Şäfiqoviç"),
+            ("sent_018340", 16, "Сөндюк", "Söndyük"),
+            ("sent_006325", 13, "Дәүлэтгильдиевләр", "Däwletgildievlär"),
+            ("sent_006325", 32, "Дәүләтгильдиевләр", "Däwlätgildievlär"),
+            ("sent_020279", 16, "Дәүләтгильдиевләр", "Däwlätgildievlär"),
+            ("sent_016026", 3, "Тагиева", "Tağieva"),
+            ("sent_016026", 41, "Тагиева", "Tağieva"),
+            ("sent_016327", 16, "Г.Шәрәфетдинов", "Ğ.Şäräfetdinov"),
+            ("sent_004224", 5, "С.Поварисовның", "S.Powarisovnıñ"),
+            ("sent_016210", 23, "Девликамовлар", "Dewlikamovlar"),
+            ("sent_017385", 30, "Василович", "Wasiloviç"),
+            ("sent_018212", 13, "Девлекамова", "Dewlekamova"),
             ("sent_016720", 1, "Тәүфыйк", "Täwfıyq"),
             ("sent_018503", 32, "Тәүфыйк", "Täwfıyq"),
             ("sent_018846", 19, "Тәүфикъ", "Täwfiq"),
@@ -247,7 +324,7 @@ class TrainingExportTests(unittest.TestCase):
             ("sent_012994", 37, "Армия", "Armiya"),
             ("sent_013021", 2, "Сетеваякомпания", "Setevayakompaniya"),
             ("sent_013021", 5, "Сетеваякомпания", "Setevayakompaniya"),
-            ("sent_013040", 22, "ценностных", "tsennostnıx"),
+            ("sent_013040", 22, "ценностных", "sennostnıx"),
             ("sent_015106", 9, "революция", "revolyutsiya"),
             ("sent_022827", 9, "РОССИЯ", "ROSSİYA"),
             ("sent_024070", 11, "хрестоматия", "xrestomatiya"),
@@ -330,6 +407,7 @@ class TrainingExportTests(unittest.TestCase):
             ("sent_008569", 26, "җәмагәт", "cämağät"),
             ("sent_008569", 29, "җәмагәт", "cämağät"),
             ("sent_019598", 32, "гәләс-саләәһ", "ğäläs-salääh"),
+            ("sent_019598", 44, "гәләл-фәләәһ", "ğäläl-fälääh"),
             ("sent_026231", 7, "сагәт", "sağät"),
             ("sent_006119", 26, "изъяснительные", "izyasnitelʼnıye"),
             ("sent_007189", 23, "Сортсемовощь", "Sortsemovoşç"),
@@ -661,6 +739,7 @@ class TrainingExportTests(unittest.TestCase):
         self.assertFalse(is_approved_spelling("sent_003851", 16, "Еубасс", "Kuzbass"))
         self.assertFalse(is_approved_spelling("sent_000377", 8, "Касай", "Qasayev"))
         self.assertFalse(is_approved_spelling("sent_008989", 8, "Товкалевка", "Tovkalyovqa"))
+        self.assertFalse(is_approved_spelling("sent_015661", 23, "тәүфикъ-һидаятькә", "täwfiq-hidayatkä"))
 
     def test_title_case_russian_pronoun_requires_its_occurrence_review(self) -> None:
         from tatar_preannotator.training_export import _SentenceRecord, _convert_sentence

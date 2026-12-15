@@ -1,0 +1,120 @@
+{
+  "group": "RJ04",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Closed. Retained all eight in-range occurrences and one comparison.",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "sqlite_sha256": "6b72fb6e31eaa5ff2c7ee671c1e633b98003c96d28ca3efc19b7bdaa19e65b0b",
+  "approved_changes": [],
+  "retained_occurrences": [
+    {
+      "export_row": 15939,
+      "sample_id": "sent_016352",
+      "word_number": 2,
+      "token_index": 1,
+      "source": "ассигнования",
+      "current": "assignovaniä",
+      "proposed": "assignovaniya",
+      "scope": "RJ04",
+      "decision": "retain"
+    },
+    {
+      "export_row": 16106,
+      "sample_id": "sent_016520",
+      "word_number": 6,
+      "token_index": 5,
+      "source": "Милосердие",
+      "current": "Miloserdie",
+      "proposed": "Miloserdiye",
+      "scope": "RJ04",
+      "decision": "retain"
+    },
+    {
+      "export_row": 16137,
+      "sample_id": "sent_016552",
+      "word_number": 9,
+      "token_index": 8,
+      "source": "Нефтеконсорциум",
+      "current": "Neftekonsorsium",
+      "proposed": "Neftekonsortsium",
+      "scope": "RJ04",
+      "decision": "retain"
+    },
+    {
+      "export_row": 16530,
+      "sample_id": "sent_016946",
+      "word_number": 35,
+      "token_index": 34,
+      "source": "оскорбления",
+      "current": "oskorbleniä",
+      "proposed": "oskorbleniya",
+      "scope": "RJ04",
+      "decision": "retain"
+    },
+    {
+      "export_row": 17302,
+      "sample_id": "sent_017725",
+      "word_number": 26,
+      "token_index": 25,
+      "source": "конфиденциального",
+      "current": "konfidensialʼnogo",
+      "proposed": "konfidentsialʼnogo",
+      "scope": "RJ04",
+      "decision": "retain"
+    },
+    {
+      "export_row": 17859,
+      "sample_id": "sent_018284",
+      "word_number": 5,
+      "token_index": 4,
+      "source": "аннулирования",
+      "current": "annulirovaniä",
+      "proposed": "annulirovaniya",
+      "scope": "RJ04",
+      "decision": "retain"
+    },
+    {
+      "export_row": 18331,
+      "sample_id": "sent_018761",
+      "word_number": 23,
+      "token_index": 22,
+      "source": "Индустрия",
+      "current": "İndustriä",
+      "proposed": "İndustriya",
+      "scope": "RJ04",
+      "decision": "retain"
+    },
+    {
+      "export_row": 18639,
+      "sample_id": "sent_019072",
+      "word_number": 18,
+      "token_index": 17,
+      "source": "сопряжения",
+      "current": "sopryajeniä",
+      "proposed": "sopryajeniya",
+      "scope": "RJ04",
+      "decision": "retain"
+    },
+    {
+      "export_row": 26341,
+      "sample_id": "sent_026813",
+      "word_number": 19,
+      "token_index": 18,
+      "source": "аннулирования",
+      "current": "annulirovaniä",
+      "proposed": "annulirovaniya",
+      "scope": "supplemental",
+      "decision": "retain"
+    }
+  ],
+  "pending_occurrences": [],
+  "reason": "User chose oskorbleniä in the mixed phrase допущены ачык оскорбления, клевета at 16530 and approved the other eight retentions.",
+  "authority": "PDF §§33, 37 and DATASET_CARD.md lines 186–187, 265–273, 999–1014. RJ04 user decision.",
+  "validation": "Verified all nine complete pairs in read-only SQLite against the baseline. Input hashes unchanged.",
+  "updated_utc": "2026-12-15T08:42:56.628803+00:00"
+}

@@ -42,6 +42,11 @@ class LiteralProjectionTests(unittest.TestCase):
             ("TACСРда авыл хуҗалыгы", "TASСРда авыл хуҗалыгы"),
             ('"THB"да реклама', '"TNV"да реклама'),
             ("ΡΦ ΧΤΦΑ ТТБ", "RF XTFA ТТБ"),
+            ("K. Нәҗми, K. Иванов", "Q. Нәҗми, K. Иванов"),
+            ("шул зyp хәзинәне", "шул zur хәзинәне"),
+            ("бигрәк TƏ артиллерия", "бигрәк TÄ артиллерия"),
+            ("Гыйльметдинова Α.", "Гыйльметдинова A."),
+            ("зyp TƏ Α. Β.", "зyp TƏ Α. Β."),
             ("B Хәбисламов, Комаров B. И.", "W Хәбисламов, Комаров V. И."),
             ("Тюкенеев H. H.", "Тюкенеев N. N."),
             ("C. Сүнчәләй, H. Думави", "S. Сүнчәләй, N. Думави"),
@@ -328,3 +333,9 @@ class LiteralProjectionTests(unittest.TestCase):
         actual = literal_source_view(source)
         self.assertEqual(actual, expected)
         self.assertEqual(len(actual), len(source))
+
+    def test_planned_inspection_counts_use_paired_formula_labels(self):
+        source = "А1- агымдагы елда; В- узган елда үткәрелгән планлы рейдлар; В1- агымдагы елда планлы рейдлар"
+        expected = "A1- агымдагы елда; B- узган елда үткәрелгән планлы рейдлар; B1- агымдагы елда планлы рейдлар"
+        self.assertEqual(literal_source_view(source), expected)
+        self.assertEqual(literal_source_view("В. В1- класс"), "В. В1- класс")

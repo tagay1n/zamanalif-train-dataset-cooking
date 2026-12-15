@@ -1,0 +1,12 @@
+{
+  "mechanical_checks_only": {
+    "words": 201764,
+    "components": 204174,
+    "prefix": 355,
+    "variant": 1713,
+    "family": 5915,
+    "map": 437,
+    "initial": 315
+  },
+  "status": "Unreviewed until individually assessed. Component checks compare case-folded whole words, hyphen parts, possible stripped inflections and shared prefixes with alternate spellings across the export."
+}

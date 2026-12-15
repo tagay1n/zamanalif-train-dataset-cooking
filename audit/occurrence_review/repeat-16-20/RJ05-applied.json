@@ -1,0 +1,711 @@
+{
+  "group": "RJ05",
+  "batches": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T085004-6b72fb6e.sqlite",
+  "baseline_export_sha256": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+  "baseline_manifest_sha256": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+  "sqlite_before_sha256": "6b72fb6e31eaa5ff2c7ee671c1e633b98003c96d28ca3efc19b7bdaa19e65b0b",
+  "sqlite_after_sha256": "faa1198e8d62d18769da2631f7aec5cc9482c3dbe49bb8b9ddb9fc41be4fc8d4",
+  "approved_changes": [
+    {
+      "export_row": 777,
+      "sample_id": "sent_000900",
+      "word_number": 4,
+      "token_index": 3,
+      "token_index_after": 3,
+      "source": "Кугеш",
+      "source_after": "Кугеш",
+      "source_offset": 28,
+      "target_offset": 29,
+      "source_token": "Кугеш",
+      "source_token_after": "Кугеш",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "zamanalif_dsl": "kugeş",
+      "before": "Qugeş",
+      "after": "Kugeş",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "1987df6a25a0e25117c71c7c5a0c7629c69e09f1a83f567832cb4c61bcab7a0d",
+      "baseline_target_sha256": "dc85bc4a9e0d025665d9a21b1f53caebc151ddf5e690efbb7493743bc5bbfca9",
+      "scope": "supplemental",
+      "expected_source_sha256": "1987df6a25a0e25117c71c7c5a0c7629c69e09f1a83f567832cb4c61bcab7a0d",
+      "expected_target_sha256": "134e24370de3e9f749dcdedf82bd888223537b50720be1c5eeeac5060eaa060b"
+    },
+    {
+      "export_row": 777,
+      "sample_id": "sent_000900",
+      "word_number": 19,
+      "token_index": 18,
+      "token_index_after": 18,
+      "source": "Кугеш",
+      "source_after": "Кугеш",
+      "source_offset": 171,
+      "target_offset": 174,
+      "source_token": "Кугеш",
+      "source_token_after": "Кугеш",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "zamanalif_dsl": "kugeş",
+      "before": "Qugeş",
+      "after": "Kugeş",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "1987df6a25a0e25117c71c7c5a0c7629c69e09f1a83f567832cb4c61bcab7a0d",
+      "baseline_target_sha256": "dc85bc4a9e0d025665d9a21b1f53caebc151ddf5e690efbb7493743bc5bbfca9",
+      "scope": "supplemental",
+      "expected_source_sha256": "1987df6a25a0e25117c71c7c5a0c7629c69e09f1a83f567832cb4c61bcab7a0d",
+      "expected_target_sha256": "134e24370de3e9f749dcdedf82bd888223537b50720be1c5eeeac5060eaa060b"
+    },
+    {
+      "export_row": 6198,
+      "sample_id": "sent_006510",
+      "word_number": 10,
+      "token_index": 9,
+      "token_index_after": 9,
+      "source": "Елабуга",
+      "source_after": "Елабуга",
+      "source_offset": 93,
+      "target_offset": 92,
+      "source_token": "Елабуга",
+      "source_token_after": "Елабуга",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Елабуга"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "Елабуга"
+        }
+      ],
+      "zamanalif_dsl": "yelabuga",
+      "before": "Yılabuğa",
+      "after": "Yelabuga",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "4e762a5c730a82dce7d1f7c3e9d92efab77c857da66e9c9537f8a82380b74375",
+      "baseline_target_sha256": "98cc925320a9547943b65182e392b769e318c70d956c150e2c8151a76f602883",
+      "scope": "supplemental",
+      "expected_source_sha256": "4e762a5c730a82dce7d1f7c3e9d92efab77c857da66e9c9537f8a82380b74375",
+      "expected_target_sha256": "6a69620c3d74c2c89111ed30f7f787a239be565b7287fca4d4c7664ad49fe994"
+    },
+    {
+      "export_row": 10076,
+      "sample_id": "sent_010440",
+      "word_number": 27,
+      "token_index": 26,
+      "token_index_after": 26,
+      "source": "Колчурино",
+      "source_after": "Колчурино",
+      "source_offset": 232,
+      "target_offset": 232,
+      "source_token": "Колчурино",
+      "source_token_after": "Колчурино",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Колчурино"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Колчурино"
+        }
+      ],
+      "zamanalif_dsl": "qolçurino",
+      "before": "Kolçurino",
+      "after": "Qolçurino",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "62a2439c858052bae22e422a30fb625cb171bcc4d58999ce414f933d033cb27d",
+      "baseline_target_sha256": "1192738d297de2da7c764b9e233ebf8f737414d4bc3117c2060653c8e99cf2f3",
+      "scope": "supplemental",
+      "expected_source_sha256": "62a2439c858052bae22e422a30fb625cb171bcc4d58999ce414f933d033cb27d",
+      "expected_target_sha256": "a491abec0ce3c73b20294f7ea7dd5594427c9dd96a7beb18abd6d9c2acf082f0"
+    },
+    {
+      "export_row": 15609,
+      "sample_id": "sent_016022",
+      "word_number": 6,
+      "token_index": 5,
+      "token_index_after": 5,
+      "source": "Колчурино",
+      "source_after": "Колчурино",
+      "source_offset": 42,
+      "target_offset": 44,
+      "source_token": "Колчурино",
+      "source_token_after": "Колчурино",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Колчурино"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Колчурино"
+        }
+      ],
+      "zamanalif_dsl": "qolçurino",
+      "before": "Kolçurino",
+      "after": "Qolçurino",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "b0b7985ab81dea866e204a7f46ad6d9594ddd7606bbcbe7b2012442143d7efe2",
+      "baseline_target_sha256": "282976f6bec6cfabbef5e86bb7633fbb55cf2d83bfbee61a86e3c1a701aa46b7",
+      "scope": "RJ05",
+      "expected_source_sha256": "b0b7985ab81dea866e204a7f46ad6d9594ddd7606bbcbe7b2012442143d7efe2",
+      "expected_target_sha256": "d4512e41199fa664d11591680fd36f7f7fafdd4f88badc0096249553947284a8"
+    },
+    {
+      "export_row": 17411,
+      "sample_id": "sent_017834",
+      "word_number": 33,
+      "token_index": 32,
+      "token_index_after": 32,
+      "source": "Колчурино",
+      "source_after": "Колчурино",
+      "source_offset": 277,
+      "target_offset": 285,
+      "source_token": "Колчурино",
+      "source_token_after": "Колчурино",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Колчурино"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Колчурино"
+        }
+      ],
+      "zamanalif_dsl": "qolçurino",
+      "before": "Kolçurino",
+      "after": "Qolçurino",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "022d9d8befe680d8bdb4b5a62e52a7a446c2d921e955ee8837edb462ff1e0bb4",
+      "baseline_target_sha256": "9896d2933481c84a54524705106f5fee0d033a73c82e5b5e30d35ceb86fd1511",
+      "scope": "RJ05",
+      "expected_source_sha256": "022d9d8befe680d8bdb4b5a62e52a7a446c2d921e955ee8837edb462ff1e0bb4",
+      "expected_target_sha256": "4beceac9822455d0142f18c23d46b48aa4c3d5de412ff6f426a0d3d2703e2b41"
+    },
+    {
+      "export_row": 17490,
+      "sample_id": "sent_017913",
+      "word_number": 31,
+      "token_index": 30,
+      "token_index_after": 30,
+      "source": "Кура",
+      "source_after": "Кура",
+      "source_offset": 248,
+      "target_offset": 249,
+      "source_token": "Кура",
+      "source_token_after": "Кура",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Кура"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "Кура"
+        }
+      ],
+      "zamanalif_dsl": "kura",
+      "before": "Qura",
+      "after": "Kura",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "fcc6513215d20dce013447fac7f7c89ee1ef4d9551064c98156608e546b0803a",
+      "baseline_target_sha256": "a3e5827c191a6f164881d46bc767019cf5e06f30458e734f6004fe6fc9a5ed79",
+      "scope": "RJ05",
+      "expected_source_sha256": "fcc6513215d20dce013447fac7f7c89ee1ef4d9551064c98156608e546b0803a",
+      "expected_target_sha256": "2826fd5f61a92699e58e3d9a4c5f14d1b5f87636404ae31a14b175b1665f4a9f"
+    },
+    {
+      "export_row": 17880,
+      "sample_id": "sent_018306",
+      "word_number": 13,
+      "token_index": 12,
+      "token_index_after": 12,
+      "source": "Елабуга",
+      "source_after": "Елабуга",
+      "source_offset": 87,
+      "target_offset": 89,
+      "source_token": "Елабуга",
+      "source_token_after": "Елабуга",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Елабуга"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "Елабуга"
+        }
+      ],
+      "zamanalif_dsl": "yelabuga",
+      "before": "Yılabuğa",
+      "after": "Yelabuga",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "7b466a93ef898d6b313e2bd5b93ebd4e118f125b1d53784344c5aa298fca923f",
+      "baseline_target_sha256": "6d43f627e19be3678aabda8ef099b8184b9cab020e89bc6834881518a1f09420",
+      "scope": "RJ05",
+      "expected_source_sha256": "7b466a93ef898d6b313e2bd5b93ebd4e118f125b1d53784344c5aa298fca923f",
+      "expected_target_sha256": "827eed5299850ac19e4f314672b7b04f5b0b3ac2bf941fa0b0245568a59afef8"
+    },
+    {
+      "export_row": 19408,
+      "sample_id": "sent_019850",
+      "word_number": 4,
+      "token_index": 3,
+      "token_index_after": 3,
+      "source": "Кугеш",
+      "source_after": "Кугеш",
+      "source_offset": 28,
+      "target_offset": 29,
+      "source_token": "Кугеш",
+      "source_token_after": "Кугеш",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "zamanalif_dsl": "kugeş",
+      "before": "Qugeş",
+      "after": "Kugeş",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "5dcf8839aceabdf3ca1905304966db99aab2bcd6cdacf40450d9d3a082a414f0",
+      "baseline_target_sha256": "4b44fd6ad669064d555db6f91e32f66b891848cde5ed3e74b4362879bea9b301",
+      "scope": "RJ05",
+      "expected_source_sha256": "5dcf8839aceabdf3ca1905304966db99aab2bcd6cdacf40450d9d3a082a414f0",
+      "expected_target_sha256": "8a5f4ef2ca4319eb31bb304d6df5e74e674f75a3155b2abe057f2f30bb729638"
+    },
+    {
+      "export_row": 19408,
+      "sample_id": "sent_019850",
+      "word_number": 38,
+      "token_index": 40,
+      "token_index_after": 40,
+      "source": "Кугеш",
+      "source_after": "Кугеш",
+      "source_offset": 324,
+      "target_offset": 330,
+      "source_token": "Кугеш",
+      "source_token_after": "Кугеш",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "zamanalif_dsl": "kugeş",
+      "before": "Qugeş",
+      "after": "Kugeş",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "5dcf8839aceabdf3ca1905304966db99aab2bcd6cdacf40450d9d3a082a414f0",
+      "baseline_target_sha256": "4b44fd6ad669064d555db6f91e32f66b891848cde5ed3e74b4362879bea9b301",
+      "scope": "RJ05",
+      "expected_source_sha256": "5dcf8839aceabdf3ca1905304966db99aab2bcd6cdacf40450d9d3a082a414f0",
+      "expected_target_sha256": "8a5f4ef2ca4319eb31bb304d6df5e74e674f75a3155b2abe057f2f30bb729638"
+    },
+    {
+      "export_row": 23495,
+      "sample_id": "sent_023956",
+      "word_number": 5,
+      "token_index": 4,
+      "token_index_after": 4,
+      "source": "Колчурино",
+      "source_after": "Колчурино",
+      "source_offset": 29,
+      "target_offset": 31,
+      "source_token": "Колчурино",
+      "source_token_after": "Колчурино",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Колчурино"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "Колчурино"
+        }
+      ],
+      "zamanalif_dsl": "qolçurino",
+      "before": "Kolçurino",
+      "after": "Qolçurino",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "f8deb700c98145c4237a208b1bdb052ba244a09b3e5631828a8d37bc01a96f15",
+      "baseline_target_sha256": "c856a638e41853447af3bf2c3c5cd244d530374869f79190c2d07e8a3e099aa4",
+      "scope": "supplemental",
+      "expected_source_sha256": "f8deb700c98145c4237a208b1bdb052ba244a09b3e5631828a8d37bc01a96f15",
+      "expected_target_sha256": "dc7bdd7ac18ed67f28994086c264508d22afa18b77848d19a66e99d4483c7069"
+    },
+    {
+      "export_row": 23495,
+      "sample_id": "sent_023956",
+      "word_number": 17,
+      "token_index": 16,
+      "token_index_after": 16,
+      "source": "Колчурино",
+      "source_after": "Колчурино",
+      "source_offset": 142,
+      "target_offset": 147,
+      "source_token": "Колчурино",
+      "source_token_after": "Колчурино",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Колчурино"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "Колчурино"
+        }
+      ],
+      "zamanalif_dsl": "qolçurino",
+      "before": "Kolçurino",
+      "after": "Qolçurino",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "f8deb700c98145c4237a208b1bdb052ba244a09b3e5631828a8d37bc01a96f15",
+      "baseline_target_sha256": "c856a638e41853447af3bf2c3c5cd244d530374869f79190c2d07e8a3e099aa4",
+      "scope": "supplemental",
+      "expected_source_sha256": "f8deb700c98145c4237a208b1bdb052ba244a09b3e5631828a8d37bc01a96f15",
+      "expected_target_sha256": "dc7bdd7ac18ed67f28994086c264508d22afa18b77848d19a66e99d4483c7069"
+    },
+    {
+      "export_row": 23923,
+      "sample_id": "sent_024389",
+      "word_number": 1,
+      "token_index": 0,
+      "token_index_after": 0,
+      "source": "Кугеш",
+      "source_after": "Кугеш",
+      "source_offset": 0,
+      "target_offset": 0,
+      "source_token": "Кугеш",
+      "source_token_after": "Кугеш",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "zamanalif_dsl": "kugeş",
+      "before": "Qugeş",
+      "after": "Kugeş",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "793a69dcbbaa81330f54579bd9bdcc0f142448c421484949ee26c8d88d157846",
+      "baseline_target_sha256": "50cbf590bcc0d09f74590b848bad6fb441e6f5e6d0896f154e822b1fc1f1250d",
+      "scope": "supplemental",
+      "expected_source_sha256": "793a69dcbbaa81330f54579bd9bdcc0f142448c421484949ee26c8d88d157846",
+      "expected_target_sha256": "ff19333ae3fb7cee7e37720ff1e4ee434f43fd2128946c5ad907b9db483309e2"
+    },
+    {
+      "export_row": 23923,
+      "sample_id": "sent_024389",
+      "word_number": 13,
+      "token_index": 12,
+      "token_index_after": 12,
+      "source": "Кугеш",
+      "source_after": "Кугеш",
+      "source_offset": 123,
+      "target_offset": 124,
+      "source_token": "Кугеш",
+      "source_token_after": "Кугеш",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Кугеш"
+        }
+      ],
+      "zamanalif_dsl": "kugeş",
+      "before": "Qugeş",
+      "after": "Kugeş",
+      "field": "target",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "793a69dcbbaa81330f54579bd9bdcc0f142448c421484949ee26c8d88d157846",
+      "baseline_target_sha256": "50cbf590bcc0d09f74590b848bad6fb441e6f5e6d0896f154e822b1fc1f1250d",
+      "scope": "supplemental",
+      "expected_source_sha256": "793a69dcbbaa81330f54579bd9bdcc0f142448c421484949ee26c8d88d157846",
+      "expected_target_sha256": "ff19333ae3fb7cee7e37720ff1e4ee434f43fd2128946c5ad907b9db483309e2"
+    },
+    {
+      "export_row": 28194,
+      "sample_id": "sent_028673",
+      "word_number": 8,
+      "token_index": 7,
+      "token_index_after": 7,
+      "source": "Елабуга",
+      "source_after": "Елабуга",
+      "source_offset": 53,
+      "target_offset": 53,
+      "source_token": "Елабуга",
+      "source_token_after": "Елабуга",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Елабуга"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Елабуга"
+        }
+      ],
+      "zamanalif_dsl": "yelabuga",
+      "before": "Yılabuğa",
+      "after": "Yelabuga",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "b5e19639e3b3ffbe1c6c0c52cc440f08f0cd796304746e7f3b27f35d9bb47c98",
+      "baseline_target_sha256": "079dab7bb0639b132dcc46900017271d2c93bcd1412aeae5a7d6bb8e84c3b850",
+      "scope": "supplemental",
+      "expected_source_sha256": "b5e19639e3b3ffbe1c6c0c52cc440f08f0cd796304746e7f3b27f35d9bb47c98",
+      "expected_target_sha256": "73bed1c9e721a5adb44d588fea9f7b4bc7f6360919651c1ba0c0410c9d9181be"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 16299,
+      "sample_id": "sent_016715",
+      "word_number": 4,
+      "token_index": 3,
+      "source": "Починок-Кучук",
+      "current": "Poçinok-Quçuq"
+    },
+    {
+      "export_row": 16299,
+      "sample_id": "sent_016715",
+      "word_number": 33,
+      "token_index": 32,
+      "source": "Починок-Кучук",
+      "current": "Poçinok-Quçuq"
+    },
+    {
+      "export_row": 16763,
+      "sample_id": "sent_017179",
+      "word_number": 10,
+      "token_index": 9,
+      "source": "Ырынбургыя",
+      "current": "Irınburğıya"
+    },
+    {
+      "export_row": 16832,
+      "sample_id": "sent_017248",
+      "word_number": 33,
+      "token_index": 32,
+      "source": "КОНОШЕВКАНЫ",
+      "current": "KONOŞEVKANI"
+    },
+    {
+      "export_row": 16832,
+      "sample_id": "sent_017248",
+      "word_number": 36,
+      "token_index": 35,
+      "source": "ГИРЕВКАНЫ",
+      "current": "GİREVKANI"
+    },
+    {
+      "export_row": 16832,
+      "sample_id": "sent_017248",
+      "word_number": 38,
+      "token_index": 37,
+      "source": "БИЖЕВКАНЫ",
+      "current": "BİJEVKANI"
+    },
+    {
+      "export_row": 19377,
+      "sample_id": "sent_019819",
+      "word_number": 17,
+      "token_index": 20,
+      "source": "Тогаево",
+      "current": "Toğayevo"
+    },
+    {
+      "export_row": 19637,
+      "sample_id": "sent_020081",
+      "word_number": 9,
+      "token_index": 8,
+      "source": "Тогашево",
+      "current": "Toğaşevo"
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 777,
+      "sample_id": "sent_000900",
+      "word_number": 4
+    },
+    {
+      "export_row": 777,
+      "sample_id": "sent_000900",
+      "word_number": 19
+    },
+    {
+      "export_row": 6198,
+      "sample_id": "sent_006510",
+      "word_number": 10
+    },
+    {
+      "export_row": 10076,
+      "sample_id": "sent_010440",
+      "word_number": 27
+    },
+    {
+      "export_row": 23495,
+      "sample_id": "sent_023956",
+      "word_number": 5
+    },
+    {
+      "export_row": 23495,
+      "sample_id": "sent_023956",
+      "word_number": 17
+    },
+    {
+      "export_row": 23923,
+      "sample_id": "sent_024389",
+      "word_number": 1
+    },
+    {
+      "export_row": 23923,
+      "sample_id": "sent_024389",
+      "word_number": 13
+    },
+    {
+      "export_row": 28194,
+      "sample_id": "sent_028673",
+      "word_number": 8
+    }
+  ],
+  "implementation": "15 contextual Latin corrections. All three printed Елабуга occurrences use Yelabuga by user decision. Алабуга is unaffected. No changes to sample texts or token annotations.",
+  "validation_exceptions": [
+    [
+      "sent_006510",
+      9,
+      "Елабуга",
+      "Yelabuga"
+    ],
+    [
+      "sent_018306",
+      12,
+      "Елабуга",
+      "Yelabuga"
+    ],
+    [
+      "sent_028673",
+      7,
+      "Елабуга",
+      "Yelabuga"
+    ]
+  ],
+  "validation": "Checked 128 full pairs inside the transaction and after commit. SQLite quick_check and backup comparison passed. All eight retained occurrences verified. All 29,516 baseline pairs remain distinct after replay. 32 literal projection and 86 training export tests passed. Export and manifest unchanged.",
+  "next_export_check": "Replay approved substitutions at descending offsets against the frozen baseline. Verify all IDs and both full strings. Wait for explicit export request.",
+  "applied_utc": "2026-12-15T08:50:04.492344+00:00"
+}

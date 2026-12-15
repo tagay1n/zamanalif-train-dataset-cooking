@@ -378,6 +378,9 @@ _REVIEWED_SYMBOL_PHRASES = {
     "галәйһи BƏ сәлләм": "галәйһи WÄ сәлләм",
     "Cовет чоры": "Sовет чоры",
     # Mixed-script characters in quoted text, identifiers and Tatar words.
+    "шул зyp хәзинәне": "шул zur хәзинәне",
+    "бигрәк TƏ": "бигрәк TÄ",
+    "Гыйльметдинова Α": "Гыйльметдинова A",
     "Раtrie rесоnnassainte": "Patrie reconnassainte",
     "Гафур Koләхмәтев": "Гафур Коләхмәтев",
     "⁸Aca Ehoшафатның": "⁸Asa Еһошафатның",
@@ -387,6 +390,7 @@ _REVIEWED_SYMBOL_PHRASES = {
     # Lowercase the spurious capital before the contextual review expands it to ll.
     "а сарреШа җырлана": "а сарреша җырлана",
     # Latin lookalikes of Cyrillic initials in credits and lists of names.
+    "K. Нәҗми": "Q. Нәҗми",
     "B Хәбисламов": "W Хәбисламов",
     "Комаров B. И.": "Комаров V. И.",
     "Красильников Д. H.": "Красильников Д. N.",
@@ -480,8 +484,8 @@ _REVIEWED_SYMBOL_PHRASES = {
     "П2.2": "P2.2",
     "Т-2 формасы": "T-2 формасы",
     "А1- агымдагы": "A1- агымдагы",
-    "В- узган елда": "V- узган елда",
-    "В1- агымдагы": "V1- агымдагы",
+    "В- узган елда үткәрелгән планлы рейдлар": "B- узган елда үткәрелгән планлы рейдлар",
+    "В1- агымдагы елда планлы рейдлар": "B1- агымдагы елда планлы рейдлар",
     # Reviewed list items whose source punctuation differs from the usual forms.
     "төгәлләүне, б) барлык элеватор": "төгәлләүне, b) барлык элеватор",
     "бетерүне, в) элеваторлар һәм складларны": "бетерүне, v) элеваторлар һәм складларны",
