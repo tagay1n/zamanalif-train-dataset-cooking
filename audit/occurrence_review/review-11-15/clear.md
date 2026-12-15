@@ -10,7 +10,7 @@
 
 **3 occurrences applied.** [Verified changes](C01-applied.json).
 
-All three forms have a Tatar dative attached to a proper name. The [suffix rule](../../../DATASET_CARD.md#L102) follows §58. Borrowed stems ending in k or g take -ka. These stems end in ç, ts and v. The [name examples](../../../DATASET_CARD.md#L309) distinguish dative -qa from lexical -ка. Only the k in the suffix changes.
+All three forms have a Tatar dative attached to a proper name. The [suffix rule](../../../DATASET_CARD.md#L104) follows §58. Borrowed stems ending in k or g take -ka. These stems end in ç, ts and v. The [name examples](../../../DATASET_CARD.md#L311) distinguish dative -qa from lexical -ка. Only the k in the suffix changes.
 
 The [fortress name](https://ru.wikipedia.org/wiki/Осовец_(крепость)) ends at Осовец. In contrast, the whole name Острув-Мазовецка at row 876 includes ка. For the other two forms compare Ивановичка at 10,152 and Грызловка at 14,172. The [minister’s surname](https://edu.gov.ru/press/2090/ministrom-prosvescheniya-rossiyskoy-federacii-naznachen-ss-kravcov) appears without a suffix in row 19,560. Each of the three exact inflected forms occurs once in this export. There are no supplemental proposals in C01.
 
@@ -26,7 +26,7 @@ The [fortress name](https://ru.wikipedia.org/wiki/Осовец_(крепость
 
 **5 audit occurrences and 2 supplemental occurrences applied.** [Verified changes](C02-applied.json). [All seven positions](C02-comparison.tsv).
 
-Each instance is a measure of land area. The abbreviation takes g from гектар, as in `gektar` at row 235 and `gektarğa` at 526. Compare the [unit examples](../../../DATASET_CARD.md#L404). Keep `ğa` in dative contexts such as the counting exercise at 15,878. The interleaved text at 18,271 does not establish a hectare unit. No change is proposed there. The two comparison rows below add no sentence coverage.
+Each instance is a measure of land area. The abbreviation takes g from гектар, as in `gektar` at row 235 and `gektarğa` at 526. Compare the [unit examples](../../../DATASET_CARD.md#L411). Keep `ğa` in dative contexts such as the counting exercise at 15,878. The interleaved text at 18,271 does not establish a hectare unit. No change is proposed there. The two comparison rows below add no sentence coverage.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -153,9 +153,9 @@ Preserve source vowels and word breaks. The [earlier decisions](../review-1-5/ju
 | [20,848 · 25](../../../data/training.jsonl#L20848) | sent_021282 | `Ящигы` | `Yäşçigı` | `Yaşçigı` | бүлеге башлыгын “Ышаныч Ящигы” эшен коррупция күренешләре |
 | [22,286 · 1](../../../data/training.jsonl#L22286) | sent_022725 | `Я` | `YÄ` | `Yä` | Я бөтен власть буржуазиягә |
 
-At 15,050 the conjunction pairs with яки. At 22,286 it introduces a political alternative. At 17,677 the speaker addresses God. [Intertat](https://intertat.tatar/news/paigambarebeznen-in-yaratkan-dogasy-5876580) uses Йә Раббым in a prayer, supporting the front vowel. Compare йә рабби in row 49. In all four sentence openings, §33 and [ordinary capitalization](../../../DATASET_CARD.md#L93) give `Yä`. Keep the Russian pronoun `Ya` at 136, 5,501 and 8,271. Both letter labels at 10,384 remain in J13.
+At 15,050 the conjunction pairs with яки. At 22,286 it introduces a political alternative. At 17,677 the speaker addresses God. [Intertat](https://intertat.tatar/news/paigambarebeznen-in-yaratkan-dogasy-5876580) uses Йә Раббым in a prayer, supporting the front vowel. Compare йә рабби in row 49. In all four sentence openings, §33 and [ordinary capitalization](../../../DATASET_CARD.md#L95) give `Yä`. Keep the Russian pronoun `Ya` at 136, 5,501 and 8,271. Both letter labels at 10,384 remain in J13.
 
-In the name Ышаныч Ящигы at 20,848, the box collects reports. The [ящик stem rule](../../../DATASET_CARD.md#L191) applies just as it does to the ballot box. Retain the capital Y. These comparisons do not extend coverage.
+In the name Ышаныч Ящигы at 20,848, the box collects reports. The [ящик stem rule](../../../DATASET_CARD.md#L193) applies just as it does to the ballot box. Retain the capital Y. These comparisons do not extend coverage.
 
 <a id="c07"></a>
 
@@ -163,7 +163,7 @@ In the name Ышаныч Ящигы at 20,848, the box collects reports. The [я
 
 **12 clear findings and 1 supplemental occurrence applied.** [Verified changes](C07-applied.json). [All 13 positions](C07-comparison.tsv).
 
-The [dataset decision on §33](../../../DATASET_CARD.md#L173) gives `-iye` or `-iyem` in a [clearly Russian phrase](../../../DATASET_CARD.md#russian-wording-inside-tatar-prose). The [Russian forecast, page 3](https://pravo.tatarstan.ru/file/npa/2024-11/1514987/npa_1514988.pdf#page=3) identifies Развитие АПК as a program title in the same paragraph as the development of personal subsidiary farms. In 12,350 and 14,996 the Tatar noun follows the closing quotation mark.
+The [dataset decision on §33](../../../DATASET_CARD.md#L175) gives `-iye` or `-iyem` in a [clearly Russian phrase](../../../DATASET_CARD.md#russian-wording-inside-tatar-prose). The [Russian forecast, page 3](https://pravo.tatarstan.ru/file/npa/2024-11/1514987/npa_1514988.pdf#page=3) identifies Развитие АПК as a program title in the same paragraph as the development of personal subsidiary farms. In 12,350 and 14,996 the Tatar noun follows the closing quotation mark.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -196,7 +196,7 @@ The same Russian list вырубку, кронирование ends before як�
 
 **7 clear findings and 8 supplemental occurrences applied.** [Verified changes](C08-applied.json). [All 15 positions](C08-comparison.tsv).
 
-Use the [dataset decision on Russian plural endings](../../../DATASET_CARD.md#L1000) under §33. Each proposal inserts one `y` in the final `-ie`. Preserve the source and all other characters.
+Use the [dataset decision on Russian plural endings](../../../DATASET_CARD.md#L1011) under §33. Each proposal inserts one `y` in the final `-ie`. Preserve the source and all other characters.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -221,7 +221,7 @@ Use the [dataset decision on Russian plural endings](../../../DATASET_CARD.md#L1
 | [25,786 · 10](../../../data/training.jsonl#L25786) | sent_026233 | `Сельские` | `Selʼskie` | `Selʼskiye` | хисап «Авыл Утлары», «Сельские Огни» район газетасында |
 | [26,608 · 32](../../../data/training.jsonl#L26608) | sent_027056 | `Челнинские` | `Çelninskie` | `Çelninskiye` | елның 13 августындагы 3935 номерлы, «Челнинские известия» газетасында басылып |
 
-The two repeated newspaper names at 25,786 and 26,608 match 13,506 and 12,308. At 16,496, 19,204 and 20,516 the adjectives agree with the plural nouns in the Russian newspaper titles. At 25,542 the shelter’s quoted name Камские зори follows the [Березовские зори precedent](../../../DATASET_CARD.md#L154). At 17,909 the Russian address ПОСТАНОВЛЕНИЕ с.Большие Ключи ends before КАРАР. Compare the [address rule](../../../DATASET_CARD.md#L1001) and the integrated Tatar place name in 3,117.
+The two repeated newspaper names at 25,786 and 26,608 match 13,506 and 12,308. At 16,496, 19,204 and 20,516 the adjectives agree with the plural nouns in the Russian newspaper titles. At 25,542 the shelter’s quoted name Камские зори follows the [Березовские зори precedent](../../../DATASET_CARD.md#L156). At 17,909 the Russian address ПОСТАНОВЛЕНИЕ с.Большие Ключи ends before КАРАР. Compare the [address rule](../../../DATASET_CARD.md#L1012) and the integrated Tatar place name in 3,117.
 
 At 20,118 обладающие is a Russian participle referring to authorities with a legislative right, like учитывающие at 7,241. The corresponding participles in 10,916 and 13,151 also describe plural subjects in mixed administrative prose. In contrast, командующие in 27 names a single commander, and татарның Островские at 21,251 refers to one writer. Keep compact `ie` in those possessives.
 
@@ -233,7 +233,7 @@ At 20,118 обладающие is a Russian participle referring to authorities 
 
 **10 clear findings and 3 supplemental occurrences applied across 12 sentences.** [Verified changes](C09-applied.json). [All 13 positions](C09-comparison.tsv).
 
-Use the [Russian wording decision](../../../DATASET_CARD.md#russian-wording-inside-tatar-prose) and [the card’s treatment of -ия](../../../DATASET_CARD.md#L184) under §33 in the twelve Russian endings. For 12,652 apply the [Russian inflection precedent](../../../DATASET_CARD.md#L267) for initial ц. The adjective keeps its Russian genitive plural ending even though the next noun has Tatar suffixes. The proposed `ts` depends on that reading. Section 37 alone would give initial `s` in an adapted loan.
+Use the [Russian wording decision](../../../DATASET_CARD.md#russian-wording-inside-tatar-prose) and [the card’s treatment of -ия](../../../DATASET_CARD.md#L186) under §33 in the twelve Russian endings. For 12,652 apply the [Russian inflection precedent](../../../DATASET_CARD.md#L269) for initial ц. The adjective keeps its Russian genitive plural ending even though the next noun has Tatar suffixes. The proposed `ts` depends on that reading. Section 37 alone would give initial `s` in an adapted loan.
 
 At 12,633 change only the two endings in the Latin text. Preserve both joins, all source text and the baseline punctuation. The independent questions in S12, S15 and S38 remain open. For later verification, apply the substitution at baseline target offset 58 before the one at 27.
 
@@ -293,7 +293,7 @@ Use §§15–16 for G and Ğ, §§19–20 for K and Q, and §33 for the glide. P
 - The [university in Semey](https://shakarim.university/kk/news/shakarim-university-zhanga-ataudyng-resmi-martebesi-zhahandyq-damu-zholyndaghy-strategiyalyq-qadam) gives Шәкәрім with к at 10,514. Keep the two printed а vowels. The [encyclopedia entry for Kulm](https://niv.ru/doc/encyclopedia/bse/fc/slovar-202-200.htm) identifies the site in 11,001. Retain the source ending and soft л under §35.
 - The [deputy minister’s biography](https://www.kommersant.ru/doc/5941437) and [Tatarstan Academy study, p. 11](https://www.antat.ru/ru/activity/dissertatsionnyy-sovet/dokumenty-kandidatskaya/bugar4ev/%D0%91%D1%83%D0%B3%D0%B0%D1%80%D1%87%D0%B5%D0%B2%20%D0%90%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D1%84_%D0%A0%D0%A0%20%281%29.pdf#page=11) identify Ярилова and Янина. Compare both [mentions of Янина at 3,215](../review-1-5/clear.md#L242).
 - At 11,071 both references are to Сабира, born in 1907. The other 31 occurrences of Гайнетдинов and its derivatives have Ğ. At 12,033 the same wrestler appears as Габделбар. Compare [Гәбделфәт at 619](../review-1-5/judgment.md#L216) for initial Ğ with written ә.
-- [Tatarica](https://tatarica.org/ru/razdely/priroda/gidrograficheskaya-set/reki/sviyaga) identifies the river at 11,551. Use the [internal iya rule](../../../DATASET_CARD.md#L187) as in Свияжски. At 12,864 [Azatlıq](https://www.azatliq.org/a/torkia_mit/1564261.html) uses Tawlı Qarabax. Preserve the source hyphen.
+- [Tatarica](https://tatarica.org/ru/razdely/priroda/gidrograficheskaya-set/reki/sviyaga) identifies the river at 11,551. Use the [internal iya rule](../../../DATASET_CARD.md#L189) as in Свияжски. At 12,864 [Azatlıq](https://www.azatliq.org/a/torkia_mit/1564261.html) uses Tawlı Qarabax. Preserve the source hyphen.
 - [Tirmidhi 1208](https://sunnah.com/tirmidhi/14/5) matches the wording addressed to merchants at 11,712. [Ibn Majah 2145](https://sunnah.com/ibnmajah:2145) gives the same narrator with Arabic ق. Compare Габдел-Кайс at 4,752. Keep both earlier corrections to ğäläyhissäläm.
 - The [Saratov university reference, p. 129](https://old.sgu.ru/sites/default/files/textdocsfiles/2024/02/05/arhipova_boldyrev_vysshie_sporovye.pdf#page=129) places the research station at Ершов. The [transport ministry address](https://mindortrans.tatarstan.ru/predpriyatiya/mup_Kazan.htm) confirms Ершова, 31а. The place and street have different referents but share initial Ye, like Андрей Ершов at 3,793. Comparison does not extend coverage.
 
@@ -303,7 +303,7 @@ Use §§15–16 for G and Ğ, §§19–20 for K and Q, and §33 for the glide. P
 
 **7 clear findings and 6 supplemental occurrences applied across 12 sentences.** [Verified changes](C11-applied.json). [All 13 positions](C11-comparison.tsv).
 
-Under §33 and the [dataset decision on ё](../../../DATASET_CARD.md#L136), a supported ё reading gives `yo` here except after ч in Лигачев, where the card extends §36 to give `o`. Preserve the source text and existing suffixes. The [name policy](../../../DATASET_CARD.md#L146) requires evidence for each person.
+Under §33 and the [dataset decision on ё](../../../DATASET_CARD.md#L138), a supported ё reading gives `yo` here except after ч in Лигачев, where the card extends §36 to give `o`. Preserve the source text and existing suffixes. The [name policy](../../../DATASET_CARD.md#L148) requires evidence for each person.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -342,7 +342,7 @@ Under §33 and the [dataset decision on ё](../../../DATASET_CARD.md#L136), a su
 
 **13 clear findings and 6 supplemental occurrences applied across 14 sentences.** [Verified changes](C12-applied.json). [All 19 positions](C12-comparison.tsv).
 
-Use [the expanded name or phrase](../../../DATASET_CARD.md#L355) to choose each initial under §§15–16, 19–20, 30–31 and 88. Preserve [source punctuation and spacing](../../../DATASET_CARD.md#L400). Count the two initials of К. Г. Латыфский separately in each sentence.
+Use [the expanded name or phrase](../../../DATASET_CARD.md#L357) to choose each initial under §§15–16, 19–20, 30–31 and 88. Preserve [source punctuation and spacing](../../../DATASET_CARD.md#L407). Count the two initials of К. Г. Латыфский separately in each sentence.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -387,7 +387,7 @@ Use [the expanded name or phrase](../../../DATASET_CARD.md#L355) to choose each 
 
 **9 clear findings and 9 supplemental occurrences applied across 18 sentences.** [Verified changes](C13-applied.json). [All positions and approved source and target forms](C13-comparison.tsv).
 
-**Approved scope.** Correct 16 Latin targets while retaining the printed lookalikes, following [the earlier decision for һəp and other mixed-script words](../review-6-10/clear.md#c18). This revises the initial suggestion to repair both fields at 11,817 and 11,825. For 13,218 and 13,515 only, repair the foreign Cyrillic letters in the source as described in the [source repair policy](../../../DATASET_CARD.md#L1054). Their Latin forms are already correct. No change to punctuation or word boundaries.
+**Approved scope.** Correct 16 Latin targets while retaining the printed lookalikes, following [the earlier decision for һəp and other mixed-script words](../review-6-10/clear.md#c18). This revises the initial suggestion to repair both fields at 11,817 and 11,825. For 13,218 and 13,515 only, repair the foreign Cyrillic letters in the source as described in the [source repair policy](../../../DATASET_CARD.md#L1074). Their Latin forms are already correct. No change to punctuation or word boundaries.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -417,10 +417,10 @@ Use [the expanded name or phrase](../../../DATASET_CARD.md#L355) to choose each 
 
 **Evidence and comparisons**
 
-- The [Azeevo council heading, p. 1](https://pravo.tatarstan.ru/file/npa/2022-03/955534/npa_955535.pdf#page=1) confirms СОВЕТ and the street address in 11,002. In 11,123 the parallel Tatar heading contains СОВЕТЫ. Use SOVET as in the [TACC precedent](../../../DATASET_CARD.md#L1046).
+- The [Azeevo council heading, p. 1](https://pravo.tatarstan.ru/file/npa/2022-03/955534/npa_955535.pdf#page=1) confirms СОВЕТ and the street address in 11,002. In 11,123 the parallel Tatar heading contains СОВЕТЫ. Use SOVET as in the [TACC precedent](../../../DATASET_CARD.md#L1066).
 - In 2,030, 22,336 and 22,352 the surrounding phrases mean every kind, each citizen and each family member. The different mixtures of Latin and Cyrillic letters spell һәр. Compare the correct targets at 1,095, 6,187, 18,021 and 25,980.
 - The contrasting conjunction ә connects public and investor funds (16,894), outbound and return travel (19,369), lost and preserved language features (20,004), and disciplinary deadlines (25,074). Under §2 it gives ä. At 10,056 the connection between clauses is less clear, so [S27](source-review.md#s27) remains open.
-- In 17,256 the writer asks a student a question. In 25,913 two earlier instances of сорау confirm the reading of сopay, whose first letter is Cyrillic. For 11,825 use [the possessive ending](../../../DATASET_CARD.md#L143) in ай → ае → ayı.
+- In 17,256 the writer asks a student a question. In 25,913 two earlier instances of сорау confirm the reading of сopay, whose first letter is Cyrillic. For 11,825 use [the possessive ending](../../../DATASET_CARD.md#L145) in ай → ае → ayı.
 - The two source-only repairs are ҳ → х in the first component of хатын-кызларга and і → и in Мифтахов. Preserve the hyphen and the second component кызларга. Other source questions in the same sentences remain separate. Comparison does not extend coverage.
 
 <a id="c14"></a>
@@ -429,7 +429,7 @@ Use [the expanded name or phrase](../../../DATASET_CARD.md#L355) to choose each 
 
 **8 clear findings and 3 supplemental occurrences applied across 8 sentences.** [Verified changes](C14-applied.json). [All 11 positions and approved forms](C14-comparison.tsv).
 
-**Approved scope.** Change the Latin targets only. Preserve the printed letters, spaces and punctuation in the source, including at 12,190 and 13,700 where the initial audit suggested source changes. Follow the card on [initials](../../../DATASET_CARD.md#L400), [mixed scripts](../../../DATASET_CARD.md#L448) and [ТР](../../../DATASET_CARD.md#L854). The comparison file leaves token indices blank for four initials outside SQLite annotation spans. Their source and target offsets identify them individually.
+**Approved scope.** Change the Latin targets only. Preserve the printed letters, spaces and punctuation in the source, including at 12,190 and 13,700 where the initial audit suggested source changes. Follow the card on [initials](../../../DATASET_CARD.md#L407), [mixed scripts](../../../DATASET_CARD.md#L455) and [ТР](../../../DATASET_CARD.md#L862). The comparison file leaves token indices blank for four initials outside SQLite annotation spans. Their source and target offsets identify them individually.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -462,7 +462,7 @@ Use [the expanded name or phrase](../../../DATASET_CARD.md#L355) to choose each 
 
 **10 clear findings, one S25 address and two supplemental occurrences applied across 8 sentences.** [Verified changes](C15-applied.json). [All 13 positions and approved forms](C15-comparison.tsv).
 
-**Approved scope.** Repair the four ordinals and two oxidation states on both sides. Change only the Latin target for the denominator, the vowel and the five level labels. This revises the initial suggestion to rewrite the source letters in 12,374 and 12,392, following the [mixed-script decision](../../../DATASET_CARD.md#L448) and the existing vowel list at 2,954. Keep all delimiters, spaces and unrelated numbers unchanged. The two /V spans are outside SQLite annotation tokens. Their offsets include the slash.
+**Approved scope.** Repair the four ordinals and two oxidation states on both sides. Change only the Latin target for the denominator, the vowel and the five level labels. This revises the initial suggestion to rewrite the source letters in 12,374 and 12,392, following the [mixed-script decision](../../../DATASET_CARD.md#L455) and the existing vowel list at 2,954. Keep all delimiters, spaces and unrelated numbers unchanged. The two /V spans are outside SQLite annotation tokens. Their offsets include the slash.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -487,7 +487,7 @@ Use [the expanded name or phrase](../../../DATASET_CARD.md#L355) to choose each 
 
 **Evidence and comparisons**
 
-- The [village library](https://kitap.tatar.ru/ru/site/42317959-20/news/342287/) gives Клубная, 3. The other meetings at 5,019 and 15,766 preserve attached suffixes on house numbers. Apply the [number repair precedent](../../../DATASET_CARD.md#L1054).
-- The formula at 11,890 supplies its own denominator. Keep A and change V to B under the [symbol policy](../../../DATASET_CARD.md#L1046). At 12,265 the dry ice passage and its footnote refer to the same oxide. Follow the [paired (IV) repair](../../../DATASET_CARD.md#L1048).
+- The [village library](https://kitap.tatar.ru/ru/site/42317959-20/news/342287/) gives Клубная, 3. The other meetings at 5,019 and 15,766 preserve attached suffixes on house numbers. Apply the [number repair precedent](../../../DATASET_CARD.md#L1074).
+- The formula at 11,890 supplies its own denominator. Keep A and change V to B under the [symbol policy](../../../DATASET_CARD.md#L1066). At 12,265 the dry ice passage and its footnote refer to the same oxide. Follow the [paired (IV) repair](../../../DATASET_CARD.md#L1068).
 - The [Academy text](https://www.antat.ru/ru/iyli/publishing/book/2024/%D0%9C%D0%9C%D0%9C-%D0%9F%D0%B5%D0%BD%D0%B7%D0%B0-2024.pdf#page=162) identifies [у] before [а]. PDF §§5, 33 and 31 give [u] for that vowel, [y] for the earlier [й], and [w] for the inserted sound already shown correctly.
 - The [parallel exam specification, p. 8](https://rcmko.ru/wp-content/uploads/2025/11/GIA-11_Kod_82_Spetsifikatsiya_2026.pdf#page=8) identifies Н as нигез in the difficulty column. PDF §23 gives N. This covers items 1–5 only. The sixth item stops before its level. Comparison does not extend sentence coverage.

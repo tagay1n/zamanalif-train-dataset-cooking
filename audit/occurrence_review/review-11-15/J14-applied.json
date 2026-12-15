@@ -1,0 +1,697 @@
+{
+  "group": "J14",
+  "batches": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "status": "Applied to SQLite with occurrence-specific validation. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261214T231910-8a0161d7.sqlite",
+  "baseline_export_sha256": "8337789d1da69784ef8064cc534dbcb6fa2ceedf12628ce9d16f27cd94c3a03b",
+  "baseline_manifest_sha256": "ecb51f3db44c21e1943a92e9abf69d84d127d353011ad9d59727e663e08f26ed",
+  "sqlite_before_sha256": "8a0161d73334f2953c8e53e821095eba7b51dde969285ecb76259550069fd98d",
+  "sqlite_after_sha256": "81214694e0aa46353e360d47e842454c23bb1de8247dab66f30983c091ec6253",
+  "approved_changes": [
+    {
+      "export_row": 11451,
+      "sample_id": "sent_011832",
+      "word_number": 31,
+      "token_index": 30,
+      "source": "Зсе",
+      "source_after": "3се",
+      "source_offset": 222,
+      "target_offset": 227,
+      "sqlite_source_offset": 222,
+      "resolved_target_offset": 227,
+      "source_token": "Зсе",
+      "source_token_after": "3се",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Зсе"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "3се"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Zse",
+      "after": "3se",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "6cdaf4ec4af301c1647ece36b25bfb179a43491b30a43706c4ec572d6f072984",
+      "baseline_source_sha256": "1add6fe5c2b3c584e516127d147ad5938018d0bb1e7186f4f92d2027518b7430",
+      "scope": "J14",
+      "expected_source_sha256": "95deee1bca9201de3187e950b200cd0191059ce0f6d62787bcbc777cc117e7f2",
+      "expected_target_sha256": "7cd7fdcb57b4a9453eae7ea169ce785b04542eab240cd0a74b35b446d16ddf83"
+    },
+    {
+      "export_row": 11961,
+      "sample_id": "sent_012347",
+      "word_number": 23,
+      "token_index": 22,
+      "source": "co-циал-демократиянең",
+      "source_after": "со-циал-демократиянең",
+      "source_offset": 189,
+      "target_offset": 194,
+      "sqlite_source_offset": 189,
+      "resolved_target_offset": 194,
+      "source_token": "co-циал-демократиянең",
+      "source_token_after": "со-циал-демократиянең",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "co-циал-демократиянең"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "со-циал-демократиянең"
+        }
+      ],
+      "zamanalif_dsl": "so-tsial-demokratiäneñ",
+      "before": "co-tsial-demokratiäneñ",
+      "after": "so-tsial-demokratiäneñ",
+      "field": "both",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "519208eb89b1ade3956b7ff6e468f2f7dc0c475958b79e6167c87b939a056938",
+      "baseline_source_sha256": "ed47422526f7996dc2b652bcc23fa83bb530ff2ad1fdcffdd355e9aab8edc18e",
+      "scope": "J14",
+      "expected_source_sha256": "a73399e8b8221d4125f78f83e6a899ffb9ff8c3d2fe68d97da30648da7540bb5",
+      "expected_target_sha256": "383738ccf3fd065c0c30504e53612ad75d1e63afcdfa5b29a697afcbd5d15d3b"
+    },
+    {
+      "export_row": 13616,
+      "sample_id": "sent_014014",
+      "word_number": 30,
+      "token_index": 29,
+      "source": "hem",
+      "source_after": "һәм",
+      "source_offset": 230,
+      "target_offset": 232,
+      "sqlite_source_offset": 230,
+      "resolved_target_offset": 232,
+      "source_token": "hem",
+      "source_token_after": "һәм",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "hem"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "һәм"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "hem",
+      "after": "häm",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "dc799005299eda26073832dc922ca2fddf1b10eb0b65ccde509531475f0b671e",
+      "baseline_source_sha256": "aa03f67d32bfba63ac62bdcdac1f8b9a2840c0a19fb4460d398a4511463a06e1",
+      "scope": "J14",
+      "expected_source_sha256": "a841fc7517a94bb2636d51671caeb3972044d6dce9926d563b1a7e274d467e52",
+      "expected_target_sha256": "c321f2c75076ae42f4c9494f61c3009dee077fc4bc4467d0d01758ff4bb2699f"
+    },
+    {
+      "export_row": 13844,
+      "sample_id": "sent_014243",
+      "word_number": 34,
+      "token_index": 33,
+      "source": "hәм",
+      "source_after": "һәм",
+      "source_offset": 292,
+      "target_offset": 293,
+      "sqlite_source_offset": 292,
+      "resolved_target_offset": 293,
+      "source_token": "hәм",
+      "source_token_after": "һәм",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "hәм"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "һәм"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "häm",
+      "after": "häm",
+      "field": "source",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "d6073213b6ecf9e367943878ceaafbd9d57176e8992bb49589d1fc38186f1828",
+      "baseline_source_sha256": "48593e4ad394e8fc108383923a3eda7b031964bf119fb1f1926ac0f5556c79d9",
+      "scope": "J14",
+      "expected_source_sha256": "49d9c6aaaaf037e22e7e6d28a1b7d4562a154058b8de0ddf0ce15c8d3ebb5e43",
+      "expected_target_sha256": "d6073213b6ecf9e367943878ceaafbd9d57176e8992bb49589d1fc38186f1828"
+    },
+    {
+      "export_row": 13851,
+      "sample_id": "sent_014250",
+      "word_number": 14,
+      "token_index": 13,
+      "source": "Justiceстиция",
+      "source_after": "Юстиция",
+      "source_offset": 116,
+      "target_offset": 117,
+      "sqlite_source_offset": 116,
+      "resolved_target_offset": 117,
+      "source_token": "Justiceстиция",
+      "source_token_after": "Юстиция",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Justiceстиция"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Юстиция"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Justicestitsiä",
+      "after": "Yustitsiä",
+      "field": "both",
+      "origin": "RL",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "6ecc24d0b3e9d88608e7e58d0f2604179886d69db05f77011396bd8f7a63e2da",
+      "baseline_source_sha256": "4f2aee47c2f70b34f4bb5c28d81ab981ab2f0f214dbcb1ccc78f0654583df404",
+      "scope": "J14",
+      "expected_source_sha256": "f7cb9aa7951708957ec9538c701d4ad0f3439909a4d3f719e7143955c6957228",
+      "expected_target_sha256": "564c93102829e5b6167f59bed4b2a82ee1fa8d1328e7ef8532cca8185eb1fc2e"
+    },
+    {
+      "export_row": 13932,
+      "sample_id": "sent_014333",
+      "word_number": 18,
+      "token_index": 17,
+      "source": "hәм",
+      "source_after": "һәм",
+      "source_offset": 153,
+      "target_offset": 156,
+      "sqlite_source_offset": 154,
+      "resolved_target_offset": 156,
+      "source_token": "hәм",
+      "source_token_after": "һәм",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "hәм"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "һәм"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "häm",
+      "after": "häm",
+      "field": "source",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "c1ff5483ab91cd64a64d4f502a662868e28c7f33a10ed9443fe05c8690f76292",
+      "baseline_source_sha256": "67a3ebf40e5c80087308d9107a2582238ec2e995e1c4a4c2a1813e8b3151b06c",
+      "scope": "J14",
+      "expected_source_sha256": "1268662acfb40e42c2cab74d6f1dad350ea9271653f734e69fd6be0734a7ad6f",
+      "expected_target_sha256": "bac1108c7df2696f797ed058799ea5db11e3379d13ca40f2cfe4aea487f17de6"
+    },
+    {
+      "export_row": 14097,
+      "sample_id": "sent_014499",
+      "word_number": 29,
+      "token_index": 28,
+      "source": "Қызыл",
+      "source_after": "Кызыл",
+      "source_offset": 220,
+      "target_offset": 228,
+      "sqlite_source_offset": 220,
+      "resolved_target_offset": 228,
+      "source_token": "Қызыл",
+      "source_token_after": "Кызыл",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Қызыл"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Кызыл",
+          "homonym": true
+        }
+      ],
+      "zamanalif_dsl": "qızıl",
+      "before": "Qızıl",
+      "after": "Qızıl",
+      "field": "source",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "9e1356ab4b275a05ff67ea6bdf3eac4d5ae7822e52555a374aaa691197e19ee0",
+      "baseline_source_sha256": "f0aedacad09f5e88f87a8db311d88cb3ad2c8dd23b93b4172961dcd161e44875",
+      "scope": "J14",
+      "expected_source_sha256": "edf27e1439ea2fccecf53a98ae0a1a2e59583e8064262024d73665c46727c743",
+      "expected_target_sha256": "9e1356ab4b275a05ff67ea6bdf3eac4d5ae7822e52555a374aaa691197e19ee0"
+    },
+    {
+      "export_row": 14839,
+      "sample_id": "sent_015243",
+      "word_number": 47,
+      "token_index": 46,
+      "source": "қулдан",
+      "source_after": "кулдан",
+      "source_offset": 359,
+      "target_offset": 368,
+      "sqlite_source_offset": 359,
+      "resolved_target_offset": 368,
+      "source_token": "қулдан",
+      "source_token_after": "кулдан",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "қулдан"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "кулдан"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "quldan",
+      "after": "quldan",
+      "field": "source",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "b4f4bfa077557e6aff47590ec87a1ff53ad606c250134881fd35a95fa8d23771",
+      "baseline_source_sha256": "1854a8065f473029952592fcd13913993ff8eef8d9e4d990d7edcd2e194b8a82",
+      "scope": "J14",
+      "expected_source_sha256": "623d38f1eeb1348026f028d3905837bfbf01915b70353fb340c847183f8280f4",
+      "expected_target_sha256": "b4f4bfa077557e6aff47590ec87a1ff53ad606c250134881fd35a95fa8d23771"
+    },
+    {
+      "export_row": 14988,
+      "sample_id": "sent_015392",
+      "word_number": 1,
+      "token_index": 0,
+      "source": "ХУЖАЛЫҚ",
+      "source_after": "ХУҖАЛЫК",
+      "source_offset": 0,
+      "target_offset": 0,
+      "sqlite_source_offset": 0,
+      "resolved_target_offset": 0,
+      "source_token": "ХУЖАЛЫҚ",
+      "source_token_after": "ХУҖАЛЫК",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "ХУЖАЛЫҚ"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "ХУҖАЛЫК"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "XUJALIQ",
+      "after": "XUCALIQ",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "dbddce8ba34c8badb55b05cd24cac3a511d222f4e8cb9e6e8baa1793898a0959",
+      "baseline_source_sha256": "9f27425e7e5955ee43d2ed91c42ea5ccdbc8601c77847d19fba6bae6d6f50c74",
+      "scope": "J14",
+      "expected_source_sha256": "a483edd022753b1718684f70844b6ab3ebb9e1b1e7f443180d815814a9f00b3f",
+      "expected_target_sha256": "1d1fb5563441fab4392bcceee822d356bc68ab49bfc98b4c366246c6fb9ef5e2"
+    },
+    {
+      "export_row": 14988,
+      "sample_id": "sent_015392",
+      "word_number": 9,
+      "token_index": 8,
+      "source": "Қазан",
+      "source_after": "Казан",
+      "source_offset": 51,
+      "target_offset": 52,
+      "sqlite_source_offset": 51,
+      "resolved_target_offset": 52,
+      "source_token": "Қазан",
+      "source_token_after": "Казан",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Қазан"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Казан"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Qazan",
+      "after": "Qazan",
+      "field": "source",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "dbddce8ba34c8badb55b05cd24cac3a511d222f4e8cb9e6e8baa1793898a0959",
+      "baseline_source_sha256": "9f27425e7e5955ee43d2ed91c42ea5ccdbc8601c77847d19fba6bae6d6f50c74",
+      "scope": "J14",
+      "expected_source_sha256": "a483edd022753b1718684f70844b6ab3ebb9e1b1e7f443180d815814a9f00b3f",
+      "expected_target_sha256": "1d1fb5563441fab4392bcceee822d356bc68ab49bfc98b4c366246c6fb9ef5e2"
+    },
+    {
+      "export_row": 14988,
+      "sample_id": "sent_015392",
+      "word_number": 16,
+      "token_index": 15,
+      "source": "Қазан",
+      "source_after": "Казан",
+      "source_offset": 106,
+      "target_offset": 107,
+      "sqlite_source_offset": 105,
+      "resolved_target_offset": 106,
+      "source_token": "Қазан",
+      "source_token_after": "Казан",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Қазан"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Казан"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Qazan",
+      "after": "Qazan",
+      "field": "source",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "dbddce8ba34c8badb55b05cd24cac3a511d222f4e8cb9e6e8baa1793898a0959",
+      "baseline_source_sha256": "9f27425e7e5955ee43d2ed91c42ea5ccdbc8601c77847d19fba6bae6d6f50c74",
+      "scope": "J14",
+      "expected_source_sha256": "a483edd022753b1718684f70844b6ab3ebb9e1b1e7f443180d815814a9f00b3f",
+      "expected_target_sha256": "1d1fb5563441fab4392bcceee822d356bc68ab49bfc98b4c366246c6fb9ef5e2"
+    }
+  ],
+  "retained_occurrences": [],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [],
+  "implementation": "Eleven token and source repairs in nine pairs. Five also change the Latin text. Two contextual readings preserve both printed hyphens at 11961 and the same Qızıl for both banners at 14097. The other 56 хужалык and хужалыг- forms were compared but not altered.",
+  "validation": "Checked 1013 full pairs in the transaction and after commit, including earlier repairs, J01–J14 decisions, and comparison rows. SQLite quick_check, review and source diff against backup and scoped validation test passed. Export and manifest unchanged.",
+  "next_export_check": "Use the C15 baseline keyed by sample ID. Replay substitutions right to left within each sentence at zero-based source_offset and target_offset. Compare complete texts and hashes, then account for the earliest eligible ID per identical pair. Recheck these duplicate groups after further changes. The next unreviewed ID is sent_015402. Row 13891 combines the earlier OCR repair with Ğumirov. J01 hashes reflect both. Row 11474 has two distinct Камил substitutions. The hashes reflect both. Row 13746 has three shorter İlderäk substitutions. Apply in descending baseline offsets. Row 11001 also has a paired Ежин → Ешин and Yejin → Yeşin change. J07 includes seven related occurrences outside batches 11–15. Rows 13262 and 21397 each have multiple substitutions. J09 includes seven paired repairs, including 1785. Apply both substitutions at 1259 and 8514 in descending offset order. Keep казначы unchanged next to кормачы in 12561. Row 14548 combines the prior Жир → Җир repair with kanawlarnı. Apply both substitutions at 3175 in descending offset order. Row 10529 combines the previous моделҗләре → модельләре repair with Г. И. Хадиева → Г. В. Хадиева and G. İ. Xadieva → G. W. Xadieva. Apply the two spans in descending baseline offsets. Row 13722 combines the previous чараларыда → чараларында repair with GMÇ → ĞMÇ. Row 13639 has a source-only edit. Row 24997 changes only GMÇ. Rows 11827 and 17109 each have two Latin edits to the quoted letters. At 10384 only the first Я changes. J14 includes six source-only spans. Merge J14 with earlier changes at 13616, 13932, and 14988 using descending baseline offsets. Both Қазан tokens at 14988 become Казан and keep Qazan. Row 13616 now matches 23708. Retain sent_014014 and expect sent_024150 to be skipped as an exact duplicate. Projected 29518 unique pairs after 28 duplicates, subject to future decisions.",
+  "duplicate_projection": {
+    "basis": "Baseline plus recorded substitutions, no export",
+    "before": 27,
+    "after": 28,
+    "unique_pairs": 29518,
+    "new_duplicate": {
+      "kept_row": 13616,
+      "kept_id": "sent_014014",
+      "skipped_row": 23708,
+      "skipped_id": "sent_024150"
+    }
+  },
+  "comparison_followup": {
+    "status": "Separate source review pending, no changes authorized in J14",
+    "family": "хужалы[кқгғ]",
+    "occurrences": 56,
+    "pairs": [
+      {
+        "export_row": 245,
+        "sample_id": "sent_000308",
+        "occurrences": 1
+      },
+      {
+        "export_row": 592,
+        "sample_id": "sent_000699",
+        "occurrences": 1
+      },
+      {
+        "export_row": 995,
+        "sample_id": "sent_001136",
+        "occurrences": 1
+      },
+      {
+        "export_row": 1458,
+        "sample_id": "sent_001625",
+        "occurrences": 1
+      },
+      {
+        "export_row": 1817,
+        "sample_id": "sent_002011",
+        "occurrences": 1
+      },
+      {
+        "export_row": 2805,
+        "sample_id": "sent_003051",
+        "occurrences": 1
+      },
+      {
+        "export_row": 3182,
+        "sample_id": "sent_003439",
+        "occurrences": 1
+      },
+      {
+        "export_row": 3599,
+        "sample_id": "sent_003866",
+        "occurrences": 2
+      },
+      {
+        "export_row": 3648,
+        "sample_id": "sent_003918",
+        "occurrences": 1
+      },
+      {
+        "export_row": 3824,
+        "sample_id": "sent_004098",
+        "occurrences": 1
+      },
+      {
+        "export_row": 3925,
+        "sample_id": "sent_004202",
+        "occurrences": 1
+      },
+      {
+        "export_row": 4127,
+        "sample_id": "sent_004410",
+        "occurrences": 1
+      },
+      {
+        "export_row": 4287,
+        "sample_id": "sent_004573",
+        "occurrences": 1
+      },
+      {
+        "export_row": 4918,
+        "sample_id": "sent_005214",
+        "occurrences": 1
+      },
+      {
+        "export_row": 5488,
+        "sample_id": "sent_005793",
+        "occurrences": 1
+      },
+      {
+        "export_row": 6023,
+        "sample_id": "sent_006332",
+        "occurrences": 1
+      },
+      {
+        "export_row": 6366,
+        "sample_id": "sent_006679",
+        "occurrences": 1
+      },
+      {
+        "export_row": 9030,
+        "sample_id": "sent_009381",
+        "occurrences": 1
+      },
+      {
+        "export_row": 9694,
+        "sample_id": "sent_010056",
+        "occurrences": 4
+      },
+      {
+        "export_row": 10249,
+        "sample_id": "sent_010615",
+        "occurrences": 1
+      },
+      {
+        "export_row": 11369,
+        "sample_id": "sent_011750",
+        "occurrences": 2
+      },
+      {
+        "export_row": 11886,
+        "sample_id": "sent_012271",
+        "occurrences": 1
+      },
+      {
+        "export_row": 15255,
+        "sample_id": "sent_015660",
+        "occurrences": 1
+      },
+      {
+        "export_row": 16780,
+        "sample_id": "sent_017193",
+        "occurrences": 1
+      },
+      {
+        "export_row": 16881,
+        "sample_id": "sent_017294",
+        "occurrences": 1
+      },
+      {
+        "export_row": 17175,
+        "sample_id": "sent_017591",
+        "occurrences": 1
+      },
+      {
+        "export_row": 17542,
+        "sample_id": "sent_017961",
+        "occurrences": 1
+      },
+      {
+        "export_row": 17797,
+        "sample_id": "sent_018217",
+        "occurrences": 2
+      },
+      {
+        "export_row": 18611,
+        "sample_id": "sent_019036",
+        "occurrences": 1
+      },
+      {
+        "export_row": 18967,
+        "sample_id": "sent_019395",
+        "occurrences": 1
+      },
+      {
+        "export_row": 19267,
+        "sample_id": "sent_019698",
+        "occurrences": 1
+      },
+      {
+        "export_row": 19398,
+        "sample_id": "sent_019830",
+        "occurrences": 1
+      },
+      {
+        "export_row": 20202,
+        "sample_id": "sent_020635",
+        "occurrences": 2
+      },
+      {
+        "export_row": 20499,
+        "sample_id": "sent_020932",
+        "occurrences": 1
+      },
+      {
+        "export_row": 20638,
+        "sample_id": "sent_021072",
+        "occurrences": 1
+      },
+      {
+        "export_row": 21660,
+        "sample_id": "sent_022095",
+        "occurrences": 1
+      },
+      {
+        "export_row": 22516,
+        "sample_id": "sent_022956",
+        "occurrences": 1
+      },
+      {
+        "export_row": 22947,
+        "sample_id": "sent_023388",
+        "occurrences": 1
+      },
+      {
+        "export_row": 23740,
+        "sample_id": "sent_024182",
+        "occurrences": 2
+      },
+      {
+        "export_row": 23867,
+        "sample_id": "sent_024310",
+        "occurrences": 1
+      },
+      {
+        "export_row": 25188,
+        "sample_id": "sent_025634",
+        "occurrences": 1
+      },
+      {
+        "export_row": 26420,
+        "sample_id": "sent_026867",
+        "occurrences": 1
+      },
+      {
+        "export_row": 27327,
+        "sample_id": "sent_027775",
+        "occurrences": 1
+      },
+      {
+        "export_row": 28947,
+        "sample_id": "sent_029401",
+        "occurrences": 1
+      },
+      {
+        "export_row": 29130,
+        "sample_id": "sent_029584",
+        "occurrences": 1
+      },
+      {
+        "export_row": 29279,
+        "sample_id": "sent_029733",
+        "occurrences": 2
+      },
+      {
+        "export_row": 29328,
+        "sample_id": "sent_029782",
+        "occurrences": 1
+      }
+    ]
+  }
+}

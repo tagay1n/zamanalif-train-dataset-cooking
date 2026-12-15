@@ -2,13 +2,18 @@
 
 [Review order](README.md) · [Original contexts and evidence](queue.tsv)
 
-The S25 address at 14,299 was resolved in [C15](clear.md#c15). At 13,401 the consonant was corrected in [C05](clear.md#c05) and the S37 vowel remains open. Other entries await review. The row and word links open the original batch findings. Word numbers are one-based. A multiword span uses its first word. An em dash in the proposal column means the reading remains open.
+The S25 address at 14,299 was resolved in [C15](clear.md#c15). At 13,401 the consonant was corrected in [C05](clear.md#c05) and the [high-confidence pass](S-auto-changes.tsv) corrected the S37 vowel, giving күп → küp. The tables preserve the original findings. The [decision log](OCR-decisions.tsv) and [remaining queue](OCR-remaining.tsv) record the initial source review. [J11](J11-applied.json) subsequently resolved S28 at 10,529, word 17. [S01](S01-applied.json) resolved ten S01 questions and S04 at 12,365, word 21. [S03](S03-applied.json) resolved three more. After [116 additional repairs](S-auto-applied.json), the [retention review](S-retention.tsv) closed 226 of the last 228 questions without edits. The [final record](S-final-applied.json) resolves the [two questions](S-conversion-review.tsv) in [S15](#s15) and [S43](#s43) and covers two related comparisons. All 359 questions in the initial source queue are closed. The row and word links open the original batch findings. Word numbers are one-based. A multiword span uses its first word. An em dash in the proposal column means the reading remains open.
 
 <a id="s01"></a>
 
 ## S01 · Printed ж in place of җ · 1 of 5
 
-**48 occurrences**
+**All 48 resolved.** The initial review repaired 38. The [S01 record](S01-applied.json) covers five further changes and five retained readings here, one S04 correction and six related corrections outside the queue.
+
+- Use [Рәдиф Җамалетдинов](https://kpfu.ru/direktor-340128.html) for the institute director at 12,044 and in rows 4,523, 5,088, 8,166, 9,099, 9,342 and 26,421. Preserve the plural ending in Camaletdinovlar.
+- In 12,365 the [dean](https://ifmk.kpfu.ru/news/kazan-universitetynda-tatar-tele/) is Искәндәр Гыйләҗев, also in 23,144 and 25,173. Use Ğıyläcev. The [rector](https://tatarica.org/tat/razdely/nauka/personalii/nigmatov-zyamil-gazizovich) is Җәмил Нигъмәтов. Apply Cämil from S04 here too.
+- Use Җ. and C. for Вәзиева at 12,722 and Фазлыев at 13,911. At 12,879 the second mention confirms Җаббарбирде and Cabbarbirde. See the original evidence below and §§11 and 18.
+- Retain the five printed forms at 12,440, 12,748, 13,351 and 13,820 (two surnames). Other people with similar names do not establish the spelling for these individuals. The separate Сираж question at 12,440 remains in S05.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -65,7 +70,7 @@ The S25 address at 14,299 was resolved in [C15](clear.md#c15). At 13,401 the con
 
 ## S02 · Printed ж in place of җ · 2 of 5
 
-**48 occurrences**
+**48 original occurrences.** All 48 resolved in the initial source review.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -122,7 +127,11 @@ The S25 address at 14,299 was resolved in [C15](clear.md#c15). At 13,401 the con
 
 ## S03 · Printed ж in place of җ · 3 of 5
 
-**48 occurrences**
+**48 original occurrences.** All resolved. The [S03 record](S03-applied.json) covers the last three listed cases and four related corrections. One comparison stays unchanged.
+
+- At 10,321 the later ҖММИгә supports ҖММИ → CMMİ at the start. Compare 20,652.
+- Use ҖК → CK for Җинаять кодексы at 1,227 (twice) and 12,715. At 10,361 the inflected form gives ҖКның → CKnıñ. See [the Tatar expansion](https://gosekspertiza-rt.ru/tat/press-center/news/antikorruptsionnyy-komplaens-kak-izbezhat-obvineniya-vo-vzyatke/) and the [article numbers](https://www.consultant.ru/document/cons_doc_LAW_10699/).
+- The same initials stand for [Җир кодексы](https://pravo.tatarstan.ru/tat/file/npa/2025-05/1627710/npa_ta_1627714.pdf#page=1) at 18,888 and җирлекара китапханәсе at 24,458. The [abbreviation index](../../../DATASET_CARD.md#abbreviations-units-and-symbols) includes these readings and ҖММИ. Retain ЖК → JK provisionally in the fragment at 25,282.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -179,7 +188,10 @@ The S25 address at 14,299 was resolved in [C15](clear.md#c15). At 13,401 the con
 
 ## S04 · Printed ж in place of җ · 4 of 5
 
-**48 occurrences**
+**All 48 resolved.** Retain both printed ж → j readings below. Their source spelling is separate from the conversion. [S01](S01-applied.json) resolved Жәмил at 12,365, word 21. The [high-confidence pass](S-auto-changes.tsv) restored Мәрҗани, Мөҗәй, Мәҗнүн, Җәке and Җәрех.
+
+- Row 12,909 has Нәжип Асанбаев, as does 6,132. Compare [Bashkir Нәжип](https://www.bashenc.online/upload/uf/8fe/Bikbaev.pdf#page=114) with the [Tatar Нәҗип](https://www.antat.ru/ru/iyli/publishing/book/2021/%D0%A0%D1%83%D1%85%D0%B8%20%D0%BC%D0%B8%D1%80%D0%B0%D1%81%20-%20%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BD%D0%B8%D0%BC%D1%8B.pdf#page=23) at 7,735. Both readings have support.
+- At 14,633 the identity of Х. Мөхәметжанова remains uncertain. The surname alone does not establish җ.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -1138,7 +1150,7 @@ The S25 address at 14,299 was resolved in [C15](clear.md#c15). At 13,401 the con
 
 ## S25 · Numbers and adjacent text
 
-**16 original occurrences, 15 pending.**
+**16 original occurrences, one resolved by C15, thirteen repaired in SQLite and two retained.**
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -1217,6 +1229,8 @@ The S25 address at 14,299 was resolved in [C15](clear.md#c15). At 13,401 the con
 <a id="s28"></a>
 
 ## S28 · Other single letter substitutions · 2 of 6
+
+**Resolved at 10,529, word 17.** [J11](judgment.md#j11) corrected Г. И. Хадиева to Г. В. Хадиева and G. İ. Xadieva to G. W. Xadieva. The table preserves the initial finding.
 
 **32 occurrences**
 

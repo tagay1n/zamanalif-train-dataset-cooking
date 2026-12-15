@@ -1,0 +1,160 @@
+{
+  "group": "J06",
+  "batches": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "status": "Applied to SQLite with occurrence-specific validation. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261214T164458-0a1596a7.sqlite",
+  "baseline_export_sha256": "8337789d1da69784ef8064cc534dbcb6fa2ceedf12628ce9d16f27cd94c3a03b",
+  "baseline_manifest_sha256": "ecb51f3db44c21e1943a92e9abf69d84d127d353011ad9d59727e663e08f26ed",
+  "sqlite_before_sha256": "0a1596a76810dc6ff41165f5037a0a919338f1335ebdab4980f9683d19082c77",
+  "sqlite_after_sha256": "449fc0b4aae0edd9a1fac0d6f543a8a9e03e1001cf5bb9fb7d571968f29fb78b",
+  "approved_changes": [
+    {
+      "export_row": 10069,
+      "sample_id": "sent_010433",
+      "word_number": 24,
+      "token_index": 23,
+      "source": "Калачев",
+      "source_offset": 180,
+      "target_offset": 181,
+      "sqlite_source_offset": 180,
+      "resolved_target_offset": 181,
+      "source_token": "Калачев",
+      "zamanalif_dsl": "kalaçov",
+      "before": "Kalaçev",
+      "after": "Kalaçov",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "03cd199b69dcb69479022405d0c1b8e82e9bda94aa5d771dd641248f2a8dd546",
+      "baseline_source_sha256": "3c3047aa00b968905f2d19198940b9e525a00a27500627abd22874c21844ce7b",
+      "expected_source_sha256": "3c3047aa00b968905f2d19198940b9e525a00a27500627abd22874c21844ce7b",
+      "scope": "J06",
+      "expected_target_sha256": "a6ce98625632e87a6a01e4b2212e226fbf02e83f07517145d898a3cf5b7d101c"
+    },
+    {
+      "export_row": 11001,
+      "sample_id": "sent_011377",
+      "word_number": 18,
+      "token_index": 17,
+      "source": "Ежин",
+      "source_offset": 128,
+      "target_offset": 129,
+      "sqlite_source_offset": 128,
+      "resolved_target_offset": 129,
+      "source_token": "Ежин",
+      "zamanalif_dsl": null,
+      "before": "Yejin",
+      "after": "Yeşin",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "3844018424df8d26cbf219a6198ca8882e80a9c8b16cc4b718151c38000a3bc1",
+      "baseline_source_sha256": "db0257e4d410afcff4ddb325ec2f949c67d9dbe85299563070e6ebffa7950daa",
+      "expected_source_sha256": "69e1c6515b218f2e17b8a8c55947440168ff342b9443555fbc22ee8cd5e9ac91",
+      "scope": "J06",
+      "source_after": "Ешин",
+      "source_token_after": "Ешин",
+      "expected_target_sha256": "16e3bfd3c19f8a31ba1ae35e38419d769b934ab615dc8ab2d8d5bb1991155334"
+    },
+    {
+      "export_row": 11787,
+      "sample_id": "sent_012172",
+      "word_number": 21,
+      "token_index": 20,
+      "source": "Дернберг",
+      "source_offset": 157,
+      "target_offset": 159,
+      "sqlite_source_offset": 157,
+      "resolved_target_offset": 159,
+      "source_token": "Дернберг",
+      "zamanalif_dsl": "dyornberg",
+      "before": "Dernberg",
+      "after": "Dyornberg",
+      "origin": "RL",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "4bcfe7688e6edaedc4a73f59f83cdc32003ab69d8984b9984b1895ce0cf5321b",
+      "baseline_source_sha256": "49e1417908f4276bb74d78438748e35fd35a29df15b7ac35951465f38da5a8c5",
+      "expected_source_sha256": "49e1417908f4276bb74d78438748e35fd35a29df15b7ac35951465f38da5a8c5",
+      "scope": "J06",
+      "expected_target_sha256": "9bc9f08c7f3dd933b4149dc67426d817e88e6594415aefa737f62489586331f1"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 10257,
+      "sample_id": "sent_010624",
+      "word_number": 6,
+      "source": "Олешев",
+      "before": "Oleşev",
+      "after": "Oleşev"
+    },
+    {
+      "export_row": 10682,
+      "sample_id": "sent_011055",
+      "word_number": 4,
+      "source": "Жихарев",
+      "before": "Jixarev",
+      "after": "Jixarev"
+    },
+    {
+      "export_row": 10942,
+      "sample_id": "sent_011318",
+      "word_number": 17,
+      "source": "Лешко",
+      "before": "Leşko",
+      "after": "Leşko"
+    },
+    {
+      "export_row": 11092,
+      "sample_id": "sent_011468",
+      "word_number": 25,
+      "source": "Селезнев",
+      "before": "Seleznev",
+      "after": "Seleznev"
+    },
+    {
+      "export_row": 12167,
+      "sample_id": "sent_012553",
+      "word_number": 9,
+      "source": "Карасев",
+      "before": "Karasev",
+      "after": "Karasev"
+    },
+    {
+      "export_row": 12484,
+      "sample_id": "sent_012871",
+      "word_number": 23,
+      "source": "Королева",
+      "before": "Koroleva",
+      "after": "Koroleva"
+    },
+    {
+      "export_row": 12600,
+      "sample_id": "sent_012988",
+      "word_number": 16,
+      "source": "Бондарев",
+      "before": "Bondarev",
+      "after": "Bondarev"
+    },
+    {
+      "export_row": 12731,
+      "sample_id": "sent_013120",
+      "word_number": 26,
+      "source": "Слепнева",
+      "before": "Slepneva",
+      "after": "Slepneva"
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [],
+  "implementation": "Two contextual readings for Калачев and Дернберг. Correct Ежин to Ешин in the source and its annotated token. The regular RL conversion gives Yeşin.",
+  "validation": "Checked 639 full pairs including the earlier repairs, J01–J05 and all J06 decisions before and after commit of the SQLite transaction. SQLite quick_check, review and source diff against backup and scoped validation test passed. Export and manifest unchanged.",
+  "next_export_check": "Use the C15 baseline keyed by sample ID. Replay substitutions right to left within each sentence at zero-based source_offset and target_offset. Compare complete texts and hashes, then account for the earliest eligible ID per identical pair. Recheck these duplicate groups after further changes. The next unreviewed ID is sent_015402. Row 13891 combines the earlier OCR repair with Ğumirov. J01 hashes reflect both. Row 11474 has two distinct Камил substitutions. The hashes reflect both. Row 13746 has three shorter İlderäk substitutions. Apply in descending baseline offsets. Row 11001 also has a paired Ежин → Ешин and Yejin → Yeşin change."
+}

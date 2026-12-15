@@ -1,0 +1,153 @@
+{
+  "group": "J11",
+  "batches": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "status": "Applied to SQLite with occurrence-specific validation. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261214T224906-24b31a89.sqlite",
+  "baseline_export_sha256": "8337789d1da69784ef8064cc534dbcb6fa2ceedf12628ce9d16f27cd94c3a03b",
+  "baseline_manifest_sha256": "ecb51f3db44c21e1943a92e9abf69d84d127d353011ad9d59727e663e08f26ed",
+  "sqlite_before_sha256": "24b31a890b451a706b2e1e9cb74cfe09d1b63a0bea5391d297c79ae04eac80d3",
+  "sqlite_after_sha256": "95c52bcaaef8a4973b913336dd067ac22413069143deae063e52a8d62e3ff781",
+  "approved_changes": [
+    {
+      "export_row": 10529,
+      "sample_id": "sent_010901",
+      "word_number": 17,
+      "token_index": 16,
+      "source": "И",
+      "source_after": "В",
+      "source_offset": 129,
+      "target_offset": 130,
+      "sqlite_source_offset": 129,
+      "resolved_target_offset": 130,
+      "source_token": "И",
+      "source_token_after": "В",
+      "zamanalif_dsl": "w",
+      "before": "İ",
+      "after": "W",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "d640944d32fa837e4b11ca7ad34199d728335f0b57449a01b288f7d20cd0415e",
+      "baseline_source_sha256": "fe7df178ec7c08e88192ceb48604a15f28558469fa4388e9638c3d37b6176cd4",
+      "expected_source_sha256": "c34454431064c4380cee5e2f1bd2cf723ddb8c8a3dbc9e94b222c6f1ca99f583",
+      "expected_target_sha256": "a6f5bc0471b6a70cb632c668394f825e5ccb30ab1dc8499cab49ddf0790e838a",
+      "scope": "supplemental",
+      "review_group": "S28"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 10529,
+      "sample_id": "sent_010901",
+      "word_number": 14,
+      "source": "Г",
+      "before": "Ğ",
+      "after": "Ğ"
+    },
+    {
+      "export_row": 10671,
+      "sample_id": "sent_011044",
+      "word_number": 19,
+      "source": "Г",
+      "before": "G",
+      "after": "G"
+    },
+    {
+      "export_row": 10990,
+      "sample_id": "sent_011366",
+      "word_number": 27,
+      "source": "Г",
+      "before": "G",
+      "after": "G"
+    },
+    {
+      "export_row": 10990,
+      "sample_id": "sent_011366",
+      "word_number": 46,
+      "source": "Г",
+      "before": "Ğ",
+      "after": "Ğ"
+    },
+    {
+      "export_row": 11094,
+      "sample_id": "sent_011470",
+      "word_number": 7,
+      "source": "В",
+      "before": "W",
+      "after": "W"
+    },
+    {
+      "export_row": 11166,
+      "sample_id": "sent_011545",
+      "word_number": 7,
+      "source": "К",
+      "before": "K",
+      "after": "K"
+    },
+    {
+      "export_row": 11204,
+      "sample_id": "sent_011584",
+      "word_number": 16,
+      "source": "Г",
+      "before": "G",
+      "after": "G"
+    },
+    {
+      "export_row": 11550,
+      "sample_id": "sent_011932",
+      "word_number": 45,
+      "source": "К",
+      "before": "Q",
+      "after": "Q"
+    },
+    {
+      "export_row": 13797,
+      "sample_id": "sent_014196",
+      "word_number": 14,
+      "source": "Г",
+      "before": "Ğ",
+      "after": "Ğ"
+    },
+    {
+      "export_row": 14246,
+      "sample_id": "sent_014648",
+      "word_number": 43,
+      "source": "Г",
+      "before": "Ğ",
+      "after": "Ğ"
+    },
+    {
+      "export_row": 14364,
+      "sample_id": "sent_014767",
+      "word_number": 39,
+      "source": "Г",
+      "before": "G",
+      "after": "G"
+    },
+    {
+      "export_row": 14768,
+      "sample_id": "sent_015171",
+      "word_number": 14,
+      "source": "К",
+      "before": "Q",
+      "after": "Q"
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 10529,
+      "sample_id": "sent_010901",
+      "word_number": 17
+    }
+  ],
+  "implementation": "Retain all 12 J11 readings, including Г for Гилязова, Шакирҗанов and Әкбәрова as previously resolved. Correct only Хадиева’s patronymic initial in S28 at row 10529, word 17. Update the source, token and contextual reading. The earlier correction to модельләре stays in place.",
+  "validation": "Checked 830 full pairs in the transaction and after commit, including earlier repairs, J01–J11 decisions, and comparison rows. SQLite quick_check, review and source diff against backup and scoped validation test passed. Export and manifest unchanged.",
+  "next_export_check": "Use the C15 baseline keyed by sample ID. Replay substitutions right to left within each sentence at zero-based source_offset and target_offset. Compare complete texts and hashes, then account for the earliest eligible ID per identical pair. Recheck these duplicate groups after further changes. The next unreviewed ID is sent_015402. Row 13891 combines the earlier OCR repair with Ğumirov. J01 hashes reflect both. Row 11474 has two distinct Камил substitutions. The hashes reflect both. Row 13746 has three shorter İlderäk substitutions. Apply in descending baseline offsets. Row 11001 also has a paired Ежин → Ешин and Yejin → Yeşin change. J07 includes seven related occurrences outside batches 11–15. Rows 13262 and 21397 each have multiple substitutions. J09 includes seven paired repairs, including 1785. Apply both substitutions at 1259 and 8514 in descending offset order. Keep казначы unchanged next to кормачы in 12561. Row 14548 combines the prior Жир → Җир repair with kanawlarnı. Apply both substitutions at 3175 in descending offset order. Row 10529 combines the previous моделҗләре → модельләре repair with Г. И. Хадиева → Г. В. Хадиева and G. İ. Xadieva → G. W. Xadieva. Apply the two spans in descending baseline offsets."
+}

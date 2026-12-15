@@ -1,0 +1,335 @@
+{
+  "group": "S03",
+  "batches": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "status": "Applied to SQLite with occurrence-specific validation. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261214T233147-cfc70e1d.sqlite",
+  "baseline_export_sha256": "8337789d1da69784ef8064cc534dbcb6fa2ceedf12628ce9d16f27cd94c3a03b",
+  "baseline_manifest_sha256": "ecb51f3db44c21e1943a92e9abf69d84d127d353011ad9d59727e663e08f26ed",
+  "sqlite_before_sha256": "cfc70e1d439cb3deb24f508ba7eeb5784a4618b564712bfbc6ae7325b552f6be",
+  "sqlite_after_sha256": "7f55b0df3f1801872dd7936217ee1bb36c2b9bfc431e8ff201d5bf63ab551edd",
+  "approved_changes": [
+    {
+      "export_row": 1227,
+      "sample_id": "sent_001381",
+      "word_number": 23,
+      "token_index": 22,
+      "source": "ЖК",
+      "source_after": "ҖК",
+      "source_offset": 188,
+      "target_offset": 189,
+      "sqlite_source_offset": 188,
+      "resolved_target_offset": 189,
+      "source_token": "ЖК",
+      "source_token_after": "ҖК",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "ЖК"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "ҖК"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JK",
+      "after": "CK",
+      "field": "both",
+      "origin": "U",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "c1141579c0a88b9ac82a746475fa8996a33ee668ec77f716ced6dfa8e739c59c",
+      "baseline_source_sha256": "c4110b54f2b6811520a0565b101095fa684bbbfbc0c77f68dc84e4226170738b",
+      "scope": "supplemental",
+      "review_group": null,
+      "expected_source_sha256": "f9c478ab2f11c7cb47fbc90dddaea384f0fe2d10b139039b49fef4936a43c2ad",
+      "expected_target_sha256": "10d5d2993d146318fdc49fd9eda34f19e957b3a6ce80eeb03251a4bed4c89ccb"
+    },
+    {
+      "export_row": 1227,
+      "sample_id": "sent_001381",
+      "word_number": 33,
+      "token_index": 32,
+      "source": "ЖК",
+      "source_after": "ҖК",
+      "source_offset": 257,
+      "target_offset": 259,
+      "sqlite_source_offset": 257,
+      "resolved_target_offset": 259,
+      "source_token": "ЖК",
+      "source_token_after": "ҖК",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "ЖК"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "ҖК"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JK",
+      "after": "CK",
+      "field": "both",
+      "origin": "U",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "c1141579c0a88b9ac82a746475fa8996a33ee668ec77f716ced6dfa8e739c59c",
+      "baseline_source_sha256": "c4110b54f2b6811520a0565b101095fa684bbbfbc0c77f68dc84e4226170738b",
+      "scope": "supplemental",
+      "review_group": null,
+      "expected_source_sha256": "f9c478ab2f11c7cb47fbc90dddaea384f0fe2d10b139039b49fef4936a43c2ad",
+      "expected_target_sha256": "10d5d2993d146318fdc49fd9eda34f19e957b3a6ce80eeb03251a4bed4c89ccb"
+    },
+    {
+      "export_row": 10321,
+      "sample_id": "sent_010689",
+      "word_number": 1,
+      "token_index": 0,
+      "source": "ЖММИ",
+      "source_after": "ҖММИ",
+      "source_offset": 0,
+      "target_offset": 0,
+      "sqlite_source_offset": 0,
+      "resolved_target_offset": 0,
+      "source_token": "ЖММИ",
+      "source_token_after": "ҖММИ",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ЖММИ"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "ҖММИ"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JMMİ",
+      "after": "CMMİ",
+      "field": "both",
+      "origin": "U",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "bff244b2f790bc8b8c9fa896c9d865259a04ab9ddc20712c7ddd6e2825f0d04f",
+      "baseline_source_sha256": "8ffe5b083b6080f3ff906a24ad2e274518c9d0b0cf343736ace26cb27936f283",
+      "scope": "S03",
+      "review_group": "S03",
+      "expected_source_sha256": "cffad4944bb7d9b414df0f872df4a25e77e22bc171730dd2a260aed24643a1ef",
+      "expected_target_sha256": "c7bbeaaae0f2e768d245dc2dee355fdf3c2750cbd494bcf73f5227977fdba822"
+    },
+    {
+      "export_row": 10361,
+      "sample_id": "sent_010729",
+      "word_number": 5,
+      "token_index": 4,
+      "source": "ЖКның",
+      "source_after": "ҖКның",
+      "source_offset": 26,
+      "target_offset": 26,
+      "sqlite_source_offset": 26,
+      "resolved_target_offset": 26,
+      "source_token": "ЖКның",
+      "source_token_after": "ҖКның",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "ЖКның"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "ҖКның"
+        }
+      ],
+      "zamanalif_dsl": "CKnıñ",
+      "before": "JKnıñ",
+      "after": "CKnıñ",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "04f441d93045edb0693f5424e4ed129879028a7b3a6f21762886c48b2b9ed24e",
+      "baseline_source_sha256": "76ed634390c2bd2993ce7e8760647b8b5d36410adf1732d7f99a0794a6524e1b",
+      "scope": "S03",
+      "review_group": "S03",
+      "expected_source_sha256": "19eb9fd73e3f581221d63e30dba8ad59309b7ee0ef16651f36d7345a3f32e445",
+      "expected_target_sha256": "0bd044d00b84aecf579b2419b18655e2f70ad7fcbbe960599853d57bfa83011f"
+    },
+    {
+      "export_row": 12715,
+      "sample_id": "sent_013104",
+      "word_number": 7,
+      "token_index": 6,
+      "source": "ЖК",
+      "source_after": "ҖК",
+      "source_offset": 55,
+      "target_offset": 56,
+      "sqlite_source_offset": 55,
+      "resolved_target_offset": 56,
+      "source_token": "ЖК",
+      "source_token_after": "ҖК",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "ЖК"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "ҖК"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JK",
+      "after": "CK",
+      "field": "both",
+      "origin": "U",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "81f816dbd7e09ab09498a349f494d4f255c70c592e274c39f7c5491d00d0273b",
+      "baseline_source_sha256": "8a6ffe30aa3a3a83b09c835b549558405e829c1d027498993231e8c4c826a743",
+      "scope": "S03",
+      "review_group": "S03",
+      "expected_source_sha256": "46fd38e130e0878fce9c7a54eb41a958eefe07718dbd81e5b330acf452150ef6",
+      "expected_target_sha256": "ac79ac9cbed43ad064d446cbf1bbe52dd27ee76ef769b539b0345afffd86c5f0"
+    },
+    {
+      "export_row": 18888,
+      "sample_id": "sent_019314",
+      "word_number": 3,
+      "token_index": 2,
+      "source": "ЖК",
+      "source_after": "ҖК",
+      "source_offset": 18,
+      "target_offset": 18,
+      "sqlite_source_offset": 18,
+      "resolved_target_offset": 18,
+      "source_token": "ЖК",
+      "source_token_after": "ҖК",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "ЖК"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "ҖК"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JK",
+      "after": "CK",
+      "field": "both",
+      "origin": "U",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "78d55ec03a09fbc2ef273066e6dd3dd3fda0335454fbeb543ec2f09058e641da",
+      "baseline_source_sha256": "8798d8c40e27eb8aa139c67d719f1bd9ea5d15f78806ba58c28c7aba1321f212",
+      "scope": "supplemental",
+      "review_group": null,
+      "expected_source_sha256": "4b87b58aad11f185ffc803485243dfe9e44a144780d3ec24ce76baa2b7f46c4c",
+      "expected_target_sha256": "bbac34a191c6f110fc3d7fce130930902913e9575b3799de31d402f69a9cfe5c"
+    },
+    {
+      "export_row": 24458,
+      "sample_id": "sent_024904",
+      "word_number": 21,
+      "token_index": 20,
+      "source": "ЖК",
+      "source_after": "ҖК",
+      "source_offset": 186,
+      "target_offset": 190,
+      "sqlite_source_offset": 186,
+      "resolved_target_offset": 190,
+      "source_token": "ЖК",
+      "source_token_after": "ҖК",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "ЖК"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "ҖК"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JK",
+      "after": "CK",
+      "field": "both",
+      "origin": "U",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_target_sha256": "483af3be908bb25270d40294a709c85d3efe76ff343d98c76f2d448c108ac8c8",
+      "baseline_source_sha256": "860f6eb65a29f80997448c6c7e3081f73e9c468274e79c7c01e0ac0ac49a773a",
+      "scope": "supplemental",
+      "review_group": null,
+      "expected_source_sha256": "bb43c9e93294ba78b5cc39868acdf1e62dd40d97a3078d95134e390e40d56f33",
+      "expected_target_sha256": "f7dc5b0d07fdc727a76ca78cba1dfd4cd77789901ec0e1619b208995d28fa24d"
+    }
+  ],
+  "retained_occurrences": [
+    {
+      "export_row": 25282,
+      "sample_id": "sent_025729",
+      "word_number": 43,
+      "source": "ЖК",
+      "before": "JK",
+      "after": "JK",
+      "scope": "supplemental",
+      "reason": "Fragment lacks a confirmed expansion. Retained provisionally."
+    }
+  ],
+  "pending_occurrences": [],
+  "supplemental_occurrences": [
+    {
+      "export_row": 1227,
+      "sample_id": "sent_001381",
+      "word_number": 23
+    },
+    {
+      "export_row": 1227,
+      "sample_id": "sent_001381",
+      "word_number": 33
+    },
+    {
+      "export_row": 18888,
+      "sample_id": "sent_019314",
+      "word_number": 3
+    },
+    {
+      "export_row": 24458,
+      "sample_id": "sent_024904",
+      "word_number": 21
+    }
+  ],
+  "implementation": "Seven source and token corrections across six pairs. At 10361 one occurrence-specific review preserves CK with the suffix nıñ. Keep ЖК and JK at 25282 pending identification of the expansion.",
+  "validation": "Checked 1314 full pairs in the transaction and after commit, including earlier repairs, J01–J14 decisions, S01, S03 and comparison rows. SQLite quick_check, review and source diff against backup and scoped validation test passed. Export and manifest unchanged.",
+  "next_export_check": "Use the C15 baseline keyed by sample ID. Replay substitutions right to left within each sentence at zero-based source_offset and target_offset. Compare complete texts and hashes, then account for the earliest eligible ID per identical pair. Recheck these duplicate groups after further changes. The next unreviewed ID is sent_015402. Row 13891 combines the earlier OCR repair with Ğumirov. J01 hashes reflect both. Row 11474 has two distinct Камил substitutions. The hashes reflect both. Row 13746 has three shorter İlderäk substitutions. Apply in descending baseline offsets. Row 11001 also has a paired Ежин → Ешин and Yejin → Yeşin change. J07 includes seven related occurrences outside batches 11–15. Rows 13262 and 21397 each have multiple substitutions. J09 includes seven paired repairs, including 1785. Apply both substitutions at 1259 and 8514 in descending offset order. Keep казначы unchanged next to кормачы in 12561. Row 14548 combines the prior Жир → Җир repair with kanawlarnı. Apply both substitutions at 3175 in descending offset order. Row 10529 combines the previous моделҗләре → модельләре repair with Г. И. Хадиева → Г. В. Хадиева and G. İ. Xadieva → G. W. Xadieva. Apply the two spans in descending baseline offsets. Row 13722 combines the previous чараларыда → чараларында repair with GMÇ → ĞMÇ. Row 13639 has a source-only edit. Row 24997 changes only GMÇ. Rows 11827 and 17109 each have two Latin edits to the quoted letters. At 10384 only the first Я changes. J14 includes six source-only spans. Merge J14 with earlier changes at 13616, 13932, and 14988 using descending baseline offsets. Both Қазан tokens at 14988 become Казан and keep Qazan. Row 13616 now matches 23708. Retain sent_014014 and expect sent_024150 to be skipped as an exact duplicate. Projected 29518 unique pairs after 28 duplicates, subject to future decisions. Row 12365 combines Жәмил → Җәмил (S04) and Гыйлажев → Гыйләҗев (S01). No new duplicates in S01. S03 changes two ЖК references at 1227, the first ЖММИ at 10321 and four other abbreviations. Keep 25282 unchanged. No new duplicates.",
+  "duplicate_projection": {
+    "basis": "Baseline plus recorded substitutions, no export",
+    "before": 28,
+    "after": 28,
+    "unique_pairs": 29518
+  }
+}

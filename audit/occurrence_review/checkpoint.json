@@ -15,10 +15,10 @@
   "clear_correction_occurrences": 16,
   "unresolved_spelling_occurrences": 441,
   "unresolved_alignment": 0,
-  "next_row": 14998,
+  "next_row": 14995,
   "next_id": "sent_015402",
   "internal_hyphen_boundaries_checked": 549,
-  "next_findings_review_after_batch": 15,
+  "next_findings_review_after_batch": 20,
   "inputs": "batch-15/inputs.json",
   "coverage": "batch-15/coverage.tsv",
   "findings": "batch-15/findings.tsv",
@@ -275,8 +275,8 @@
   "discretionary_breaks_accounted_for": 3,
   "discretionary_breaks_preserved": 0,
   "soft_hyphens": "batch-15/soft_hyphens.tsv",
-  "five_batch_review_due": true,
-  "resume": "J01 is next for batches 11–15. C01–C15 released. S25 row 14299 word 10 was resolved in C15. S37 row 13401 has a released consonant and an open vowel. The next unreviewed pair is still row 14998, sent_015402.",
+  "five_batch_review_due": false,
+  "resume": "After explicit request, start batch 16 at row 14995 (sent_015402) through row 15994 of the 29,516-pair release. Compare input hashes to current_baseline_sha256. Preserve OCR artifacts unless they would teach misleading conversions. Review findings after batch 20.",
   "completed_batches": [
     1,
     2,
@@ -313,8 +313,8 @@
   ],
   "five_batch_review": "batches-11-15.md",
   "applied_since_baseline": [],
-  "current_review_group": "J01",
-  "export_regeneration": "Verified through C15 of batches 11–15. Defer the next export until explicitly requested.",
+  "current_review_group": null,
+  "export_regeneration": "Verified and installed the OCR through S-final release. No changes pending.",
   "pending_review_occurrences": [],
   "released_groups": [
     "review-1-5/C01-applied.json",
@@ -416,22 +416,41 @@
     "review-11-15/C12-applied.json",
     "review-11-15/C13-applied.json",
     "review-11-15/C14-applied.json",
-    "review-11-15/C15-applied.json"
+    "review-11-15/C15-applied.json",
+    "review-11-15/OCR-applied.json",
+    "review-11-15/J01-applied.json",
+    "review-11-15/J02-applied.json",
+    "review-11-15/J03-applied.json",
+    "review-11-15/J04-applied.json",
+    "review-11-15/J05-applied.json",
+    "review-11-15/J06-applied.json",
+    "review-11-15/J07-applied.json",
+    "review-11-15/J08-applied.json",
+    "review-11-15/J09-applied.json",
+    "review-11-15/J10-applied.json",
+    "review-11-15/J11-applied.json",
+    "review-11-15/J12-applied.json",
+    "review-11-15/J13-applied.json",
+    "review-11-15/J14-applied.json",
+    "review-11-15/S01-applied.json",
+    "review-11-15/S03-applied.json",
+    "review-11-15/S-auto-applied.json",
+    "review-11-15/S-final-applied.json"
   ],
-  "current_release": "review-11-15/C01-C15-release.json",
+  "current_release": "review-11-15/OCR-S-final-release.json",
   "current_baseline_sha256": {
-    "data/training.jsonl": "8337789d1da69784ef8064cc534dbcb6fa2ceedf12628ce9d16f27cd94c3a03b",
-    "data/training.jsonl.manifest.json": "ecb51f3db44c21e1943a92e9abf69d84d127d353011ad9d59727e663e08f26ed",
-    "data/zamanalif.sqlite": "6c5db7daf3490bcaca7b87d09373028f9a85a7b7e9ae4983e92c7a0ff71b5011",
-    "DATASET_CARD.md": "22186fc7b82022fc6b3c799fdb09442de32773e9b2f0a7c0a8d5fd929e398d48",
+    "data/training.jsonl": "9ad7d750e0c340a016c9723d8142a02207a5522a735a18144ee58bc657d8a747",
+    "data/training.jsonl.manifest.json": "2eef83283c99a11c5c2d32a922f8f57d78d2d8014979ff0d3017a283c31b22d4",
+    "data/zamanalif.sqlite": "f154e1928ace76f8ad69cec9de6be1766071c0162ea6eae7018bd8a51de52c11",
+    "DATASET_CARD.md": "788ee294e0d1606b37f14a582e5c79e61f1bb3aa02509c53a7c3d987c5fa5006",
     "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
   },
   "retained_source_reviews": [
     "review-1-5/S03-retained.json"
   ],
-  "current_export_rows": 29546,
-  "reviewed_pairs_in_current_export": 14997,
-  "last_completed_batch_release_note": "Batch 15 used the J01–S08 release of batches 6–10. All IDs, order and 29,546 rows were preserved in the C01–C15 release for batches 11–15. The first 14,997 pairs have full sentence coverage.",
+  "current_export_rows": 29516,
+  "reviewed_pairs_in_current_export": 14994,
+  "last_completed_batch_release_note": "Batch 15 ended with sent_015401 on the 29,546-pair baseline. Rows 11150, 12116 and 14081 merged into earlier identical pairs. The 29,516-pair release retains 14,994 fully reviewed pairs. Original batch ledgers keep their historical row numbers.",
   "documentation_updates": [
     {
       "path": "DATASET_CARD.md",
@@ -462,22 +481,2806 @@
       "previous_sha256": "0d0beea615e92d7466d815b34d117e4d1a08e087cde8c974f1122f6f77aa3077",
       "sha256": "22186fc7b82022fc6b3c799fdb09442de32773e9b2f0a7c0a8d5fd929e398d48",
       "note": "Batches 11–15 C01–C15 release counts, contextual spellings, initials, KUP and AMR, measurement units, source repairs and remaining uncertainty. Training JSONL and manifest unchanged after verification."
+    },
+    {
+      "path": "DATASET_CARD.md",
+      "previous_sha256": "22186fc7b82022fc6b3c799fdb09442de32773e9b2f0a7c0a8d5fd929e398d48",
+      "sha256": "788ee294e0d1606b37f14a582e5c79e61f1bb3aa02509c53a7c3d987c5fa5006",
+      "reason": "Release counts, completed review, examples and abbreviation index for the OCR through S-final release."
     }
   ],
   "comparison_followups": [],
   "finding_rows": 269,
   "clear_correction_rows": 13,
   "judgment_rows": 260,
-  "pending_finding_batches": [
-    11,
-    12,
-    13,
-    14,
-    15
-  ],
+  "pending_finding_batches": [],
   "numeric_spans": "batch-15/numeric_spans.tsv",
   "previous_five_batch_review": "batches-6-10.md",
   "review_order": "review-11-15/README.md",
   "previous_review_order": "review-6-10/README.md",
-  "summary": "batch-15/summary.md"
+  "summary": "batch-15/summary.md",
+  "source_review_11_15": {
+    "repaired": 871,
+    "source_only": 8,
+    "sentences": 572,
+    "token_records": 571,
+    "preserved": 171,
+    "pending_source": 359,
+    "pending_spelling": 147,
+    "checked_pairs": 996,
+    "decisions": "review-11-15/OCR-decisions.tsv",
+    "remaining": "review-11-15/OCR-remaining.tsv",
+    "sqlite_after_sha256": "1d94f2039c3eae732c5b18a16cae39bde12b3d0bb68db7b7f5b73a4089e8a3db",
+    "resolved_since_source_review": [
+      {
+        "review_group": "S28",
+        "export_row": 10529,
+        "sample_id": "sent_010901",
+        "word_number": 17,
+        "record": "review-11-15/J11-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 12044,
+        "sample_id": "sent_012430",
+        "word_number": 8,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 12365,
+        "sample_id": "sent_012751",
+        "word_number": 39,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 12440,
+        "sample_id": "sent_012827",
+        "word_number": 15,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 12722,
+        "sample_id": "sent_013111",
+        "word_number": 14,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 12748,
+        "sample_id": "sent_013138",
+        "word_number": 21,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 12879,
+        "sample_id": "sent_013273",
+        "word_number": 1,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 13351,
+        "sample_id": "sent_013747",
+        "word_number": 31,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 13820,
+        "sample_id": "sent_014219",
+        "word_number": 7,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 13820,
+        "sample_id": "sent_014219",
+        "word_number": 10,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S01",
+        "export_row": 13911,
+        "sample_id": "sent_014312",
+        "word_number": 4,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S04",
+        "export_row": 12365,
+        "sample_id": "sent_012751",
+        "word_number": 21,
+        "record": "review-11-15/S01-applied.json"
+      },
+      {
+        "review_group": "S03",
+        "export_row": 10321,
+        "sample_id": "sent_010689",
+        "word_number": 1,
+        "record": "review-11-15/S03-applied.json"
+      },
+      {
+        "review_group": "S03",
+        "export_row": 10361,
+        "sample_id": "sent_010729",
+        "word_number": 5,
+        "record": "review-11-15/S03-applied.json"
+      },
+      {
+        "review_group": "S03",
+        "export_row": 12715,
+        "sample_id": "sent_013104",
+        "word_number": 7,
+        "record": "review-11-15/S03-applied.json"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 10012,
+        "sample_id": "sent_010376",
+        "word_number": 16,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S27",
+        "export_row": 10056,
+        "sample_id": "sent_010420",
+        "word_number": 13,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S04",
+        "export_row": 10191,
+        "sample_id": "sent_010557",
+        "word_number": 10,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S25",
+        "export_row": 10334,
+        "sample_id": "sent_010702",
+        "word_number": 36,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S06",
+        "export_row": 10542,
+        "sample_id": "sent_010914",
+        "word_number": 31,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S25",
+        "export_row": 10755,
+        "sample_id": "sent_011128",
+        "word_number": 2,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S33",
+        "export_row": 10757,
+        "sample_id": "sent_011130",
+        "word_number": 19,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 10778,
+        "sample_id": "sent_011151",
+        "word_number": 44,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 10861,
+        "sample_id": "sent_011236",
+        "word_number": 36,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S20",
+        "export_row": 10953,
+        "sample_id": "sent_011329",
+        "word_number": 39,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 11094,
+        "sample_id": "sent_011470",
+        "word_number": 8,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 11154,
+        "sample_id": "sent_011533",
+        "word_number": 21,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 11167,
+        "sample_id": "sent_011546",
+        "word_number": 12,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S08",
+        "export_row": 11225,
+        "sample_id": "sent_011605",
+        "word_number": 37,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 11337,
+        "sample_id": "sent_011718",
+        "word_number": 10,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 11337,
+        "sample_id": "sent_011718",
+        "word_number": 33,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S04",
+        "export_row": 11398,
+        "sample_id": "sent_011779",
+        "word_number": 2,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 11457,
+        "sample_id": "sent_011838",
+        "word_number": 31,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 11642,
+        "sample_id": "sent_012026",
+        "word_number": 18,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 11678,
+        "sample_id": "sent_012062",
+        "word_number": 14,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 11741,
+        "sample_id": "sent_012126",
+        "word_number": 18,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S20",
+        "export_row": 11761,
+        "sample_id": "sent_012146",
+        "word_number": 21,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 11951,
+        "sample_id": "sent_012337",
+        "word_number": 17,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 12014,
+        "sample_id": "sent_012400",
+        "word_number": 9,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S27",
+        "export_row": 12014,
+        "sample_id": "sent_012400",
+        "word_number": 14,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S37",
+        "export_row": 12045,
+        "sample_id": "sent_012431",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S07",
+        "export_row": 12131,
+        "sample_id": "sent_012517",
+        "word_number": 5,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 12133,
+        "sample_id": "sent_012519",
+        "word_number": 3,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 12147,
+        "sample_id": "sent_012533",
+        "word_number": 4,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 12161,
+        "sample_id": "sent_012547",
+        "word_number": 2,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S28",
+        "export_row": 12167,
+        "sample_id": "sent_012553",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 12170,
+        "sample_id": "sent_012556",
+        "word_number": 9,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S20",
+        "export_row": 12255,
+        "sample_id": "sent_012641",
+        "word_number": 9,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 12268,
+        "sample_id": "sent_012654",
+        "word_number": 7,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 12281,
+        "sample_id": "sent_012667",
+        "word_number": 4,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 12416,
+        "sample_id": "sent_012803",
+        "word_number": 8,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 12416,
+        "sample_id": "sent_012803",
+        "word_number": 9,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S04",
+        "export_row": 12462,
+        "sample_id": "sent_012849",
+        "word_number": 31,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S04",
+        "export_row": 12467,
+        "sample_id": "sent_012854",
+        "word_number": 5,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S16",
+        "export_row": 12479,
+        "sample_id": "sent_012866",
+        "word_number": 39,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 12535,
+        "sample_id": "sent_012922",
+        "word_number": 46,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 12552,
+        "sample_id": "sent_012940",
+        "word_number": 13,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 12563,
+        "sample_id": "sent_012951",
+        "word_number": 16,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 12612,
+        "sample_id": "sent_013000",
+        "word_number": 14,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S28",
+        "export_row": 12613,
+        "sample_id": "sent_013001",
+        "word_number": 23,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S32",
+        "export_row": 12628,
+        "sample_id": "sent_013016",
+        "word_number": 17,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 12710,
+        "sample_id": "sent_013099",
+        "word_number": 5,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S31",
+        "export_row": 12718,
+        "sample_id": "sent_013107",
+        "word_number": 25,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 12809,
+        "sample_id": "sent_013201",
+        "word_number": 20,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 12862,
+        "sample_id": "sent_013254",
+        "word_number": 43,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S16",
+        "export_row": 12870,
+        "sample_id": "sent_013264",
+        "word_number": 16,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 12888,
+        "sample_id": "sent_013282",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 12895,
+        "sample_id": "sent_013289",
+        "word_number": 25,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S06",
+        "export_row": 12921,
+        "sample_id": "sent_013315",
+        "word_number": 13,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S25",
+        "export_row": 12934,
+        "sample_id": "sent_013328",
+        "word_number": 16,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S21",
+        "export_row": 12948,
+        "sample_id": "sent_013342",
+        "word_number": 13,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 12964,
+        "sample_id": "sent_013358",
+        "word_number": 20,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 12978,
+        "sample_id": "sent_013372",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S25",
+        "export_row": 12995,
+        "sample_id": "sent_013389",
+        "word_number": 29,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S25",
+        "export_row": 13038,
+        "sample_id": "sent_013433",
+        "word_number": 14,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 13053,
+        "sample_id": "sent_013448",
+        "word_number": 34,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S37",
+        "export_row": 13097,
+        "sample_id": "sent_013492",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S26",
+        "export_row": 13114,
+        "sample_id": "sent_013509",
+        "word_number": 18,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 13121,
+        "sample_id": "sent_013516",
+        "word_number": 7,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S26",
+        "export_row": 13204,
+        "sample_id": "sent_013600",
+        "word_number": 21,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 13213,
+        "sample_id": "sent_013609",
+        "word_number": 14,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 13255,
+        "sample_id": "sent_013651",
+        "word_number": 5,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 13255,
+        "sample_id": "sent_013651",
+        "word_number": 17,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 13278,
+        "sample_id": "sent_013674",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 13303,
+        "sample_id": "sent_013699",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 13382,
+        "sample_id": "sent_013778",
+        "word_number": 13,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S37",
+        "export_row": 13401,
+        "sample_id": "sent_013797",
+        "word_number": 7,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S08",
+        "export_row": 13433,
+        "sample_id": "sent_013829",
+        "word_number": 26,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 13604,
+        "sample_id": "sent_014002",
+        "word_number": 26,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S28",
+        "export_row": 13623,
+        "sample_id": "sent_014021",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S11",
+        "export_row": 13664,
+        "sample_id": "sent_014063",
+        "word_number": 9,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 13664,
+        "sample_id": "sent_014063",
+        "word_number": 13,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S30",
+        "export_row": 13752,
+        "sample_id": "sent_014151",
+        "word_number": 7,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 13905,
+        "sample_id": "sent_014306",
+        "word_number": 15,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S04",
+        "export_row": 14010,
+        "sample_id": "sent_014411",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S27",
+        "export_row": 14100,
+        "sample_id": "sent_014502",
+        "word_number": 9,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S27",
+        "export_row": 14100,
+        "sample_id": "sent_014502",
+        "word_number": 26,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S27",
+        "export_row": 14100,
+        "sample_id": "sent_014502",
+        "word_number": 29,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S08",
+        "export_row": 14224,
+        "sample_id": "sent_014626",
+        "word_number": 3,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 14253,
+        "sample_id": "sent_014655",
+        "word_number": 12,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S26",
+        "export_row": 14297,
+        "sample_id": "sent_014699",
+        "word_number": 27,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14304,
+        "sample_id": "sent_014707",
+        "word_number": 8,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14304,
+        "sample_id": "sent_014707",
+        "word_number": 24,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14345,
+        "sample_id": "sent_014748",
+        "word_number": 15,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 14407,
+        "sample_id": "sent_014810",
+        "word_number": 25,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14428,
+        "sample_id": "sent_014831",
+        "word_number": 20,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 14441,
+        "sample_id": "sent_014844",
+        "word_number": 28,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 14443,
+        "sample_id": "sent_014846",
+        "word_number": 28,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 14448,
+        "sample_id": "sent_014851",
+        "word_number": 25,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 14482,
+        "sample_id": "sent_014885",
+        "word_number": 14,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 14554,
+        "sample_id": "sent_014957",
+        "word_number": 3,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 14587,
+        "sample_id": "sent_014990",
+        "word_number": 6,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14587,
+        "sample_id": "sent_014990",
+        "word_number": 15,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14592,
+        "sample_id": "sent_014995",
+        "word_number": 30,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S25",
+        "export_row": 14638,
+        "sample_id": "sent_015041",
+        "word_number": 9,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 14644,
+        "sample_id": "sent_015047",
+        "word_number": 5,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14655,
+        "sample_id": "sent_015058",
+        "word_number": 24,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S37",
+        "export_row": 14739,
+        "sample_id": "sent_015142",
+        "word_number": 6,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 14739,
+        "sample_id": "sent_015142",
+        "word_number": 7,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 14739,
+        "sample_id": "sent_015142",
+        "word_number": 26,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S09",
+        "export_row": 14800,
+        "sample_id": "sent_015204",
+        "word_number": 23,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 14814,
+        "sample_id": "sent_015218",
+        "word_number": 21,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 14847,
+        "sample_id": "sent_015251",
+        "word_number": 18,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S26",
+        "export_row": 14871,
+        "sample_id": "sent_015275",
+        "word_number": 4,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S26",
+        "export_row": 14915,
+        "sample_id": "sent_015319",
+        "word_number": 9,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S06",
+        "export_row": 14915,
+        "sample_id": "sent_015319",
+        "word_number": 22,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S35",
+        "export_row": 14942,
+        "sample_id": "sent_015346",
+        "word_number": 20,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 14945,
+        "sample_id": "sent_015349",
+        "word_number": 15,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 14951,
+        "sample_id": "sent_015355",
+        "word_number": 1,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S20",
+        "export_row": 14954,
+        "sample_id": "sent_015358",
+        "word_number": 27,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 14981,
+        "sample_id": "sent_015385",
+        "word_number": 22,
+        "record": "review-11-15/S-auto-applied.json"
+      },
+      {
+        "review_group": "S04",
+        "export_row": 12909,
+        "sample_id": "sent_013303",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S04",
+        "export_row": 14633,
+        "sample_id": "sent_015036",
+        "word_number": 33,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 12440,
+        "sample_id": "sent_012827",
+        "word_number": 17,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 14100,
+        "sample_id": "sent_014502",
+        "word_number": 42,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 14430,
+        "sample_id": "sent_014833",
+        "word_number": 31,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 14566,
+        "sample_id": "sent_014969",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S05",
+        "export_row": 14877,
+        "sample_id": "sent_015281",
+        "word_number": 9,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S06",
+        "export_row": 11741,
+        "sample_id": "sent_012126",
+        "word_number": 25,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S06",
+        "export_row": 14698,
+        "sample_id": "sent_015101",
+        "word_number": 38,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S07",
+        "export_row": 12659,
+        "sample_id": "sent_013047",
+        "word_number": 13,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S07",
+        "export_row": 14893,
+        "sample_id": "sent_015297",
+        "word_number": 22,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S08",
+        "export_row": 11274,
+        "sample_id": "sent_011655",
+        "word_number": 38,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S08",
+        "export_row": 14100,
+        "sample_id": "sent_014502",
+        "word_number": 15,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S08",
+        "export_row": 14575,
+        "sample_id": "sent_014978",
+        "word_number": 29,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S08",
+        "export_row": 14808,
+        "sample_id": "sent_015212",
+        "word_number": 24,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S08",
+        "export_row": 14893,
+        "sample_id": "sent_015297",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 10359,
+        "sample_id": "sent_010727",
+        "word_number": 24,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 11735,
+        "sample_id": "sent_012120",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 11864,
+        "sample_id": "sent_012249",
+        "word_number": 31,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 11895,
+        "sample_id": "sent_012280",
+        "word_number": 3,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 12230,
+        "sample_id": "sent_012616",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 13072,
+        "sample_id": "sent_013467",
+        "word_number": 35,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 13278,
+        "sample_id": "sent_013674",
+        "word_number": 8,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 13297,
+        "sample_id": "sent_013693",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S10",
+        "export_row": 13562,
+        "sample_id": "sent_013959",
+        "word_number": 8,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S11",
+        "export_row": 14070,
+        "sample_id": "sent_014472",
+        "word_number": 9,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S11",
+        "export_row": 14119,
+        "sample_id": "sent_014521",
+        "word_number": 23,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S12",
+        "export_row": 10550,
+        "sample_id": "sent_010922",
+        "word_number": 29,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S12",
+        "export_row": 11195,
+        "sample_id": "sent_011575",
+        "word_number": 12,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S12",
+        "export_row": 11195,
+        "sample_id": "sent_011575",
+        "word_number": 27,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S12",
+        "export_row": 12633,
+        "sample_id": "sent_013021",
+        "word_number": 7,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S12",
+        "export_row": 14089,
+        "sample_id": "sent_014491",
+        "word_number": 30,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S12",
+        "export_row": 14478,
+        "sample_id": "sent_014881",
+        "word_number": 7,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S13",
+        "export_row": 11194,
+        "sample_id": "sent_011574",
+        "word_number": 9,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S13",
+        "export_row": 12491,
+        "sample_id": "sent_012878",
+        "word_number": 28,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S13",
+        "export_row": 13926,
+        "sample_id": "sent_014327",
+        "word_number": 7,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S13",
+        "export_row": 14249,
+        "sample_id": "sent_014651",
+        "word_number": 40,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S14",
+        "export_row": 10248,
+        "sample_id": "sent_010614",
+        "word_number": 12,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S14",
+        "export_row": 10846,
+        "sample_id": "sent_011220",
+        "word_number": 11,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S15",
+        "export_row": 12633,
+        "sample_id": "sent_013021",
+        "word_number": 9,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S15",
+        "export_row": 12793,
+        "sample_id": "sent_013184",
+        "word_number": 5,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S15",
+        "export_row": 14176,
+        "sample_id": "sent_014578",
+        "word_number": 26,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S15",
+        "export_row": 14472,
+        "sample_id": "sent_014875",
+        "word_number": 4,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S16",
+        "export_row": 14021,
+        "sample_id": "sent_014422",
+        "word_number": 3,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S16",
+        "export_row": 14035,
+        "sample_id": "sent_014436",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 10587,
+        "sample_id": "sent_010960",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 11154,
+        "sample_id": "sent_011533",
+        "word_number": 16,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 11154,
+        "sample_id": "sent_011533",
+        "word_number": 35,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 11548,
+        "sample_id": "sent_011930",
+        "word_number": 17,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 11770,
+        "sample_id": "sent_012155",
+        "word_number": 2,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 11951,
+        "sample_id": "sent_012337",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 11951,
+        "sample_id": "sent_012337",
+        "word_number": 26,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14779,
+        "sample_id": "sent_015183",
+        "word_number": 6,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S19",
+        "export_row": 14816,
+        "sample_id": "sent_015220",
+        "word_number": 34,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S20",
+        "export_row": 11615,
+        "sample_id": "sent_011998",
+        "word_number": 14,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S20",
+        "export_row": 13589,
+        "sample_id": "sent_013986",
+        "word_number": 7,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S20",
+        "export_row": 13605,
+        "sample_id": "sent_014003",
+        "word_number": 47,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S20",
+        "export_row": 13629,
+        "sample_id": "sent_014027",
+        "word_number": 25,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S21",
+        "export_row": 14073,
+        "sample_id": "sent_014475",
+        "word_number": 41,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 14327,
+        "sample_id": "sent_014730",
+        "word_number": 13,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 14746,
+        "sample_id": "sent_015149",
+        "word_number": 35,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S22",
+        "export_row": 14978,
+        "sample_id": "sent_015382",
+        "word_number": 21,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13172,
+        "sample_id": "sent_013568",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13225,
+        "sample_id": "sent_013621",
+        "word_number": 19,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13600,
+        "sample_id": "sent_013998",
+        "word_number": 7,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13600,
+        "sample_id": "sent_013998",
+        "word_number": 16,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13637,
+        "sample_id": "sent_014035",
+        "word_number": 18,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13741,
+        "sample_id": "sent_014140",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13741,
+        "sample_id": "sent_014140",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13891,
+        "sample_id": "sent_014291",
+        "word_number": 5,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13891,
+        "sample_id": "sent_014291",
+        "word_number": 21,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 13965,
+        "sample_id": "sent_014366",
+        "word_number": 21,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 14001,
+        "sample_id": "sent_014402",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S24",
+        "export_row": 14944,
+        "sample_id": "sent_015348",
+        "word_number": 35,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S25",
+        "export_row": 11040,
+        "sample_id": "sent_011416",
+        "word_number": 24,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S25",
+        "export_row": 14835,
+        "sample_id": "sent_015239",
+        "word_number": 35,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S27",
+        "export_row": 10933,
+        "sample_id": "sent_011309",
+        "word_number": 15,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S27",
+        "export_row": 11568,
+        "sample_id": "sent_011950",
+        "word_number": 35,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S28",
+        "export_row": 13416,
+        "sample_id": "sent_013812",
+        "word_number": 11,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 10508,
+        "sample_id": "sent_010879",
+        "word_number": 27,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 10587,
+        "sample_id": "sent_010960",
+        "word_number": 39,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 10741,
+        "sample_id": "sent_011114",
+        "word_number": 34,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 14245,
+        "sample_id": "sent_014647",
+        "word_number": 9,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S29",
+        "export_row": 14331,
+        "sample_id": "sent_014734",
+        "word_number": 24,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S30",
+        "export_row": 11455,
+        "sample_id": "sent_011836",
+        "word_number": 36,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S30",
+        "export_row": 13386,
+        "sample_id": "sent_013782",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S31",
+        "export_row": 11337,
+        "sample_id": "sent_011718",
+        "word_number": 20,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S31",
+        "export_row": 12035,
+        "sample_id": "sent_012421",
+        "word_number": 3,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S31",
+        "export_row": 13584,
+        "sample_id": "sent_013981",
+        "word_number": 25,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S33",
+        "export_row": 11529,
+        "sample_id": "sent_011910",
+        "word_number": 6,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S33",
+        "export_row": 11568,
+        "sample_id": "sent_011950",
+        "word_number": 32,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S33",
+        "export_row": 11581,
+        "sample_id": "sent_011964",
+        "word_number": 34,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S33",
+        "export_row": 12698,
+        "sample_id": "sent_013086",
+        "word_number": 18,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S33",
+        "export_row": 13874,
+        "sample_id": "sent_014273",
+        "word_number": 8,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S33",
+        "export_row": 14763,
+        "sample_id": "sent_015166",
+        "word_number": 50,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 12889,
+        "sample_id": "sent_013283",
+        "word_number": 16,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 12895,
+        "sample_id": "sent_013289",
+        "word_number": 29,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 13587,
+        "sample_id": "sent_013984",
+        "word_number": 35,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 13921,
+        "sample_id": "sent_014322",
+        "word_number": 11,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S34",
+        "export_row": 14757,
+        "sample_id": "sent_015160",
+        "word_number": 34,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S35",
+        "export_row": 13508,
+        "sample_id": "sent_013904",
+        "word_number": 12,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 12499,
+        "sample_id": "sent_012886",
+        "word_number": 32,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 12752,
+        "sample_id": "sent_013142",
+        "word_number": 5,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 13031,
+        "sample_id": "sent_013426",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 13600,
+        "sample_id": "sent_013998",
+        "word_number": 19,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 13660,
+        "sample_id": "sent_014058",
+        "word_number": 29,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 14633,
+        "sample_id": "sent_015036",
+        "word_number": 34,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S36",
+        "export_row": 14808,
+        "sample_id": "sent_015212",
+        "word_number": 39,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S37",
+        "export_row": 12187,
+        "sample_id": "sent_012573",
+        "word_number": 14,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S37",
+        "export_row": 13451,
+        "sample_id": "sent_013847",
+        "word_number": 25,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S37",
+        "export_row": 14377,
+        "sample_id": "sent_014780",
+        "word_number": 13,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S37",
+        "export_row": 14377,
+        "sample_id": "sent_014780",
+        "word_number": 21,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 11072,
+        "sample_id": "sent_011448",
+        "word_number": 25,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 12563,
+        "sample_id": "sent_012951",
+        "word_number": 36,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 12633,
+        "sample_id": "sent_013021",
+        "word_number": 11,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 13265,
+        "sample_id": "sent_013661",
+        "word_number": 18,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S38",
+        "export_row": 13514,
+        "sample_id": "sent_013910",
+        "word_number": 26,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 11337,
+        "sample_id": "sent_011718",
+        "word_number": 38,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 11983,
+        "sample_id": "sent_012369",
+        "word_number": 20,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 12205,
+        "sample_id": "sent_012591",
+        "word_number": 28,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 13129,
+        "sample_id": "sent_013525",
+        "word_number": 30,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 13379,
+        "sample_id": "sent_013775",
+        "word_number": 6,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S39",
+        "export_row": 13515,
+        "sample_id": "sent_013911",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 10770,
+        "sample_id": "sent_011143",
+        "word_number": 41,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 10801,
+        "sample_id": "sent_011175",
+        "word_number": 15,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 12659,
+        "sample_id": "sent_013047",
+        "word_number": 37,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 13521,
+        "sample_id": "sent_013917",
+        "word_number": 17,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 14020,
+        "sample_id": "sent_014421",
+        "word_number": 26,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 14377,
+        "sample_id": "sent_014780",
+        "word_number": 14,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 14382,
+        "sample_id": "sent_014785",
+        "word_number": 28,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 14490,
+        "sample_id": "sent_014893",
+        "word_number": 8,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S40",
+        "export_row": 14854,
+        "sample_id": "sent_015258",
+        "word_number": 6,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 11337,
+        "sample_id": "sent_011718",
+        "word_number": 27,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 13666,
+        "sample_id": "sent_014065",
+        "word_number": 33,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S41",
+        "export_row": 14437,
+        "sample_id": "sent_014840",
+        "word_number": 22,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 10113,
+        "sample_id": "sent_010478",
+        "word_number": 17,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 10720,
+        "sample_id": "sent_011093",
+        "word_number": 16,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 11085,
+        "sample_id": "sent_011461",
+        "word_number": 15,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 11521,
+        "sample_id": "sent_011902",
+        "word_number": 38,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 11588,
+        "sample_id": "sent_011971",
+        "word_number": 40,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 11634,
+        "sample_id": "sent_012018",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 11852,
+        "sample_id": "sent_012237",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 12980,
+        "sample_id": "sent_013374",
+        "word_number": 39,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14128,
+        "sample_id": "sent_014530",
+        "word_number": 47,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14170,
+        "sample_id": "sent_014572",
+        "word_number": 20,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14258,
+        "sample_id": "sent_014660",
+        "word_number": 33,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14331,
+        "sample_id": "sent_014734",
+        "word_number": 22,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14549,
+        "sample_id": "sent_014952",
+        "word_number": 49,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14619,
+        "sample_id": "sent_015022",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14650,
+        "sample_id": "sent_015053",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14739,
+        "sample_id": "sent_015142",
+        "word_number": 36,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14743,
+        "sample_id": "sent_015146",
+        "word_number": 9,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14743,
+        "sample_id": "sent_015146",
+        "word_number": 24,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14972,
+        "sample_id": "sent_015376",
+        "word_number": 22,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S42",
+        "export_row": 14992,
+        "sample_id": "sent_015396",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 10026,
+        "sample_id": "sent_010390",
+        "word_number": 23,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 11528,
+        "sample_id": "sent_011909",
+        "word_number": 5,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 11528,
+        "sample_id": "sent_011909",
+        "word_number": 36,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 11623,
+        "sample_id": "sent_012007",
+        "word_number": 34,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 11787,
+        "sample_id": "sent_012172",
+        "word_number": 31,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 11879,
+        "sample_id": "sent_012264",
+        "word_number": 36,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 12838,
+        "sample_id": "sent_013230",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 12853,
+        "sample_id": "sent_013245",
+        "word_number": 18,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 13722,
+        "sample_id": "sent_014121",
+        "word_number": 31,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 13826,
+        "sample_id": "sent_014225",
+        "word_number": 49,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 13905,
+        "sample_id": "sent_014306",
+        "word_number": 12,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 13971,
+        "sample_id": "sent_014372",
+        "word_number": 7,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 13979,
+        "sample_id": "sent_014380",
+        "word_number": 40,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 14361,
+        "sample_id": "sent_014764",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 14377,
+        "sample_id": "sent_014780",
+        "word_number": 7,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 14398,
+        "sample_id": "sent_014801",
+        "word_number": 47,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 14474,
+        "sample_id": "sent_014877",
+        "word_number": 39,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 14581,
+        "sample_id": "sent_014984",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 14682,
+        "sample_id": "sent_015085",
+        "word_number": 33,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 10387,
+        "sample_id": "sent_010756",
+        "word_number": 28,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 10532,
+        "sample_id": "sent_010904",
+        "word_number": 3,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 10663,
+        "sample_id": "sent_011036",
+        "word_number": 32,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 11154,
+        "sample_id": "sent_011533",
+        "word_number": 27,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 11574,
+        "sample_id": "sent_011957",
+        "word_number": 17,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 11907,
+        "sample_id": "sent_012292",
+        "word_number": 19,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 11969,
+        "sample_id": "sent_012355",
+        "word_number": 28,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 12579,
+        "sample_id": "sent_012967",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 12652,
+        "sample_id": "sent_013040",
+        "word_number": 12,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 12793,
+        "sample_id": "sent_013184",
+        "word_number": 16,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 13101,
+        "sample_id": "sent_013496",
+        "word_number": 45,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 13525,
+        "sample_id": "sent_013921",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 13827,
+        "sample_id": "sent_014226",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 14373,
+        "sample_id": "sent_014776",
+        "word_number": 32,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 14430,
+        "sample_id": "sent_014833",
+        "word_number": 37,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 14474,
+        "sample_id": "sent_014877",
+        "word_number": 8,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 14695,
+        "sample_id": "sent_015098",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 14794,
+        "sample_id": "sent_015198",
+        "word_number": 45,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S44",
+        "export_row": 14973,
+        "sample_id": "sent_015377",
+        "word_number": 34,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 10334,
+        "sample_id": "sent_010702",
+        "word_number": 25,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 10720,
+        "sample_id": "sent_011093",
+        "word_number": 6,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 10757,
+        "sample_id": "sent_011130",
+        "word_number": 25,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 11529,
+        "sample_id": "sent_011910",
+        "word_number": 5,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 11685,
+        "sample_id": "sent_012069",
+        "word_number": 49,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 11731,
+        "sample_id": "sent_012116",
+        "word_number": 10,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 11867,
+        "sample_id": "sent_012252",
+        "word_number": 43,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 12526,
+        "sample_id": "sent_012913",
+        "word_number": 39,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 13010,
+        "sample_id": "sent_013404",
+        "word_number": 38,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 13464,
+        "sample_id": "sent_013860",
+        "word_number": 6,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 13660,
+        "sample_id": "sent_014058",
+        "word_number": 32,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 13955,
+        "sample_id": "sent_014356",
+        "word_number": 33,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 13994,
+        "sample_id": "sent_014395",
+        "word_number": 53,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 14073,
+        "sample_id": "sent_014475",
+        "word_number": 42,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 14231,
+        "sample_id": "sent_014633",
+        "word_number": 15,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 14382,
+        "sample_id": "sent_014785",
+        "word_number": 34,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 14480,
+        "sample_id": "sent_014883",
+        "word_number": 39,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 14609,
+        "sample_id": "sent_015012",
+        "word_number": 39,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 14679,
+        "sample_id": "sent_015082",
+        "word_number": 38,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S45",
+        "export_row": 14757,
+        "sample_id": "sent_015160",
+        "word_number": 32,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 10584,
+        "sample_id": "sent_010957",
+        "word_number": 23,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 11235,
+        "sample_id": "sent_011615",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 11840,
+        "sample_id": "sent_012225",
+        "word_number": 31,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 11880,
+        "sample_id": "sent_012265",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 11906,
+        "sample_id": "sent_012291",
+        "word_number": 44,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 12994,
+        "sample_id": "sent_013388",
+        "word_number": 42,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 13623,
+        "sample_id": "sent_014021",
+        "word_number": 24,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 13878,
+        "sample_id": "sent_014277",
+        "word_number": 53,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 14018,
+        "sample_id": "sent_014419",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 14024,
+        "sample_id": "sent_014425",
+        "word_number": 42,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 14201,
+        "sample_id": "sent_014603",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 14443,
+        "sample_id": "sent_014846",
+        "word_number": 14,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S46",
+        "export_row": 14776,
+        "sample_id": "sent_015179",
+        "word_number": 1,
+        "decision": "retain",
+        "record": "review-11-15/S-retention.tsv"
+      },
+      {
+        "review_group": "S43",
+        "export_row": 13059,
+        "sample_id": "sent_013454",
+        "word_number": 26,
+        "decision": "target only",
+        "record": "review-11-15/S-final-applied.json"
+      },
+      {
+        "review_group": "S15",
+        "export_row": 13857,
+        "sample_id": "sent_014256",
+        "word_number": 25,
+        "decision": "target only",
+        "record": "review-11-15/S-final-applied.json"
+      }
+    ],
+    "after_S_auto": {
+      "remaining": "review-11-15/S-auto-remaining.tsv",
+      "changes": "review-11-15/S-auto-changes.tsv",
+      "pending_source": 228,
+      "pending_spelling": 0,
+      "open_groups": 37,
+      "sqlite_after_sha256": "1feb3ae33f6135a29b64c92e0d2a3b1aa137962695299a5b7054a774e5633387"
+    },
+    "retention_review": {
+      "input": "review-11-15/S-auto-remaining.tsv",
+      "decisions": "review-11-15/S-retention.tsv",
+      "remaining": "review-11-15/S-conversion-review.tsv",
+      "checked_occurrences": 228,
+      "checked_pairs": 194,
+      "retained": 226,
+      "pending": 2,
+      "affected_pairs": 0,
+      "sqlite_sha256": "1feb3ae33f6135a29b64c92e0d2a3b1aa137962695299a5b7054a774e5633387",
+      "export_sha256": "8337789d1da69784ef8064cc534dbcb6fa2ceedf12628ce9d16f27cd94c3a03b",
+      "policy": "Leave OCR artifacts that preserve an unambiguous source-to-target mapping. Only consider source repairs where damage creates a misleading conversion or alignment signal. Flag uncertain readings. No rollback of earlier repairs."
+    },
+    "final_review": {
+      "record": "review-11-15/S-final-applied.json",
+      "pending_source": 0,
+      "pending_spelling": 0,
+      "resolved_since_initial_source_review": 359,
+      "sqlite_after_sha256": "f154e1928ace76f8ad69cec9de6be1766071c0162ea6eae7018bd8a51de52c11"
+    }
+  }
 }

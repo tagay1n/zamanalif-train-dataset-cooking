@@ -2,13 +2,20 @@
 
 [Review order](README.md) · [Original contexts and evidence](queue.tsv)
 
-All entries are pending. The row and word links open the original batch findings. Word numbers are one-based. A multiword span uses its first word. An em dash in the proposal column means the reading remains open.
+J01–J14 are complete. The [release record](OCR-S-final-release.json) covers all approved changes. The tables preserve the initial proposals. The row and word links open the original batch findings. Word numbers are one-based. A multiword span uses its first word. An em dash in the proposal column means the reading remains open.
 
 <a id="j01"></a>
 
 ## J01 · Tatar surnames, recurring families and patronymics
 
-**13 occurrences**
+**13 occurrences. Six changed, seven retained.** [Applied changes](J01-applied.json) include five additional occurrences.
+
+- Use `Änwärov` at 11,252, 1,782 and 16,632, and `Änwäroviç` at 4,323. The Tatar name keeps internal w and the ending keeps v (§§30–31, 66).
+- Use `Xaliq` at 11,420, 553 and 3,056, following `Xaliqnı` in §58. Keep `Xalikov` for the prime minister.
+- Use `Niğmatzyanov` at 11,676 and `Ğallyamovqa` at 12,136. The [local report](https://kaibicy.ru/news/novosti/kulanga) gives Нигъмәтҗанов and the [university bibliography](https://kpfu.ru/pdf/portal/oop/264373.pdf#page=37) pairs Галлямов and Галләмов. These parallels support ğ under §16.
+- Use `Miñlegulov` at 13,335. Preserve the л in the [publication](https://darul-kutub.com/uploads/books/6c8149654d95d6c809f4400229e642a0d0b30445.pdf#page=2) and use the same g as the [scholar](https://tatarica.org/tat/razdely/nauka/personalii/minnegulov-hatip-yusupovich) at 10,913 and 13,978.
+- Use `Ğumirov` at 13,891 by explicit reviewer decision. The identity remains uncertain. This sentence also has a separately recorded source repair in җир җиләге.
+- Retain `Vakilyevna`, `Sibagatov`, `Karamov` and `Axmetzyänov`. No source spelling changes were approved in J01.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -30,7 +37,13 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J02 · Given names and names from other languages
 
-**14 occurrences**
+**14 occurrences. Nine changed, five retained.** [Applied changes](J02-applied.json) cover only the approved Latin spans. The original table below is preserved.
+
+- The narrator at 10,038 takes `Xumädäs-Sağidi`, an inference from the [Arabic name](https://sunnah.com/bukhari:828). At 10,325, `Jumağaliev` reflects the ғ in the [Kazakh surname](https://opennews.kz/ru/society/18075-el-ne-krse-gazet-te-sony-krdi.html). The initial Б. remains unverified. The [poet’s pseudonym](https://www.gramota.net/article/phil20172610/fulltext) supports `Frağinıñ` at 10,482.
+- Use `Mirgaluye` at 11,076 for the گ in the [Persian name](https://iranwire.com/fa/special-features/8755/). At 13,825 the [Azerbaijani surname](https://www.anl.az/down/mekg_2013.pdf#page=167) supports `Bağirov` while the source supplies и (§§15–16).
+- At 11,474 use `Kamil` for both [Komil Yashin](https://ziyouz.uz/ozbek-ziyolilari/komil-yashin-1909-1997/?lng=lat) and [Komil Yormatov](https://uzsmart.uz/encyclopedia/encyclopedia/66287.html). At 14,865 use `Kazem` for the [Iranian ambassador](https://parstoday.ir/en/news/iran-i245652-iran_russia_agree_to_exchange_scientific_delegations) (§§19–20).
+- At 13,080 the [official listing](https://e-disclosure.azipi.ru/organization/personal-pages/976192/) supports a Russian-form name. The choice of `Djavidin` is contextual (§§30–31).
+- Retain `Allahiarnıñ`, `İslyamov`, `Galyavovnıñ`, `Mömämmätyarova` and `Qudanıñ`. The [published list](https://historicalethnology.org/wp-content/uploads/2023/10/%D0%98%D0%AD_2_2023.pdf#page=87) prints Мөмәммәтъярова. No source reconstruction was made.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -53,7 +66,13 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J03 · Names and terms with competing k, q, g and ğ
 
-**12 occurrences**
+**12 occurrences. Five changed, seven retained.** [Applied changes](J03-applied.json) affect only the Latin readings. The original table below is preserved.
+
+- Use `Begovat` at 10,797 for the [historically attested Беговат](https://www.zdrav.kg/images/PDFs/2012-1-5/3-2012.pdf#page=128). The Russian-mediated reading remains an inference.
+- Use `Morqwaşi` at 10,981. The [district register](https://fpd.tatarstan.ru/file/fpd/File/Верхнеуслонский%20район.%20Югары%20Ослан%20районы.pdf#page=1) and the repeated address at 7,739 identify Яр буе Морквашы. Keep the final и as printed.
+- Use `Kuçubayev` at 11,013 following the derivation from Кечекбай and the comparison with Кучуков. Use `Samarqand` at 11,564 following the [city spelling](https://samshahar.uz/menu/31/) and Сәмәрканд in row 605 (§§19–20).
+- **Place-name exception to the written-vowel policy.** Row 14,993, `sent_015397`, keeps Cyrillic `Аккуль` and uses `Aqkül` for the village in Leninogorsk district. The [official district register](https://fpd.tatarstan.ru/file/fpd/File/Лениногорский%20район.%20Лениногорск%20районы.pdf#page=1) pairs Аккуль and Аккүл. Row 8,211 identifies the same address at 16Б. This approval covers only that occurrence (§§5–6, 19–20).
+- Retain `bolğarlarnıñ` for the ethnonym as in 2,734 and 2,779. Keep `Çeqalda`, `Quber`, `Kanilʼskiy`, `Kurakova` and `dolğan` where the evidence does not establish a different reading. Keep `Qanatlı` for the rooftop sign at 13,064. The description gives no indication of a rope or cable.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -74,7 +93,13 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J04 · Names with uncertain vowels or glides
 
-**10 occurrences**
+**10 occurrences. Seven changed, three retained.** [The change record](J04-applied.json) also includes three matching occurrences outside this group. Only Latin readings changed.
+
+- Use `Ovut` at 10,146. [SMIIC](https://smiic.org/en/structure) names İhsan Övüt. The reviewed spelling takes v from Turkish and both written vowels from the source.
+- Use `Yenoruskino` at 10,332 and 18,539, following the Russian-form stem in the repeated water supply notice. Use `Wayeşur-Urustamaq` at 10,518, comparing Вәешир in the same sentence and вәешур in 20,087. Both glide choices are contextual judgments (§33).
+- Use `İlderäk` at 13,746 (words 7, 15, 28) and 27,363. The [legal portal](https://pravo.tatarstan.ru/tat/index.htm?date=2025-09-08) has Иске Илдерәк and the [district register](https://fpd.tatarstan.ru/file/fpd/File/Аксубаевский%20район.%20Аксубай%20районы.pdf#page=1) has Иске Илтерәк. Both support front ä and final k without a glide. The д in Ильдеряк remains d.
+- Use `Yadrin` at 14,445 and 2,136 for the [town on the Sura](https://yadrin.cap.ru/o-rajone/info), following the Russian reading.
+- Retain `Yılzan` in 10,080 and both `Yäskül` occurrences in 11,837. The [historical record](https://www.tataroved.ru/publicat/hist_Kazan.pdf#page=120) confirms Елзан without settling its Tatar vowel. [Both Latin variants](https://mapcarta.com/25627590) occur for Яскүл.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -93,7 +118,12 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J05 · Soft signs, vowels and consonants in other names
 
-**7 occurrences**
+**Seven occurrences. Two changed, five retained.** [The change record](J05-applied.json) covers the approved Latin readings. All Cyrillic text is unchanged.
+
+- Mark the soft sign in `Габриэльның → Gabrielʼnıñ` for [Gabriel García Márquez](https://hrc.contentdm.oclc.org/digital/collection/p15878coll80) at 10,293. The card extends the distinction to foreign names after a front vowel, where §35 alone does not settle it. Keep `Engel` at 10,471 and 11,257 as a Tatar given name.
+- Use `Николаеску → Nikolaesku` at 10,678. The [1941 passage](https://history.org.ua/LiberUA/SoobSovInfB1_1944/SoobSovInfB1_1944.pdf#page=141) identifies the Romanian colonel by surname. The [Romanian form](https://en.wiktionary.org/wiki/Nicolaescu) supports reading ae without an extra glide (§33).
+- Keep `Xansiverov` and `Madiarovqa`. The [Academy publication](https://ft.antat.ru/uploads/8610466fd2b62677d8-%D0%A4%D0%A2-2024-3_%281%29-131-145.pdf#page=12) confirms Хансиверов but leaves internal в unresolved. The printed ия in Мадияров follows the compact ia in Daniar.
+- Keep `Уен → Uyın` provisionally at 13,216, matching the district in rows 2,897 and 5,716. The [local newspaper](https://tan-barda.ru/tt/predstaviteli-tatarstana-v-barde/) confirms Уен as a place name but does not establish a different vowel. The game in row 13,232 is a separate sense.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -109,7 +139,11 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J06 · Possible ё in personal names
 
-**11 occurrences**
+**Eleven occurrences. Two Latin readings and one pair changed, eight retained.** The [change record](J06-applied.json) includes the approved source repair. The table preserves the original questions.
+
+- At 10,069 the [Kazan Scientific Center](https://knc.ru/about-knc/about/) and [institute profile](https://www.kfti.knc.ru/staff/personal/user/117/) identify Алексей Калачёв. Use `Калачев → Kalaçov` under the card’s omitted ё decision (§36 by analogy). At 11,787 the [historical account](https://files.znu.edu.ua/files/Bibliobooks/Inshi8/0007880.pdf#page=81) gives фон Дёрнберг for the German diplomat. Use `Дернберг → Dyornberg` (§33). Preserve the printed е in both sources.
+- At 11,001 the [Presidential Library](https://www.prlib.ru/node/358862) and [biographical entry](https://www.brdn.ru/person/186.html) identify the Tatar Uhlan regiment commander as В. В. Ешин. Correct `Ежин → Ешин` and `Yejin → Yeşin`. The ordinary Russian reading gives Yeşin.
+- Retain `Oleşev` and `Bondarev` for Оле́шев and Бо́ндарев. Keep `Jixarev`, `Leşko`, `Seleznev`, `Karasev`, `Koroleva` and `Slepneva` because no reliable ё reading was established for these people. The person in `Seleznyovqa` is a different referent.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -129,7 +163,12 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J07 · Possible ё in places and further surnames
 
-**9 occurrences**
+**Nine listed occurrences. Five changed, four retained.** The [change record](J07-applied.json) also includes seven related place names, giving twelve Latin changes across nine pairs. The Cyrillic remains unchanged.
+
+- [GeoNames](https://www.geonames.org/7077207) and the [district map](https://mapcarta.com/ru/26500092) give Чернышёвка. Use `Çernışovka` at 13,262 (three times), 19,135, 21,397 (twice), 23,067 and 28,409. The [map of Савгачёво](https://mapcarta.com/ru/27572304) gives the dotted form of the [Aksubayevo district village](https://tatarica.org/ru/razdely/municipalnye-obrazovaniya/municipalnye-rajony/aksubaevskij-rajon/savgachevo). Use `Savgaçovo` at 4,062, 6,807 and 13,469. Both names follow the card’s omitted ё decision after ш or ч (§36 by analogy).
+- For the energy minister at 14,982 use `Цивилев → Tsivilev`. The [local profile, section 12](https://da-kemerovo.ru/tsivelev) explicitly discusses the misreading Цивилёв. Retain initial Ts (§37, card decision for names).
+- Retain `Çekaşev` and `Fedorinnıñ` for lack of direct ё evidence. Keep `Kosaçev` for the [senator listed as Косаче́в](https://ru.wikipedia.org/wiki/Косачев,_Константин_Иосифович).
+- At 12,420 retain `Иордан Петр-Бродский → İordan Petr-Brodskiy` provisionally. The [Bulgarian National Library](https://www.nationallibrary.bg/wp/wp-content/uploads/2016/12/opis_port_i_sn_vol_2.pdf#page=167) and [Dimitrov’s report](https://djvu.online/file/aFWYJCItXt0IP) suggest Йордан Лютибродски. Without a parallel passage neither a source replacement nor a reading as Пётр is established.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -147,7 +186,12 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J08 · Russian labels, titles and uses of ц
 
-**11 occurrences**
+**Eleven occurrences. Three Latin readings changed, eight retained.** The [change record](J08-applied.json) preserves the approved decisions. See [Russian wording inside Tatar prose](../../../DATASET_CARD.md#russian-wording-inside-tatar-prose).
+
+- Read the Russian column heading at 10,755 as `Наименование → Naimenovaniye` alongside Russian budget abbreviations. Compare 9,810. At 13,804 the [Russian wording](https://www.consultant.ru/document/cons_doc_LAW_99350/baabe5b69a3c031bfb8d485891bf8077d6809a94/) explains the intact adjective `цельной → tselʼnoy` before Tatar каннан. Compare ценностных at 12,652.
+- At 13,161 `Шахтинецлар → Şaxtineslar` has stem-final s before Tatar -lar (§37), as in комсомолецлар at 13,043. Retain the adapted forms `dvoreskiy` for the common noun and `Tatkulʼtresurssentr` for the compound, alongside `dvoresına` at 5,074 and `Geosentr` at 7,237.
+- Retain compact `Miloserdie` in both versions of the bilingual title, following `Sozvezdie`. Retain `Tatneftʼ-Nasledie` and `Narodovlastie` in Tatar narration. The Russian titles at 4,759 and 5,697 have agreeing adjectives and retain `naslediye`.
+- Retain `naklonenie` and `informatsiä` as adapted terms in single-word explanations. [Tatarica](https://tatarica.org/tat/razdely/narody/tatary/tatarskij-yazyk/sovremennyj-tatarskij-literaturnyj-yazyk/naklonenie) uses наклонениесе with a Tatar possessive ending.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -167,7 +211,14 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J09 · Learned words, occupational terms and historical variants
 
-**12 occurrences**
+**Twelve listed occurrences. Seven changed, five retained.** Including sixteen related occurrences, the [change record](J09-applied.json) has sixteen Latin readings and seven paired repairs across 21 sentences. The table preserves the original proposals.
+
+- In the historical verb for giving use `wir-` (§§30–31). Nine changes at 1,259 (twice), 3,170, 3,394, 4,143, 8,514 (twice), 10,704 and 20,689 agree with `wirmier` and both instances of `wirelmäs`. The [Academy publication](https://ft.antat.ru/uploads/729295a65b7ca983b2-%D0%A4%D0%A2-2017-3.pdf#page=106) illustrates the historical verb.
+- For bondage use [кабала](https://ru.wiktionary.org/wiki/кабала#Татарский) with q (§20). Change `кабаласын → qabalasın` at 5,216, 8,998 and 11,759. Retain `кабалага → qabalağa` at 14,626. The unrelated verb кабалану denotes haste.
+- At 10,199 the [Bashkir council name](https://askino.info/news/localnews/2026-02-13/znachit-delo-poshlo-4576921) supports `Ağinäylär` (§16). At 10,936 preserve k in the explicitly quoted Chuvash `yankas` (§19, [Chuvash phonology §1.22102](https://en.chuvash.org/e/50484f4e4f4c4f475920284356204d616c29)). At 11,942 preserve written ә in `фидәкарь → fidäkär` and retain the card’s -kär ending.
+- At 12,561 use `qormaçı` for the Tatar profession opposite Russian `kormçiy` (§§19–20). The [comparative dictionary](https://kitaphane.tatarstan.ru/file/old/html/Book_Turk_PRINT__.pdf#page=224) records the pairing. Retain `kaznaçı` with k as in other treasury forms. The anatomical `qaznalıqlarnı` has a different meaning.
+- Restore ө in the strength or force stem `көч → köç` at 1,785, 12,385, 19,856, 24,826, 25,060, 27,493 and 29,016. This supersedes the [earlier koçle decision](../review-1-5/judgment.md#L760) at 1,785 and follows the repair at 14,587. The S39 farm name at 13,515 was retained as printed.
+- Retain `ğruhçılarnı` at 10,424. All 15 occurrences of contracted груһ, including joined compounds, use ğ. The full гөруһ spelling keeps g. At 10,636 keep compact `ziädä` alongside rows 231 and 17,879 (§33). Explicit й in зийадә gives `ziyadä` at 61, 1,876 and 2,497. Retain the Russian-mediated `vaxxabitlarğa` at 14,052 alongside `wahhabi` in the distinct ваһһаби spelling (§§30–31).
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -188,7 +239,12 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J10 · Glides and vowel sequences
 
-**8 occurrences**
+**Eight listed occurrences. Two changed, six retained.** The [change record](J10-applied.json) also includes sixteen related occurrences. All 18 substitutions affect only Latin spellings across 17 pairs.
+
+- Apply §31 to the shared glide in `тәүфикъ → täwfiq` and `тәүфыйк → täwfıyq`, retaining the written distinction between и and ый. The [Arabic–Tatar dictionary](https://darul-kutub.com/uploads/books/7c651f35d0e010eba08d4fd1586b8169c0faf7fc.pdf#page=174) connects the noun with توفيق. [Azatlıq](https://www.azatliq.org/a/742627.html) uses Täwfiq for a name. The decision extends the reading at 1,122 to 15 occurrences, including both words at 3,175. The variant with у at 1,129 already has w.
+- Keep the initial k of the ditch noun. The [Academy dictionary](https://www.antat.ru/ru/iyli/publishing/book/2019/Словарь%20трудностей.pdf#page=66) gives канау, канавы and канаулар, referring to билбау. Use `kanawlar` at 2,063, `kanaw-tranşeyalar` at 2,738 and `kanawlarnı` at 14,548 (§31). The earlier Жир → Җир repair at 14,548 remains in place.
+- Retain initial yı for the Kazan diocese at 10,772 and 13,619, following the [earlier decision](../review-1-5/clear.md#L460). Retain `Şauba` at 13,877 and both comparison occurrences at 20,159. [Tatarica](https://tatarica.org/ru/razdely/rossijskaya-federaciya/permskij-kraj/beryozovskij-rajon) confirms the group but leaves its pronunciation open.
+- Preserve ю as yu in `paraşyut`, `broşyurasın` and `broşyura` by analogy with §33. The draft discusses soft consonants there. This dataset choice after hard ш matches all 23 парашют and 55 брошюра family occurrences, alongside 31 жюри forms with jyuri.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -205,7 +261,11 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J11 · Initials in context
 
-**12 occurrences**
+**All 12 listed readings retained.** The [change record](J11-applied.json) includes a separate S28 repair at 10,529. The original findings remain below.
+
+- The reviewer chose to retain `L. Ğ. Gilyazova` (10,529), `Şakircanov R.G.` (10,990) and `Ğ.Äkbärova` (14,246). The [ministry roster](https://mon.tatarstan.ru/file/pub/pub_2877418.pdf#page=31), [farm directory](https://agro.tatarstan.ru/file/pub/pub_3498225.pdf#page=53) and [Kazan University profile](https://kpfu.ru/main?p_id=31226&p_lang=&p_type=4) informed the discussion. These decisions are occurrence-specific.
+- Keep the other nine readings. Compare G. Yaqupova at 1,929 and Ğ. Säläxov at 20,244. A repeated initial alone does not establish a full name.
+- At 10,529 word 17, [a parallel citation](https://www.kazanscience.ru/files/%D0%9A%D0%9D_7_2021.php#page=80) gives Г. В. Хадиева. The ministry lists Гульнара Василовна. Use `G. W. Xadieva` (Васил → Wasil, §31). This resolves only the [S28 initial](source-review.md#s28) and preserves the earlier repair to модельләре.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -226,7 +286,12 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J12 · Abbreviations, labels and list letters
 
-**8 occurrences**
+**Eight listed decisions and two related occurrences.** The [change record](J12-applied.json) covers eight changed pairs and two unchanged pairs. The table preserves the original proposals.
+
+- Use BWS for Бөек Ватан сугышы at 10,786 and 13,076 and ĞMÇ for гаммәви-мәгълүмат чаралары at 13,722 and 24,997. These approved readings follow the expanded forms. The [abbreviation table](../../../DATASET_CARD.md#abbreviations-units-and-symbols) records both readings. The prior чараларында repair at 13,722 remains in place.
+- Restore Җ. Хөсәеновның and C. Xösäyenovnıñ at 11,607. The [author](https://magarif.tatar/news/headlines/kitap-suz-belan-baslana) and the same sentence give Җәүдәт. At 13,676 use Abdullin z. k. for Абдуллин з. к. The [Tatar list, page 8](https://pravo.tatarstan.ru/tat/file/npa/2025-07/1656855/npa_ta_1656859.pdf#page=8) gives Кәрим улы.
+- At 14,763 remove only one duplicated З and the matching Z. The [district regulation](https://zelenodolsk.tatarstan.ru/file/pub/pub_ta_1888501.pdf#page=3) and row 7,975 support ЗЗТСЧС and ZZTSÇS.
+- Correct the source ҮҚ to ҮК at 13,639 only. The Latin ÜK stays unchanged. Retain YPX at 11,142 and TTOKİTK at 11,229 because the exact expansions remain uncertain.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -243,7 +308,11 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J13 · Letter names and teaching examples
 
-**9 occurrences**
+**Nine listed decisions and three related changes.** The [change record](J13-applied.json) covers four listed corrections, three related corrections and five retained readings. The table preserves the initial proposals.
+
+- Follow §33 where the passage gives a sound or an example. At 10,384 the first Я takes YA and the second keeps YÄ. At 11,299 retain ь and use ya, yu, yı, supported by könyaq and dürtyıllıq. Compare the sound-specific reading of е at [5,643](../review-6-10/clear.md#L61).
+- For the Russian letter lists at 11,827 and 17,109 use я → ya, ю → yu and е → ye in the printed order. Use ye for the independently named е at 23,476. This is a dataset decision about letter names.
+- At 11,520 retain О → O and the empty quotation. The [Tatar Encyclopedia](https://tatarica.org/tat/razdely/narody/tatary/tatarskij-yazyk/dialektlary/mishr-dialekty) supports the possibility of a historical counterpart of Ğ alongside Q. The original glyph remains unverified. Keep the two earlier OCR repairs.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
@@ -261,7 +330,13 @@ All entries are pending. The row and word links open the original batch findings
 
 ## J14 · Mixed alphabets and source substitutions
 
-**11 occurrences**
+**All 11 approved source corrections applied across nine pairs.** Five also changed Latin. The [change record](J14-applied.json) includes the exact spans and comparison rows.
+
+- Restore Зсе → 3се and Zse → 3se at 11,451. The [geography exam report, page 5](https://pimc.spb.ru/netcat_files/multifile/2741/Itogi_GIA_OGE_geografiya_t.pdf#page=5) gives the same 17, 3 and 7 short-answer categories plus three extended responses.
+- At 11,961 restore Cyrillic со and Latin so while keeping both printed hyphens. At 13,616 use һәм and häm. The resulting pair exactly matches 23,708. The earlier ID survived export. The ministry name at 13,851 follows Юстиция and Yustitsiä as at 4,702.
+- At 14,988 correct the heading to ХУҖАЛЫК and XUCALIQ, matching the earlier repair in партия-хуҗалык. Replace both Қазан forms with Казан while retaining Qazan.
+- The other four source-only changes restore һәм at 13,844 and 13,932, Кызыл at 14,097 and кулдан at 14,839. Both references to the red banner give Qızıl.
+- The [subsequent source review](S-auto-changes.tsv) restored хуҗалык in all 56 comparison occurrences across 47 sentences.
 
 | Row · word | Sample ID | Cyrillic | Current | Proposed | Context and audit note |
 |---|---|---|---|---|---|
