@@ -1,38 +1,42 @@
 {
-  "batch": 20,
+  "batch": 25,
   "batch_range": [
-    18995,
-    19994
+    23994,
+    24993
   ],
   "status": "complete",
   "completed_sentences": 1000,
   "completed_range": [
-    18995,
-    19994
+    23994,
+    24993
   ],
-  "source_word_occurrences_checked": 40177,
-  "target_word_occurrences_checked": 40177,
-  "clear_correction_occurrences": 15,
+  "source_word_occurrences_checked": 40133,
+  "target_word_occurrences_checked": 40133,
+  "clear_correction_occurrences": 6,
   "unresolved_spelling_occurrences": 0,
   "unresolved_alignment": 0,
-  "next_row": 19994,
-  "next_id": "sent_020440",
+  "next_row": 24993,
+  "next_id": "sent_025465",
   "internal_hyphen_boundaries_checked": 448,
-  "next_findings_review_after_batch": 25,
-  "inputs": "repeat-16-20/inputs.json",
-  "coverage": "repeat-16-20/coverage.tsv",
-  "findings": "repeat-16-20/findings.tsv",
-  "reviewed_first_id": "sent_019432",
-  "reviewed_last_id": "sent_020439",
+  "next_findings_review_after_batch": 30,
+  "inputs": "batch-25/inputs.json",
+  "coverage": "batch-25/coverage.tsv",
+  "findings": "batch-25/findings.tsv",
+  "reviewed_first_id": "sent_024461",
+  "reviewed_last_id": "sent_025464",
   "verified_sqlite_pairs": 1000,
   "unresolved_judgment_occurrences": 0,
-  "judgment_count_detail": "One entry per occurrence, including source questions.",
+  "judgment_count_detail": "8 reading questions and 6 possible source repairs, including two adjacent words in 24304.",
   "unresolved_source_layout_rows": [],
-  "discretionary_breaks_accounted_for": 0,
+  "discretionary_breaks_accounted_for": 1,
   "discretionary_breaks_preserved": 0,
-  "soft_hyphens": "batch-20/soft_hyphens.tsv",
+  "soft_hyphens": {
+    "24280": [
+      "ту­рында"
+    ]
+  },
   "five_batch_review_due": false,
-  "resume": "Start batch 21 at sent_020440, row 19,994 in the 29,515-pair file. Compare the live database with the Baltic approval and account for its approved differences in the reviewed rows. Keep this release as the baseline until the next requested export.",
+  "resume": "Start batch 26 with sent_025465 at row 24,993 in the 29,514-pair release. Check current_baseline_sha256 first. Review after batch 30 and repeat the near-duplicate check after the full scan.",
   "completed_batches": [
     1,
     2,
@@ -53,7 +57,12 @@
     17,
     18,
     19,
-    20
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
   ],
   "batch_checkpoints": [
     "batch-1-checkpoint.json",
@@ -75,14 +84,17 @@
     "repeat-16-20/batch-17.json",
     "repeat-16-20/batch-18.json",
     "repeat-16-20/batch-19.json",
-    "repeat-16-20/batch-20.json"
+    "repeat-16-20/batch-20.json",
+    "batch-21/checkpoint.json",
+    "batch-22/checkpoint.json",
+    "batch-23/checkpoint.json",
+    "batch-24/checkpoint.json",
+    "batch-25/checkpoint.json"
   ],
-  "five_batch_review": "repeat-16-20/README.md",
-  "applied_since_baseline": [
-    "repeat-16-20/Baltic-applied.json"
-  ],
+  "five_batch_review": "review-21-25/README.md",
+  "applied_since_baseline": [],
   "current_review_group": null,
-  "export_regeneration": "RC01 through RX01 verified. Baltic dictionary update pending the next explicit export request.",
+  "export_regeneration": "Verified and installed. No approved changes pending.",
   "pending_review_occurrences": [],
   "released_groups": [
     "review-1-5/C01-applied.json",
@@ -228,24 +240,43 @@
     "repeat-16-20/RJ13-applied.json",
     "repeat-16-20/RJ14-applied.json",
     "repeat-16-20/RJ15-applied.json",
-    "repeat-16-20/RX01-applied.json"
+    "repeat-16-20/RX01-applied.json",
+    "repeat-16-20/Baltic-applied.json",
+    "review-21-25/C01-applied.json",
+    "review-21-25/C02-applied.json",
+    "review-21-25/C03-applied.json",
+    "review-21-25/C04-applied.json",
+    "review-21-25/C05-applied.json",
+    "review-21-25/C06-applied.json",
+    "review-21-25/C07-applied.json",
+    "review-21-25/C08-applied.json",
+    "review-21-25/C09-applied.json",
+    "review-21-25/J02-applied.json",
+    "review-21-25/J03-applied.json",
+    "review-21-25/J05-applied.json",
+    "review-21-25/S01-applied.json",
+    "review-21-25/S02-applied.json",
+    "review-21-25/S03-applied.json"
   ],
-  "current_release": "repeat-16-20/RC01-RX01-release.json",
+  "current_release": "review-21-25/C01-S03-release.json",
   "current_baseline_sha256": {
-    "data/training.jsonl": "788caf013a680d86ec4c0c8fd44d92af47af08d4147ff99239b49b7b288f9a33",
-    "data/training.jsonl.manifest.json": "da08cc27467d94bd88e717ea58aa9151e4a28e9feb37dd2732f827553959dd3c",
-    "data/zamanalif.sqlite": "57f7ef229cea5e57a6710667007b147f9f304421800546bbff10d257f9a127fe",
-    "DATASET_CARD.md": "98abb87b503ffd0c134b4bcaa5a857941bd9930171b9b9682661200b1b289387",
+    "data/training.jsonl": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+    "data/training.jsonl.manifest.json": "03c99193771bf796cbfa586c0292a1a07f2a820e01af59f2a7da6233a4d7f3d7",
+    "data/zamanalif.sqlite": "c249ea68f9ac59491f5387220127250bb261f4243f88b78704bc701a98478408",
+    "DATASET_CARD.md": "0b01bd10ef2932e331be61e866479e374e05e6ca985f104dd6b4bbf135258e7d",
     "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
   },
   "retained_source_reviews": [
     "review-1-5/S03-retained.json",
     "repeat-16-20/RC06-retained.json",
-    "repeat-16-20/RJ04-retained.json"
+    "repeat-16-20/RJ04-retained.json",
+    "review-21-25/J01a-retained.json",
+    "review-21-25/J01b-retained.json",
+    "review-21-25/J04-retained.json"
   ],
-  "current_export_rows": 29515,
-  "reviewed_pairs_in_current_export": 19993,
-  "last_completed_batch_release_note": "Batch 20 ended with sent_020439 at baseline row 19,994. Excluding sent_018695 moved that ID to row 19,993. Historical ranges and counts use the input at review time.",
+  "current_export_rows": 29514,
+  "reviewed_pairs_in_current_export": 24992,
+  "last_completed_batch_release_note": "Batch 25 ended with sent_025464 at snapshot row 24,993. Excluding sent_021013 moved that ID to row 24,992. Batch files and latest_scan_sha256 retain their original scan inputs.",
   "documentation_updates": [
     {
       "path": "DATASET_CARD.md",
@@ -288,17 +319,40 @@
       "previous_sha256": "788ee294e0d1606b37f14a582e5c79e61f1bb3aa02509c53a7c3d987c5fa5006",
       "sha256": "98abb87b503ffd0c134b4bcaa5a857941bd9930171b9b9682661200b1b289387",
       "note": "Batches 16–20 release, spelling and abbreviation decisions and the pending Балтыйк update."
+    },
+    {
+      "path": "DATASET_CARD.md",
+      "previous_sha256": "98abb87b503ffd0c134b4bcaa5a857941bd9930171b9b9682661200b1b289387",
+      "sha256": "0b01bd10ef2932e331be61e866479e374e05e6ca985f104dd6b4bbf135258e7d",
+      "note": "Batches 21–25 release, §39(b) decision, contextual examples, abbreviations, source repairs and the released Балтыйк spelling."
     }
   ],
   "comparison_followups": [],
-  "finding_rows": 27,
-  "clear_correction_rows": 13,
-  "judgment_rows": 15,
+  "finding_rows": 19,
+  "clear_correction_rows": 6,
+  "judgment_rows": 13,
   "pending_finding_batches": [],
-  "previous_five_batch_review": "batches-11-15.md",
-  "review_order": "repeat-16-20/index.md",
-  "previous_review_order": "review-11-15/README.md",
-  "summary": "repeat-16-20/README.md",
+  "previous_five_batch_review": "repeat-16-20/README.md",
+  "review_order": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "J01a",
+    "J01b",
+    "J02",
+    "J03",
+    "J04",
+    "J05",
+    "S"
+  ],
+  "previous_review_order": "repeat-16-20/index.md",
+  "summary": "batch-25/summary.md",
   "source_review_11_15": {
     "repaired": 871,
     "source_only": 8,
@@ -3089,26 +3143,30 @@
     "candidates": "near-duplicates-after-15/candidates.tsv",
     "reminder": "After the final sentence of the full scan, remind the user and repeat the near-duplicate screen across the entire then-current export before deciding on cleanup. Keep comparisons separate from coverage."
   },
-  "updated_utc": "2026-12-15T10:17:08.535886+00:00",
+  "updated_utc": "2026-12-15T15:31:18.541286+00:00",
   "five_batch_totals": {
     "batches": [
-      16,
-      17,
-      18,
-      19,
-      20
+      21,
+      22,
+      23,
+      24,
+      25
     ],
     "rows": [
-      14995,
-      19994
+      19994,
+      24993
     ],
     "sentences": 5000,
-    "words_per_side": 201764,
-    "hyphen_boundaries": 2410,
-    "clear": 74,
-    "judgment": 140,
-    "affected_sentences": 182,
-    "alignment_questions": 0
+    "words_per_side": 201607,
+    "hyphen_boundaries": 2153,
+    "clear": 50,
+    "judgment": 158,
+    "affected_sentences": 168,
+    "alignment_questions": 0,
+    "reading_questions": 54,
+    "source_questions": 104,
+    "clear_sentences": 49,
+    "judgment_sentences": 120
   },
   "quality_review_16_20": {
     "record": "review-16-20/quality-check.md",
@@ -3151,15 +3209,71 @@
   "pending_comparison_occurrences": [],
   "current_comparison_group": null,
   "unresolved_at_scan": {
-    "unresolved_spelling_occurrences": 18,
-    "unresolved_judgment_occurrences": 18,
+    "unresolved_spelling_occurrences": 8,
+    "unresolved_judgment_occurrences": 14,
     "unresolved_source_layout_rows": [
-      19159,
-      19275,
-      19295,
-      19341,
-      19343,
-      19717
-    ]
+      24290,
+      24304,
+      24857,
+      24975,
+      24980
+    ],
+    "source_layout_questions": 6
+  },
+  "source_layout_questions": 0,
+  "comparisons": "batch-25/comparisons.tsv",
+  "preflight": "batch-25/preflight.json",
+  "previous_five_batch_totals": {
+    "batches": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "rows": [
+      14995,
+      19994
+    ],
+    "sentences": 5000,
+    "words_per_side": 201764,
+    "hyphen_boundaries": 2410,
+    "clear": 74,
+    "judgment": 140,
+    "affected_sentences": 182,
+    "alignment_questions": 0
+  },
+  "current_review_cycle": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "latest_scan_sha256": {
+    "data/training.jsonl": "788caf013a680d86ec4c0c8fd44d92af47af08d4147ff99239b49b7b288f9a33",
+    "data/training.jsonl.manifest.json": "da08cc27467d94bd88e717ea58aa9151e4a28e9feb37dd2732f827553959dd3c",
+    "data/zamanalif.sqlite": "36eb7c8e1e0737673d6041326161493dc7630a561261669aec02ad6050c1f5d6",
+    "DATASET_CARD.md": "98abb87b503ffd0c134b4bcaa5a857941bd9930171b9b9682661200b1b289387",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "sqlite_differences": [],
+  "verified_exact_sqlite_matches": 1000,
+  "remaining_in_export": 4522,
+  "source_screen_21_25": {
+    "file": "review-21-25/source-screen.tsv",
+    "status": "Closed. S01 through S03 applied. 80 screened retentions and the clipped ры in S03 approved. One exact pair excluded from future training.",
+    "counts": {
+      "retain": 80,
+      "S02": 8,
+      "S03": 10,
+      "S01": 6
+    },
+    "decisions": "review-21-25/S03-applied.json"
+  },
+  "review_decisions_21_25": {
+    "approved_changes": 85,
+    "retained_occurrences": 122,
+    "exclude": 1
   }
 }

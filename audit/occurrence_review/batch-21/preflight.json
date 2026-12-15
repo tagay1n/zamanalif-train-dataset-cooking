@@ -1,0 +1,10 @@
+{
+  "status": "Mechanical checks only. See coverage.tsv for contextual review.",
+  "source_words": 40421,
+  "target_words": 40421,
+  "internal_hyphens": 468,
+  "word_count_mismatches": [],
+  "separator_mismatches": [],
+  "hyphen_mismatches": [],
+  "verified_sqlite_pairs": 1000
+}

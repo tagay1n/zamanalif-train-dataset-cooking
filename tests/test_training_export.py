@@ -89,6 +89,21 @@ class TrainingExportTests(unittest.TestCase):
         corrected = "Һәр көнне кырга 20-шәр центнер чәчүлек чыгаралар."
         self.assertFalse(_excluded_source_layout(_SentenceRecord("sent_018695", corrected, True, [])))
 
+    def test_mixed_pay_resolution_requires_exact_source_and_id(self) -> None:
+        from tatar_preannotator.training_export import _excluded_source_layout, _SentenceRecord
+
+        text = (
+            "Карарга үзгәрешләр кертү турында Покров-Урустамак авыл советы нче тоташу "
+            "ноктасына кадәр уза муниципаль районнар 2017 елның 2 октябрендәге 48 номерлы "
+            "карары «Шартлар турында аерым хезмәткәрләргә хезмәт хакы түләү ул мөшрикләр, "
+            "һичнәрсәне таратмаслар Түләү буенча бердәм тариф челтәре бюджет өлкәсендә "
+            "эшләүчеләрнең хезмәт хакы Покровский-Урыстамак авыл җирлеге Баулы муниципаль районы"
+        )
+        self.assertTrue(_excluded_source_layout(_SentenceRecord("sent_021013", text, True, [])))
+        self.assertFalse(_excluded_source_layout(_SentenceRecord("other", text, True, [])))
+        corrected = "Аерым хезмәткәрләргә хезмәт хакы түләү шартлары турында."
+        self.assertFalse(_excluded_source_layout(_SentenceRecord("sent_021013", corrected, True, [])))
+
     def test_reviewed_spellings_are_limited_to_their_occurrences(self) -> None:
         for sample, index, source, target in (
             ("sent_016116", 15, "В", "B"),

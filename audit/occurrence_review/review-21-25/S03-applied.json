@@ -1,0 +1,481 @@
+{
+  "group": "S03",
+  "batches": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "status": "Approved. Applied to SQLite and training eligibility. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261215T152331-4e6c95fc.sqlite",
+  "baseline_export_sha256": "788caf013a680d86ec4c0c8fd44d92af47af08d4147ff99239b49b7b288f9a33",
+  "baseline_manifest_sha256": "da08cc27467d94bd88e717ea58aa9151e4a28e9feb37dd2732f827553959dd3c",
+  "sqlite_before_sha256": "4e6c95fc244d6cb6b46133ed9360ac8c83e55165cadcca69adc35cfed93a7c73",
+  "sqlite_after_sha256": "c249ea68f9ac59491f5387220127250bb261f4243f88b78704bc701a98478408",
+  "approved_changes": [
+    {
+      "export_row": 20509,
+      "sample_id": "sent_020956",
+      "word_number": 10,
+      "word_span": "10",
+      "token_index": 9,
+      "source": "Президиуны",
+      "source_offset": 74,
+      "target_offset": 75,
+      "scope": "S03",
+      "reason": "The subject is the Presidium. Read this with the next word. The damaged title looks like an accusative where the list requires another subject.",
+      "authority": "DATASET_CARD.md 1085, 1111",
+      "evidence": "Row 11112 has the whole sequence СССР Верховный Советы Президиумы һәм СССР Министрлар Советы. Compare 20392.",
+      "token_index_after": 9,
+      "source_after": "Президиумы",
+      "source_token": "Президиуны",
+      "source_token_after": "Президиумы",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Президиуны"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Президиумы"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Prezidiunı",
+      "after": "Prezidiumı",
+      "field": "both",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "99c010cf974ddae5388e26719cc38af885e2e8d1917db47a85bf952ead3ee698",
+      "baseline_target_sha256": "25f0ecaf6a6b159901201abcb95b3de4809b857297dc474390187bc3251bd05e",
+      "expected_source_sha256": "4fe5ddaee3ee2992a611ceae0ec4a879b3a41b3fd53c02d0f8572bcdf9df82f0",
+      "expected_target_sha256": "f92d193205c5be737452bd3773bf06939e280108a9557255d5d352c06e2b2625"
+    },
+    {
+      "export_row": 20509,
+      "sample_id": "sent_020956",
+      "word_number": 11,
+      "word_span": "11",
+      "token_index": 10,
+      "source": "ном",
+      "source_offset": 85,
+      "target_offset": 86,
+      "scope": "S03",
+      "reason": "This links the last two institutions. Reading ном as a separate noun breaks the coordinated title.",
+      "authority": "DATASET_CARD.md 1085, 1111",
+      "evidence": "Row 11112 has the same list and conjunction in another greeting.",
+      "token_index_after": 10,
+      "source_after": "һәм",
+      "source_token": "ном",
+      "source_token_after": "һәм",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ном"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "һәм"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "nom",
+      "after": "häm",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "99c010cf974ddae5388e26719cc38af885e2e8d1917db47a85bf952ead3ee698",
+      "baseline_target_sha256": "25f0ecaf6a6b159901201abcb95b3de4809b857297dc474390187bc3251bd05e",
+      "expected_source_sha256": "4fe5ddaee3ee2992a611ceae0ec4a879b3a41b3fd53c02d0f8572bcdf9df82f0",
+      "expected_target_sha256": "f92d193205c5be737452bd3773bf06939e280108a9557255d5d352c06e2b2625"
+    },
+    {
+      "export_row": 20509,
+      "sample_id": "sent_020956",
+      "word_number": 23,
+      "word_span": "23",
+      "token_index": 22,
+      "source": "пителлигенциясен",
+      "source_offset": 179,
+      "target_offset": 180,
+      "scope": "S03",
+      "reason": "The apparent initial пи creates a second stem for the same inflected loan in an otherwise nearly identical greeting. Restore the stem and retain s for ц after н.",
+      "authority": "DATASET_CARD.md 1085, 1111 and PDF §37",
+      "evidence": "Row 11602 has эшчеләрен, колхозчыларын, интеллигенциясен in a greeting. See also 6226 and 7066.",
+      "token_index_after": 22,
+      "source_after": "интеллигенциясен",
+      "source_token": "пителлигенциясен",
+      "source_token_after": "интеллигенциясен",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "пителлигенциясен"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "интеллигенциясен"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "pitelligensiäsen",
+      "after": "intelligensiäsen",
+      "field": "both",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "99c010cf974ddae5388e26719cc38af885e2e8d1917db47a85bf952ead3ee698",
+      "baseline_target_sha256": "25f0ecaf6a6b159901201abcb95b3de4809b857297dc474390187bc3251bd05e",
+      "expected_source_sha256": "4fe5ddaee3ee2992a611ceae0ec4a879b3a41b3fd53c02d0f8572bcdf9df82f0",
+      "expected_target_sha256": "f92d193205c5be737452bd3773bf06939e280108a9557255d5d352c06e2b2625"
+    },
+    {
+      "export_row": 20509,
+      "sample_id": "sent_020956",
+      "word_number": 30,
+      "word_span": "30",
+      "token_index": 29,
+      "source": "гузол",
+      "source_offset": 244,
+      "target_offset": 245,
+      "scope": "S03",
+      "reason": "In the address to young people the likely adjective is гүзәл. The damaged vowels lead to back ğ instead of front g. This is the least certain restoration in the greeting.",
+      "authority": "DATASET_CARD.md 1085, 1111 and PDF §§15–16,38",
+      "evidence": "Rows 135 and 316 confirm гүзәл → güzäl. No matching original of this greeting verified.",
+      "token_index_after": 29,
+      "source_after": "гүзәл",
+      "source_token": "гузол",
+      "source_token_after": "гүзәл",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "гузол"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "гүзәл"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "ğuzol",
+      "after": "güzäl",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "99c010cf974ddae5388e26719cc38af885e2e8d1917db47a85bf952ead3ee698",
+      "baseline_target_sha256": "25f0ecaf6a6b159901201abcb95b3de4809b857297dc474390187bc3251bd05e",
+      "expected_source_sha256": "4fe5ddaee3ee2992a611ceae0ec4a879b3a41b3fd53c02d0f8572bcdf9df82f0",
+      "expected_target_sha256": "f92d193205c5be737452bd3773bf06939e280108a9557255d5d352c06e2b2625"
+    },
+    {
+      "export_row": 20509,
+      "sample_id": "sent_020956",
+      "word_number": 31,
+      "word_span": "31",
+      "token_index": 30,
+      "source": "яшьтәребезне",
+      "source_offset": 250,
+      "target_offset": 251,
+      "scope": "S03",
+      "reason": "The recipients are our young people. The apparent plural -тәр- creates a competing suffix in this exact form. Restore -ләр- before the possessive and accusative endings.",
+      "authority": "DATASET_CARD.md 1085, 1111",
+      "evidence": "Rows 3466 and 26483 have яшьләребезне → yäşlärebezne. Row 26483 also addresses young people.",
+      "token_index_after": 30,
+      "source_after": "яшьләребезне",
+      "source_token": "яшьтәребезне",
+      "source_token_after": "яшьләребезне",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "яшьтәребезне"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "яшьләребезне"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "yäştärebezne",
+      "after": "yäşlärebezne",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "99c010cf974ddae5388e26719cc38af885e2e8d1917db47a85bf952ead3ee698",
+      "baseline_target_sha256": "25f0ecaf6a6b159901201abcb95b3de4809b857297dc474390187bc3251bd05e",
+      "expected_source_sha256": "4fe5ddaee3ee2992a611ceae0ec4a879b3a41b3fd53c02d0f8572bcdf9df82f0",
+      "expected_target_sha256": "f92d193205c5be737452bd3773bf06939e280108a9557255d5d352c06e2b2625"
+    },
+    {
+      "export_row": 20509,
+      "sample_id": "sent_020956",
+      "word_number": 33,
+      "word_span": "33",
+      "token_index": 32,
+      "source": "Ица",
+      "source_offset": 271,
+      "target_offset": 272,
+      "scope": "S03",
+      "reason": "The greeting керәчәк … ел белән identifies New Year. The damaged word would model an unrelated ц → ts reading in the name of the holiday.",
+      "authority": "DATASET_CARD.md 1085, 1111 and PDF §37",
+      "evidence": "Rows 4589 and 11860 have Яңа ел → Yaña yıl. The exact original was not located.",
+      "token_index_after": 32,
+      "source_after": "Яңа",
+      "source_token": "Ица",
+      "source_token_after": "Яңа",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "Ица"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Яңа"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "İtsa",
+      "after": "Yaña",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "99c010cf974ddae5388e26719cc38af885e2e8d1917db47a85bf952ead3ee698",
+      "baseline_target_sha256": "25f0ecaf6a6b159901201abcb95b3de4809b857297dc474390187bc3251bd05e",
+      "expected_source_sha256": "4fe5ddaee3ee2992a611ceae0ec4a879b3a41b3fd53c02d0f8572bcdf9df82f0",
+      "expected_target_sha256": "f92d193205c5be737452bd3773bf06939e280108a9557255d5d352c06e2b2625"
+    },
+    {
+      "export_row": 20642,
+      "sample_id": "sent_021091",
+      "word_number": 10,
+      "word_span": "10",
+      "token_index": 9,
+      "source": "сноче",
+      "source_offset": 82,
+      "target_offset": 82,
+      "scope": "S03",
+      "reason": "The participle modifies peoples in the same peace appeal formula. The corrupted cluster loses both the front vowels and the glide of сөюче.",
+      "authority": "DATASET_CARD.md 1085, 1111",
+      "evidence": "Row 18623 has тынычлык сөюче барлык халыкларның → tınıçlıq söyüçe barlıq xalıqlarnıñ. Also compare 11081.",
+      "token_index_after": 9,
+      "source_after": "сөюче",
+      "source_token": "сноче",
+      "source_token_after": "сөюче",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "сноче"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "сөюче"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "snoçe",
+      "after": "söyüçe",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "U",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "80d30b714d6618c76d861090e9f73bee33babe61118944209cc2d95d5850a150",
+      "baseline_target_sha256": "2e229e8898bf0d4b62bd73e47cbd5e188f9a6ae820c09e5197b4271204476bc1",
+      "expected_source_sha256": "20469fcfac7aee6ebf0605a8325bae34e8fd53f75168578a83e99cf09ed31d20",
+      "expected_target_sha256": "ab76372e704eff09566a580f0bc739b88dd105aa261fdeec4601c0095ea19b2d"
+    },
+    {
+      "export_row": 20800,
+      "sample_id": "sent_021250",
+      "word_number": 1,
+      "word_span": "1",
+      "token_index": 0,
+      "source": "Тозеление",
+      "source_offset": 0,
+      "target_offset": 0,
+      "scope": "S03",
+      "reason": "The apparent Russian -ение is misleading in a Tatar expenditure list. The parallel accusative реконструкцияне and later төзелеш объектларын and шәһәр төзелеше support Төзелешне. This is an inference from syntax, not a verified transcription.",
+      "authority": "DATASET_CARD.md 1085, 1111 and PDF §§4,28,33",
+      "evidence": "Row 8321 has капиталь төзелешне финанслаган. Compare 2762. No matching original verified.",
+      "token_index_after": 0,
+      "source_after": "Төзелешне",
+      "source_token": "Тозеление",
+      "source_token_after": "Төзелешне",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Тозеление"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Төзелешне"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Tozelenie",
+      "after": "Tözeleşne",
+      "field": "both",
+      "origin": "N",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "b5e08e9ac73e737c0ac6068d81607284d4c7867284bb525ada93fd9fb3d60d4c",
+      "baseline_target_sha256": "3c4efc6915f2d3997c79fcedaa010d7bd7d1a84608b3859d555ab9abc16edc4f",
+      "expected_source_sha256": "676109dc7a02d2353df708fa3ad11d982e2bc578b4cb15d38d3856ea19b5e68d",
+      "expected_target_sha256": "f0e767a839effc204cd55df2563fb5e7137de56151d239303939c1870ea85613"
+    }
+  ],
+  "additional_comparison_rows": [],
+  "retained_occurrences": [
+    {
+      "export_row": 20642,
+      "sample_id": "sent_021091",
+      "word_number": 34,
+      "word_span": "34",
+      "token_index": 33,
+      "source": "ры",
+      "source_offset": 283,
+      "target_offset": 284,
+      "scope": "S03",
+      "reason": "The surviving letters give rı. There is no reliable way to recover the preceding stem. Preserve this fragment and leave other literal typos alone.",
+      "authority": "DATASET_CARD.md 1085, 1111",
+      "evidence": "Compare the clipped булганд → bulğand example in the dataset card.",
+      "current": "rı",
+      "decision": "retain"
+    }
+  ],
+  "excluded_pairs": [
+    {
+      "export_row": 20564,
+      "sample_id": "sent_021013",
+      "word_number": 27,
+      "word_span": "27",
+      "token_index": 26,
+      "source": "мөшрикләр",
+      "source_offset": 216,
+      "target_offset": 219,
+      "scope": "S03",
+      "reason": "The spelling is correct. The pay resolution includes нче тоташу ноктасына кадәр уза and ул мөшрикләр, һичнәрсәне таратмаслар. Neither the boundaries nor the missing pay text can be restored safely. Withhold this exact pair only and keep the SQLite record.",
+      "authority": "DATASET_CARD.md 1099, 1109",
+      "evidence": "See the exclusion of sent_008221 and sent_018695 and the ID and text hash check in training_export.py. Source SHA256 401480a482f8722d44e799301aec7641b9c89a04fe13b3da8aea80a525eeb8dd",
+      "current": "möşriklär",
+      "decision": "exclude pair from training",
+      "source_sha256": "401480a482f8722d44e799301aec7641b9c89a04fe13b3da8aea80a525eeb8dd",
+      "target_sha256": "4f840603e879fb174de6bb9aae0059b18ec11459499bb134dfe6a2a0c0a785a8"
+    }
+  ],
+  "approved_source_retentions": {
+    "file": "source-screen.tsv",
+    "sha256": "a9eb8f23abac83598b4b8f9110ac4116f8d4323c13349a46041dea8b0be5c16e",
+    "filter": "recommendation == retain",
+    "count": 80,
+    "queue_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      40,
+      41,
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      55,
+      56,
+      57,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      76,
+      77,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      100,
+      101,
+      102,
+      103,
+      104
+    ]
+  },
+  "queue_decisions": {
+    "approved_changes": 85,
+    "retained_occurrences": 122,
+    "exclude": 1
+  },
+  "implementation": "Eight paired repairs in three sentences. The exclusion of sent_021013 requires an exact ID and source hash. The record remains in SQLite. No contextual reviews or word-wide rules changed.",
+  "validation": "Rechecked full pairs inside the transaction and after reopening SQLite, including all 80 screened retentions, all 119 cumulative changed pairs and the unchanged excluded record. Verified six database writes, quick_check, unchanged export and manifest. Projected 29,514 distinct retained pairs. All 148 focused tests passed.",
+  "applied_utc": "2026-12-15T15:23:31.099164+00:00"
+}

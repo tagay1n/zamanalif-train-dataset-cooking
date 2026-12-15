@@ -1,0 +1,192 @@
+{
+  "group": "J01b",
+  "batches": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "status": "Closed. Retained all seven findings in four sentences and the matching comparison at row 13864.",
+  "baseline_export_sha256": "788caf013a680d86ec4c0c8fd44d92af47af08d4147ff99239b49b7b288f9a33",
+  "baseline_manifest_sha256": "da08cc27467d94bd88e717ea58aa9151e4a28e9feb37dd2732f827553959dd3c",
+  "sqlite_sha256": "e9ceba537ac225888f36755335da08d377757e8c776cde2fa9a76d2719f288f2",
+  "approved_changes": [],
+  "retained_occurrences": [
+    {
+      "export_row": 22585,
+      "sample_id": "sent_023044",
+      "word_number": 8,
+      "word_span": "8",
+      "token_index": 7,
+      "token_indices": [
+        7
+      ],
+      "source_offset": 57,
+      "target_offset": 57,
+      "source": "Г",
+      "current": "Ğ",
+      "alternative": "G",
+      "scope": "J01b",
+      "decision": "retain",
+      "confidence": "provisional retention",
+      "reason": "The Alğa chair is named only by initials. Neither the surname Timerğalieva nor the other speakers’ patronymics determine whether her given name has front G or back Ğ. No reliable expansion found.",
+      "authority": "PDF §§15–16 and card line 1101 on initials",
+      "evidence": ""
+    },
+    {
+      "export_row": 22585,
+      "sample_id": "sent_023044",
+      "word_number": 16,
+      "word_span": "16",
+      "token_index": 15,
+      "token_indices": [
+        15
+      ],
+      "source_offset": 117,
+      "target_offset": 117,
+      "source": "Г",
+      "current": "G",
+      "alternative": "Ğ",
+      "scope": "J01b",
+      "decision": "retain",
+      "confidence": "provisional retention",
+      "reason": "The Spartak director’s patronymic is abbreviated. Neither the name of the cooperative nor the surname identifies the patronymic. No verified reason to change G to Ğ.",
+      "authority": "PDF §§15–16 and card line 1101 on individual initials",
+      "evidence": ""
+    },
+    {
+      "export_row": 22585,
+      "sample_id": "sent_023044",
+      "word_number": 25,
+      "word_span": "25",
+      "token_index": 24,
+      "token_indices": [
+        24
+      ],
+      "source_offset": 190,
+      "target_offset": 191,
+      "source": "Г",
+      "current": "Ğ",
+      "alternative": "G",
+      "scope": "J01b",
+      "decision": "retain",
+      "confidence": "provisional retention",
+      "reason": "The consumer society chair Б. Г. Нигъмәтуллин appears in a Tatar roster. A back initial is plausible but the surname alone cannot resolve the patronymic.",
+      "authority": "PDF §§15–16 and card line 1101 on individual initials",
+      "evidence": ""
+    },
+    {
+      "export_row": 22585,
+      "sample_id": "sent_023044",
+      "word_number": 33,
+      "word_span": "33",
+      "token_index": 32,
+      "token_indices": [
+        32
+      ],
+      "source_offset": 244,
+      "target_offset": 244,
+      "source": "Г",
+      "current": "Ğ",
+      "alternative": "G",
+      "scope": "J01b",
+      "decision": "retain",
+      "confidence": "provisional retention",
+      "reason": "The education head А. Г. Гатауллин has an unidentified patronymic. Ğ in the surname does not by itself establish the initial.",
+      "authority": "PDF §§15–16 and card line 1101 on individual initials",
+      "evidence": ""
+    },
+    {
+      "export_row": 23875,
+      "sample_id": "sent_024342",
+      "word_number": 8,
+      "word_span": "8",
+      "token_index": 7,
+      "token_indices": [
+        7
+      ],
+      "source_offset": 43,
+      "target_offset": 43,
+      "source": "Г",
+      "current": "G",
+      "alternative": "Ğ",
+      "scope": "J01b",
+      "decision": "retain",
+      "confidence": "provisional retention",
+      "reason": "The two mothers bringing the land complaint also appear together at 13864. Both references have G.R., but neither expands her given name. G and Ğ both occur for Tatar names and the surname alone cannot resolve the initial. No verified full name found.",
+      "authority": "§§15–16,76 and card on personal initials",
+      "evidence": ""
+    },
+    {
+      "export_row": 24172,
+      "sample_id": "sent_024640",
+      "word_number": 37,
+      "word_span": "37",
+      "token_index": 36,
+      "token_indices": [
+        36
+      ],
+      "source_offset": 295,
+      "target_offset": 297,
+      "source": "Г",
+      "current": "Ğ",
+      "alternative": "G",
+      "scope": "J01b",
+      "decision": "retain",
+      "confidence": "provisional retention",
+      "reason": "The lecturer on livestock is a farm chairman. Row 25371 mentions Гомәр Садыйк улы Хәмидуллин of the 25 October farm, as deputy chair of an election commission. The two offices differ and there is no secure identity match. The given name in row 24172 remains unknown.",
+      "authority": "PDF §§15–16,76, card on initials and identifying the bearer",
+      "evidence": ""
+    },
+    {
+      "export_row": 24697,
+      "sample_id": "sent_025167",
+      "word_number": 21,
+      "word_span": "21",
+      "token_index": 20,
+      "token_indices": [
+        20
+      ],
+      "source_offset": 183,
+      "target_offset": 182,
+      "source": "К",
+      "current": "K",
+      "alternative": "Q",
+      "scope": "J01b",
+      "decision": "retain",
+      "confidence": "provisional retention",
+      "reason": "The editorial aside is signed only К.Ф. The named official К. Ф. Фасеев in rows 2338 and 12842 is Камил Фатих улы Фасеев at 11167, giving Qamil and Q. These parallels do not establish authorship of the aside or even whether Ф stands for a surname or patronymic. Keep K provisionally.",
+      "authority": "PDF §§19–20,76, card on name initials and expansions",
+      "evidence": ""
+    }
+  ],
+  "retained_comparisons": [
+    {
+      "export_row": 13864,
+      "sample_id": "sent_014265",
+      "word_number": 15,
+      "word_span": "15",
+      "token_index": 14,
+      "token_indices": [
+        14
+      ],
+      "source_offset": 120,
+      "target_offset": 120,
+      "source": "Г",
+      "current": "G",
+      "alternative": "Ğ",
+      "scope": "comparison",
+      "decision": "retain",
+      "confidence": "comparison",
+      "reason": "The same joint land complaint gives the initials but does not expand Г. Check both passages together.",
+      "authority": "§§15–16,76 and card on personal initials",
+      "evidence": ""
+    }
+  ],
+  "pending_occurrences": [],
+  "reason": "User accepted all seven recommendations, retaining G.R. Räximova in both accounts of the land complaint. No new name expansions are asserted.",
+  "authority": "PDF §§15–16,19–20,76 and DATASET_CARD.md on personal initials.",
+  "validation": "Compared both complete strings in five live SQLite pairs with the frozen export. No changes to the database, export, manifest, reference or card.",
+  "updated_utc": "2026-12-15T13:34:48.919969+00:00"
+}

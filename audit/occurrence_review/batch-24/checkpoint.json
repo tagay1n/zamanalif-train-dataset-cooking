@@ -1,0 +1,77 @@
+{
+  "batch": 24,
+  "status": "complete",
+  "completed_sentences": 1000,
+  "next_row": 23994,
+  "next_id": "sent_024461",
+  "batch_range": [
+    22994,
+    23993
+  ],
+  "inputs": "inputs.json",
+  "completed_range": [
+    22994,
+    23993
+  ],
+  "source_words_checked": 40136,
+  "target_words_checked": 40136,
+  "internal_hyphens": 374,
+  "clear": 8,
+  "judgment": 18,
+  "affected_sentences": 24,
+  "unresolved_alignment": 0,
+  "coverage": "coverage.tsv",
+  "findings": "findings.tsv",
+  "updated_utc": "2026-12-15T12:11:49.497081+00:00",
+  "reviewed_first_id": "sent_023454",
+  "reviewed_last_id": "sent_024460",
+  "verified_sqlite_pairs": 1000,
+  "clear_correction_occurrences": 8,
+  "unresolved_spelling_occurrences": 14,
+  "unresolved_judgment_occurrences": 18,
+  "unresolved_source_layout_rows": [
+    23009,
+    23352,
+    23717,
+    23814
+  ],
+  "source_layout_questions": 4,
+  "source_word_occurrences_checked": 40136,
+  "target_word_occurrences_checked": 40136,
+  "internal_hyphen_boundaries_checked": 374,
+  "discretionary_breaks_accounted_for": 2,
+  "discretionary_breaks_preserved": 0,
+  "sqlite_differences": [
+    23686
+  ],
+  "verified_exact_sqlite_matches": 999,
+  "finding_rows": 24,
+  "clear_correction_rows": 8,
+  "judgment_rows": 17,
+  "judgment_count_detail": "14 reading questions including seven instances of һәлак, plus 4 possible source repairs.",
+  "five_batch_review_due": false,
+  "next_findings_review_after_batch": 25,
+  "resume": "Batch 25 starts at row 23,994, sent_024461. Check the batch 24 inputs against the live files before proceeding. Hold findings until batch 25. No export requested.",
+  "comparisons": "comparisons.tsv",
+  "summary": "summary.md",
+  "preflight": "preflight.json",
+  "comparison_occurrences": 7,
+  "comparison_rows": [
+    7827,
+    13864,
+    26174,
+    28785
+  ],
+  "remaining_in_export": 5522,
+  "reviewed_in_export": 23993,
+  "findings_pending": true,
+  "source_words_with_open_questions": 26,
+  "record_sha256": {
+    "inputs.json": "c4674cc72ce6210972036381f640b171125bc77bb858b5fc618552a838f36f4d",
+    "coverage.tsv": "39f253b26010d77f50fcfa3558a9d0327406dac33b8d965056a112128bddf9db",
+    "findings.tsv": "f0742228baf36fdb37fa5fef6ea3abc396619640a43f21aa2cdbf231599bf3ab",
+    "comparisons.tsv": "9c5616c24e235de6b1e547c4f908db3146d680a9d75cbb70140a090a43ab8735",
+    "summary.md": "715c4a54e063378fb411f9bd77f46eb1a4301ee688019e6c9b40c426508f3bb5",
+    "preflight.json": "55786a5137d2d3999a21993a02869142a525600e9d3a3d8847d89ce481af38d3"
+  }
+}

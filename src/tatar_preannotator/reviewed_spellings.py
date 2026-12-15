@@ -2106,6 +2106,55 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Clipped openings retain the sound of the visible ending, batches 21–25, S02.
+    ("sent_020669", 0, "еты"): {"etı"},
+    ("sent_021264", 0, "ең"): {"eñ"},
+    ("sent_024759", 0, "егә"): {"egä"},
+    # Construction inspectorate initials, detached endings and tariff symbol, batches 21–25, J05.
+    ("sent_011609", 2, "ТТОКИТК"): {"TTOQİTK"},
+    ("sent_021084", 34, "енә"): {"enä"},
+    ("sent_024580", 0, "С"): {"C"},
+    ("sent_024634", 5, "ТТОКИТК"): {"TTOQİTK"},
+    ("sent_029087", 10, "енә"): {"enä"},
+    # Reviewed Qurmayev, Qasumov and Ğaynulla readings, batches 21–25, J02.
+    ("sent_002585", 31, "Гайнулла"): {"Ğaynulla"},
+    ("sent_003918", 29, "Курмаев"): {"Qurmayev"},
+    ("sent_007395", 18, "Гайнулла"): {"Ğaynulla"},
+    ("sent_022606", 32, "Курмаев"): {"Qurmayev"},
+    ("sent_024402", 33, "КАСУМОВның"): {"QASUMOVnıñ"},
+    ("sent_025242", 29, "Гайнулла"): {"Ğaynulla"},
+    # Емельян abbreviated in a roster and P for unit price, batches 21–25, C07.
+    ("sent_020593", 36, "Ем"): {"Yem"},
+    ("sent_024473", 0, "Р"): {"P"},
+    # Stem consonants and a detached date ending, batches 21–25, C05.
+    ("sent_021828", 16, "үзешчәнлеган"): {"üzeşçänlegan"},
+    ("sent_022142", 10, "ендәге"): {"endäge"},
+    ("sent_023661", 4, "елг"): {"yılğ"},
+    ("sent_023934", 30, "хакыйкәтлеген"): {"xaqıyqätlegen"},
+    # Surname datives and place-name spellings, batches 21–25, C04.
+    ("sent_023016", 4, "БОГОЛЮБОВКА"): {"BOGOLYUBOVQA"},
+    ("sent_023428", 2, "Бранковка"): {"Brankovqa"},
+    ("sent_024055", 2, "Сабакайка"): {"Sabaqayka"},
+    ("sent_025054", 9, "Мәсәгүт"): {"Mäsäğüt"},
+    # Omitted ё in identified personal and geographic names, batches 21–25, C03.
+    ("sent_000469", 36, "Хеглундларның"): {"Xyoglundlarnıñ"},
+    ("sent_001705", 36, "хеглундларның"): {"xyoglundlarnıñ"},
+    ("sent_003653", 5, "Левашев"): {"Levaşov"},
+    ("sent_007427", 5, "Левашево"): {"Levaşovo"},
+    ("sent_007427", 22, "Левашево"): {"Levaşovo"},
+    ("sent_021260", 30, "Тюнев"): {"Tyunyov"},
+    ("sent_021648", 31, "Плетнева"): {"Pletnyova"},
+    ("sent_022730", 1, "Хеглунд"): {"Xyoglund"},
+    ("sent_022761", 5, "Левашево"): {"Levaşovo"},
+    ("sent_022761", 10, "Левашево"): {"Levaşovo"},
+    ("sent_025287", 20, "Семга"): {"Syomga"},
+    ("sent_028173", 11, "Хеглундның"): {"Xyoglundnıñ"},
+    ("sent_028272", 5, "Левашево"): {"Levaşovo"},
+    ("sent_028272", 25, "Левашево"): {"Levaşovo"},
+    # Surname glides and Tatar names with ğ, batches 21–25, C02.
+    ("sent_021437", 24, "Бодряева"): {"Bodryayeva"},
+    ("sent_022319", 14, "Мәсгүт"): {"Mäsğüt"},
+    ("sent_023863", 12, "Габдерәзяковны"): {"Ğabderäzyakovnı"},
     # Ambulance class labels B and C, batches 16–20, RC08.
     ("sent_016116", 15, "В"): {"B"},
     ("sent_016116", 17, "С"): {"C"},

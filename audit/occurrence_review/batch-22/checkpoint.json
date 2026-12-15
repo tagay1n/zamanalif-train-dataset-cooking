@@ -1,0 +1,82 @@
+{
+  "batch": 22,
+  "status": "complete",
+  "completed_sentences": 1000,
+  "next_row": 21994,
+  "next_id": "sent_022448",
+  "batch_range": [
+    20994,
+    21993
+  ],
+  "inputs": "inputs.json",
+  "completed_range": [
+    20994,
+    21993
+  ],
+  "source_words_checked": 40706,
+  "target_words_checked": 40706,
+  "internal_hyphens": 423,
+  "clear": 14,
+  "judgment": 12,
+  "affected_sentences": 25,
+  "unresolved_alignment": 0,
+  "coverage": "coverage.tsv",
+  "findings": "findings.tsv",
+  "updated_utc": "2026-12-15T11:21:43.728310+00:00",
+  "reviewed_first_id": "sent_021444",
+  "reviewed_last_id": "sent_022447",
+  "verified_sqlite_pairs": 1000,
+  "clear_correction_occurrences": 14,
+  "unresolved_spelling_occurrences": 11,
+  "unresolved_judgment_occurrences": 12,
+  "unresolved_source_layout_rows": [
+    21234
+  ],
+  "source_layout_questions": 1,
+  "source_word_occurrences_checked": 40706,
+  "target_word_occurrences_checked": 40706,
+  "internal_hyphen_boundaries_checked": 423,
+  "discretionary_breaks_accounted_for": 0,
+  "discretionary_breaks_preserved": 0,
+  "finding_rows": 25,
+  "clear_correction_rows": 14,
+  "judgment_rows": 11,
+  "judgment_count_detail": "11 reading questions and one source boundary question. Each multiword issue counts once. See word_span and open_word_numbers.",
+  "five_batch_review_due": false,
+  "next_findings_review_after_batch": 25,
+  "resume": "Batch 23 starts at row 21,994, sent_022448. Check the batch 22 inputs against the live files before proceeding. Hold findings until batch 25. No export requested.",
+  "comparisons": "comparisons.tsv",
+  "summary": "summary.md",
+  "preflight": "preflight.json",
+  "sqlite_differences": [
+    {
+      "row": 21170,
+      "id": "sent_021620",
+      "word_number": 6,
+      "source": "Балтыйк",
+      "export": "Baltıyk",
+      "sqlite": "Baltıyq",
+      "status": "previously approved, only difference, excluded from new findings"
+    }
+  ],
+  "comparison_occurrences": 5,
+  "comparison_rows": [
+    8721,
+    9804,
+    22898,
+    23201,
+    27216
+  ],
+  "remaining_in_export": 7522,
+  "reviewed_in_export": 21993,
+  "findings_pending": true,
+  "source_words_with_open_questions": 28,
+  "record_sha256": {
+    "inputs.json": "0dbd32e28ae3e3ef89c6cb816abffb5b46d2350ad79491b13bc1896706f8f90a",
+    "coverage.tsv": "a0d3c0fb41813973f84ad48c4f7d043ff32fa88921ccf059fe063b92ccd14582",
+    "findings.tsv": "39b30546020e40e0905f1158965908a4eaec7bd03ede46ba058b7bad28168221",
+    "comparisons.tsv": "8b281fc62db4c1f2ccb24aeeb29bfe2da83ac7f1d3f6841827068cdd9bac837e",
+    "summary.md": "992b3542ffc1bd9718b12083a2419de3f5ef65527fd5aff1bbfd65626594ce10",
+    "preflight.json": "2020c4e85da153e9dd073df48c5666fb0d421ae61ccb097349774492509aa9d2"
+  }
+}
