@@ -328,7 +328,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "контроль-орлыкчылык": {"kontrolʼ-orlıqçılıq"},
     "контрре-волюциядән": {"kontrre-volyutsiädän"},
     "конфликтсызлыктан": {"konfliktsızlıqtan"},
-    "конъюнктур": {"konyunktur"},
     "координацияләнмәве": {"koordinatsiälänmäwe"},
     "корректлаучы": {"korrektlawçı"},
     "крайдагы": {"kraydağı"},
@@ -1539,9 +1538,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "рафигь": {"rafiğ"},
     "кагидәләрен": {"qağidälären"},
     "кагидәсен": {"qağidäsen"},
-    "ниязкол": {"niyazqol"},
-    "ниязколый": {"niyazqolıy"},
-    "ниязкулидан": {"niyazqulidan"},
     "саеккан": {"sayıqqan"},
     "әгъгләмовның": {"äğğlämovnıñ"},
     "эсләкавыл": {"esläkawıl"},
@@ -2106,6 +2102,26 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    # Named training site and the same ensemble as in sent_007742 (26–30, R06).
+    ("sent_001148", 28, "Подстанция"): {"Podstantsiya"},
+    ("sent_005606", 27, "Сардария"): {"Sardariya"},
+    # Quoted ensemble and newspaper names retain the full -iya ending (26–30, R05).
+    ("sent_007742", 13, "Сардария"): {"Sardariya"},
+    ("sent_011541", 1, "Полония"): {"Poloniya"},
+    # Five-year plan and the information field with two printed ү vowels (26–30, C05).
+    ("sent_027696", 13, "бишеллык"): {"bişyıllıq"},
+    ("sent_028444", 23, "мәгүлүматларны"): {"mäğülümatlarnı"},
+    # Exam section C, written Ж in ЯЖК and Гомумтатар in ГТТӨҖ (26–30, C04).
+    ("sent_025711", 15, "С"): {"C"},
+    ("sent_026362", 0, "ЯЖК"): {"YJK"},
+    ("sent_029130", 0, "ГТТӨҖ"): {"ĞTTÖC"},
+    # Chuvash newspaper title Таван ен and Russian heading Концепция преподавания (26–30, C03).
+    ("sent_026951", 36, "ен"): {"yen"},
+    ("sent_027138", 0, "Концепция"): {"Kontseptsiya"},
+    # Clipped openings retain internal е in the suffix, инвесторларның and электрон (26–30, C01).
+    ("sent_025847", 0, "ендә"): {"endä"},
+    ("sent_026724", 0, "есторларның"): {"estorlarnıñ"},
+    ("sent_027245", 0, "ектрон"): {"ektron"},
     # Clipped openings retain the sound of the visible ending, batches 21–25, S02.
     ("sent_020669", 0, "еты"): {"etı"},
     ("sent_021264", 0, "ең"): {"eñ"},
@@ -3328,6 +3344,7 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_004048", 37, "Дулатовка"): {"Dulatovqa"},
     ("sent_013081", 14, "Ждановка"): {"Jdanovqa"},
     ("sent_008553", 30, "Жуковка"): {"Jukovqa"},
+    ("sent_028865", 32, "Жуковка"): {"Jukovqa"},
     ("sent_006243", 17, "Закирҗановка"): {"Zakircanovqa"},
     ("sent_023625", 23, "Закирҗановка"): {"Zakircanovqa"},
     ("sent_002636", 4, "Зариповка"): {"Zaripovqa"},
@@ -3471,6 +3488,7 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_003389", 24, "Лемаевка"): {"Lemayevqa"},
     ("sent_004474", 42, "Вересаевка"): {"Veresayevqa"},
     ("sent_005224", 5, "Рябовка"): {"Ryabovqa"},
+    ("sent_025652", 6, "Рябовка"): {"Ryabovqa"},
     ("sent_005526", 22, "Железновка"): {"Jeleznovqa"},
     ("sent_007454", 25, "Третьяковка"): {"Tretyakovqa"},
     ("sent_007888", 29, "Купка"): {"Kupqa"},

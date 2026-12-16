@@ -1,0 +1,12 @@
+{
+  "status": "Alignment and SQLite only. Contextual checks recorded in coverage.tsv.",
+  "source_words": 21016,
+  "target_words": 21016,
+  "internal_hyphens": 229,
+  "word_count_mismatches": [],
+  "separator_mismatches": [],
+  "hyphen_mismatches": [],
+  "verified_sqlite_pairs": 522,
+  "sqlite_differences": [],
+  "soft_hyphens": []
+}

@@ -26,6 +26,7 @@ class LabelStudioInstructionTests(unittest.TestCase):
         self.assertIn("цирк → sirk", html)
         self.assertIn("федераль → federalʼ", html)
         self.assertIn("ье converts to ʼye and ъе to ye", html)
+        self.assertIn("ъю, as in адъютант → adyutant", html)
 
 
 if __name__ == "__main__":

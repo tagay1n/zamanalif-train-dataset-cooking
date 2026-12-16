@@ -1,0 +1,12 @@
+{
+  "status": "Mechanical checks only. Contextual review is tracked separately.",
+  "source_words": 40343,
+  "target_words": 40343,
+  "internal_hyphens": 426,
+  "word_count_mismatches": [],
+  "separator_mismatches": [],
+  "hyphen_mismatches": [],
+  "verified_sqlite_pairs": 1000,
+  "sqlite_differences": [],
+  "soft_hyphens": []
+}

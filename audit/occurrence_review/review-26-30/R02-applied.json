@@ -1,0 +1,92 @@
+{
+  "group": "R02",
+  "batches": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261216T054617-5dca4f1b.sqlite",
+  "baseline_export_sha256": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+  "baseline_manifest_sha256": "03c99193771bf796cbfa586c0292a1a07f2a820e01af59f2a7da6233a4d7f3d7",
+  "sqlite_before_sha256": "cfc1d3e77bbe772d1837f0f51efaf235472c658656eaa60225bac4e0e0106acd",
+  "sqlite_after_sha256": "7ff0104943c310c3d75976ccad5fb9f9ca2e397b6a1e70e7fbe4b14e2acd7852",
+  "approved_changes": [
+    {
+      "export_row": 7201,
+      "sample_id": "sent_007527",
+      "word_number": 26,
+      "token_index": 26,
+      "source": "Мелодия",
+      "source_offset": 191,
+      "target_offset": 193,
+      "source_token": "Мелодия",
+      "zamanalif_dsl": "melodiya",
+      "before": "Melodiä",
+      "after": "Melodiya",
+      "field": "target",
+      "origin": "RL",
+      "previous_origin": "RL",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "d311002f0c435bf7e5195ec243cfb384d730db21ba4ef4402f6c694989350025",
+      "baseline_target_sha256": "5eebafbc7b5de868287c11ee7da162111b45b363730a3b7223be6d8415056faa",
+      "expected_source_sha256": "d311002f0c435bf7e5195ec243cfb384d730db21ba4ef4402f6c694989350025",
+      "expected_target_sha256": "308b6cc15abfa6d07f8f1fe9215e761d8dd3cdcc0d4c8c1f8e742da3752971b9",
+      "scope": "R02",
+      "reason": "The 1979 Leningrad record pressing identifies the Soviet record label. Apply Russian -iya to its quoted name. The lower-case common noun in row 14498 has a different function.",
+      "authority": "Card lines 71, 1016–1034 and R01. Explicit Russian titles keep -iya and -iye.",
+      "evidence": "https://melody.su/melody/history/"
+    }
+  ],
+  "additional_comparison_rows": [
+    7201
+  ],
+  "retained_occurrences": [
+    {
+      "sample_id": "sent_014900",
+      "export_row": 14494,
+      "word_number": 17,
+      "token_index": 16,
+      "source": "Спасение",
+      "target": "Spaseniye",
+      "reason": "The two notices name the same insurer using its Russian name Спасение. Preserve the full ending in both Tatar descriptions.",
+      "evidence": "https://rcmp.tatarstan.ru/press/kont.htm"
+    },
+    {
+      "sample_id": "sent_018848",
+      "export_row": 18416,
+      "word_number": 19,
+      "token_index": 18,
+      "source": "Просвещение",
+      "target": "Prosveşçeniye",
+      "reason": "The quoted Russian publisher name is identifiable independently of нәшрияты. Preserve the full ending of the name.",
+      "evidence": "https://prosv.ru/legal/oferta-efu/"
+    },
+    {
+      "sample_id": "sent_027625",
+      "export_row": 27148,
+      "word_number": 16,
+      "token_index": 14,
+      "source": "Созидание",
+      "target": "Sozidaniye",
+      "reason": "The district listing identifies the Russian youth club name Созидание and the director. The Tatar phrasing outside this quoted name does not override the Russian title ending.",
+      "evidence": "https://minmol.tatarstan.ru/file/pub/pub_3108006.pdf#page=22"
+    },
+    {
+      "sample_id": "sent_028975",
+      "export_row": 28491,
+      "word_number": 17,
+      "token_index": 16,
+      "source": "Спасение",
+      "target": "Spaseniye",
+      "reason": "The two notices name the same insurer using its Russian name Спасение. Preserve the full ending in both Tatar descriptions.",
+      "evidence": "https://rcmp.tatarstan.ru/press/kont.htm"
+    }
+  ],
+  "implementation": "One contextual review for the record label «Мелодия» at row 7201. Kept the four Russian names already ending in -iye from J01.",
+  "validation": "Compared all samples and preannotation rows with the backup and verified exactly one review insert. Checked 3 eligible tokens containing мелодия. Preserved the ordinary noun at 14498. Verified all 85 approved changes across 84 changed pairs plus the unchanged duplicate, four retentions and the common noun, in transaction and after reopening. SQLite quick_check passed. Export, manifest, card and PDF hashes unchanged.",
+  "next_export_check": "For field both replay source to source_after and target to target_after. Otherwise use field to select the string for each before/after substitution. Replay by descending offsets in each field. Keep sent_007074 and skip sent_016893 at the next authorized export.",
+  "applied_utc": "2026-12-16T05:46:17.105600+00:00"
+}

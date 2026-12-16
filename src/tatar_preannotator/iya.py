@@ -123,7 +123,7 @@ def stem_iya_slots(source: str) -> tuple[tuple[int, str | None], ...]:
                 or (base == "ишния" and tail.startswith("з"))
                 or (base in {"миргазия", "мирхазия"} and tail.startswith("н"))
                 or (base == "намазния" and tail == "зга")
-                or (base == "ния" and tail in {"з", "зов", "зый"})
+                or (base == "ния" and tail in {"з", "зов", "зый", "зкол", "зколый", "зкулидан"})
                 or (base == "рия" and tail in {"з", "зус"})
                 or (base == "суфия" and tail.startswith("н"))
                 or (base == "сыйбия" and tail == "н")

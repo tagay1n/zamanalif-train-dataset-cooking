@@ -1937,8 +1937,9 @@ def _char_conversion(char: str, word: str, index: int, label: str) -> str:
             and following in {"е", "я"}
         ):
             return ""
-        if following == "е":
-            return ZAMANALIF_APOSTROPHE if char == "ь" else ""
+        if char == "ъ" and following in {"е", "ю"}:
+            # The following vowel already supplies the glide in объект and адъютант.
+            return ""
         return ZAMANALIF_APOSTROPHE
     return _deterministic_char(char)
 
@@ -2089,6 +2090,8 @@ def _convert_known_label_without_hyphen(word: str, label: str) -> str:
         (("ядкяр", "ядкәр", "ядкар"), "yädkär"),
         (("йәдкәр",), "yädkär"),
         (("пәрһизкяр",), "pärhizkär"),
+        # Preserve the final k of Мөбарәк before the surname ending.
+        (("мөбарәков",), "möbaräkov"),
         # A non-separating ь in these Tatar names does not add a Latin mark.
         (("абульханов",), "abulxanov"),
         (("альбиков",), "albikov"),

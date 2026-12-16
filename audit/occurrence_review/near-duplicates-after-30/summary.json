@@ -1,0 +1,34 @@
+{
+  "utc": "2026-12-15T17:35:02.150899+00:00",
+  "input_sha256": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+  "rows": 29514,
+  "prior_cutoff": "sent_015401",
+  "prior_screen": "177638b431e1c726edfee8cf02e7d09dab052d0513fb55033c0ef0a3cb7f9bad",
+  "counts": {
+    "exact source": 0,
+    "Latin": 21,
+    "spacing": 44,
+    "ж/җ": 54,
+    "normalized source": 462,
+    "normalized both": 461
+  },
+  "distance_0_to_6": 1240,
+  "all_pairs": 1240,
+  "unique_ids": 1891,
+  "distance_distribution": {
+    "0": 462,
+    "1": 303,
+    "3": 84,
+    "2": 153,
+    "5": 88,
+    "6": 76,
+    "4": 74
+  },
+  "baseline_comparison": {
+    "same match": 715,
+    "new scope": 525
+  },
+  "prior_only": 0,
+  "digit_runs_differ": 171,
+  "verified_anchor_candidates": 208509
+}

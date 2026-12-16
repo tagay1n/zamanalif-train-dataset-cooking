@@ -1,0 +1,355 @@
+{
+  "group": "C07",
+  "batches": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261216T051632-ba99b0d6.sqlite",
+  "baseline_export_sha256": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+  "baseline_manifest_sha256": "03c99193771bf796cbfa586c0292a1a07f2a820e01af59f2a7da6233a4d7f3d7",
+  "sqlite_before_sha256": "e4c0eef1986479b53c5285f64a96888041f4c6474efe8785d8ac92cdcc77fbf5",
+  "sqlite_after_sha256": "524d128c325dd122d2174c6303949c44f9651f9e1df90994680927b066695588",
+  "approved_changes": [
+    {
+      "export_row": 25467,
+      "sample_id": "sent_025940",
+      "word_number": 3,
+      "word_span": "3",
+      "token_index": 2,
+      "source": "ΤΟΠ",
+      "source_after": "ТӨП",
+      "source_offset": 28,
+      "target_offset": 29,
+      "source_token": "ΤΟΠ",
+      "source_token_after": "ТӨП",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "ΤΟΠ"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "ТӨП"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "ΤΟΠ",
+      "after": "TÖP",
+      "field": "both",
+      "target": "ΤΟΠ",
+      "target_after": "TÖP",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "a3f4b195ca01f5ed8d0947dcb26897350286a04754a928c9d2cea2ca1d3a2fde",
+      "baseline_target_sha256": "4c40efa960653c63d600f707e62508cfafd254b75be16648d36b9b8a5eeddfff",
+      "expected_source_sha256": "b748b6bba2404a66b1deb8a8a7f9268788f3b4c8d0fbe745f41ed1f7d39c9ad9",
+      "expected_target_sha256": "4999ff5d3ab2d50f849451371d0842a78749852d4856ca1e3e77795d31e72e71",
+      "scope": "C07",
+      "reason": "Parallel row 14550 has Каутский социал-шовинизмның төп фикерен in the same discussion. Restore the lost bar of Ө and keep uppercase emphasis as in ТӨП → TÖP at 14478. Greek Ο alone is insufficient to identify Ö.",
+      "authority": "PDF §4, card Script confusion and source repairs, compare 14550 and 14478",
+      "evidence": ""
+    },
+    {
+      "export_row": 26153,
+      "sample_id": "sent_026627",
+      "word_number": 40,
+      "word_span": "40-42",
+      "token_index": 39,
+      "source": "хәсрәтл ел әрнең",
+      "source_after": "хәсрәтлеләрнең",
+      "source_offset": 311,
+      "target_offset": 309,
+      "source_token": "хәсрәтл ел әрнең",
+      "source_token_after": "хәсрәтлеләрнең",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "хәсрәтл"
+        },
+        {
+          "label": "N",
+          "text": "ел"
+        },
+        {
+          "label": "N",
+          "text": "әрнең"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "хәсрәтлеләрнең"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "xäsrätl yıl ärneñ",
+      "after": "xäsrätlelärneñ",
+      "field": "both",
+      "target": "xäsrätl yıl ärneñ",
+      "target_after": "xäsrätlelärneñ",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "8769d3459076e1185b5698830bf2a02fe1682f0a94b5b10cd6bca358c1d26af5",
+      "baseline_target_sha256": "a322644dc9caba048a9c6fc3df3b0b93672a5d9bb1b59e070ca2ddadf8959318",
+      "expected_source_sha256": "1e606aed15903ca7ec18cc97193ef00b8aedd6f4c958e06fe896d703dc0c3a39",
+      "expected_target_sha256": "19576f1979d0ec585819707b60af011a773f073b05633fc120bf279cbb4028bb",
+      "scope": "C07",
+      "reason": "The adjective plus plural genitive has been split into three words. The middle letters ел are misread as the noun year, introducing a false glide and back vowel. Row 13268 has the intact phrase хәсрәтлеләрнең хәсрәтләрен with the same preceding and following text. Restore words 40–42 together. Keep the punctuation of this version. The initial dash in 13268 is the only remaining difference after this edit. No punctuation change proposed.",
+      "authority": "Card Recoverable boundaries, review-11-15 S13 sent_013666",
+      "evidence": ""
+    },
+    {
+      "export_row": 26253,
+      "sample_id": "sent_026727",
+      "word_number": 26,
+      "word_span": "26",
+      "token_index": 25,
+      "source": "ңәйге",
+      "source_after": "җәйге",
+      "source_offset": 236,
+      "target_offset": 238,
+      "source_token": "ңәйге",
+      "source_token_after": "җәйге",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "ңәйге"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "җәйге"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "ñäyge",
+      "after": "cäyge",
+      "field": "both",
+      "target": "ñäyge",
+      "target_after": "cäyge",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "845e2725942163ba8f4a3c209b4ccc3e4a474e99a7ef65937279195f9b24ef0a",
+      "baseline_target_sha256": "7ad64ff53271db6b43255ed8a2bf92f90eb8e529d021113f6fdde0ee08670efa",
+      "expected_source_sha256": "36cb084bb97fef72c8b5e40ae14e635d1b2060453f16300382e94a795e4a38fb",
+      "expected_target_sha256": "047470dc551806afb6cc327193cfec5fe1ba730cc9619f460c0a272ab10ddfdc",
+      "scope": "C07",
+      "reason": "The clause concerns organizing children’s summer holidays, cf җәйге ялын at 18197. Initial ñ is expressly excluded by §24. This isolated OCR substitution would teach an impossible onset. Repair both sides so that ң is never mapped to c.",
+      "authority": "PDF §§11,24 and card on script confusion and source repairs",
+      "evidence": ""
+    },
+    {
+      "export_row": 26389,
+      "sample_id": "sent_026863",
+      "word_number": 13,
+      "word_span": "13",
+      "token_index": 12,
+      "source": "чикләреннәнераклыкны",
+      "source_after": "чикләреннән ераклыкны",
+      "source_offset": 134,
+      "target_offset": 138,
+      "source_token": "чикләреннәнераклыкны",
+      "source_token_after": "чикләреннән ераклыкны",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "чикләреннәнераклыкны"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "чикләреннән"
+        },
+        {
+          "label": "U",
+          "text": "ераклыкны"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "çiklärennäneraqlıqnı",
+      "after": "çiklärennän yıraqlıqnı",
+      "field": "both",
+      "target": "çiklärennäneraqlıqnı",
+      "target_after": "çiklärennän yıraqlıqnı",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "59dde9fc9574a349de98910c3698c008a60682f97ddf542505724039a6995a8b",
+      "baseline_target_sha256": "a2d64d79b472d26a6cfa9c312924fa7053625d23b78091b3e4de7b550f8470a8",
+      "expected_source_sha256": "91ab243b520b326eee6b7147b34b8d72dcd1d8d264014aeb0ccc1e4ee6a1d770",
+      "expected_target_sha256": "43f365bb3d79392d2560d6125e86b1995c89fb0eff5b185f1631e29f8e87ece0",
+      "scope": "C07",
+      "reason": "The decision determines the distance from the boundaries of adjacent territory. The ablative -ннән ends the first word. The missing space causes initial е in ераклыкны to be treated as medial e, losing the required yı. All four standalone accusatives including 12148 and 22412 have yıraqlıqnı. Insert the missing word boundary on both sides and use yıraqlıqnı as a separate word.",
+      "authority": "PDF §§8,33 and card Recoverable boundaries, compare йөзеллык and паспортаучетлы",
+      "evidence": ""
+    },
+    {
+      "export_row": 27037,
+      "sample_id": "sent_027514",
+      "word_number": 17,
+      "word_span": "17",
+      "token_index": 16,
+      "source": "Coзинов",
+      "source_after": "Coзинов",
+      "source_offset": 101,
+      "target_offset": 101,
+      "source_token": "Coзинов",
+      "source_token_after": "Coзинов",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Coзинов"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Coзинов"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Cozinov",
+      "after": "Sozinov",
+      "field": "target",
+      "target": "Cozinov",
+      "target_after": "Sozinov",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "4c7191760cfe7566da3bd59edd11bb814a261b7544e7ccec79ec964663e6d3ad",
+      "baseline_target_sha256": "572f4efa2c1a9bf30fe1cc803520e6fca4cace3e2bfa1e2954db68a5df0d20c1",
+      "expected_source_sha256": "4c7191760cfe7566da3bd59edd11bb814a261b7544e7ccec79ec964663e6d3ad",
+      "expected_target_sha256": "5f8000c8c89a9558addce0b10b9568ef3e7a2ee682d36a838d1ff90559d19bc7",
+      "scope": "C07",
+      "reason": "The deputy’s name is Созинов in rows 4046 and 6768. Latin Co represents Cyrillic Со without a change of case or missing diacritic. Read it as So in this name, preserving the printed lookalikes as in Hурлат at 28936 and Cовет чоры. This refines the original paired proposal.",
+      "authority": "PDF §27, card lines 1112 and 1125, review-26-30/C05-applied.json",
+      "evidence": ""
+    },
+    {
+      "export_row": 27058,
+      "sample_id": "sent_027535",
+      "word_number": 9,
+      "word_span": "9",
+      "token_index": 8,
+      "source": "үзләштерY",
+      "source_after": "үзләштерү",
+      "source_offset": 77,
+      "target_offset": 78,
+      "source_token": "үзләштерY",
+      "source_token_after": "үзләштерү",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "үзләштерY"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "үзләштерү"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "üzläşterY",
+      "after": "üzläşterü",
+      "field": "both",
+      "target": "üzläşterY",
+      "target_after": "üzläşterü",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "07e49a95cbfc35824021ce41890eee9e9a743dbba57a982f7731d6f066c6a654",
+      "baseline_target_sha256": "ec1c128da4fcea4c2582782d826f9c565ed5a8b114645f28ba7f345f6a33dfd9",
+      "expected_source_sha256": "816f6319ebbe501022796ba0581c22efeeb6fa9d6f2d216088a04b7722eaca0e",
+      "expected_target_sha256": "36d144a09b82ebe39fa25e91db8a0376a3b02c9199e3f400889a2e2c0dd4c422",
+      "scope": "C07",
+      "reason": "The nominal action coordinated with mechanisation and automation requires final ү. Latin capital Y produces a false consonant in a word-final vowel position. Compare 138, 778 and 814. Repair the capital Y in the source to avoid teaching an uppercase consonant as a lowercase vowel.",
+      "authority": "Card Script confusion and source repairs, PDF §6",
+      "evidence": ""
+    },
+    {
+      "export_row": 28762,
+      "sample_id": "sent_029247",
+      "word_number": 13,
+      "word_span": "13",
+      "token_index": 12,
+      "source": "хезмәткƏ",
+      "source_after": "хезмәткә",
+      "source_offset": 78,
+      "target_offset": 78,
+      "source_token": "хезмәткƏ",
+      "source_token_after": "хезмәткә",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "хезмәткƏ"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "хезмәткә"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "xezmätkƏ",
+      "after": "xezmätkä",
+      "field": "both",
+      "target": "xezmätkƏ",
+      "target_after": "xezmätkä",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "07b1060b46dc3ec113b7e2fadb0729a1e0f7d08ee2d17fe964b7d4a4400c7a33",
+      "baseline_target_sha256": "64b52655244ecb8ad88787b0a765706a06d5a1e41385a4755c39836d4be47d24",
+      "expected_source_sha256": "b6f4c82347dece652dc0c6a9ff989c893c45f213097b7b435803f0571095decb",
+      "expected_target_sha256": "e0826ea40305110b3f6483f35f9a047907eae3a6c113d4160867a3aaca52a00e",
+      "scope": "C07",
+      "reason": "In хезмәткә карап бүлү the dative is -кә. The copied capital schwa U+018F leaves a non-Zamanalif letter in the ending. Compare the standard pair at 112 and 1040. Restore both sides to avoid training uppercase Ə as a lowercase suffix. Unlike the capitals in BƏ → WÄ, the ending here requires a lowercase vowel.",
+      "authority": "PDF §§2, 19, card on mixed scripts",
+      "evidence": ""
+    },
+    {
+      "export_row": 29207,
+      "sample_id": "sent_029692",
+      "word_number": 20,
+      "word_span": "20",
+      "token_index": 19,
+      "source": "корәше",
+      "source_after": "көрәше",
+      "source_offset": 160,
+      "target_offset": 162,
+      "source_token": "корәше",
+      "source_token_after": "көрәше",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "корәше"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "көрәше"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "qoräşe",
+      "after": "köräşe",
+      "field": "both",
+      "target": "qoräşe",
+      "target_after": "köräşe",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "197e14f9898cfcaba614f95aa9fbb688bf67ab33bd2a4d3d8b31f15ccd22cfbe",
+      "baseline_target_sha256": "ff07051aa642062ca439fab6d6149b82aec8b96b643dffbfdb696767822c9892",
+      "expected_source_sha256": "613732037d55458a7a3df6b24895b71a6174ac42144b507912edc235ce9ce355",
+      "expected_target_sha256": "cb405377cd8a7697e15b662abc937630a18e4a00836aa3c658cf3167481053bd",
+      "scope": "C07",
+      "reason": "The democratic forces’ struggle and the later call to көрәшкә in this same sentence require the same front consonant. The missing dots have changed both ö and k to o and q and created a competing stem. Compare 135 and 485.",
+      "authority": "PDF §28 explicitly gives köräş, §§19–20 distinguish k and q. Card lines 1094–1096. Compare коченә repair in review-11-15/OCR-S-final-substitutions.tsv.",
+      "evidence": ""
+    }
+  ],
+  "additional_comparison_rows": [],
+  "implementation": "Seven paired source and target repairs. Updated only affected sample spans and tokens. Three tokens became one at 26153 and one became two at 26389. A phrase-specific projection for А.С. Coзинов corrects only the Latin side at 27037.",
+  "validation": "Compared all samples and preannotation rows with the backup and verified unchanged reviews. Verified 72 approved changes across 71 changed pairs and checked the unchanged duplicate in transaction and after reopening. SQLite quick_check and 148 focused tests passed. Export, manifest, card and PDF hashes unchanged.",
+  "next_export_check": "For field both replay source to source_after and target to target_after. Otherwise use field to select the string for each before/after substitution. Replay by descending offsets in each field. Keep sent_007074 and skip sent_016893 at the next authorized export.",
+  "applied_utc": "2026-12-16T05:16:32.606081+00:00"
+}

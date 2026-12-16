@@ -1,0 +1,353 @@
+{
+  "group": "J06",
+  "batches": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261216T095304-2e9a753c.sqlite",
+  "baseline_export_sha256": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+  "baseline_manifest_sha256": "03c99193771bf796cbfa586c0292a1a07f2a820e01af59f2a7da6233a4d7f3d7",
+  "sqlite_before_sha256": "6a25ea1873b2732d711cf05c51579cce996df0270688425b53c84f0d843e39df",
+  "sqlite_after_sha256": "badbedb6c41fd626c913932a2348dafd140e93580ae866c80a72a75f11fb7887",
+  "approved_changes": [
+    {
+      "export_row": 25824,
+      "sample_id": "sent_026297",
+      "word_number": 17,
+      "word_span": "17",
+      "token_index": 16,
+      "source": "ЖҮО",
+      "source_after": "ҖҮО",
+      "source_offset": 144,
+      "target_offset": 146,
+      "source_token": "ЖҮО",
+      "source_token_after": "ҖҮО",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "ЖҮО"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "ҖҮО"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JÜO",
+      "after": "CÜO",
+      "field": "both",
+      "target": "JÜO",
+      "target_after": "CÜO",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "a08f4d811564f126f8ed4510acb78c8df303f0893d2a8c5377ed5a31d9433a9b",
+      "baseline_target_sha256": "9bcad0699898a39aacc22252b38eadbd52855cf5105a114ad2628f40a92d7669",
+      "expected_source_sha256": "81bcc6840a21ccb554317dbab50f333d0bec346cee9d08070edf074d42336aae",
+      "expected_target_sha256": "78cd0d9115a8f8f93e40e376a98b09cbeafb82c4cc2889d47034d8b1c9b4621e",
+      "scope": "J06",
+      "reason": "A complaint response signed by the head of the local authority matches ҖҮО җитәкчесенә in 11247. All five parallel initials in 11247, 14456 and 21786 give ҖҮО → CÜO for җирле үзидарә органы. Avoid teaching a second initial for this authority.",
+      "authority": "PDF §§11, 18, 86 and card line 420",
+      "evidence": ""
+    },
+    {
+      "export_row": 25846,
+      "sample_id": "sent_026319",
+      "word_number": 28,
+      "word_span": "28",
+      "token_index": 27,
+      "source": "ЖЧЖ",
+      "source_after": "ҖЧҖ",
+      "source_offset": 238,
+      "target_offset": 241,
+      "source_token": "ЖЧЖ",
+      "source_token_after": "ҖЧҖ",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "ЖЧЖ"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "ҖЧҖ"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "JÇJ",
+      "after": "CÇC",
+      "field": "both",
+      "target": "JÇJ",
+      "target_after": "CÇC",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "b6d54a4cccf9b7819a1772aab03a300f1c1c805ec21515d2dbc7cb909e374593",
+      "baseline_target_sha256": "956c527491c114bc40bc4964da3c80951c1e7821ffad7223707bebc4771a2601",
+      "expected_source_sha256": "c4a06a84feaa0ab661770b7d63dd73e3b0198f19a19b3830142e39948268ff55",
+      "expected_target_sha256": "cb52aa8f83c22d8e5dc53d77ce5a23491964c945e6bf34f972a06d69aea52913",
+      "scope": "J06",
+      "reason": "This is the only one of 19 ЖЧЖ occurrences with the expansion җаваплылыгы чикләнгән җәмгыяте immediately defining the same company. Its Latin initials c-ç-c conflict with JÇJ. Repair this definition only. Retain the other 18 literal ЖЧЖ → JÇJ occurrences and all 60 standalone ҖЧҖ → CÇC.",
+      "authority": "PDF §§11–12, 18, 86 and card lines 420, 614 and 1002",
+      "evidence": ""
+    },
+    {
+      "export_row": 26297,
+      "sample_id": "sent_026771",
+      "word_number": 14,
+      "word_span": "14",
+      "token_index": 13,
+      "source": "YO",
+      "source_after": "ҮО",
+      "source_offset": 106,
+      "target_offset": 108,
+      "source_token": "YO",
+      "source_token_after": "ҮО",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "YO"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "ҮО"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "YO",
+      "after": "ÜO",
+      "field": "both",
+      "target": "YO",
+      "target_after": "ÜO",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "c772ec4c793028af805a2c271e469c5d17b8b67a67a113b6e02775722eea51ef",
+      "baseline_target_sha256": "cc527b0a87b071eda21a96f2543f9f988d5ad9807945fcc68fb4f07b86abf97e",
+      "expected_source_sha256": "6ffdff50680c35a41dac520e6576813876a817ad23c2b63f3f2f0edf6e2efc41",
+      "expected_target_sha256": "1488e2f5f6105ae601dbb7dbbc62167d088e707e13d406d55e85e2b56c4b1cfe",
+      "scope": "J06",
+      "reason": "The account concerns resuming Пролетарий and improving a party publication. The three apparent YO forms all occur in party press contexts. Rows 23 and 4733 have direct Russian parallels. Here the identification is inferred from context, including Үзәк Орган in 1443 and 27495, ҮО редакциясе in 3679 and ҮОга in 16795. The reference explains ЦО, not the precise wording here. Preserve Пролетарий.",
+      "authority": "PDF §§6, 86–88 and card lines 370 and 1092–1100",
+      "evidence": "https://www.marxists.org/russkij/lenin/sbornik/leninskiisbornik-v40.pdf#page=49"
+    },
+    {
+      "export_row": 23,
+      "sample_id": "sent_000038",
+      "word_number": 1,
+      "word_span": "1",
+      "token_index": 0,
+      "source": "YО",
+      "source_after": "ҮО",
+      "source_offset": 0,
+      "target_offset": 0,
+      "source_token": "YО",
+      "source_token_after": "ҮО",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "YО"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "ҮО"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "YO",
+      "after": "ÜO",
+      "field": "both",
+      "target": "YO",
+      "target_after": "ÜO",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "2f25c1247eacde648ba0b4a5b7617835f1baabfbcb9e88d0c7693248d891616f",
+      "baseline_target_sha256": "e3ff89b34ce1bebad00f75babe6e18c0cd0996f26069c27f0109a85d10e50649",
+      "expected_source_sha256": "f4777eb8f698d46537247f012854502e994495ae47802d7ebc999aeb1ac05362",
+      "expected_target_sha256": "970daed435a4b1b8072c8fb745eb8bafc9ccc7cb2c9f7c3881eed96a1a6471cc",
+      "scope": "comparison",
+      "reason": "The mixed Latin Y and Cyrillic О name issue 13. The matching Russian text lists the same seven cities and calls it ЦО. Rows 1443 and 27495 give Үзәк Орган, rows 3679 and 16795 use ҮО and ҮОга. Restore the acronym and leave the separate ның unchanged.",
+      "authority": "PDF §§6, 86–88 and card lines 370 and 1092–1100",
+      "evidence": "https://dostoevskiyfyodor.ru/lenin/wp-content/uploads/sites/226/2017/02/lenin-v.-polnoe-sobranie-sochinenij.-tom-19-filosoff.org_.pdf#page=138 | https://www.marxists.org/russkij/lenin/sbornik/leninskiisbornik-v40.pdf#page=49"
+    },
+    {
+      "export_row": 4733,
+      "sample_id": "sent_005026",
+      "word_number": 15,
+      "word_span": "15",
+      "token_index": 14,
+      "source": "YO",
+      "source_after": "ҮО",
+      "source_offset": 109,
+      "target_offset": 111,
+      "source_token": "YO",
+      "source_token_after": "ҮО",
+      "old_tokens": [
+        {
+          "label": "U",
+          "text": "YO"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "U",
+          "text": "ҮО"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "YO",
+      "after": "ÜO",
+      "field": "both",
+      "target": "YO",
+      "target_after": "ÜO",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "f9a0a524c484879ea6313d98fec7e10a4298b406e714c0a2f58831bce5621530",
+      "baseline_target_sha256": "7d4222b1fc5270c5f860dc50fb699429ec7188743e587b0ff8aed158981e1809",
+      "expected_source_sha256": "9d7425b02505a8987b19627252ca80c97493a7309aa1c27988046f3ab941f2db",
+      "expected_target_sha256": "86b0ef8864685e15b071289f14b031be83e7551d1b7432813a4a6d8d5617aec1",
+      "scope": "comparison",
+      "reason": "The Russian passage identifies the issue with Plekhanov as № 13 Ц. О. See 23 for the same issue. The Tatar name Үзәк Орган in 1443 and 27495 gives ҮО. A Latin YO would introduce a second spelling for the same publication. Keep the separate ның.",
+      "authority": "PDF §§6, 86–88 and card lines 370 and 1092–1100",
+      "evidence": "https://istmat.org/files/uploads/59579/lenin_sochineniya_1_izd_t._11_ch._2.pdf#page=88 | https://www.marxists.org/russkij/lenin/sbornik/leninskiisbornik-v40.pdf#page=49"
+    },
+    {
+      "export_row": 27912,
+      "sample_id": "sent_028390",
+      "word_number": 3,
+      "word_span": "3",
+      "token_index": 2,
+      "source": "Иътисад",
+      "source_after": "Икътисад",
+      "source_offset": 17,
+      "target_offset": 17,
+      "source_token": "Иътисад",
+      "source_token_after": "Икътисад",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Иътисад"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Икътисад"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "İtisad",
+      "after": "İqtisad",
+      "field": "both",
+      "target": "İtisad",
+      "target_after": "İqtisad",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "d1323b2fc12876219214fa6cc60b9133b2fcf1f141c69fc094b0eda43232ee86",
+      "baseline_target_sha256": "f2b15f2c39563140e6cf5df3e9113247746f5715de5cd42f1fee27b3407b6f33",
+      "expected_source_sha256": "aa2e0e5e647c29a8c7cd6d0ac935a2f75b4af9085c3ad3fdb9c4ea58fe576baa",
+      "expected_target_sha256": "026d35ee0ee0d622f1a1b4705f2ff15c7330901e9f7338e9076d0f317000c0bc",
+      "scope": "J06",
+      "reason": "The Иъ sequence drops the hard sign and loses the q of the committee title in 3793 and 26122. Restore the missing к in къ. All 51 standalone capitalized Икътисад forms give İqtisad.",
+      "authority": "PDF §§19–20 and card line 125",
+      "evidence": ""
+    },
+    {
+      "export_row": 28961,
+      "sample_id": "sent_029446",
+      "word_number": 15,
+      "word_span": "15",
+      "token_index": 14,
+      "source": "Ёомай",
+      "source_after": "Һомай",
+      "source_offset": 118,
+      "target_offset": 119,
+      "source_token": "Ёомай",
+      "source_token_after": "Һомай",
+      "old_tokens": [
+        {
+          "label": "N",
+          "text": "Ёомай"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "N",
+          "text": "Һомай"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "Yoomay",
+      "after": "Homay",
+      "field": "both",
+      "target": "Yoomay",
+      "target_after": "Homay",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "952d17a24c2b2a14521ac5690f110d0eadcb1f64231a8b6901532ab790f2b6b3",
+      "baseline_target_sha256": "084a2a596b13fec6b7d734a905d46df65c755c4e82a60698f6524fd0776f29cc",
+      "expected_source_sha256": "4699f7619334326f1e8ca4ea487ed15084f1ca4eea3578143d739f9637b1db52",
+      "expected_target_sha256": "2cef08ad4fa4fdabf6d708dcf50600756eacb41fc1c596fd1e83790c06a1a55e",
+      "scope": "J06",
+      "reason": "The book text in §30 gives Ёомай in the list, then repeatedly names the goddess Һомай on the same page. This is the only Ёо-initial word in the dataset. Prefer the one-letter repair to avoid teaching a spurious Yoo- name. Compare һомай → homay in 4649. Preserve the separate Умай → Umay variant in 22042. This reconstruction is less certain than the repeated committee title.",
+      "authority": "PDF §§17, 33 and card source repairs, compare Хазиева §30, p. 183",
+      "evidence": "https://www.antat.ru/tt/iyli/publishing/book/%D0%A5%D0%B0%D0%B7%D0%B8%D0%B5%D0%B2%D0%B0-2018.pdf#page=183"
+    },
+    {
+      "export_row": 28998,
+      "sample_id": "sent_029483",
+      "word_number": 24,
+      "word_span": "24",
+      "token_index": 23,
+      "source": "УК",
+      "source_after": "ҮК",
+      "source_offset": 195,
+      "target_offset": 198,
+      "source_token": "УК",
+      "source_token_after": "ҮК",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "УК"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "ҮК"
+        }
+      ],
+      "zamanalif_dsl": null,
+      "before": "UK",
+      "after": "ÜK",
+      "field": "both",
+      "target": "UK",
+      "target_after": "ÜK",
+      "prior_contextual_review": {
+        "sample_id": "sent_029483",
+        "token_index": 23,
+        "normalized_word": "ук",
+        "zamanalif_dsl": "UK",
+        "origin": "RL"
+      },
+      "baseline_source_sha256": "0bc68a270e2cf28089ed1312bd53cd2493eac72bded079b06b5567068ca802b6",
+      "baseline_target_sha256": "382ffc5fdef1d2b39b0afeccb05bf9c79b7c2827ad1a4253d21ee835f15ffc3d",
+      "expected_source_sha256": "5476f6d234ae20f833bfe6a4061990d2f1ebd69458b928feb683257bc3eeac4a",
+      "expected_target_sha256": "11fb338a0b8c112308c55228f801ce196c5d9b133e9c3b5653c04533a71a4a97",
+      "scope": "J06",
+      "reason": "Row 28489 spells out ВЛКСМ Үзәк Комитетына, supporting ҮК here. The other three УК → UK are РФ УК references. The uppercase particle in 18344 has UQ. Leave all four untouched.",
+      "authority": "PDF §§6, 86 and card line 1005",
+      "evidence": ""
+    }
+  ],
+  "additional_comparison_rows": [
+    23,
+    4733
+  ],
+  "retained_occurrences": [],
+  "implementation": "Updated eight source spans and the matching tokens. Removed the superseded УК → UK review at sent_029483 token 23. Existing conversion rules give all eight approved targets. No dictionary or code changes.",
+  "validation": "Compared all sample, preannotation and contextual review rows with the backup. Verified all 150 changes in 146 pairs and 123 controls inside the transaction and after reopening. SQLite quick_check passed. Export, manifest, card and PDF hashes unchanged.",
+  "next_export_check": "For field both replay source to source_after and target to target_after. Otherwise use field to select the string for each before/after substitution. Replay by descending offsets in each field. Keep sent_007074 and skip sent_016893 at the next authorized export.",
+  "applied_utc": "2026-12-16T09:53:13.807719+00:00"
+}

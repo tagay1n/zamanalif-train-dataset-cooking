@@ -1,0 +1,166 @@
+{
+  "group": "J05",
+  "batches": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "status": "Applied to SQLite. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261216T091023-7b0b04c8.sqlite",
+  "baseline_export_sha256": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+  "baseline_manifest_sha256": "03c99193771bf796cbfa586c0292a1a07f2a820e01af59f2a7da6233a4d7f3d7",
+  "sqlite_before_sha256": "d63fce5bb783a80a87d95ff738ad0e74d4c9fb3221342694fc770793b2a93b58",
+  "sqlite_after_sha256": "6a25ea1873b2732d711cf05c51579cce996df0270688425b53c84f0d843e39df",
+  "approved_changes": [
+    {
+      "export_row": 25221,
+      "sample_id": "sent_025694",
+      "word_number": 11,
+      "token_index": 10,
+      "source": "В",
+      "source_offset": 91,
+      "target_offset": 92,
+      "source_token": "В",
+      "zamanalif_dsl": "w",
+      "origin": "N",
+      "previous_origin": "N",
+      "prior_contextual_review": {
+        "sample_id": "sent_025694",
+        "token_index": 10,
+        "normalized_word": "в",
+        "zamanalif_dsl": "v",
+        "origin": "N"
+      },
+      "before": "V",
+      "after": "W",
+      "field": "target",
+      "baseline_source_sha256": "f78a08fd416644e655fe4b2ffe80c7e138aaf92e844bd4470b93aff1e58bc677",
+      "baseline_target_sha256": "bdcbd70e96eb0a6dd03b7ce9490a1510f9d02f5e9a602884d91271718dc16fae",
+      "expected_source_sha256": "f78a08fd416644e655fe4b2ffe80c7e138aaf92e844bd4470b93aff1e58bc677",
+      "expected_target_sha256": "927dfd861d435877436702b54055f00089c27f1b35bd3712cfe765f6aba35fae",
+      "scope": "J05",
+      "reason": "Two bilingual reports from Zelenodolsk Gymnasium 10 name the district education official as Раиса Валиевна Афанасьева in Russian and Раиса (also Рәисә) Вәли кызы Афанасьева in Tatar. The Tatar administrative sentence supplies only the initial. Вәли gives Wäli in all 18 standalone occurrences across 17 pairs. Use R.W. Afanasyevağa. This does not change the spelling of written Валиев.",
+      "authority": "PDF §§30–31, DATASET_CARD.md lines 422, 1072 and 1110 on initials and name forms",
+      "evidence": "https://edu.tatar.ru/z_dol/gym10/main-news?page=3 | https://edu.tatar.ru/z_dol/gym10/main-news?page=11 | https://edu.tatar.ru/z_dol/zelenodol/read-news/4191937"
+    }
+  ],
+  "additional_comparison_rows": [],
+  "retained_occurrences": [
+    {
+      "export_row": 25466,
+      "sample_id": "sent_025939",
+      "word_number": 39,
+      "token_index": 38,
+      "source": "К",
+      "target": "Q",
+      "reason": "The fourth nominee is a local collective farm worker. A Tatar back-vowel patronymic would support Q, but the notice does not expand the initial. The other Alimov in 23048 is a different person. Check expansion before treating this as a K or Q precedent. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "Card Initials depend on the expansion, §§19–20 and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 26953,
+      "sample_id": "sent_027430",
+      "word_number": 31,
+      "token_index": 30,
+      "source": "Г",
+      "target": "Ğ",
+      "reason": "The corn-growing brigade leader is named only by an initial and surname. The other four exact surname matches give different initials or forenames. The report gives no district or full first name and a search using the yield and crop did not establish it. The surname alone cannot decide between G and Ğ. Leave the surname and the initial’s period intact. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "PDF §§15–16,86, card lines 370 and 1110 on initials and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 28226,
+      "sample_id": "sent_028707",
+      "word_number": 26,
+      "token_index": 25,
+      "source": "Г",
+      "target": "G",
+      "reason": "The complaint against the Әмәт planning decision identifies the applicant only as Г.М. Кәримова. A front-vowel name such as Гөлназ and a name such as Галия would give different initials. Neither the surname nor the Tatar court wording resolves that choice. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "PDF §§15–16 and card on personal initials and names and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 28443,
+      "sample_id": "sent_028927",
+      "word_number": 32,
+      "token_index": 33,
+      "source": "К",
+      "target": "Q",
+      "reason": "The chair of the Lenin collective farm in the Täteş production district is listed as К. В. Ибраһимов. The context supports a Tatar name but cannot distinguish a Q-initial name from a K-initial one. Compare the explicit Каюм in 28900 with К. in 28895. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "PDF §§19–20 and card on personal initials and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 28443,
+      "sample_id": "sent_028927",
+      "word_number": 33,
+      "token_index": 34,
+      "source": "В",
+      "target": "W",
+      "reason": "The patronymic of the same chair is unexpanded. A Tatar base such as Вәли would support W. An initial based on a Russian V name would differ. The office and surname alone cannot verify the base. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "PDF §§30–31 and card on initials in sent_013636 and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 28443,
+      "sample_id": "sent_028927",
+      "word_number": 37,
+      "token_index": 38,
+      "source": "Г",
+      "target": "Ğ",
+      "reason": "The party secretary is only Г. Я. Яруллин. The local context makes Ğ plausible but leaves both G and Ğ possible. Unlike 28325, I could not verify the full name. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "PDF §§15–16 and card on personal initials and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 29301,
+      "sample_id": "sent_029786",
+      "word_number": 27,
+      "token_index": 27,
+      "source": "Г",
+      "target": "Ğ",
+      "reason": "The secretary Әхмәдуллина Г.М. has no given name in this notice. A surname alone does not distinguish a name beginning Га- from Гө-. Other Әхмәдуллина occurrences at 1063 and 8085 identify different people. No conclusive expansion located. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "PDF §§15–16, card on name context, lines 299–301 and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 29347,
+      "sample_id": "sent_029832",
+      "word_number": 9,
+      "token_index": 8,
+      "source": "Г",
+      "target": "Ğ",
+      "reason": "The deputy chair is identified only as Г. В. Галиев. The Tatar name context favors Ğ, but the verified surname stem does not determine the vowel of the given name. No reliable expansion located. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "Card names, line 301 and PDF §§15–16 and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 29347,
+      "sample_id": "sent_029832",
+      "word_number": 10,
+      "token_index": 9,
+      "source": "В",
+      "target": "W",
+      "reason": "The patronymic initial in Г. В. Галиев is consistent with a Tatar W-name. It is not expanded and the list also contains Russian names that could take V. Do not infer the initial from the final v of the surname. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "Card line 301 and PDF §§30–31 and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    },
+    {
+      "export_row": 29347,
+      "sample_id": "sent_029832",
+      "word_number": 39,
+      "token_index": 37,
+      "source": "Г",
+      "target": "Ğ",
+      "reason": "Deputy prosecutor И. Г. Мостафин is named without an expanded patronymic. A Tatar back-vowel reading is plausible but initials do not fix the following vowel. No secure identification for G versus Ğ. Retain provisionally. No matching expansion verified in the dataset or public sources.",
+      "authority": "Card line 301 and PDF §§15–16 and DATASET_CARD.md lines 422 and 1110",
+      "evidence": ""
+    }
+  ],
+  "implementation": "Changed only the contextual initial at sent_025694 token 10 from v to w. All ten other initials retained.",
+  "validation": "Compared all contextual reviews to the backup and verified one SQLite row change. Replayed 142 approved substitutions in 138 pairs plus nine controls in transaction and after reopening. SQLite quick_check passed. Export, manifest, card and PDF hashes unchanged.",
+  "next_export_check": "For field both replay source to source_after and target to target_after. Otherwise use field to select the string for each before/after substitution. Replay by descending offsets in each field. Keep sent_007074 and skip sent_016893 at the next authorized export.",
+  "applied_utc": "2026-12-16T09:10:33.401006+00:00"
+}

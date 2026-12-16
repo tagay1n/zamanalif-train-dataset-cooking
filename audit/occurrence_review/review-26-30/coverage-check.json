@@ -1,0 +1,40 @@
+{
+  "utc": "2026-12-15T17:39:03.089381+00:00",
+  "input_sha256": {
+    "data/training.jsonl": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+    "data/training.jsonl.manifest.json": "03c99193771bf796cbfa586c0292a1a07f2a820e01af59f2a7da6233a4d7f3d7",
+    "data/zamanalif.sqlite": "c249ea68f9ac59491f5387220127250bb261f4243f88b78704bc701a98478408",
+    "DATASET_CARD.md": "0b01bd10ef2932e331be61e866479e374e05e6ca985f104dd6b4bbf135258e7d",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "reviewed_ids_in_order": 29514,
+  "historical_coverage_ids": 29522,
+  "absent_from_current_export": [
+    "sent_004861",
+    "sent_008221",
+    "sent_010120",
+    "sent_011529",
+    "sent_012502",
+    "sent_014483",
+    "sent_018695",
+    "sent_021013"
+  ],
+  "missing_ids": [],
+  "duplicate_coverage_ids": [],
+  "method": "Batch 1 root coverage, batches 2–15 and 21–30 individual coverage, repeat-16-20/coverage.tsv for 16–20. Filter by current IDs and check exact order. Older row numbers belong to their original snapshots.",
+  "cycle_rows": [
+    24993,
+    29514
+  ],
+  "pairs": 4522,
+  "source_words": 182499,
+  "target_words": 182499,
+  "hyphens": 1828,
+  "findings": 100,
+  "clear": 48,
+  "judgment": 52,
+  "clear_in_memory_preview": {
+    "sentences": 47,
+    "exact_pair_collisions": 0
+  }
+}

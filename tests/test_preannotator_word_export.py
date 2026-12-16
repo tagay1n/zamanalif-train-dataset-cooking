@@ -898,6 +898,7 @@ class PreannotatorWordExportTests(unittest.TestCase):
             ("гилемханов", "ğilemxanov"),
             ("гилмиев", "ğilmiev"),
             ("гәлимов", "ğälimov"),
+            ("мөбарәков", "möbaräkov"),
         ]
 
         for word, expected in cases:
@@ -1447,6 +1448,20 @@ class PreannotatorWordExportTests(unittest.TestCase):
                 dsl = convert_for_annotation_dsl(word, "RL")
                 self.assertEqual(dsl, expected)
                 self.assertNotIn("RUS_SIGN_E", dsl)
+
+    def test_separating_hard_sign_before_yu_uses_the_glide_alone(self) -> None:
+        for word, expected in {
+            "адъютант": "adyutant",
+            "генерал-адъютантларны": "general-adyutantlarnı",
+            "адъюнкты": "adyunktı",
+            "конъюнктур": "konyunktur",
+            "конъюнктурасына": "konyunkturasına",
+            "КОНЪЮНКТУРА": "KONYUNKTURA",
+            "нью-йорк": "nʼyu-york",
+        }.items():
+            with self.subTest(word=word):
+                self.assertEqual(convert_for_annotation(word, "RL"), expected)
+                self.assertEqual(convert_for_annotation_dsl(word, "RL"), expected)
 
     def test_native_sign_e_sequences_remain_native(self) -> None:
         for word, expected in {

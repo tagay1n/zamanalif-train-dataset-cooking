@@ -1,0 +1,8 @@
+"row_a"	"id_a"	"row_b"	"id_b"	"comparison"	"old_distance"	"old_matches"	"new_distance"	"new_matches"	"after_exact_dedup"	"old_source_diff"	"source_diff"	"old_target_diff"	"target_diff"
+"580"	"sent_000686"	"5168"	"sent_005469"	"changed"	"6"	"similar"	"5"	"similar"	"1"	"'э'→'ә' | ''→' —' | ' булу'→'' | 'Қ'→'К'"	"'э'→'ә' | ''→' —' | ' булу'→''"	"'e'→'ä' | ''→' —' | ' bulu'→''"	"'e'→'ä' | ''→' —' | ' bulu'→''"
+"921"	"sent_001059"	"7185"	"sent_007511"	"same"	"0"	"spacing, normalized source, normalized both"	"0"	"spacing, normalized source, normalized both"	"1"	"' '→''"	"' '→''"	"' '→''"	"' '→''"
+"1748"	"sent_001940"	"6186"	"sent_006498"	"changed"	"1"	"similar"	"0"	"normalized source, normalized both"	"1"	"'Қ'→'К' | '—'→'-'"	"'—'→'-'"	"'—'→'-'"	"'—'→'-'"
+"3287"	"sent_003546"	"25346"	"sent_025819"	"changed"	"2"	"similar"	"1"	"similar"	"1"	"'қ'→'к' | '0'→'2' | 'с'→'С'"	"'0'→'2' | 'с'→'С'"	"'0'→'2' | 's'→'S'"	"'0'→'2' | 's'→'S'"
+"6752"	"sent_007074"	"16477"	"sent_016893"	"changed"	"1"	"Latin"	"0"	"exact source, Latin, spacing, ж/җ, normalized source, normalized both"	"0"	"'Қ'→'К'"	""	""	""
+"13268"	"sent_013666"	"26153"	"sent_026627"	"changed"	"0"	"normalized source"	"0"	"normalized source, normalized both"	"1"	"' —'→'' | ''→' ' | ''→' '"	"' —'→''"	"' —'→'' | 'e'→' yı' | ''→' '"	"' —'→''"
+"24032"	"sent_024500"	"27606"	"sent_028083"	"same"	"4"	"similar"	"4"	"similar"	"1"	"'дыб'→'с' | 'ш'→'й'"	"'дыб'→'с' | 'ш'→'й'"	"'Q'→'K' | 'dıb'→'s' | 'ş'→'y'"	"'dıb'→'s' | 'ş'→'y'"

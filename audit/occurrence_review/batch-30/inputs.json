@@ -1,0 +1,24 @@
+{
+  "sha256": {
+    "data/training.jsonl": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+    "data/training.jsonl.manifest.json": "03c99193771bf796cbfa586c0292a1a07f2a820e01af59f2a7da6233a4d7f3d7",
+    "data/zamanalif.sqlite": "c249ea68f9ac59491f5387220127250bb261f4243f88b78704bc701a98478408",
+    "DATASET_CARD.md": "0b01bd10ef2932e331be61e866479e374e05e6ca985f104dd6b4bbf135258e7d",
+    "docs/Latin grafikası nigezendä tatar alfavitın torğızu turında.pdf": "f923d380c3cd90876155ad2f4a9ecf5d923d45bb2701bea2964746749be46715"
+  },
+  "export_rows": 29514,
+  "ordering": "One-based physical JSONL rows in ascending stable ID order after eligibility and exact-pair deduplication.",
+  "rows": [
+    28993,
+    29514
+  ],
+  "ids": [
+    "sent_029478",
+    "sent_030000"
+  ],
+  "prior_release": "review-21-25/C01-S03-release.json",
+  "changes": "All five hashes and ordering unchanged since batch 29.",
+  "pending_sqlite": [],
+  "sqlite": "samples.id and text, preannotation_state.sample_id and tokens_json, reviewed_words, contextual_reviews and word_resolutions with manifest policy.",
+  "started_utc": "2026-12-15T17:23:21.248546+00:00"
+}

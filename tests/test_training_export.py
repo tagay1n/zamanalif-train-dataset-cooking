@@ -30,6 +30,128 @@ from tatar_preannotator.word_export import load_reviewed_words, save_reviewed_wo
 
 
 class TrainingExportTests(unittest.TestCase):
+    def test_reviewed_duplicate_requires_both_sources_and_equal_targets(self) -> None:
+        from tatar_preannotator.reviewed_duplicates import reviewed_duplicate_ids, source_pair_digest
+
+        review = ("preferred", "other", source_pair_digest("шахтер", "шахтёр"))
+        with patch("tatar_preannotator.reviewed_duplicates._REVIEWED_PAIRS", (review,)):
+            other = {("шахтёр", "şaxtyor"): "other"}
+            self.assertEqual(reviewed_duplicate_ids(other), set())
+            for source, target, sample_id in (
+                ("шахтер", "şaxtyor", "unreviewed"),
+                ("Шахтер", "şaxtyor", "preferred"),
+                ("шахтер", "şaxter", "preferred"),
+                ("шахтер", "şax tyor", "preferred"),
+            ):
+                with self.subTest(source=source, target=target, sample_id=sample_id):
+                    self.assertEqual(reviewed_duplicate_ids({**other, (source, target): sample_id}), set())
+            both = {**other, ("шахтер", "şaxtyor"): "preferred"}
+            self.assertEqual(reviewed_duplicate_ids(both), {"other"})
+
+    def test_spacing_exclusions_are_limited_to_reviewed_variants(self) -> None:
+        from tatar_preannotator.reviewed_duplicates import reviewed_duplicate_ids, source_pair_digest
+
+        reviews = (
+            ("keep", "split", source_pair_digest("астында.", "ас тында.")),
+            ("keep", "break", source_pair_digest("астында.", "ас\nтында.")),
+        )
+        variants = {
+            ("ас тында.", "as tında."): "split",
+            ("ас\nтында.", "as\ntında."): "break",
+            ("аст ында.", "ast ında."): "unreviewed",
+        }
+        with patch("tatar_preannotator.reviewed_duplicates._REVIEWED_SPACING_PAIRS", reviews):
+            self.assertEqual(reviewed_duplicate_ids(variants), set())
+            for source, target in (
+                ("астында.", "astında!"),
+                ("астында.", "astinda."),
+                ("Астында.", "astında."),
+            ):
+                with self.subTest(source=source, target=target):
+                    self.assertEqual(reviewed_duplicate_ids({**variants, (source, target): "keep"}), set())
+            complete = {**variants, ("астында.", "astında."): "keep"}
+            self.assertEqual(reviewed_duplicate_ids(complete), {"split", "break"})
+
+    def test_noisy_exemplar_requires_both_ids_and_all_four_strings(self) -> None:
+        from tatar_preannotator.reviewed_duplicates import reviewed_duplicate_ids, variant_digest
+
+        noisy = ("Жир.", "Jir.")
+        clean = ("Җир.", "Cir.")
+        decision = ("keep", "omit", variant_digest(noisy, clean))
+        with patch("tatar_preannotator.reviewed_duplicates.REVIEWED_VARIANTS", (decision,)):
+            self.assertEqual(reviewed_duplicate_ids({clean: "omit", noisy: "keep"}), {"omit"})
+            for pairs in (
+                {clean: "omit"},
+                {noisy: "keep"},
+                {clean: "omit", noisy: "other"},
+                {clean: "other", noisy: "keep"},
+                {clean: "omit", ("Жир!", "Jir."): "keep"},
+                {clean: "omit", ("Жир.", "Cir."): "keep"},
+                {("Җир!", "Cir."): "omit", noisy: "keep"},
+                {("Җир.", "Jir."): "omit", noisy: "keep"},
+            ):
+                with self.subTest(pairs=pairs):
+                    self.assertEqual(reviewed_duplicate_ids(pairs), set())
+
+    def test_reviewed_exclusions_never_remove_a_preferred_id(self) -> None:
+        from tatar_preannotator import reviewed_duplicates as rd
+
+        rules = rd._REVIEWED_PAIRS + rd._REVIEWED_SPACING_PAIRS + rd.REVIEWED_VARIANTS
+        preferred = {keep for keep, _, _ in rules}
+        redundant = {omit for _, omit, _ in rules}
+        self.assertTrue(preferred.isdisjoint(redundant))
+        self.assertEqual(len(redundant), len(rules))
+
+    def test_variant_export_keeps_noisy_text_and_distinct_numbers(self) -> None:
+        from tatar_preannotator.reviewed_duplicates import variant_digest
+
+        noisy = "XIX..."
+        clean = "XIX…"
+        distinct = "XX…"
+        rule = ("c", "a", variant_digest((noisy, noisy), (clean, clean)))
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            db = _write_db(root / "db.sqlite", [
+                {"id": "a", "text": clean},
+                {"id": "b", "text": distinct},
+                {"id": "c", "text": noisy},
+            ])
+            with patch("tatar_preannotator.reviewed_duplicates.REVIEWED_VARIANTS", (rule,)):
+                summary = export_training_dataset(db, root / "train.jsonl")
+            self.assertEqual(_read_jsonl(summary.output_path), [
+                {"id": "b", "cyrillic": distinct, "zamanalif": distinct},
+                {"id": "c", "cyrillic": noisy, "zamanalif": noisy},
+            ])
+            counts = json.loads(summary.manifest_path.read_text())["counts"]
+            self.assertEqual(counts["excluded_reviewed_duplicates"], 1)
+            self.assertEqual(counts["duplicate_pairs"], 0)
+
+    def test_reviewed_duplicate_can_prefer_a_later_record_and_counts_separately(self) -> None:
+        from tatar_preannotator.reviewed_duplicates import source_pair_digest
+
+        mixed = "«ХІХ»–ХХІ; ІІ, ХХIХ!"
+        latin = "«XIX»–XXI; II, XXIX!"
+        review = ("c", "a", source_pair_digest(mixed, latin))
+        with tempfile.TemporaryDirectory() as tmpdir:
+            root = Path(tmpdir)
+            db = _write_db(root / "db.sqlite", [
+                {"id": "a", "text": latin},
+                {"id": "b", "text": "XV."},
+                {"id": "c", "text": mixed},
+                {"id": "d", "text": latin},
+            ])
+            with patch("tatar_preannotator.reviewed_duplicates._REVIEWED_PAIRS", (review,)):
+                summary = export_training_dataset(db, root / "train.jsonl")
+            self.assertEqual([r["id"] for r in _read_jsonl(summary.output_path)], ["b", "c"])
+            self.assertEqual(summary.skipped_count, 1)
+            manifest = json.loads(summary.manifest_path.read_text())
+            self.assertEqual(manifest["counts"]["duplicate_pairs"], 1)
+            self.assertEqual(manifest["counts"]["excluded_reviewed_duplicates"], 1)
+            self.assertEqual(manifest["counts"]["skipped_not_ready_sentences"], 0)
+            self.assertEqual(manifest["skipped_by_reason"], {"excluded_reviewed_duplicates": 1})
+            with closing(sqlite3.connect(db)) as conn:
+                self.assertEqual(conn.execute("select count(*) from samples").fetchone()[0], 4)
+
     def test_interleaved_columns_exclusion_is_specific_to_id_and_source(self) -> None:
         from tatar_preannotator.training_export import _excluded_source_layout, _SentenceRecord
 
@@ -386,6 +508,20 @@ class TrainingExportTests(unittest.TestCase):
             ("sent_012085", 50, "е", "e"),
             ("sent_012085", 53, "е", "e"),
             ("sent_028053", 7, "ендә", "endä"),
+            ("sent_025847", 0, "ендә", "endä"),
+            ("sent_026724", 0, "есторларның", "estorlarnıñ"),
+            ("sent_027245", 0, "ектрон", "ektron"),
+            ("sent_026951", 36, "ен", "yen"),
+            ("sent_027138", 0, "Концепция", "Kontseptsiya"),
+            ("sent_025711", 15, "С", "C"),
+            ("sent_026362", 0, "ЯЖК", "YJK"),
+            ("sent_029130", 0, "ГТТӨҖ", "ĞTTÖC"),
+            ("sent_027696", 13, "бишеллык", "bişyıllıq"),
+            ("sent_028444", 23, "мәгүлүматларны", "mäğülümatlarnı"),
+            ("sent_007742", 13, "Сардария", "Sardariya"),
+            ("sent_011541", 1, "Полония", "Poloniya"),
+            ("sent_001148", 28, "Подстанция", "Podstantsiya"),
+            ("sent_005606", 27, "Сардария", "Sardariya"),
             ("sent_006064", 22, "яш", "yäş"),
             ("sent_009496", 20, "яш", "yäş"),
             ("sent_009496", 34, "яш", "yäş"),
@@ -745,6 +881,9 @@ class TrainingExportTests(unittest.TestCase):
             ("sent_004390", 3, "ж", "c"),
             ("sent_000377", 8, "Касаев", "Qasayev"),
             ("sent_000377", 10, "Касаев", "Qasayev"),
+            ("sent_025652", 6, "Рябовка", "Ryabovqa"),
+            ("sent_008553", 30, "Жуковка", "Jukovqa"),
+            ("sent_028865", 32, "Жуковка", "Jukovqa"),
             ("sent_023432", 1, "Әюповның", "Äyüpovnıñ"),
         ):
             with self.subTest(sample=sample, source=source):
@@ -2395,6 +2534,17 @@ class TrainingExportTests(unittest.TestCase):
                 {row["id"]: row["zamanalif"] for row in _read_jsonl(output)},
                 {text: expected for text, _, _, expected in cases},
             )
+
+    def test_separating_hard_sign_before_yu_in_reviewed_loans(self) -> None:
+        for word, target in (
+            ("адъюнкты", "adyunktı"),
+            ("генерал-адъютантлар", "general-adyutantlar"),
+            ("конъюнктур", "konyunktur"),
+            ("конъюнктураны", "konyunkturanı"),
+        ):
+            with self.subTest(word=word):
+                self.assertTrue(spelling_matches(word, target, PREFERRED_POLICY))
+                self.assertFalse(spelling_matches(word, target.replace("yu", "ʼyu"), PREFERRED_POLICY))
 
     def test_spelling_match_accepts_either_complete_branch_and_documented_sequences(self) -> None:
         accepted = (

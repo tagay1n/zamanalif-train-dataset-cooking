@@ -31,6 +31,7 @@ from .contextual_review import (
     read_contextual_reviews,
 )
 from .literal_projection import literal_source_view, reviewed_hard_sign_view
+from .reviewed_duplicates import reviewed_duplicate_ids
 from .reviewed_spellings import OCCURRENCE_SPELLING_EXCEPTIONS
 from .spelling_validation import is_approved_spelling, spelling_matches
 from .token_alignment import find_token_span
@@ -309,7 +310,7 @@ def export_training_dataset(
     exported_count = 0
     duplicate_pairs = 0
     targets_by_source: dict[str, dict[str, str]] = {}
-    exported_pairs: set[tuple[str, str]] = set()
+    unique_pairs: dict[tuple[str, str], str] = {}
     errors = _ExportFailures()
 
     output_temp = _temporary_path(output)
@@ -358,16 +359,22 @@ def export_training_dataset(
                     continue
                 pair = (record.text, converted.text)
                 # Records arrive in sample ID order, so the first eligible ID wins.
-                if pair in exported_pairs:
+                if pair in unique_pairs:
                     duplicate_pairs += 1
                     continue
-                exported_pairs.add(pair)
+                unique_pairs[pair] = record.sample_id
+
+            # A preferred source can come later. Preserve the original order of survivors.
+            redundant_ids = reviewed_duplicate_ids(unique_pairs)
+            for (source, target), sample_id in unique_pairs.items():
+                if sample_id in redundant_ids:
+                    continue
                 handle.write(
                     json.dumps(
                         {
-                            "id": record.sample_id,
-                            "cyrillic": record.text,
-                            "zamanalif": converted.text,
+                            "id": sample_id,
+                            "cyrillic": source,
+                            "zamanalif": target,
                         },
                         ensure_ascii=False,
                         separators=(",", ":"),
@@ -393,6 +400,8 @@ def export_training_dataset(
         not_ready = sum(skipped.values())
         if excluded_layout:
             skipped["excluded_source_layout"] = excluded_layout
+        if redundant_ids:
+            skipped["excluded_reviewed_duplicates"] = len(redundant_ids)
         manifest_data = {
             "effective_policy": dict(sorted(effective_policy.items())),
             "overrides": dict(sorted(overrides.items())),
@@ -404,6 +413,7 @@ def export_training_dataset(
                 "duplicate_pairs": duplicate_pairs,
                 "skipped_not_ready_sentences": not_ready,
                 **({"excluded_source_layout": excluded_layout} if excluded_layout else {}),
+                **({"excluded_reviewed_duplicates": len(redundant_ids)} if redundant_ids else {}),
             },
             "skipped_by_reason": dict(sorted(skipped.items())),
         }

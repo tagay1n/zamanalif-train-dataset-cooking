@@ -1,0 +1,77 @@
+{
+  "group": "J04",
+  "batches": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "status": "Applied to SQLite and code. Export deferred.",
+  "backup": "data/zamanalif.before-audit-20261216T090039-ec8d749f.sqlite",
+  "baseline_export_sha256": "ac1ba1d128c6ad1da75a4fb9b4321c7c23372c93788872a964f3f56db3d80a92",
+  "baseline_manifest_sha256": "03c99193771bf796cbfa586c0292a1a07f2a820e01af59f2a7da6233a4d7f3d7",
+  "sqlite_before_sha256": "2e931277261ab53b04f8ccb82e01b9d60ce6ee3baa2b8069a9063c46b23ac2df",
+  "sqlite_after_sha256": "d63fce5bb783a80a87d95ff738ad0e74d4c9fb3221342694fc770793b2a93b58",
+  "approved_changes": [
+    {
+      "export_row": 28381,
+      "sample_id": "sent_028865",
+      "word_number": 32,
+      "word_span": "32",
+      "token_index": 32,
+      "source": "Жуковкага",
+      "source_after": "Жуковка",
+      "source_offset": 280,
+      "target_offset": 285,
+      "source_token": "Жуковкага",
+      "source_token_after": "Жуковка",
+      "old_tokens": [
+        {
+          "label": "RL",
+          "text": "Жуковкага"
+        }
+      ],
+      "new_tokens": [
+        {
+          "label": "RL",
+          "text": "Жуковка"
+        }
+      ],
+      "zamanalif_dsl": "jukovqa",
+      "origin": "N",
+      "before": "Jukovkağa",
+      "after": "Jukovqa",
+      "field": "both",
+      "target": "Jukovkağa",
+      "target_after": "Jukovqa",
+      "prior_contextual_review": null,
+      "baseline_source_sha256": "0ee418452723e35b6a1d93dabd1b6ef78d6516170f497283c802bfdb150e1bce",
+      "baseline_target_sha256": "d939407d2281b1ba425b92ff2235c9e31cb0312f7206b1085a051e63822bd883",
+      "expected_source_sha256": "5020b963b8bd2ba3f7d009b1e2fad1e4c28b5e2320fbb3623638a63456c49750",
+      "expected_target_sha256": "98b3509d419a3c46e896195d4ae41f2341586d13140bd207c4f9dbb3e5f0a851",
+      "scope": "J04",
+      "reason": "The recipient of thanks is Marshal Жуков. Жуков + ка already marks the dative. Keeping га would model a doubled ending or misread a surname as a place. Compare Жуковка → Jukovqa in 8206 and Коневка, Захаровка in 11601. Order 90 supports the identity only. Leave adjacent Иванова as printed given insufficient evidence for a specific repair.",
+      "authority": "PDF §58 and DATASET_CARD.md lines 322 and 1077 on surname datives after v",
+      "evidence": "https://grachev62.narod.ru/stalin/orders/chapt090.htm"
+    }
+  ],
+  "additional_comparison_rows": [],
+  "retained_occurrences": [
+    {
+      "export_row": 25827,
+      "sample_id": "sent_026300",
+      "word_number": 44,
+      "token_index": 43,
+      "source": "Карамас-Пельга",
+      "target": "Qaramas-Pelʼga",
+      "reason": "In the village name, Smirnov cites Atamanov tracing Карамас to a Turkic personal name. This favors Q in the back-vowel first element, though it does not prove local Tatar pronunciation. Keep the hyphen and Pelʼga as in Баржы-Пельга in 9369. The verb in 600 is unrelated.",
+      "authority": "PDF §§19–20 and §35, dataset card on Turkic and borrowed name readings",
+      "evidence": "https://onomastics.ru/sites/default/files/VO_2013_2%2815%29/Smirnov%20Onomastic_2_2013_sm.pdf#page=29"
+    }
+  ],
+  "implementation": "Removed extra га on token 32 of sent_028865. Matched the contextual dative review in sent_008553. Restricted validation to the new occurrence. Kept Иванова → İvanova unchanged.",
+  "validation": "Compared all samples, preannotation rows and contextual reviews with the backup. Checked all 141 approved changes in 137 pairs plus ten controls in transaction and after reopening. SQLite quick_check and 116 focused tests passed. Export, manifest, card and PDF hashes unchanged.",
+  "next_export_check": "For field both replay source to source_after and target to target_after. Otherwise use field to select the string for each before/after substitution. Replay by descending offsets in each field. Keep sent_007074 and skip sent_016893 at the next authorized export.",
+  "applied_utc": "2026-12-16T09:00:45.643735+00:00"
+}

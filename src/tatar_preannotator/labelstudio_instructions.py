@@ -143,6 +143,7 @@ def _focus(project_key: str, rule_ids: Iterable[str]) -> str:
             "  <p>For ordinary Russian soft or hard signs (ь/ъ), the suggestion "
             "preserves the sign as ʼ, for example федераль → federalʼ, культура → "
             "kulʼtura, and роль → rolʼ. Russian ье converts to ʼye and ъе to ye. "
+            "Use yu for ъю, as in адъютант → adyutant. "
             "Russian consonant + я/ю/ё usually has a <b>y</b> glide. "
             "Printed ё immediately after ж, ч, ш or щ gives <b>o</b>.</p>\n"
             "  <p>Russian soft sign + о is deterministic: <b>ьо → ʼo</b>. "
