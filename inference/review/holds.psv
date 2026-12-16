@@ -1,0 +1,34 @@
+group|ids|reason
+symbols|3245|K and С could be letter names or variables. Need the surrounding exercise.
+symbols|4715|Electromagnetic field labels suggest E and H in place of printed Ё and Н. Check diagram.
+symbols|4451|Discuss named Я, ю, е with pilot short_009800.
+symbols|686|Two isolated letters with no expansion.
+symbols|6151|Confirm БУБК expansion and why the earlier target gives Ü for У.
+symbols|4430|Verify the expansion of ТРЯИФ before reducing the Я component.
+symbols|3351 7784|Explicit Cyrillic signs as lesson objects. Check literal export support.
+context|6105|Standalone Диваннар can name a literary collection or furniture.
+context|5530|Standalone Валга can be a locality or a dative. No context to choose the suffix.
+context|6647|Ship noun printed караблары. Reconcile with pilot short_002679 and the k of кораблар.
+context|1598 1878|Isolated loan or title without enough surrounding syntax.
+context|6323|Earlier yı reading conflicts with the expected initial glide.
+context|1055 5479|Reconcile the written әү and ау sequences in these names with earlier name decisions.
+context|1853 7138 7634 2973 724 38 6834 4128 8891|Check historical or prayer pronunciation before assigning a general rule.
+context|649 2509 9887 9402 8492 8821 5468 6844|Check loan or adapted spelling with another complete parallel before transfer.
+names|1343 1242 4717 4940 8236 7527 7288 6549 7154 5116 8247 5961 9072 7001 6126 8850 7744 4127|Confirm referent or original spelling before resolving surname or toponym.
+names|4615 5566 6890 9546 1146 6658 5779 2045 7400 8755|Review the biblical name family with pilot short_009976. Model agreement is not independent evidence.
+source|1939|Multiple words broken into syllables. Confirm layout before joining.
+source|8522|каравыл ее may have lost a vowel mark. Do not select a Russian pronoun by default.
+source|7313|универси еты appears to be a damaged university stem. Check before joining.
+source|1647 3182 5619 5520 6269|Likely ц substituted for ң. Check the paired repair and remaining OCR noise before use.
+source|4917 9407 1041 6663 5754|Possible damaged wording or unfinished sentence. Do not reconstruct missing content.
+source|2497|Verify mixed case ПушКИН before normalizing the source.
+source|8326|Mostly Russian text. Check eligibility for a Tatar-only release.
+source|5086|Russian instruction containing Tatar examples. Verify eligibility and imperative spelling.
+names|7413|Confirm historical name glide.
+context|789 3107 7407|Review compact and internal ия in these less common stems.
+source|5072|Check proposed ц to ң change before approval.
+context|127 1083 4266|Resolve the contextual reading against the conflicting or unrelated precedent.
+context|3640|Updated release uses a Russian gloss. Here the term modifies категориясенең. Check the compact ending.
+source|1403 1110|Possible truncated list or mixed damaged sentence. Keep the printed source and verify context.
+names|2905 5428|Compare Микаил as a personal name or religious reference before extending one earlier reading.
+context|5865|Check whether Ант is a proper name or personified common noun.

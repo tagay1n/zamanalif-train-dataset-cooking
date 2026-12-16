@@ -1,0 +1,249 @@
+group|ids|word|reading|reason
+symbols|75 1324 3220 9753|ав|AB|Geometry endpoints written with Cyrillic lookalikes.
+symbols|75 3220 1324 3987 6985|вс|BC|Segment or side. Preserve VS for the separate machine model ВС-2.
+symbols|1324|ас|AC|Geometry, line through A and C.
+symbols|3220|аов|AOB|Triangle named by vertices.
+symbols|3220|вос|BOC|Triangle named by vertices.
+symbols|3987|вам|BAM|Angle whose bisector meets BC.
+symbols|2060|он|OH|Geometry line OH.
+symbols|2060|ос|OC|Geometry line OC.
+symbols|8959|вн|BH|Edge of a rectangular solid.
+symbols|4697 8224|авс|ABC|Triangle vertices.
+symbols|71 1212 8951|в|B|Magnetic induction, vitamin B1 or geometry point B.
+symbols|6302|е|E|Field vector in a circulation statement.
+symbols|5641|с|C|Vitamin C.
+symbols|1136 9364|ц|s|Centners. Dataset card units table.
+symbols|3351 7784|ъ|ъ|The letter itself is being taught. Preserve the printed glyph.
+symbols|7784|ь|ь|The letter itself is being taught, as in sent_011680.
+symbols|4451|я|YA|Letter list, discuss with pilot short_009800.
+symbols|4451|ю|yu|Letter list, compare sent_012212.
+symbols|4451|е|ye|Letter list, compare sent_012212 and the contrasting sent_011680.
+context|127 753 2289 3844 4016 4921 4993 5525 7096 9220|я|Yä|Sentence-opening Tatar interjection as in pilot short_005836.
+context|9498|я|Ya|Russian pronoun glossed as мин.
+context|50 2267 6240|әү|äw|Call for attention. Prior äü in a prayer is a different use.
+context|1450|ю-юк|Yu-yuq|Preserve the interrupted first syllable of юк.
+context|6568|авар|Avar|Ethnonym in Авар каһанлыгы.
+context|3539 9874|авар|awar|Verb of falling, including a grammar exercise.
+context|4660 7083|акты|aktı|Legal or accusatory document. Compare pilot short_000044 for the verb.
+context|400 7639|диван|divan|Furniture. The prior Diwan examples refer to books.
+context|8031|диваны|diwanı|Goethe's collection, identical sense to sent_001250.
+context|6119|наган|nagan|Noun as in pilot short_000115 and sent_001545. Disregard a split word in sent_017061.
+context|826 10663|чайка|çayqa|Imperative to rinse, compare чайкады.
+context|5622 9064|куба|quba|Verb of rising or coming off, unlike Cuba.
+context|1267 8261|якут|yaqut|Gemstone in jewellery, distinct from an ethnonym.
+context|8738|язык|yazıq|Sin in the verse, unlike language in short_004219.
+context|1318|тәкдим|täqdim|Proposal, compare тәкъдим and historical examples outside spelling lists.
+context|2651|сагәт|sağät|Duration in hours, compare historical 24 сагәт.
+context|3710|сок|Soq|Named bird in the Сак and Сок tale. Compare pilot short_005744.
+context|4244|гамма|gamma|Artistic colour range, compare гаммасы in short_002058.
+context|6031|гаммалар|gammalar|Musical scales.
+context|12168|дугасына|Dugasına|Harness bow, dataset card explicitly gives duga.
+context|280|ермакның|yırmaqnıñ|Water channel with two banks. Distinguish the personal name Ермак.
+context|1804 8060|гай|Gay|Gaius Julius Caesar, a Roman name.
+context|2704|казның|qaznıñ|Goose, with ана and каңгылдап.
+context|4152|казны|qaznı|Goose in the accusative.
+context|609|казагы|kazagı|Orenburg Cossack in a military list.
+context|5553|казак|Qazaq|Ethnonym in Казак халкы.
+context|8555|казналыкларны|qaznalıqlarnı|Use the historical form for this plural.
+context|6916|акта|aqta|Colour contrast with кара.
+context|8031|шәрык-гареп|Şärıq-Ğarep|Preserve both parts of the title.
+context|2374 561 770 2072 2963 6700 9814|октябрь|Oktyabrʼ|Revolution, political title or collective farm name. Compare calendar октябрьдан in short_002553.
+context|1676|октябрьдан|Oktyabrʼdan|After the revolution, not a calendar date.
+context|3303|октябрьдән|Oktyabrʼdän|Historical event with printed front suffix.
+context|626 2184 4750|вожатые|vojatıyı|One leader, Tatar possessive on вожатый.
+context|6959|мастерское|masterskoyı|Workshop possessive as in pilot short_003042.
+context|1907|мастерскоенда|masterskoyında|Workshop with possessive and locative.
+context|2067|мастерскоеның|masterskoyınıñ|Workshop with possessive and genitive.
+context|892|е|e|Possessive after the quoted car name.
+context|6025|ем|em|First-person possessive following Жигули.
+context|7408|енең|eneñ|Possessive plus genitive after the same car name.
+context|411 7943|еннән|ennän|Date suffix after a numeral.
+context|7943|енә|enä|Date suffix after a numeral.
+context|3312|ендә|endä|Date suffix directly after 28.
+context|1598|закладка|Zakladka|Isolated loan noun. Check against the surrounding passage.
+context|7878|закладка|zakladqa|Pledging something, заклад plus dative before салмакчы.
+context|1835|вкладка|vkladqa|Interest added to a deposit.
+context|5645|разрядка|razryadqa|Divided into four classes, разряд plus dative.
+context|4085|ходка|xodqa|Set in motion, ход plus directional suffix.
+context|1256|планка|planka|Lexical ending, compare планкаларының.
+context|8655|планкаларының|plankalarınıñ|Keep plank stem before Tatar suffixes.
+context|2409|марганец|Marganes|Adapted element name, stem-final ц.
+context|8390|цистаны|sistanı|Adapted biological noun, stem-initial ц.
+context|7461|ополченецлардан|opolçeneslardan|Final ц before Tatar plural.
+context|1711|абциссасын|absissasın|After a consonant, compare станция. Preserve spelling without adding с.
+context|5269|автоцистерна|avtosisterna|Second component starts with ц.
+context|6415|автоцистернаны|avtosisternanı|Same compound before accusative.
+context|6970|бассейнның|Basseynıñ|Reduce overlapping n after йн under §65.
+context|4402|брезенттан|brezentan|Reduce overlapping t after нт under §65.
+context|1316|памятнигын|pamyatnigın|Voiced consonant belongs to the loan stem as in механигын.
+context|9250|сатиригына|satirigına|Same stem as сатиригы in short_000756.
+context|2313|алканнарның|Alkannarnıñ|Chemistry, алкан with k.
+context|5986|акула|akula|Borrowed animal name.
+context|5835|борчакны|borçaqnı|Compare identical accusative in short_001934.
+context|1573|калаларындагы|qalalarındağı|Town noun кала, compare short_004959.
+context|8153|кальгаларны|qalğalarnı|Fortresses, preserve historical кальгалар stem.
+context|7222|бакның|Baknıñ|Tank with a tap, borrowed бак.
+context|3821|гобелен|gobelen|Borrowed textile noun in an interior.
+context|3942|кубын|kubın|Mathematical cube, retain k.
+context|9402|кабачогын|kabaçogın|Russian кабачок in a programme title, voiced loan g.
+context|2890|тараканның|tarakannıñ|The historical examples for the bare form support tarakan.
+context|9081|горелка|gorelka|Laboratory burner, retain е.
+context|1479|горелканың|Gorelkanıñ|Same laboratory burner with genitive.
+context|4259|графикка|grafikka|Compare станокка and участокка for a loan ending in k.
+context|5777|омшанникка|omşannikka|Loan ending in k before -ка.
+context|6080|пленканың|Plyonkanıñ|Film, compare пленка in short_000533 and short_005991.
+context|3204|дирижерлыгында|dirijyorlığında|Restore ё in дирижёр before Tatar derivation.
+context|5969|маркерлау|markyorlaw|Field work and rolling, historical agricultural reading.
+context|2740 4827|меңьяшәр|meñyaşär|Exact matching historical tree description in sent_000314, preserve established compound.
+context|3246|ка|qa|Dative outside the quoted title.
+names|2|камаева|Qamayeva|Exact prior Ильмира Камаева. Contrast Надежда Камаева.
+names|6566|камалиева|Qamalieva|Tatar prose, established Qamal stem. Distinguish bibliographic Russian spelling.
+names|2445|авзалова|Awzalova|Historical Әлфия Авзалова.
+names|2949|вилданов|Wildanov|Compare Вилдан and Вильданов.
+names|4337|васфибану|Wasfibanu|Adapted Tatar personal name with initial w.
+names|7410|давыдов|Dawıdov|Writer Әнвәр Давыдов, compare literary list with Ә. Давыдов.
+names|1650|королев|Korolyov|Space programme context identifies the academician, compare Академик Королев урамы.
+names|7893|рафаэль|Rafaelʼ|Painter rather than the Tatar given name.
+names|2091|халиков|Xaliqov|Tatar personal name, compare Халикъ and Халиков in the surname review.
+names|9135|халикова|Xaliqova|Same father's stem is printed as Халикъ in this sentence.
+names|10969|кудашев|Qudaşev|Ильяс in Tatar narrative. Distinguish the князь in short_001343.
+names|1343|кудашев|Kudaşev|Russian princely title. Confirm the referent before pooling.
+context|7346|капусы|qapusı|Tatar noun, historical reading.
+names|3385 8257|каа|Kaa|Character name with initial capital, not an acronym.
+names|6043|казимиров|Kazimirov|Preserve initial K of Казимир.
+names|4054|камчатка|Kamçatka|Established geographic loan, compare Чукотка in the same list.
+names|3794|костомукша|Kostomukşa|Borrowed place name with k in both positions.
+names|5754|гайндманнар|Gayndmannar|Surname Гайндман plus Tatar plural.
+names|9445 7157|катя|Katya|Russian given name in both contexts.
+names|7794|зверевның|Zverevnıñ|No dots or direct evidence for ё. Compare Зверев.
+names|2083|монголларга|monğollarğa|Historical монголлар has ğ.
+names|9823|чанкайшичыларның|Çankayşiçılarnıñ|Compare Чан Кайши and Кай-ши in the same historical context.
+names|6588 2308|әүхәт|Äwxät|Same glide as Әүхәди and inflected form.
+names|5851|әүхәтнең|Äwxätneñ|Genitive of Әүхәт.
+names|1055|габдерәүф|Ğabderäwf|Apply әү glide. Earlier exact form has ü, so retain for joint review.
+names|8247|гетеборг|Gyoteborg|Potential omitted dots in the place name. Confirm against a dotted parallel.
+names|8492|мавәраәннәһер|Mawäraʼännäher|Transfer internal hamza from Мавәраәннәһердә.
+names|9956|әнвәров|Änwärov|Family name on Әнвәр, preserve v in -ov.
+names|127|герц|Gers|Same personal name in the social-democratic discussion in sent_025723. Reconcile with the newer ts rule for names.
+names|276|кушка|Kuşka|Border town in this sentence, separate from a dative in -qa.
+names|4987|пугачевка|Pugaçovqa|Personal recipient of news. Compare Пугачев rather than the village suffix.
+names|5116|писаревка|Pisarevqa|Person able to escape with another person, dative.
+names|5116|шмавгонецка|Şmavgonetsqa|Personal dative and foreign name ending. Check printed form.
+names|4735|федоровка|Fyodorovqa|Relation to a named person. Contrast the place name attested with -ka.
+names|4973|федотовка|Fedotovka|Locality paired with Сарабиккол. Preserve е as in Федотов and the prior village.
+names|1996|николаевка|Nikolayevqa|Head of the OGPU is a person, not a village.
+names|3182|соловьевка|Solovyovqa|Person being told about the guard.
+names|7444|белоусовка|Belousovqa|Recipient of the paper.
+names|7332|павловка|Pavlovqa|Person hearing a repetition.
+names|5954|игнатовка|İgnatovqa|Object of карап, personal recipient.
+names|3565|хрущевка|Xruşçovqa|Paired with Булганинга, two personal datives.
+names|7154|гурьевка|Guryevka|Likely factory locality, verify place and softness.
+names|8236|халик|Xaliq|Tatar personal name.
+context|273|попка|popqa|Indirect object after Гапон, compare тапшырды.
+context|8261|йакутның|Yaqutnıñ|Character name related to the gemstone in the same sentence.
+context|11550|мономеры|monomerı|Possessive of monomer, no ё.
+context|6529|әбугалисина|Äbuğalisina|Keep printed vowel in the name.
+context|9230|өдәбиятыбызның|ödäbiyatıbıznıñ|Printed initial ө, keep the әдәбият family's iyat.
+context|3591|эшлиячәкмен|eşliyäçäkmen|Future verbal glide as in the эшлә family.
+context|2944|ет-төрк|yet-törk|First component of title, front vowels.
+context|5045|ендә|endä|Possessive after quoted title.
+context|5388|кон|kon|Printed о for expected ө in көн. Keep k as in коне.
+context|9180|карагруһчыларга|qarağruhçılarğa|Compound кара and груһ, maintain component boundary.
+context|5086|составьте|Sostavʼte|Russian instruction, preserve soft sign before т. Model loses the imperative ending.
+context|338 8323|управление|upravleniye|Russian adjective and noun phrase.
+context|6335 8042|собрание|sobraniye|Духовное собрание is a Russian institutional title.
+context|6604|учреждение|uçrejdeniye|Russian adjective agreement within legal name.
+context|9553|организация|organizatsiya|Russian definition with государственная.
+context|5533|россия|Rossiya|Newspaper Литературная Россия explicitly covered by policy.
+context|7999|предложение|predlojeniye|Russian collocation with коммерческий.
+context|9468|представление|predstavleniye|Parenthesized Russian gloss.
+context|8968|преступление|Prestupleniye|Russian book title.
+context|8968|наказание|nakazaniye|Russian book title.
+context|4269|освобождение|Osvobojdeniye|Russian publication name inside a mixed-language phrase.
+context|3640|наклонение|Naklonenie|Integrated grammatical term with a Tatar head noun.
+context|8928|фехтование|fextovanie|Integrated sports term in Tatar prose.
+context|6844|наставление|nastavlenie|Single lexical item in Tatar context. Prior reading uses -iye.
+source|5619|оешмаларыныц|oyışmalarınıñ|Genitive before аз игътибар. Propose repairing final ц on both sides.
+source|5520|совхозларныц|sovxozlarnıñ|Possessive relation to the central farms. Propose paired repair.
+source|3182|зиратыныц|ziratınıñ|Genitive preceding сакчысы, propose paired OCR repair.
+source|1647|кытайныц|Qıtaynıñ|Genitive opening. More damage follows, hold whole row.
+source|6269|иц|iñ|Superlative before биек, propose paired repair.
+context|1342|лебедка|lebyodka|Winch, preserve lower case and restore ё.
+context|6152|гоман|ğoman|Keep lower case as printed.
+context|2149|горы|gorı|Keep lower case as printed.
+context|3466|казанды|qazandı|Preserve lower-case ы as ı.
+context|2497|пушкин|PuşKİN|Preserve actual mixed-case letters.
+context|761 7912|кук|Kuk|Sky printed with у. Preserve the k of күк and initial-capital case.
+context|6323|епархия|Yeparxiä|Borrowed church term with initial Ye. Earlier yı reading needs coordinated review.
+context|7803|мё|Myo|Printed ё in island name.
+context|2816|мияу-мияу|Miyaw-miyaw|Use the glide attested in мияубикә and preserve the hyphen.
+context|4394 8300|каи|QAİ|Kazan institute in Tatar narration as defined in the initials table.
+context|6258|щаденко|Şçadenko|Initial щ always contributes both letters.
+names|4762|монголлардан|monğollardan|Ablative of монголлар.
+context|5093|боектыра|boyıqtıra|Back vowel stem боек before causative.
+context|3115|тирәякны|tiräyaqnı|тирә plus як and accusative. Compare тирә-як.
+context|649|козырегы|kozıregı|Cap visor, lexical initial k. Check omitted ё separately.
+context|5468|караулның|qarawlnıñ|Guard duty, compare караул, каравыл and adjacent forms.
+context|7138|кяферләр|käferlär|Adapted historical spelling with кя, compare кятиб.
+context|1853|әукаф|äwqaf|Compare Arabic-derived вакыф. Confirm glide.
+context|2973|садыйкиһиның|sadıyqihinıñ|Check the consonant of the садыйк family in this Arabic expression.
+context|983|потоцкийлар|Pototskiylar|Foreign surname in a paired list with Браницкийлар.
+context|2509|интроекция|İntroeksiä|Compare проекция in the dataset card. No added glide.
+context|4524|гәзабы|ğäzabı|Compare гәзаб, preserve printed ә.
+context|5386|передвижения|peredvijeniya|Russian quotation.
+context|6604|открытое|Otkrıtoye|Russian company description.
+context|6604|ответственностью|otvetstvennostyu|Separating glide in the Russian legal phrase.
+context|724 6813|илля|illä|Arabic profession of faith, adapted ля.
+context|4420|тәгьриф|täğrif|Printed ь after г in an adapted loan.
+context|9545|риваятьләрдән|riwayätlärdän|Compare риваятьләрне in the pilot.
+context|2067|орелдагы|Oryoldağı|Place name Орёл with Tatar suffix.
+context|3601|тәэвил|Täʼwil|Internal hamza in the historical loan.
+context|3294|төнбоектан|tönboyıqtan|Water lily compound with back-vowel ablative.
+context|6447|концерт-спектакльләргә|konsert-spektaklʼlärgä|Loan components keep k and final ль.
+symbols|4715|ё|E|Provisional electric field label. Confirm the printed Ё against the diagram.
+symbols|4715|н|H|Paired magnetic field label in the same exercise.
+context|2788|слетта|slyotta|Gathering, restore ё in слёт. Only one final stem consonant.
+context|789|мәстурият|mästuriät|Compare compact abstract noun suffix in нәшрият.
+context|3107|әдәбиянең|ädäbiäneñ|Stem-final ия before genitive. Compare әдәбия.
+source|6663|партиянец|partiäneñ|Genitive before ачык җыелышына. Repair final ц only together with source, other text is suspect.
+context|7407|иҗтиһадияседер|ictihadiäseder|Stem-final ия before Tatar suffixes.
+context|7413|әсфәндияр|Äsfändiyär|Personal name with internal glide. Check historical spellings.
+context|8821|радияллаһу|radiyällahu|Religious formula, verify internal boundary.
+context|9887|киялеләр|kiyälelär|Possible place-name derivation. Check for damaged source before accepting.
+context|2453|ислаев|İslayev|Surname, unrelated to the verb исла.
+source|6663|соцгы|Soñğı|Same substitution in the opening adjective, leave the next damaged word for verification.
+source|5072|яца|yaña|Before маяклар the adjective яңа is expected. Review the paired ц substitution.
+context|6647|караблары|karabları|Same ship reading under discussion as pilot short_002679. Hold both against earlier qarabları.
+context|3557 4320|сава|sawa|Milking cows, compare савалар and савымчы.
+context|1150|конъюнктура|konyunktura|Updated release confirms separating glide, compare adyunktı.
+context|6958|адъюнкты|adyunktı|Updated release confirms separating glide.
+context|3048|макдональдска|Makdonalʼdsqa|Destination, retain ль in the name before Tatar dative.
+names|7867|кариевнең|Qarievneñ|Parallel Кариевның retains Q, followed by printed front suffix.
+names|1709|егорның|Yegornıñ|Loan name Егор and Tatar genitive.
+names|10436|сәүбәнович|Säwbänoviç|Tatar әү glide and borrowed patronymic suffix.
+names|8890|мифтахетдиновка|Miftaxetdinovqa|Recipient of a reprimand, personal dative.
+names|1954|крауска|Krausqa|Chair awarded to Siegfried Kraus, personal dative.
+names|7854|вәрәшовка|Wäräşovqa|Personal recipient signalled by patronymic.
+context|8630|кондитерлыкка|konditerlıqqa|Borrowed кондитер with Tatar -лык and dative.
+context|3183|конспектка|konspektqa|Attention directed to конспект.
+context|1178 9316|галстугын|galstugın|Loan галстук voices k to g in possessive, compare галстугыгыз.
+names|1946|кубадагы|Kubadağı|Cuba with Tatar locative and adjective ending.
+names|4058 8778|кубага|Kubağa|Cuba with Tatar dative.
+names|5720|рогтагы|Rogtağı|Кривой Рог preserves final loan g.
+context|8134|дворга|dvorğa|Гостиный двор with Tatar dative.
+context|344|ультратавышлы|Ulʼtratawışlı|Borrowed prefix followed by Tatar тавыш.
+context|1657|полктагы|polktağı|Loan полк and suffix -тагы.
+context|8871|әстәгьфирулла|ästäğfirulla|Compare printed Әстәгъфирулла earlier in the same sentence.
+context|8323|гаепләнсәләр|ğayeplänsälär|Established гаеп stem and front vowel suffixes.
+context|4906|гаеплисез|ğayeplisez|Compare гаепли plus second person plural.
+names|7371|кунанбаев|Qunanbayev|Tatar narrative on Abay with surname ending -баев.
+names|8845|такташеваның|Taqtaşevanıñ|Compare Такташ and preserve surname -ева.
+names|8845|бикмаевка|Bikmayevqa|Personal dative before кияүгә чыккан.
+names|4906|солтангалиевне|Soltanğalievne|Tatar compound name plus Russian surname ending.
+context|775|екмакчы|yıqmaqçı|Compare еккан in the pilot. Preserve the back vowel of егу in this use.
+context|4793|кустарьчылыкны|kustarʼçılıqnı|Keep soft sign in the borrowed term before -чылык.
+context|7653|консервлаганда|Konservlağanda|Borrowed консерв and back-vowel verbal suffix.
+context|9611|парциаль|parsialʼ|ц after р in a technical term, preserve final ль.
+context|9554|активлыгында|aktivlığında|Loan актив plus voiced -лык suffix.
+context|4127|конең|Koneñ|After Керенскийның the printed form may represent a name. Keep provisional k pending source check.
+context|1083|кадар|qadar|Adapted form of кадәр here. Verify the printed variant in context.

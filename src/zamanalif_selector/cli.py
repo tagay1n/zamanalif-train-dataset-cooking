@@ -78,7 +78,22 @@ def main(argv: list[str] | None = None) -> int:
     report.add_argument("--seed", type=int, default=13)
     report.add_argument("--quiet", action="store_true", help="Disable progress output.")
 
+    short = subparsers.add_parser("short", help="Source short sentences or stage a working copy.")
+    short.add_argument("--baseline-db", default=DEFAULT_DB_PATH, type=Path)
+    short.add_argument("--baseline-export", default=Path("data/training.jsonl"), type=Path)
+    short.add_argument("--config", type=Path, default=Path("configs/short-v1.yaml"))
+    short.add_argument("--output-dir", type=Path, default=Path("data/short-v1"))
+    mode = short.add_mutually_exclusive_group()
+    mode.add_argument("--parquet-dir", type=Path)
+    mode.add_argument("--stage-from", type=Path)
+    short.add_argument("--working-db", type=Path)
+    short.add_argument("--resume", action="store_true", help="Reuse saved short selection checkpoints, including completed runs.")
+    short.add_argument("--quiet", action="store_true", help="Hide milestones and progress bars.")
+
     args = parser.parse_args(argv)
+    if args.command == "short":
+        from .short import run
+        return run(args)
     if args.command == "prepare":
         return _prepare(args)
     if args.command == "select":
