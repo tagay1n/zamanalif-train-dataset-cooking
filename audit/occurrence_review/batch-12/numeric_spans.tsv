@@ -1,8 +1,0 @@
-row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
-11308	sent_011689	35	237	"сызланды-
-66
-рып"	242	"sızlandı-
-66
-rıp"	сызландырып	sızlandırıp
-11451	sent_011832	31	222	Зсе	227	Zse	3се	3se
-11943	sent_012329	9	70	Знче	71	Znçe	3нче	3nçe

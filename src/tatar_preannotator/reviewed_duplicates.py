@@ -6,7 +6,7 @@ import json
 from ._duplicate_variants import REVIEWED_VARIANTS
 
 
-# D1 in audit/occurrence_review/near-duplicates-after-J08/D1-applied.tsv.
+# D1 in 62339db:audit/occurrence_review/near-duplicates-after-J08/D1-applied.tsv.
 # Preferred ID, redundant ID, SHA-256 of both source strings in that order.
 _REVIEWED_PAIRS = (
     ("sent_002932", "sent_000261", "61ba80b187f956e2e3a75823fcbbd46bbfd461cb8a15ac68e459f92996bbb703"),
@@ -32,7 +32,7 @@ _REVIEWED_PAIRS = (
 )
 
 
-# D2 in audit/occurrence_review/near-duplicates-after-J08/D2-applied.tsv.
+# D2 in 62339db:audit/occurrence_review/near-duplicates-after-J08/D2-applied.tsv.
 # Both scripts differ only in whitespace for these reviewed pairs.
 _REVIEWED_SPACING_PAIRS = (
     ("sent_007511", "sent_001059", "819d85affcfbf60c17b0d9f00dea1ebc27136d8b69ffc74ad9fb1ec7b2f2be7b"),

@@ -1,4 +1,4 @@
-"""D3–D7 selections from audit/occurrence_review/near-duplicates-after-J08/auto-applied.tsv."""
+"""D3–D7 selections from 62339db:audit/occurrence_review/near-duplicates-after-J08/auto-applied.tsv."""
 
 # Preferred ID, redundant ID, SHA-256 of both complete pairs in that order.
 REVIEWED_VARIANTS = (

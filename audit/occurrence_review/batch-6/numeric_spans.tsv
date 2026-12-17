@@ -1,5 +1,0 @@
-row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
-5007	sent_005305	48	356	Ф. 3.	358	F. 3.	Ф. З.	F. Z.
-5088	sent_005387	14	104	3.Явгильдина	104	3.Yawgildina	З.Явгильдина	Z.Yawgildina
-5511	sent_005816	18	135	1Юртыш	136	1Yurtış	Юртыш	Yurtış
-5557	sent_005862	37	308	6.49	310	6.49	б.49	b.49

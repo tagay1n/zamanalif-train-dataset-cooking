@@ -1,6 +1,0 @@
-row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
-12265	sent_012651	9	56	/V	56	/V	IV	IV
-12265	sent_012651	21	146	/V	145	/V	IV	IV
-12934	sent_013328	7	61	5өлешенең	62	5öleşeneñ	5 өлешенең	5 öleşeneñ
-12934	sent_013328	16	164	3.Зөлешенеңдокументларына	166	3.Zöleşeneñdokumentlarına	3.3 өлешенең документларына	3.3 öleşeneñ dokumentlarına
-12995	sent_013389	29	249	3 1 статьясы	254	3 1 statyası	3.1 статьясы	3.1 statyası

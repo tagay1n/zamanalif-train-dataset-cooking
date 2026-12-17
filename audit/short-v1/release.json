@@ -84,5 +84,6 @@
     "short_close_pairs": 24,
     "embedded_comparisons": 91,
     "omitted_from_combined_baseline": 0
-  }
+  },
+  "dataset_card_sha256": "8421c30fe10d850b4bf7f03231330530f21734289373d7c5771ffd587685b78a"
 }

@@ -1,9 +1,0 @@
-row	id	anchor_word_number	source_offset	source_span	target_offset	target_span	candidate_source	candidate_target
-13038	sent_013433	14	121	202 ел	123	202 yıl	2021 ел	2021 yıl
-13428	sent_013824	40	311	#әкләмәләрен	315	#äklämälären	йөкләмәләрен	yöklämälären
-13826	sent_014225	49	379	гы 15.10.	387	ğı 15.10.		
-13935	sent_014336	28	214	"белән
-95
-сарык"	218	"belän
-95
-sarıq"	белән сарык	belän sarıq
