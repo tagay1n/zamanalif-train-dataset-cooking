@@ -1,12 +1,16 @@
 # Tatar Cyrillic to Zamanalif
 
-The local training export contains 38,841 parallel sentence pairs in one file with no evaluation split. Each JSONL record has an `id`, a Cyrillic source and its reviewed Zamanalif spelling. The dataset card explains the conversion policy, deliberate departures from the reference, and decisions the reference leaves open. [Hugging Face release](https://huggingface.co/datasets/yasalma/tt-cyrillic-to-latin-zamanalif) · [Dataset card](DATASET_CARD.md)
+The [Hugging Face dataset](https://huggingface.co/datasets/yasalma/tt-cyrillic-to-latin-zamanalif) pairs 38,841 Cyrillic Tatar texts with their Zamanalif spellings. It has one training split. You can use the released file without the local database or annotation tools.
+
+- [Dataset card](DATASET_CARD.md) — load the data, inspect a pair and plan an evaluation split.
+- [Spelling guide](DATASET_CARD.md#spelling-guide) — check conversion rules, exceptions and examples in context.
+- [Abbreviation index](DATASET_CARD.md#abbreviation-index) — look up a spelling by its Cyrillic base.
 
 ## Reproduce the release
 
 The local `data/zamanalif.sqlite` holds the source sentences and spelling decisions. The corresponding release files are `data/training.jsonl` and `data/training.jsonl.manifest.json`. The database is required to reproduce the export and is stored outside Git.
 
-The [verified release](audit/short-v1/release.json) contains 28,841 original pairs followed by 10,000 short texts. The [edit ledger](audit/short-v1/release-edits.tsv) identifies each changed passage in the two review baselines. [Spelling decisions](audit/short-v1/decisions.md)
+The [release record](audit/short-v1/release.json) contains file hashes and verification results. The [audit notes](audit/README.md) track review decisions and changes between releases.
 
 From the repository root, install the project once and verify the release. Verification exports a temporary copy of SQLite and compares both output files byte for byte.
 
