@@ -1,7 +1,11 @@
 # Short sentence inference
 
-This workflow produces model proposals only. It never writes to the annotation
-database. Keep inputs, outputs and model weights private.
+This is the historical short-v1 workflow. It produced proposals and an isolated
+review database for 10,000 short texts. The staging files have been removed.
+The selection IDs, hashes and experimental partitions in these scripts belong
+to that run. Use the [main export instructions](../README.md#reproduce-the-release)
+for the combined release and the [audit notes](../audit/README.md) for a new
+extension. Keep inputs, outputs and model weights private.
 
 ## Freeze the inputs once
 

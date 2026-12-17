@@ -67,3 +67,31 @@ class ReviewTests(unittest.TestCase):
             ),
             "07-export",
         )
+
+    def test_approved_source_edits_are_occurrence_specific(self):
+        from inference.full_review import apply_corrections
+
+        row = dict(
+            id="short_006663",
+            batch=66,
+            source="Соцгы потиҗәләр партиянец.",
+            proposed_target="Soñğı poticälär partiäneñ.",
+            review_notes=[("source", "Pending correction")],
+            words=[
+                dict(index=0, start=0, end=5, surface="Соцгы", proposed="Soñğı"),
+                dict(
+                    index=1, start=6, end=15, surface="потиҗәләр", proposed="poticälär"
+                ),
+                dict(
+                    index=2, start=16, end=25, surface="партиянец", proposed="partiäneñ"
+                ),
+            ],
+        )
+        with self.assertRaises(ValueError):
+            apply_corrections(dict(row, proposed_target="changed"), {})
+        apply_corrections(row, {})
+        self.assertEqual(row["source"], "Соңгы потиҗәләр партиянең.")
+        self.assertEqual(row["original_source"], "Соцгы потиҗәләр партиянец.")
+        self.assertEqual(row["disposition"], "hold")
+        self.assertEqual(row["words"][2]["word"], "партиянең")
+        self.assertEqual(assemble(row), (row["source"], row["proposed_target"]))

@@ -22,16 +22,70 @@ from .review_reports import report
 
 HERE = Path(__file__).with_name("review")
 DEST = OUT.parent / "phase6"
+# User-approved source edits, scoped to the frozen occurrences.
 REPAIRS = {
-    "соцгы": "Соңгы",
-    "партиянец": "партиянең",
-    "яца": "яңа",
-    "оешмаларыныц": "оешмаларының",
-    "совхозларныц": "совхозларның",
-    "зиратыныц": "зиратының",
-    "кытайныц": "Кытайның",
-    "иц": "иң",
+    "short_007938": {0: ("ХҮ", "XV", "XV")},
+    "short_003182": {6: ("зиратыныц", "зиратының", "ziratınıñ")},
+    "short_006269": {6: ("иц", "иң", "iñ")},
+    "short_001647": {0: ("Кытайныц", "Кытайның", "Qıtaynıñ")},
+    "short_005072": {6: ("яца", "яңа", "yaña")},
+    "short_006663": {
+        0: ("Соцгы", "Соңгы", "Soñğı"),
+        2: ("партиянец", "партиянең", "partiäneñ"),
+    },
+    "short_005520": {2: ("совхозларныц", "совхозларның", "sovxozlarnıñ")},
+    "short_005619": {9: ("оешмаларыныц", "оешмаларының", "oyışmalarınıñ")},
 }
+REMAINING_OCR = {
+    "short_003182": "лагерьлан куп",
+    "short_001647": "лишь крестьяны Ван Тип украни",
+    "short_006663": "потиҗәләр",
+    "short_005619": "нитош",
+}
+
+
+def apply_corrections(row, history):
+    uid = row["id"]
+    edits = REPAIRS[uid]
+    for i, (old, new, reading) in edits.items():
+        w = row["words"][i]
+        check(
+            (w["surface"], w["proposed"]) == (old, reading) and len(old) == len(new),
+            uid,
+        )
+        w["repair"] = new
+    source, target = assemble(row)
+    check(target == row["proposed_target"], uid)
+    if row["batch"] <= 5:
+        check(source == row["proposed_source"], uid)
+    row["original_source"] = row["source"]
+    row["source"] = row["proposed_source"] = source
+    row["note"] = "Source corrected. " + ", ".join(
+        f"{old} → {new}" for old, new, _ in edits.values()
+    )
+    notes = [(g, t) for g, t in row.get("review_notes", []) if g != "source"]
+    if uid in REMAINING_OCR:
+        notes.append(("source", "Check remaining wording · " + REMAINING_OCR[uid]))
+    row["review_notes"] = notes
+    row["disposition"] = "hold" if notes else "draft"
+    for i, (old, new, reading) in edits.items():
+        w = row["words"][i]
+        key = new.lower()
+        prior = history.get(key, {})
+        conflict = bool(prior and latin(reading) not in prior)
+        w.update(
+            original_surface=old,
+            surface=new,
+            word=key,
+            reason=f"Approved source correction {old} → {new}.",
+            history={k: v["sentences"] for k, v in prior.items()},
+            previous_examples={
+                k: [e["sample_id"] for e in v["examples"]] for k, v in prior.items()
+            },
+            release_occurrences={k: v["occurrences"] for k, v in prior.items()},
+            history_conflict=conflict,
+            release_conflict=conflict,
+        )
 
 
 def latin(t):
@@ -166,6 +220,9 @@ def main():
         batches.append(batch)
     rows = [r for batch in batches for r in batch]
     keys = {w["word"] for r in pilot + rows for w in r["words"]}
+    keys.update(
+        new.lower() for edits in REPAIRS.values() for _, new, _ in edits.values()
+    )
     history, metadata = build(keys)
     allrows = pilot + rows
     check(
@@ -206,8 +263,6 @@ def main():
                     used.add((uid, k))
                 t, group, reason = decide(w, decision)
                 prior = history.get(k, {})
-                if decision and k in REPAIRS:
-                    w["repair"] = REPAIRS[k]
                 w.update(
                     specific=bool(decision),
                     proposed=t,
@@ -250,7 +305,10 @@ def main():
     check(
         not holds and not decisions.keys() - used, str((holds, decisions.keys() - used))
     )
+    check(REPAIRS.keys() <= {r["id"] for r in allrows}, "Missing source corrections")
     for r in allrows:
+        if r["id"] in REPAIRS:
+            apply_corrections(r, history)
         for w in r["words"]:
             variants[w["word"]][latin(w["proposed"])].append(r["id"])
     multi = {k: dict(v) for k, v in sorted(variants.items()) if len(v) > 1}

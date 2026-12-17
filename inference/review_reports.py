@@ -45,7 +45,7 @@ PILOT_GROUPS = {
 
 def categorise(row, multi):
     notes = row.get("review_notes", [])
-    if row["disposition"] == "repair":
+    if row["disposition"] == "repair" or "original_source" in row:
         return "01-source"
     if row["disposition"] == "hold":
         if row["batch"] <= 5:
@@ -211,6 +211,7 @@ def report(out, rows, multi, aligned):
                 "phase4_flag",
                 "changed",
                 "source",
+                "original_source",
                 "proposed_source",
                 "model_cleaned",
                 "proposed_target",
@@ -233,6 +234,7 @@ def report(out, rows, multi, aligned):
                     r["review"],
                     r["changed"],
                     r["source"],
+                    r.get("original_source", r["source"]),
                     r["proposed_source"],
                     r["prediction"],
                     r["proposed_target"],
@@ -244,7 +246,7 @@ def report(out, rows, multi, aligned):
     with (out / "discussion.md").open("w", encoding="utf8") as f:
         print("# Review of all 10,000 candidates\n", file=f)
         print(
-            "Start with proposed source changes and held rows. Each sentence listed here has one primary group. [All 10,000 rows](review.csv) include unchanged controls. No rows have been approved.\n",
+            "Eight source corrections applied. Start with held rows. Each sentence listed here has one primary group. [All 10,000 rows](review.csv) include unchanged controls. No training pairs have been approved.\n",
             file=f,
         )
         print(

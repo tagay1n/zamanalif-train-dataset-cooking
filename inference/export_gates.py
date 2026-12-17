@@ -36,7 +36,7 @@ def inspect(row, resolver):
         start, end = word["start"], word["end"]
         check(row["source"][start:end] == word["surface"] and i == word["index"], sid)
         text = source[start:end]
-        if text == "XV" and word["surface"] == "ХҮ":
+        if text == "XV" and word.get("original_surface", word["surface"]) == "ХҮ":
             continue  # literal outside the Cyrillic annotation
         token = dict(text=text, label=word["origin"])
         if word["resolution"] == "contextual_homonym":

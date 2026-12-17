@@ -1,8 +1,16 @@
 """Reviewed spellings used by training-export validation."""
 
 from .reviewed_yo import CONTEXTUAL_YO_READINGS, UNDOTTED_YO_READINGS
+from .short_reviewed_spellings import SHORT_SPELLINGS
 
 WORD_SPELLING_EXCEPTIONS = {
+    "һәйәт": {"häyʼät"},
+    "һәйәте": {"häyʼäte"},
+    "һәйяте": {"häyʼäte"},
+    "һәйәткә": {"häyʼätkä"},
+    "гаҗаиб": {"ğacaʼib"},
+    "гараиб": {"ğaraʼib"},
+    "гөлмәрьям": {"gölmäryäm"},
     "артист-артисткаларыбызның": {"artist-artistkalarıbıznıñ"},
     "идел-жаек": {"idel-jayıq"},
     "кон-трольгә": {"kon-trolʼgä"},
@@ -877,7 +885,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "ногмановалар": {"Noğmanovalar"},
     "нуркаева": {"Nurqayeva"},
     "нәгыймовның": {"Näğıymovnıñ"},
-    "нәүширван": {"Näüşirwan"},
     "озеровлар": {"Ozyorovlar"},
     "околоток-янгасала": {"Okolotok-Yanğasala"},
     "определяемую": {"opredelyayemuyu"},
@@ -1023,10 +1030,10 @@ WORD_SPELLING_EXCEPTIONS = {
     "прогнозируемые": {"prognoziruyemıye"},
     "пруссаклыкның": {"Prussaklıqnıñ"},
     "раску-ловага": {"Rasku-lovağa"},
+    "расторгуев": {"rastorguyev"},
     "рмяү": {"RMYÜ"},
     "роскошь": {"roskoş"},
     "саркофага": {"sarkofaga"},
-    "сбруе": {"sbruye"},
     "сдкга": {"SDKğa"},
     "ся": {"SY"},
     "сяб": {"SYB"},
@@ -1508,7 +1515,9 @@ WORD_SPELLING_EXCEPTIONS = {
     "фәүкылгадә": {"fäüqılğadä"},
     "фәүкыльгадә": {"fäüqılğadä"},
     "тәсаувыр": {"täsauwır"},
+    "тасаувыф": {"tasauwıf"},
     "тәсаувыф": {"täsauwıf"},
+    "шәүвәл": {"şäüwäl"},
     "мəгарифен": {"mäğarifen"},
     "мөстəкыйль": {"möstäqıyl"},
     "игтибарлыкларын": {"iğtibarlıqların"},
@@ -2102,6 +2111,13 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
     WORD_SPELLING_EXCEPTIONS.setdefault(word, set()).add(target)
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
+    **SHORT_SPELLINGS,
+    # Kryashen feast name, also attested as Pukraw.
+    ("sent_002644", 13, "Покрау"): {"Pokraw"},
+    # Tatar surname stems with the Russian-form ending -ев.
+    ("sent_000286", 13, "Курмушевлар"): {"Qurmuşevlar"},
+    ("sent_006151", 22, "Диваев"): {"Diwayev"},
+    ("sent_007135", 1, "Диваев"): {"Diwayev"},
     # Named training site and the same ensemble as in sent_007742 (26–30, R06).
     ("sent_001148", 28, "Подстанция"): {"Podstantsiya"},
     ("sent_005606", 27, "Сардария"): {"Sardariya"},
@@ -3105,7 +3121,7 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_029019", 4, "Федоровка"): {"Fyodorovka"},
     # Tatar datives whose written ending can also look like lexical -ка.
     ("sent_013640", 17, "А.А.Гузеевка"): {"A.A.Guzeyevqa"},
-    ("sent_013236", 25, "Абдразяковка"): {"Abdrazyakovqa"},
+    ("sent_013236", 25, "Абдразяковка"): {"Abdrazäkovqa"},
     ("sent_000017", 18, "Агаповка"): {"Agapovqa"},
     ("sent_003126", 18, "Агеевка"): {"Ageyevqa"},
     ("sent_025970", 33, "Азизовка"): {"Azizovqa"},
@@ -3930,6 +3946,8 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
 }
 
 REVIEWED_STEM_SPELLINGS = {
+    "ячейка": ("yaçeyka", "yäçeyka"),
+    "ячей-ка": ("yaçeyka", "yäçeyka"),
     "гаеп": ("ğayep", "ğayıp"),
     "гаеб": ("ğayeb", "ğayıb"),
     "кыяфәт": ("qıyäfät", "qıyafät"),

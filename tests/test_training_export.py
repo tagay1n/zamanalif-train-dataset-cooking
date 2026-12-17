@@ -1140,6 +1140,13 @@ class TrainingExportTests(unittest.TestCase):
                 for sample_id, source, target, _ in sorted(cases)
             ])
 
+    def test_reviewed_yacheyka_stem_keeps_suffix_and_compound_validation(self) -> None:
+        self.assertTrue(spelling_matches("ячейкасы", "yaçeykası", PREFERRED_POLICY))
+        self.assertTrue(spelling_matches("ячей-каларына", "yaçey-kalarına", PREFERRED_POLICY))
+        self.assertTrue(spelling_matches("ячейкалы-дискалы", "yaçeykalı-diskalı", PREFERRED_POLICY))
+        self.assertFalse(spelling_matches("ячейкасы", "yaçeyka", PREFERRED_POLICY))
+        self.assertFalse(spelling_matches("ячейкалы-дискалы", "yaçeykalı-disk", PREFERRED_POLICY))
+
     def test_reviewed_gayep_stem_keeps_suffix_validation(self) -> None:
         self.assertTrue(spelling_matches("гаебе", "ğayebe", PREFERRED_POLICY))
         self.assertTrue(spelling_matches("гаеплеләрнең", "ğayeplelärneñ", PREFERRED_POLICY))
