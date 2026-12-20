@@ -85,5 +85,15 @@
     "embedded_comparisons": 91,
     "omitted_from_combined_baseline": 0
   },
-  "dataset_card_sha256": "8421c30fe10d850b4bf7f03231330530f21734289373d7c5771ffd587685b78a"
+  "dataset_card_sha256": "8421c30fe10d850b4bf7f03231330530f21734289373d7c5771ffd587685b78a",
+  "privacy_update": {
+    "baseline_export_sha256": "2f80856c6a93f68924afb01982252998b6c262d8e0b42b039c9c3d24105e13f8",
+    "corrected_pairs": "audit/short-v1/privacy-edits.jsonl",
+    "application": "Replace the six records with matching IDs in the baseline export, preserving row order.",
+    "exported_pairs": 38841,
+    "changed_pairs": 6,
+    "export_sha256": "8d58e9f9bf6d2c473e25b05ef3cfff6c5e5519ad084e724785b6f37493d75399",
+    "database_sha256": "8562b207a381a6258a532f36f7052b91fcb2598340b40f34b1c345b452d93aad",
+    "manifest_sha256": "132927725ab5568d18f3895044bb3df2be7266ad6a0376590dbf437aa458109f"
+  }
 }
