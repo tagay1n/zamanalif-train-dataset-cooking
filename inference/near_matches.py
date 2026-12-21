@@ -2,24 +2,7 @@
 
 from collections import defaultdict
 
-
-def close(a, b, limit):
-    """Levenshtein distance within the diagonal band of feasible edits."""
-    if abs(len(a) - len(b)) > limit:
-        return False
-    prev = dict(enumerate(range(limit + 1)))
-    for i, char in enumerate(a, 1):
-        curr = {0: i}
-        for j in range(max(1, i - limit), min(len(b), i + limit) + 1):
-            curr[j] = min(
-                prev.get(j, limit) + 1,
-                curr.get(j - 1, limit) + 1,
-                prev[j - 1] + (char != b[j - 1]),
-            )
-        if min(curr.values()) > limit:
-            return False
-        prev = curr
-    return prev[len(b)] <= limit
+from zamanalif_selector.short_text import close
 
 
 def matches(release, rows):

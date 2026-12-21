@@ -20,7 +20,8 @@ from .io import read_jsonl, write_jsonl, write_json
 from .short_text import BUCKETS, STYLES, Duplicates, words, key, bucket
 from .short_evidence import Evidence, features
 from .short_progress import ShortProgress
-from .short_rank import prepare, select, quotas, filter_state
+from .short_rank import FILTER_INTERVAL, prepare, select, quotas, filter_state
+from . import complement
 from . import short_checkpoint as checkpoint
 
 
@@ -68,15 +69,25 @@ def documents(directory, pinned=None):
 
 def report(out, selected, reserve, random_features, ev, stats, config):
     rng = random.Random(config["seed"])
-    counts = Counter((bucket(r["word_count"]), r["category"]) for r in selected)
+    buckets = config.get("buckets", BUCKETS)
+    counts = Counter(
+        (bucket(r["word_count"], buckets), r["category"]) for r in selected
+    )
     allocation = {}
     shortages = {}
     for (i, c), n in quotas(config).items():
-        label = "%d-%d" % BUCKETS[i] + " " + c
+        label = "%d-%d" % buckets[i] + " " + c
         allocation[label] = counts[i, c]
         if counts[i, c] < n:
             shortages[label] = n - counts[i, c]
-    for b in BUCKETS:
+    if "focus" in config:
+        reserves = Counter((r["bucket"], r["category"]) for r in reserve)
+        for (i, c), n in complement.demands(config, quotas(config), True).items():
+            label = "%d-%d" % buckets[i]
+            missing = n - reserves[label, c]
+            if missing > 0:
+                shortages[f"reserve {label} {c}"] = missing
+    for b in buckets:
         rows = [r for r in selected if r["bucket"] == "%d-%d" % b]
         for r in rng.sample(rows, min(40, len(rows))):
             r["flags"].append("sample")
@@ -107,6 +118,11 @@ def report(out, selected, reserve, random_features, ev, stats, config):
         )
         for p, n in sorted(pc.items()):
             writer.writerow(["pattern:" + p, ev.pattern_count[p], n])
+        if "focus" in config:
+            topics = Counter(r["primary"] for r in selected)
+            signals = Counter(t for r in selected for t in r["signals"])
+            for topic in config["focus"]:
+                writer.writerow(["signal:" + topic, "", signals[topic]])
     summary = dict(
         selected=len(selected),
         reserve=len(reserve),
@@ -155,6 +171,17 @@ def report(out, selected, reserve, random_features, ev, stats, config):
         documents=len({r["source_id"] for r in selected}),
         removed_periods=sum(r["terminal_period_removed"] for r in selected),
     )
+    if "focus" in config:
+        costs = Counter()
+        for row in selected:
+            costs.update(row["annotation_counts"])
+        summary.update(
+            primary=topics,
+            signal_coverage=signals,
+            annotation_counts=costs,
+            unresolved_forms=len({w for row in selected for w in row["unresolved"]}),
+            reserve_allocation={f"{b} {c}": n for (b, c), n in reserves.items()},
+        )
     write_json(out / "report.json", summary)
     lines = [
         "# Short Monocorpus selection",
@@ -167,6 +194,26 @@ def report(out, selected, reserve, random_features, ev, stats, config):
     for k, v in {**summary, **allocation}.items():
         if isinstance(v, int):
             lines.append(f"| {k.replace('_', ' ')} | {v} |")
+    if "focus" in config:
+        lines[0] = "# Monocorpus complement selection"
+        lines.extend(
+            [
+                "",
+                "## Linguistic coverage",
+                "",
+                "| Topic | Goal | Primary | Any signal |",
+                "|---|---:|---:|---:|",
+            ]
+        )
+        for topic, goal in config["focus"].items():
+            lines.append(f"| {topic} | {goal} | {topics[topic]} | {signals[topic]} |")
+        for heading, values in [
+            ("Estimated word occurrences", costs),
+            ("Reserve allocation", summary["reserve_allocation"]),
+            ("Filtering and selection", stats),
+        ]:
+            lines.extend(["", "## " + heading, ""])
+            lines.extend(f"- {k} — {n}" for k, n in sorted(values.items()))
     if shortages:
         lines.extend(
             ["", "## Unfilled slots", *(f"- {k} — {n}" for k, n in shortages.items())]
@@ -175,7 +222,7 @@ def report(out, selected, reserve, random_features, ev, stats, config):
     return shortages
 
 
-def stage(src, selection, dest, progress=None):
+def stage(src, selection, dest, progress=None, buckets=BUCKETS):
     progress = progress or ShortProgress(quiet=True)
     if (
         not dest
@@ -211,7 +258,7 @@ def stage(src, selection, dest, progress=None):
                     read_jsonl(selection), "Stage pending rows", total
                 ):
                     s = row["sentence"]
-                    if key(s) in existing or bucket(len(words(s))) is None:
+                    if key(s) in existing or bucket(len(words(s)), buckets) is None:
                         raise ValueError("Duplicate or invalid staged sentence")
                     existing.add(key(s))
                     last += 1
@@ -256,7 +303,8 @@ def run(args):
     if args.stage_from:
         if args.resume:
             raise SystemExit("--resume is for selection only")
-        stage(src, args.stage_from, args.working_db, progress)
+        buckets = yaml.safe_load(args.config.read_text()).get("buckets", BUCKETS)
+        stage(src, args.stage_from, args.working_db, progress, buckets)
         progress.log("Staging complete")
         return 0
     if args.working_db:
@@ -264,16 +312,24 @@ def run(args):
     config = yaml.safe_load(args.config.read_text())
     # Invalidate both derived caches while retaining the prepared corpus.
     config["ranking_version"] = 2
+    buckets = config.get("buckets", BUCKETS)
+    if "focus" in config:
+        complement.validate(config)
+        config["ranking_version"] = 3
+        progress.log(
+            f"Complement selection · {sum(config['quotas']):,} sentences · "
+            f"{sum(config['targeted']):,} targeted · {len(buckets)} length groups"
+        )
     styles = config.setdefault("styles", dict(zip(STYLES, (50, 15, 5, 15, 5, 10))))
     if (
         not isinstance(styles, dict)
         or set(styles) != set(STYLES)
         or any(type(n) is not int or n < 0 for n in styles.values())
         or sum(styles.values()) != 100
-        or len(config["quotas"]) != 5
+        or len(config["quotas"]) != len(buckets)
         or any(type(n) is not int or n < 0 for n in config["quotas"])
         or not 0 <= config["drop_period_ratio"] <= 0.15
-        or not 0 <= config["difficult_ratio"] <= 1
+        or ("focus" not in config and not 0 <= config["difficult_ratio"] <= 1)
     ):
         raise SystemExit("Invalid short sentence quotas or ratios")
     out = args.output_dir
@@ -361,8 +417,19 @@ def _run_locked(args, config, progress, out, protected):
             retained = out / ("retained-" + Path(tmp).name)
             work.rename(retained)
             progress.log(f"Retained extra files at {retained}")
+    if shortages:
+        progress.log(
+            f"Shortfall · {sum(shortages.values()):,} open slots across {len(shortages)} groups"
+        )
+    progress.log(f"Reports ready · {out / 'report.md'}")
     print(f"Selected {len(selected)} rows in {out}. Unfilled slots {shortages}")
     return 2 if shortages else 0
+
+
+def duplicate_index(config):
+    if "focus" in config:
+        return complement.ComplementDuplicates(config)
+    return Duplicates(config["similarity"])
 
 
 def _index(args, config, progress, out, source):
@@ -398,8 +465,13 @@ def _index(args, config, progress, out, source):
             export_path=str(args.baseline_export.resolve()),
             parquet_dir=str(args.parquet_dir.resolve()) if args.parquet_dir else None,
         )
+        if "focus" in config:
+            manifest["complement"] = checkpoint.signature(config)
+            manifest["policy_sha256"] = digest(
+                args.baseline_export.with_suffix(".jsonl.manifest.json")
+            )
         ev = Evidence(config)
-        duplicate = Duplicates(config["similarity"])
+        duplicate = duplicate_index(config)
         ids = set()
         rows = []
         for r in progress.track(
@@ -413,7 +485,12 @@ def _index(args, config, progress, out, source):
         with closing(
             sqlite3.connect(src.resolve().as_uri() + "?mode=ro", uri=True)
         ) as db:
-            extra = [(key(s),) for (s,) in db.execute("select text from samples")]
+            extra = []
+            for sid, text in db.execute("select id,text from samples"):
+                extra.append((key(text),))
+                if "focus" in config and sid not in ids:
+                    rows.append((text,))
+                    duplicate.add(text, baseline=True)
             duplicate.exact.update(k for (k,) in extra)
             ev.load(db, src, ids, policy, progress)
         progress.log(f"Saving evidence for {len(ev.count):,} word forms")
@@ -444,21 +521,42 @@ def _generate(args, config, progress, out):
             raise SystemExit(
                 "Incompatible checkpoint. Use the original baseline paths or a different --output-dir."
             )
+        if "complement" in manifest or "focus" in config:
+            if (
+                manifest.get("complement") != checkpoint.signature(config)
+                or digest(args.baseline_db) != manifest["baseline_sha256"]
+                or digest(args.baseline_export) != manifest["export_sha256"]
+                or digest(args.baseline_export.with_suffix(".jsonl.manifest.json"))
+                != manifest["policy_sha256"]
+                or (
+                    args.parquet_dir
+                    and str(args.parquet_dir.resolve()) != manifest["parquet_dir"]
+                )
+            ):
+                raise SystemExit("Complement inputs changed. Use a fresh --output-dir.")
         progress.log("Resuming with saved baseline evidence")
         ev = Evidence(config)
-        duplicate = Duplicates(config["similarity"])
+        duplicate = duplicate_index(config)
         with closing(
             sqlite3.connect(
                 (out / "evidence.sqlite").resolve().as_uri() + "?mode=ro", uri=True
             )
         ) as db:
+            progress.log("Restoring vocabulary and contextual evidence")
             ev.restore(db)
-            for (s,) in db.execute("select sentence from baseline"):
+            total = db.execute("select count(*) from baseline").fetchone()[0]
+            for (s,) in progress.track(
+                db.execute("select sentence from baseline"), "Restore duplicates", total
+            ):
                 duplicate.add(s, baseline=True)
             duplicate.exact.update(k for (k,) in db.execute("select k from excluded"))
     else:
         progress.log("Opening Monocorpus and fingerprinting inputs")
         docs, revision, doc_count = documents(args.parquet_dir)
+        if args.parquet_dir:
+            progress.log(f"Fingerprinted {len(revision):,} local Parquet shards")
+        else:
+            progress.log(f"Monocorpus pinned to {next(iter(revision.values()))}")
         manifest, ev, duplicate = _index(args, config, progress, out, revision)
     manifest["config"] = config
     before = manifest["baseline_sha256"]
@@ -485,6 +583,9 @@ def _generate(args, config, progress, out):
                     if hasattr(docs, "skip")
                     else islice(docs, offset, None)
                 )
+            progress.log(
+                f"Filtering source text · checkpoint every {FILTER_INTERVAL} documents"
+            )
             tracked = progress.track(
                 docs,
                 "Filter documents",
@@ -503,6 +604,7 @@ def _generate(args, config, progress, out):
             stats = Counter(saved["stats"])
             random_features = saved["random"]
         else:
+            progress.log("Ranking eligible sentences and checking for duplicates")
             selected, reserve, random_features = select(
                 db, ev, config, duplicate, stats, progress, out / "scores.json"
             )
@@ -519,11 +621,17 @@ def _generate(args, config, progress, out):
     progress.log("Saving selection and reserves before reporting")
     write_jsonl(out / "selected.jsonl", selected)
     write_jsonl(out / "reserve.jsonl", reserve)
+    progress.log("Building coverage, reuse and shortage reports")
     shortages = report(out, selected, reserve, random_features, ev, stats, config)
     try:
         changed = (
             digest(args.baseline_db) != before
             or digest(args.baseline_export) != manifest["export_sha256"]
+            or (
+                "focus" in config
+                and digest(args.baseline_export.with_suffix(".jsonl.manifest.json"))
+                != manifest["policy_sha256"]
+            )
         )
     except OSError:
         changed = None

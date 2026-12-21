@@ -1,0 +1,50 @@
+id	draft_id	change	reserve_row	reason
+sent_040118	complement_000118	replacement	51	Repeated dispatcher fragment
+sent_040201	complement_000201	replacement	1063	Ж/Җ variant of sent_037094
+sent_040719	complement_000719	both		Restore кан in the phrase for internal bleeding
+sent_040893	complement_000893	target		Preserve the vowel in зыяфәтенә
+sent_040950	complement_000950	both		Restore иң before төп
+sent_041110	complement_001110	target		Render the date suffix separately
+sent_041270	complement_001270	target		Keep the soft sign in both repeated words
+sent_041379	complement_001379	target		Use the adapted ending in требование
+sent_041476	complement_001476	replacement	92	Duplicated legal wording
+sent_042189	complement_002189	target		Use the Tatar expansion of КАИ
+sent_042227	complement_002227	target		Match the surname Камышев in the narrative
+sent_042245	complement_002245	replacement	199	Broken newspaper text
+sent_042328	complement_002328	replacement	348	Damaged clothing phrase
+sent_042363	complement_002363	both		Remove duplicated да
+sent_042389	complement_002389	replacement	212	Lost place name and OCR damage
+sent_042469	complement_002469	replacement	464	Broken syllable spacing
+sent_042509	complement_002509	target		Use the historical name Ермак
+sent_042650	complement_002650	both		Remove duplicated мөселман
+sent_042944	complement_002944	target		Use the adapted ending in Отделение
+sent_043020	complement_003020	target		Use the singular possessive and adapted отделение
+sent_043056	complement_003056	target		Use the Tatar surname reading of Кудашев
+sent_043058	complement_003058	both		Restore атап in the dedication
+sent_043379	complement_003379	target		Use geometry labels BC and AK
+sent_043408	complement_003408	replacement	511	Corrupted climate clause
+sent_043431	complement_003431	source		Restore the missing soft sign in яшьлек
+sent_043443	complement_003443	target		Use the possessive for one group leader
+sent_043471	complement_003471	replacement	509	Duplicated budget clause
+sent_043581	complement_003581	both		Restore ң in сиңа
+sent_043678	complement_003678	both		Correct әле, дефицит and кешенең
+sent_043725	complement_003725	target		Use the possessive for one group leader
+sent_043828	complement_003828	both		Restore ң in үзеңне
+sent_044075	complement_004075	both		Restore three sentence boundaries
+sent_044093	complement_004093	both		Restore ң in этнең
+sent_044160	complement_004160	both		Restore ң in both personal pronouns
+sent_044517	complement_004517	replacement	113	Damaged given name
+sent_044634	complement_004634	target		Match lowercase лебедка
+sent_044635	complement_004635	target		Preserve the Данияр stem before the suffix
+sent_044762	complement_004762	both		Restore conjunction ә
+sent_044836	complement_004836	target		Use ts for the isolated letter ц
+sent_044861	complement_004861	target		Use the adapted ending in Изложение
+sent_044893	complement_004893	target		Use the adapted ending in уведомление
+sent_044945	complement_004945	both		Join the locative suffix to планеталар
+sent_044984	complement_004984	replacement	188	Four copies of the same administrative noun
+sent_045206	complement_005206	both		Restore final ң in the genitive
+sent_045244	complement_005244	target		Use ğ in Кагәз
+sent_045328	complement_005328	target		Preserve both consonants in асфальтта
+sent_045368	complement_005368	both		Remove an internal line-break hyphen
+sent_045535	complement_005535	target		Use the Tatar expansion of КАИ
+sent_045561	complement_005561	target		Use the adapted ending in положение

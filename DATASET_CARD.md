@@ -16,7 +16,7 @@ configs:
 
 # Tatar Cyrillic to Zamanalif
 
-This dataset pairs **38,841 Tatar texts** in Cyrillic with their spellings in Zamanalif, a Latin alphabet for Tatar. Use it to train a Cyrillic-to-Zamanalif converter or to study how spelling depends on meaning, grammar and the language of a phrase.
+This dataset pairs **45,000 Tatar texts** in Cyrillic with their spellings in Zamanalif, a Latin alphabet for Tatar. Use it to train a Cyrillic-to-Zamanalif converter or to study how spelling depends on meaning, grammar and the language of a phrase.
 
 ## Dataset structure
 
@@ -75,7 +75,9 @@ We selected passages from Yasalma’s [Structured Tatar Documents in Markdown Fo
 
 We corrected clear extraction errors and excluded passages with unrecoverable word order. Some repairs rely on context. We kept readable typos, unusual spaces and clipped words, and deliberately omitted the final period from some short texts in both scripts.
 
-We used Gemini annotations and spelling rules to produce initial readings. All pairs underwent word-by-word review in context. An AI assistant reviewed the ByT5 drafts against these spelling conventions, and the maintainer resolved flagged cases. Independent human review did not cover every pair. Export checks covered word alignment, spelling, capitalization, punctuation, spacing and digits.
+The first 38,841 pairs used Gemini annotations, spelling rules and reviewed word forms. The final 6,159 pairs include 4,927 targeted examples and 1,232 everyday texts. Their length distribution is 2,464 texts of 1–10 words, 2,156 of 11–20 words and 1,539 of 21–40 words. Hyphenated compounds count as one word.
+
+An AI assistant checked ByT5 drafts against reviewed spellings and conversion rules. The maintainer resolved grouped questions, including ambiguous names and words with several meanings. Some pronunciations reflect editorial choices. Automated checks covered every pair, with contextual review of flagged differences. Independent human review did not cover every pair. Export checks covered word alignment, spelling, capitalization, punctuation, spacing and digits.
 
 ## Evaluation and limitations
 
@@ -120,6 +122,7 @@ The Zamanalif alphabet in Article 2 of Tatarstan’s law No. 2352, *Latin grafik
 | Basic letter correspondences | `ә → ä`, `ө → ö`, `ү → ü`, `җ → c`, `ң → ñ`, `һ → h`, `х → x`, `ж → j`, `ч → ç`, `ш → ş`, and `щ → şç`. Uppercase `И → İ` and `Ы → I` appear together in `ГИРЕВКАНЫ → GİREVKANI`. Two adjacent capital И give two dotted letters in `ВНИИДАД → VNİİDAD`. |
 | Sound and context | `к`, `г`, and `в` can give `k/q`, `g/ğ`, and `v/w`, as in `күл → kül`, `кул → qul`, and `вак → waq`. Context also determines vowels and glides in words such as `егет → yeget`, `ел → yıl`, `ямь → yäm`, and `юл → yul`. |
 | Stems and endings | The target usually keeps the stem reading through inflection and converts the Tatar suffix separately. Written `ый` stays `ıy`. Tatar usage generally has compact `ие → ie` and stem-final `ия → iä`. In a Russian quotation or title, distinguish `-ие → -iye`, `-ые → -ıye` and `-ия → -iya`. |
+| Russian adjectival place names | Preserve `-ие → -iye` even in Tatar prose, as in `Большие Ключи → Bolʼşiye Klyuçi` and `Вятские Поляныдан → Vyatskiye Polyanıdan`. |
 | Borrowed spellings | In adapted loans, `ц` generally becomes `s` at the start of a stem (`цирк → sirk`), at the end of a stem even before a vowel suffix (`абзацын → abzasın`), or after a consonant (`станция → stansiä`). Between vowels within the stem, `ц` generally becomes `ts` (`позиция → pozitsiä`). Names, initialisms, and compounds may follow different readings. A recognizable Russian `ё` can give `yo` even when the source prints `е`. A borrowed `в` keeps `v` inside a compound, as in `радио-телевидениедә → radio-televideniedä` (§§30, 86). |
 
 </details>

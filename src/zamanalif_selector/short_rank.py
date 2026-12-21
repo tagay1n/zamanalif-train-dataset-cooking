@@ -6,6 +6,7 @@ import heapq
 import json
 import math
 import re
+from . import complement
 from . import short_checkpoint as checkpoint
 from .short_progress import ShortProgress
 from .short_text import (
@@ -43,6 +44,7 @@ def prepare(db, documents, ev, duplicates, stats):
         )
         db.commit()
 
+    buckets = ev.config.get("buckets", BUCKETS)
     filter_state(db)
     db.executescript("""
         create table if not exists candidates(k text unique, source, genre, year, start, end, sentence, flags);
@@ -61,8 +63,15 @@ def prepare(db, documents, ev, duplicates, stats):
             s = span.sentence
             ws = words(s)
             reason = (
-                "length" if bucket(len(ws)) is None else reject(s, ws, ev.count, tatar)
+                "length"
+                if bucket(len(ws), buckets) is None
+                else reject(s, ws, ev.count, tatar)
             )
+            if "focus" in ev.config and not reason:
+                if flags or "\n" in s or re.search(r"\d(?:[ -]?\d){6}", s):
+                    reason = "broken_layout_or_contact"
+                elif complement.compact(s) in duplicates.normalized:
+                    reason = "embedded_or_normalized"
             if reason:
                 stats[reason] += 1
                 continue
@@ -103,7 +112,11 @@ def prepare(db, documents, ev, duplicates, stats):
 def quotas(config):
     result = {}
     for i, n in enumerate(config["quotas"]):
-        hard = round(n * config["difficult_ratio"])
+        hard = (
+            config["targeted"][i]
+            if "focus" in config
+            else round(n * config["difficult_ratio"])
+        )
         result[i, "difficult"] = hard
         result[i, "everyday"] = n - hard
     return result
@@ -134,6 +147,13 @@ def shortlist(db, ev, config, progress, stats, cache=None):
     }
     pools = defaultdict(list)
     sizes = quotas(config)
+    focus = config.get("focus")
+    buckets = config.get("buckets", BUCKETS)
+    if focus:
+        for i in range(len(buckets)):
+            total = sizes.pop((i, "difficult"))
+            for topic, amount in complement.apportion(total, focus).items():
+                sizes[i, topic] = max(1, amount) if total else 0
     limits = {
         (i, c, style): max(min(n, 10), count) * config["shortlist_factor"]
         for (i, c), n in sizes.items()
@@ -155,8 +175,11 @@ def shortlist(db, ev, config, progress, stats, cache=None):
                 "difficult_ratio",
                 "quotas",
             )
+            if k in config
         }
     )
+    if focus:
+        scoring = checkpoint.signature(config)
     if cache and cache.exists():
         saved = checkpoint.load(cache)
         if saved["scoring"] == scoring and saved["total"] == total:
@@ -186,22 +209,46 @@ def shortlist(db, ev, config, progress, stats, cache=None):
             )
 
     # Candidate rowids are contiguous: INSERT OR IGNORE without AUTOINCREMENT or deletes.
+    progress.log(f"Scoring checkpoint interval · {SCORE_INTERVAL:,} candidates")
     rows = db.execute(
         "select rowid,k,source,sentence,genre from candidates where rowid>? order by rowid",
         (start,),
     )
     for rid, k, source, s, genre in progress.track(
-        rows, "Score candidates", total - start
+        rows, "Score candidates", total - start, lambda: f"{rejected:,} rejected"
     ):
         ws = words(s)
-        style = sentence_style(s, ws, ev.count, genre)
+        style = sentence_style(s, ws, ev.count, genre, prose=bool(focus))
         if not style:
             rejected += 1
             if rid % SCORE_INTERVAL == 0:
                 save_scores(rid)
             continue
-        _, targets, gains = details(ev, s, supported, ws)
-        i = bucket(len(ws))
+        i = bucket(len(ws), buckets)
+        targeted = "difficult"
+        if focus:
+            targets = (
+                list(ev.targets(ws, supported))
+                if not ev.contextual.isdisjoint(ws)
+                else ()
+            )
+            signals = complement.focus_signals(ev, s, ws, targets)
+            cost, unknown = complement.annotation_cost(ev, ws)
+            targeted, gains = complement.targeted_scores(ev, ws, signals, cost, unknown)
+            if targeted == "context":
+                for target in targets:
+                    if (
+                        target["predicted_reading"]
+                        and target["word"] == signals["context"][0]
+                    ):
+                        reading = target["predicted_reading"]
+                        word = target["word"]
+                        gains[f"reading:{word}={reading}"] = gains[word] * ev.factor(
+                            ev.forms[word][reading]
+                        )
+                        break
+        else:
+            _, targets, gains = details(ev, s, supported, ws)
         tie = int.from_bytes(
             hashlib.sha256(f"{config['seed']}:{k}".encode()).digest()[:8], "big"
         )
@@ -209,8 +256,12 @@ def shortlist(db, ev, config, progress, stats, cache=None):
         heapq.heappush(randoms, (tie, rid))
         if len(randoms) > config["quotas"][i]:
             heapq.heappop(randoms)
-        for category in ("difficult", "everyday"):
-            if category == "difficult":
+        for category in (targeted, "everyday"):
+            if not category:
+                continue
+            if focus and category != "everyday":
+                scores = gains
+            elif category == "difficult":
                 if not gains:
                     continue
                 # Limit the total reward for stacking novel trigrams.
@@ -233,6 +284,10 @@ def shortlist(db, ev, config, progress, stats, cache=None):
                 }
             else:
                 value = everyday(s, ws, ev.count)
+                if focus:
+                    value /= 1 + 2 * len(unknown) + cost.get("contextual", 0)
+                    if targeted:
+                        value *= 0.5
                 scores = {w: value / len(set(ws)) for w in sorted(set(ws))}
             pool = pools[i, category, style]
             heapq.heappush(pool, (sum(scores.values()), tie, rid, source, scores))
@@ -246,7 +301,9 @@ def shortlist(db, ev, config, progress, stats, cache=None):
     progress.log(f"Quality screen excluded {rejected:,} candidates")
     progress.log("Measuring random sample coverage")
     random_features = set()
-    for pool in random_pool.values():
+    for pool in progress.track(
+        random_pool.values(), "Random comparison", len(random_pool)
+    ):
         for _, rid in pool:
             s = db.execute(
                 "select sentence from candidates where rowid=?", (rid,)
@@ -270,11 +327,21 @@ def select(db, ev, config, duplicates, stats, progress=None, cache=None):
     selected = []
     reserve = []
     demand = quotas(config)
-    for output, ratio in ((selected, 1), (reserve, config["reserve_ratio"])):
+    buckets = config.get("buckets", BUCKETS)
+    focus = config.get("focus")
+    for output in (selected, reserve):
+        remaining = Counter()
+        slots = complement.demands(config, demand, output is reserve)
+        if focus:
+            remaining.update(
+                complement.apportion(
+                    sum(n for (_, c), n in slots.items() if c == "difficult"), focus
+                )
+            )
         schedule = sorted(
             (j / n, group, style)
-            for group, q in demand.items()
-            for style, n in style_slots(round(q * ratio), config).items()
+            for group, q in slots.items()
+            for style, n in style_slots(q, config).items()
             for j in range(n)
         )
         label = "Selection slots" if output is selected else "Reserve slots"
@@ -283,11 +350,18 @@ def select(db, ev, config, duplicates, stats, progress=None, cache=None):
         ):
             i, category = group
             # Backfill scarce styles only inside the same length and category.
-            for style in (requested, *STYLES):
-                pool = pools[i, category, style]
+            topics = [category]
+            if focus and category == "difficult":
+                topics = sorted(focus, key=lambda t: -remaining[t] / focus[t])
+            styles = dict.fromkeys((requested, *STYLES))
+            for topic, style in ((t, st) for t in topics for st in styles):
+                pool = pools[i, topic, style]
                 while pool:
                     negative, tie, rid, src, scores = heapq.heappop(pool)
-                    if rid in used or sources[src] >= config["document_limit"]:
+                    if rid in used:
+                        continue
+                    if sources[src] >= config["document_limit"]:
+                        stats["document_cap_skips"] += 1
                         continue
                     score = sum(
                         v / math.sqrt(1 + covered[w]) for w, v in scores.items()
@@ -315,8 +389,26 @@ def select(db, ev, config, duplicates, stats, progress=None, cache=None):
                         flags.append("unseen_difficult")
                     if any(not ev.count[w] and w not in supported for w in ws):
                         flags.append("check_spelling")
+                    metadata = {}
+                    if focus:
+                        signals = complement.focus_signals(ev, s, ws, targets)
+                        cost, unknown = complement.annotation_cost(ev, ws)
+                        metadata = dict(
+                            primary=topic,
+                            signals=signals,
+                            annotation_counts=cost,
+                            unresolved=unknown,
+                        )
+                        if unknown:
+                            flags.append("needs_reading")
+                        if cost.get("contextual") and "contextual" not in flags:
+                            flags.append("contextual")
+                        if category == "difficult":
+                            remaining[topic] -= 1
+                            covered.update(scores.keys() - set(ws) - set(gains))
                     output.append(
                         dict(
+                            **metadata,
                             source_id=src,
                             genre=genre,
                             publish_year=year,
@@ -325,7 +417,7 @@ def select(db, ev, config, duplicates, stats, progress=None, cache=None):
                             original=s,
                             sentence=s,
                             word_count=len(ws),
-                            bucket="%d-%d" % BUCKETS[i],
+                            bucket="%d-%d" % buckets[i],
                             category=category,
                             style=style,
                             score=round(score, 6),
@@ -338,7 +430,9 @@ def select(db, ev, config, duplicates, stats, progress=None, cache=None):
                 else:
                     continue
                 break
-        for i, b in enumerate(BUCKETS):
+        if not config["drop_period_ratio"]:
+            continue
+        for i, b in enumerate(buckets):
             rows = [r for r in output if r["bucket"] == "%d-%d" % b]
             limit = int(len(rows) * config["drop_period_ratio"])
             eligible = [

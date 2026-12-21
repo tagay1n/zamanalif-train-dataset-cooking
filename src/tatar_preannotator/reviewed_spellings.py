@@ -2,6 +2,7 @@
 
 from .reviewed_yo import CONTEXTUAL_YO_READINGS, UNDOTTED_YO_READINGS
 from .short_reviewed_spellings import SHORT_SPELLINGS
+from .complement_spellings import COMPLEMENT_SPELLINGS
 
 WORD_SPELLING_EXCEPTIONS = {
     "һәйәт": {"häyʼät"},
@@ -2112,6 +2113,7 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
 
 OCCURRENCE_SPELLING_EXCEPTIONS = {
     **SHORT_SPELLINGS,
+    **COMPLEMENT_SPELLINGS,
     # Kryashen feast name, also attested as Pukraw.
     ("sent_002644", 13, "Покрау"): {"Pokraw"},
     # Tatar surname stems with the Russian-form ending -ев.

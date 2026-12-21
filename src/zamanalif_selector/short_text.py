@@ -39,8 +39,8 @@ def key(text):
     )
 
 
-def bucket(n):
-    return next((i for i, (a, b) in enumerate(BUCKETS) if a <= n <= b), None)
+def bucket(n, buckets=BUCKETS):
+    return next((i for i, (a, b) in enumerate(buckets) if a <= n <= b), None)
 
 
 def spans(text):
@@ -114,8 +114,28 @@ def reject(text, tokens, known, tatar_doc):
     return None
 
 
+def close(a, b, limit):
+    """Levenshtein distance within the diagonal band of feasible edits."""
+    if abs(len(a) - len(b)) > limit:
+        return False
+    prev = dict(enumerate(range(limit + 1)))
+    for i, char in enumerate(a, 1):
+        curr = {0: i}
+        for j in range(max(1, i - limit), min(len(b), i + limit) + 1):
+            curr[j] = min(
+                prev.get(j, limit) + 1,
+                curr.get(j - 1, limit) + 1,
+                prev[j - 1] + (char != b[j - 1]),
+            )
+        if min(curr.values()) > limit:
+            return False
+        prev = curr
+    return prev[len(b)] <= limit
+
+
 class Duplicates:
-    def __init__(self, threshold):
+    def __init__(self, threshold, max_words=20):
+        self.max_words = max_words
         self.threshold = threshold
         self.exact = set()
         self.grams = []
@@ -128,8 +148,8 @@ class Duplicates:
         ws = words(text)
         if len(ws) >= 7:
             grams = set(zip(ws, ws[1:], ws[2:]))
-            # Even a perfect 20-word subset cannot match a long passage.
-            if baseline and len(grams) * self.threshold > 18:
+            # Even a perfect maximum-length subset cannot match a long passage.
+            if baseline and len(grams) * self.threshold > self.max_words - 2:
                 self.exact.add(k)
                 return True
             if not baseline:
@@ -178,13 +198,23 @@ BARE_ENDINGS = (
 )
 
 
-def sentence_style(s, ws, known, genre=None):
+def sentence_style(s, ws, known, genre=None, *, prose=False):
     """Return a single style, or None for likely noise or fragments."""
     if genre and re.search(
         r"\b(dictionary|glossary|poetry|bibliography)\b", genre, re.I
     ):
         return None
-    if INVALID.search(s) or s.count(",") >= 4 or ";" in s or ":" in s:
+    if prose:
+        # Repeated labels from a table can survive Markdown removal intact.
+        if len(ws) >= 6 and len(set(ws)) <= len(ws) // 3:
+            return None
+        # Keep natural enumerations and quoted dialogue in continuous prose.
+        if re.search(r"[,;:]{2}|[!?]{4}|\d+[.)]\s+\w+.*\d+[.)]\s+", s):
+            return None
+        check = re.sub(r"[.!?]([»”])$", r"\1", s)
+        if INVALID.search(check):
+            return None
+    elif INVALID.search(s) or s.count(",") >= 4 or ";" in s or ":" in s:
         return None
     for left, right in (("«", "»"), ("(", ")")):
         if left in s or right in s:
@@ -197,7 +227,7 @@ def sentence_style(s, ws, known, genre=None):
     first = s.lstrip("—– «")
     if not first or not (first[0].isupper() or first[0].isdigit()):
         return None
-    if s[-1] not in ".!?":
+    if (s.rstrip("»”") if prose else s)[-1:] not in ".!?":
         # Unpunctuated lines are often chapter titles or broken verse.
         if not PLAIN.fullmatch(s) or not (
             ws[-1] in BARE_RESPONSES

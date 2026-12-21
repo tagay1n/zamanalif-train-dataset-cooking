@@ -32,7 +32,9 @@ class ShortProgress:
 
         def summary():
             count = f"{done:,}" if total is None else f"{done:,}/{total:,}"
-            return count + (f"  {detail()}" if detail else "")
+            elapsed = time.monotonic() - started
+            rate = f"  {done / elapsed:,.1f}/s" if elapsed >= 1 else ""
+            return count + (f"  {detail()}" if detail else "") + rate
 
         with cli_progress(quiet=not live) as bar:
             task = bar.add_task(label, total=total)
