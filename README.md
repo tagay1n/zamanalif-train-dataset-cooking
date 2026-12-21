@@ -8,7 +8,7 @@ The local release pairs 45,000 Cyrillic Tatar texts with their Zamanalif spellin
 
 ## Selection for the 45,000-pair release
 
-The original run used the 38,841-pair baseline. The [release audit](audit/45k/README.md) records the final changes and overlap checks. To run selection again, use a separate output directory and the intended baseline.
+The original run used the 38,841-pair baseline. To run selection again, use a separate output directory and the intended baseline.
 
 From the repository root, use a Hugging Face account with access to
 `yasalma/tt-structured-content` or append `--parquet-dir PATH` for local
@@ -43,7 +43,7 @@ Selection reads the current release and writes only to the selection directory.
 
 The local `data/zamanalif.sqlite` holds the source sentences and spelling decisions. The corresponding release files are `data/training.jsonl` and `data/training.jsonl.manifest.json`. The database is required to reproduce the export and is stored outside Git.
 
-The [release record](audit/45k/release.json) contains file hashes and verification results. The [audit notes](audit/README.md) track review decisions and changes between releases.
+Commit `7390875` records the verified export hashes and final corrections. The SQLite hash there predates cache removal and compaction. The training file and manifest are unchanged.
 
 From the repository root, install the project once and verify the release. Verification exports a temporary copy of SQLite and compares both output files byte for byte.
 
@@ -64,9 +64,9 @@ The manifest records the spelling policy, exported count, duplicates and skipped
 
 ## Inspect a spelling
 
-Review row numbers refer to the version used for that audit. Use the stable sentence ID to find an example in the latest release. [Audit tools and earlier reviews](audit/README.md)
+Review row numbers refer to the version used for that audit. Use the stable sentence ID to find an example in the latest release.
 
-To locate a form in the live database, build the search index and query either `cyrillic` or `zamanalif`. Rebuild the index after external database edits or a change of export policy.
+The release database omits the generated search index and the optional Antat download cache. To locate a form, build the search index and query either `cyrillic` or `zamanalif`. Rebuild the index after external database edits or a change of export policy.
 
 ```sh
 .venv/bin/python -m tatar_preannotator corpus-audit reindex --db data/zamanalif.sqlite
