@@ -1,8 +1,8 @@
 {
   "file": "data/training.jsonl",
-  "sha256": "b10ae4c227ac2fe4f4ffe6165983b7e137081d63eee7ae8c058562ad615563e9",
+  "sha256": "e986596b1b272c1898ca4cedefbf6019d6065d565d59b264712e97bfa9a25e67",
   "manifest_sha256": "620f77491b619c7ea238820ca24ed6b512140f91c016e25d30a2c47a3674390d",
-  "database_sha256": "c1d5c0fef68842fe470b3fa729d531da4e08e1ac92ec164ab8365d7a65f6cf9e",
+  "database_sha256": "e64479d41b55004c1aa4e8dc61bfe0bc2b3a0a1be005aea31c07e515fa297b17",
   "baseline": {
     "training.jsonl": "c66c768b26c772cfaa8fa7d82cff65f6ffb437aebd617756b769fff768b3d874",
     "training.jsonl.manifest.json": "132927725ab5568d18f3895044bb3df2be7266ad6a0376590dbf437aa458109f",
@@ -21,7 +21,7 @@
   "complement": {
     "rows": 6159,
     "words": 88623,
-    "decisions": 882,
+    "decisions": 985,
     "lengths": {
       "1-10": 2464,
       "11-20": 2156,
@@ -31,26 +31,35 @@
     "everyday": 1232
   },
   "duplicates": {
-    "sha256": "b10ae4c227ac2fe4f4ffe6165983b7e137081d63eee7ae8c058562ad615563e9",
+    "sha256": "e986596b1b272c1898ca4cedefbf6019d6065d565d59b264712e97bfa9a25e67",
     "rows": 45000,
     "exact_duplicates": 0,
     "related_pairs": 618,
     "involving_complement": 0,
     "reasons": {
-      "normalized_zamanalif": 2,
       "word_trigrams": 448,
       "normalized_cyrillic": 1,
+      "normalized_zamanalif": 2,
       "near": 394
     }
   },
   "verification": "Verified 45000 rows. JSONL and manifest match byte for byte.",
   "tests": {
-    "passed": 636,
+    "passed": 649,
     "skipped": 4
   },
   "audit_files": {
     "overlap-groups.tsv": "f7be6c3b45666854410802467c2d3aa452c6b3a5c10311ec357726dc6f882aa2",
     "overlap.tsv": "ccb7210f33faf8ebe27a7b9324098827836c143517b5f4433cdc71a3c87a69f4",
-    "final-review.tsv": "0a5110f4957204a96e6ad935ca3493f85fe2e4453027b8e88298b7d16dc899f6"
+    "final-review.tsv": "0a5110f4957204a96e6ad935ca3493f85fe2e4453027b8e88298b7d16dc899f6",
+    "rescan/export-verification.json": "ead7c988edac70d43fb310a51e6fcdd3d0a4bdcf2ec12464beb726705c9c6d57",
+    "rescan/release-edits.tsv": "45244a0f91e9bf1e0f21127d872f2bb8d71d21ab30b837112bf9303e76d73f0d",
+    "rescan/post-j10-overlap.json": "69f314c3dae9ffb4accef49b72881487929e2ba6d23f5f0ca88b90d0cca6e2e2"
+  },
+  "rescan": {
+    "previous_export_sha256": "b10ae4c227ac2fe4f4ffe6165983b7e137081d63eee7ae8c058562ad615563e9",
+    "previous_database_sha256": "c1d5c0fef68842fe470b3fa729d531da4e08e1ac92ec164ab8365d7a65f6cf9e",
+    "changed_rows": 180,
+    "verification": "rescan/export-verification.json"
   }
 }

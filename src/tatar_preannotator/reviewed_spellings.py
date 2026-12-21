@@ -596,7 +596,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "богатырев": {"Bogatıryov"},
     "борщевка": {"BORŞÇYOVKA"},
     "бочкарева": {"Boçkaryova"},
-    "ведерников": {"Vedyornikov"},
     "вернёшь": {"vernyoş"},
     "верстка": {"vyorstka"},
     "включенные": {"vklyuçyonnıye"},
@@ -700,7 +699,6 @@ WORD_SPELLING_EXCEPTIONS = {
     "сущевская": {"Suşçyovskaya"},
     "счет-фактура": {"sçot-faktura"},
     "счет-фактураларны": {"sçot-fakturalarnı"},
-    "токаревның": {"Tokaryovnıñ"},
     "толкачева": {"Tolkaçyova"},
     "толкачевның": {"Tolkaçyovnıñ"},
     "трехгорная": {"Tryoxgornaya"},
@@ -2114,6 +2112,9 @@ for (word, _prior_spelling), target in UNDOTTED_YO_READINGS.items():
 OCCURRENCE_SPELLING_EXCEPTIONS = {
     **SHORT_SPELLINGS,
     **COMPLEMENT_SPELLINGS,
+    # Earlier occurrences reviewed alongside the 45k village name and Rajab observance.
+    ("sent_000492", 5, "Янгилдин"): {"Yangildin"},
+    ("sent_001525", 11, "Рәгаиб"): {"Räğaʼib"},
     # Kryashen feast name, also attested as Pukraw.
     ("sent_002644", 13, "Покрау"): {"Pokraw"},
     # Tatar surname stems with the Russian-form ending -ев.
@@ -2995,7 +2996,11 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_009091", 6, "Гыйльфановлар"): {"Ğıylfanovlar"},
     ("sent_017203", 1, "Казыйхановның"): {"Qazıyxanovnıñ"},
     ("sent_017371", 6, "Моратовка"): {"Moratovqa"},
-    ("sent_017884", 14, "Ярми-Ярмөхәммәтовлардан"): {"Yärmi-Yärmöxämmätovlardan"},
+    # The first element of Ярмөхәммәт is Yar, including in surnames.
+    ("sent_001869", 21, "Ярмөхәммәт"): {"Yarmöxämmät"},
+    ("sent_003107", 26, "Ярмөхәммәд"): {"Yarmöxämmäd"},
+    ("sent_015496", 7, "Ярмөхәммәтов"): {"Yarmöxämmätov"},
+    ("sent_017884", 14, "Ярми-Ярмөхәммәтовлардан"): {"Yärmi-Yarmöxämmätovlardan"},
     # Group 91 reviewed omitted ё readings.
     ("sent_004814", 26, "Шахтер"): {"Şaxtyor"},
     ("sent_012025", 32, "слет"): {"slyot"},
@@ -3635,7 +3640,12 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_020602", 20, "Ершов"): {"Yerşov"},
     ("sent_000219", 30, "Флера"): {"Flyora"},
     ("sent_000329", 6, "Флера"): {"Flyora"},
+    ("sent_000429", 13, "Флера"): {"Flyora"},
     ("sent_001070", 22, "Флера"): {"Flyora"},
+    ("sent_001773", 12, "Флера"): {"Flyora"},
+    ("sent_003467", 28, "Флера"): {"Flyora"},
+    ("sent_004002", 21, "Флера"): {"Flyora"},
+    ("sent_007933", 19, "Флера"): {"Flyora"},
     ("sent_009978", 22, "Флера"): {"Flyora"},
     ("sent_010409", 22, "Рожнева"): {"Rojnyova"},
     ("sent_011080", 12, "Венев"): {"Venyov"},
@@ -3645,7 +3655,10 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_013358", 10, "Флера"): {"Flyora"},
     ("sent_014390", 20, "Ревовканы"): {"Ryovovkanı"},
     ("sent_014535", 20, "Флера"): {"Flyora"},
+    ("sent_018048", 35, "Флера"): {"Flyora"},
+    ("sent_020822", 32, "Флера"): {"Flyora"},
     ("sent_027923", 15, "Флера"): {"Flyora"},
+    ("sent_036627", 3, "Флера"): {"Flyora"},
     ("sent_004605", 24, "Чигажовка"): {"Çigajovqa"},
     ("sent_005491", 16, "Шабаевка"): {"Şabayevqa"},
     ("sent_006394", 39, "Шакировка"): {"Şakirovqa"},
@@ -3838,6 +3851,10 @@ OCCURRENCE_SPELLING_EXCEPTIONS = {
     ("sent_027612", 6, "Бирючевка"): {"biryuçyovka"},
     # The Arabic prayer has a consonantal y in بِيَدِكَ (biyadika).
     ("sent_000565", 8, "биядик"): {"biyadik"},
+    # Water lily, matching төнбоектан in sent_033294.
+    ("sent_001048", 23, "төнбоек"): {"tönboyıq"},
+    ("sent_002314", 17, "төнбоек"): {"tönboyıq"},
+    ("sent_008366", 26, "төнбоек"): {"tönboyıq"},
     # The Tatar passages use фриц as a common noun for German soldiers.
     ("sent_000624", 31, "фрицларны"): {"frislarnı"},
     ("sent_008716", 36, "фриц"): {"fris"},

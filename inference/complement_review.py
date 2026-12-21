@@ -153,8 +153,9 @@ def choose(slots, word, latin, why):
         CHOICES[i, word] = (latin, why)
 
 
+choose([41], "альфред", "Alʼfred", "Explicit list of foreign names")
 choose(
-    [41, 815, 1525, 1668, 3107, 4442, 4684],
+    [815, 1525, 1668, 3107, 4442, 4684],
     "альфред",
     "Alfred",
     "G17 · Approved given name",
@@ -200,6 +201,8 @@ choose(
 )
 choose([1081, 2692], "кфу", "KFU", "Municipal services centre")
 choose([4807, 5952], "кфу", "QFU", "University in Kazan")
+choose([19], "ра", "PA", "Segment PA maps to QK")
+choose([417], "р", "P", "Intersection of AB with the line PT")
 choose([417, 2533, 3195, 4450, 6105], "ас", "AC", "Geometry endpoints")
 choose([417, 1391, 2237, 4450, 5243, 6105], "вс", "BC", "Geometry endpoints")
 choose([444, 1391], "ос", "OC", "Geometry endpoints")
@@ -213,9 +216,14 @@ choose([14, 2850, 3480, 5917], "чук", "Çuk", "Character name")
 choose([5454], "сок", "sok", "Juice")
 choose([1329, 5096], "кура", "Kura", "River")
 choose([5161], "куба", "Kuba", "Country")
+choose([1530], "куба", "quba", "Verb in паника куба")
+choose([2622], "казаклар", "qazaqlar", "Kazakhs")
+choose([2622], "казак", "Qazaq", "Kazakh Uplands")
 choose([1371, 4980], "кола", "Kola", "Peninsula")
 choose([5511], "акты", "aqtı", "Water flowed")
+choose([1830], "акты", "aqtı", "People swept away by water")
 choose([5437], "диван", "divan", "Furniture")
+choose([2923], "диваны", "divanı", "Furniture")
 choose([2478], "диваннар", "Divannar", "Furniture")
 choose([3218, 3259], "диван", "diwan", "Court or council")
 choose(
@@ -225,16 +233,30 @@ choose(
     "Volga Bulgaria",
 )
 choose([926, 3006, 4716], "болгария", "Bolğariä", "Title about Volga Bulgaria")
-choose([249, 703, 4467], "ермакның", "Yermaknıñ", "Historical person")
+choose([249, 703, 2509], "ермакның", "Yermaknıñ", "Historical person")
+choose([1396, 2125, 4467, 5330], "ермакның", "yırmaqnıñ", "Channel or dictionary headword")
+choose([75, 1677, 1714], "ярмөхәммәт", "Yarmöxämmät", "J04 · Yar + Möxämmät")
+choose([134], "кариб", "Qarib", "J04 · Qarib Xäyrullin")
+choose([148], "давыдов", "Davıdov", "J04 · Axo Davıdov")
+choose([1645], "камилла", "Kamilla", "J04 · Given name with double л")
+choose([5147], "алялетдин", "Aläletdin", "J04 · Tatar name with ля")
+choose([3795], "комсомолец", "Komsomolets", "J05 · Settlement name")
+choose([5764], "яния", "Yaniä", "J05 · Ottoman Yanya")
 choose([4557], "язык", "Yazık", "Russian book title")
 choose([4027], "авар", "avar", "Ethnonym")
 choose([587, 1625, 2957, 3991], "тайга", "tayga", "Forest")
 choose([52, 697, 4020, 5301], "шок", "şoq", "Sound imitation in шак та шок")
 choose([761, 5476], "колыма", "qolıma", "Possessive form of кол")
 choose([5325], "октябрьдә", "Oktyabrʼdä", "Historical event")
-choose([599], "октябрьдә", "Oktäbrdä", "Calendar month")
-choose([132, 5863], "октябрьда", "oktäbrda", "Calendar month")
-choose([180, 593, 5362], "октябрьнең", "oktäbrneñ", "Calendar month")
+choose([4471], "октябрьгә", "Oktyabrʼgä", "Anniversary of the October Revolution")
+choose([271], "октябрьлылар", "oktyabrʼlılar", "Collective designation")
+choose([2993], "октябрь", "Oktäbr", "Calendar month")
+choose([599, 3420], "октябрьдә", "Oktäbrdä", "Calendar month")
+choose([132, 3343, 5863], "октябрьда", "oktäbrda", "Calendar month")
+choose([180, 593, 2481, 2741, 5362], "октябрьнең", "oktäbrneñ", "Calendar month")
+choose([4359], "октябрьнең", "Oktäbrneñ", "Personified calendar month")
+choose([220], "октябрьдагы", "Oktäbrdağı", "October 1905")
+choose([2029, 6124], "октябрьдагы", "Oktäbrdağı", "Month of the general strike")
 choose([3226], "карале", "Qarale", "Imperative")
 choose([2376], "козырегы", "kozıryogı", "Visor, omitted ё")
 choose([3098], "вил", "Vil", "Given name")
@@ -247,7 +269,7 @@ choose(
 choose([4372], "киевка", "Kievqa", "G22 · Travel destination in the dative")
 choose([2151], "кәйумарс", "Käyumars", "G23 · Persian given name")
 choose([3219], "тарик", "Tariq", "G23 · Arabic Ṭāriq ibn Shihāb")
-choose([770], "мәдияр", "Mädiyär", "G23 · Given name")
+choose([770], "мәдияр", "Mädiar", "J04 · Back suffixes in the novel")
 choose([2278], "вильдан", "Wildan", "G23 · Same stem as Wildanov")
 choose([4420], "гәмилә", "ğämilä", "G23 · Verb in Arabic quotation")
 choose([4996], "мәгъдән", "Mäğdän", "G23 · Given name")
@@ -288,12 +310,68 @@ choose([3624], "ттокитк", "TTOQİTK", "G27 · Qabul and küzätçelek")
 choose([70], "алачык", "alaçıq", "G28 · Same stem as alaçıqqa")
 choose([389], "танык", "tanıq", "G28 · Witness, same stem as tanıqlıq")
 choose([5189], "җыерчык", "cıyırçıq", "G28 · Same stem as cıyırçıqlı")
-choose([1291], "поселение", "Poseleniye", "Administrative entity")
-choose([3228, 5991], "е", "ye", "G29 · Letter in a spelling lesson")
+choose([30, 1505, 2762, 3939, 4408], "наклонение", "nakloneniye", "Russian gloss of төркемчә")
+choose([873], "ое", "oye", "Russian adjective ending in большое")
+choose([195], "освобождение", "Osvobojdenie", "Mixed name with союзы")
+choose([1336], "доброволец", "dobrovolets", "Russian name Красный доброволец")
+choose([4958], "собрания", "sobraniä", "Tatar construction собрания ясап")
+choose([588, 2322, 3591], "петрдан", "Pyotrdan", "Given name Пётр with ablative ending")
+choose([714], "петрда", "Pyotrda", "Given name Пётр with locative ending")
+choose([1381], "петрнын", "Pyotrnın", "Given name Пётр with printed final н")
+choose([2276], "петрлар", "Pyotrlar", "Пётр and companions")
+choose([4350], "подъем", "podyom", "Wake-up command подъём")
+choose([4845], "пошел", "poşol", "Russian past tense пошёл")
+choose([5977], "инженер-сапер", "injener-sapyor", "Military engineer сапёр")
+choose([303, 946], "василович", "Wasiloviç", "Patronymic in Вагыйз Василович")
+choose([305], "туганов", "Tuganov", "Director Aleksandr Tuganov")
+choose([411], "яхин", "Yäxin", "Established spelling of the composer's surname")
+choose([531], "давыдовка", "Dawıdovqa", "Änwär Dawıdov in the dative")
+choose([966, 5947], "якуб", "Yakub", "Belarusian poet Yakub Kolas")
+choose([1006, 4568], "гомер", "Gomer", "Homer in a list of poets")
+choose([1066], "эмиль", "Emilʼ", "Émile Zola")
+choose([3144], "гимади", "Ğimadi", "Historian Хәйри Гыймади with printed и")
+choose([3496], "рафаэль", "Rafaelʼ", "Historian Stepanov")
+choose([3671], "кудашев", "Qudaşev", "Prince in Сират күпере, compare sent_031343")
+choose([5877], "микаил", "Mikail", "Archangel")
+choose([409, 1342, 3273, 4478, 5196], "фриц", "fris", "Common noun for a German soldier")
+choose([2724], "конвенция", "Konventsiya", "Russian name of the aircraft carrier")
+choose([4849], "виктория", "Viktoriya", "Russian name of the collective farm")
+choose([2896], "дворецны", "dvoresnı", "Palace")
+choose([1267], "төнбоек", "Tönboyıq", "Personified water lily")
+choose([1584], "ихтиляль", "İxtiläl", "Historical upheaval")
+choose([1753], "әл-хәлик", "Äl-Xäliq", "Divine name")
+choose([2444], "ямщик", "yamşçik", "Coachman")
+choose([3859], "олау", "OLAU", "Town of Ohlau")
+choose([5549], "эйлау", "Eylau", "Preußisch Eylau")
+choose([6008], "отарка", "Otarka", "Village name")
+choose([5328], "асфальтта", "asfalʼta", "Locative with overlapping т")
+choose([2702], "у", "y", "Dependent variable in a linear function")
+choose([3195], "ху", "xy", "Line label in a geometric construction")
+choose([4357, 5208, 5813], "га", "ga", "Hectares")
+choose([6060], "яс", "YS", "Яшьләр советы")
+choose([445], "һәйәтенең", "häyʼäteneñ", "Genitive of һәйәте")
+choose([1503], "ләихә", "läʼixä", "Draft proposal")
+choose([1503], "ләихәгә", "läʼixägä", "Dative of the same draft proposal")
+choose([4062], "мөтәәссир", "Mötäʼässir", "Hamza between the two printed vowels")
+choose([4912], "жаиз", "jaʼiz", "Permissible, with printed ж")
+choose([5294], "бәраә", "Bäraʼä", "Name of sura 9")
+choose([748], "янгелденең", "Yangeldeneñ", "Genitive of the village name Янгелде")
+choose([2297], "нәсгәә", "näsğää", "Qunut prayer نسعى")
+choose([2297], "гәзәәбәк", "ğäzääbäk", "Qunut prayer عذابك")
+choose([2321], "рәгаиб", "Räğaʼib", "Rajab observance رغائب")
+choose([2511], "загел", "Zağel", "Arabic verb ضاع in the quotation")
+choose([2822], "гәбдүһү", "ğäbdühü", "Testimony عبده")
+choose([3221], "мәдаин", "Mädaʼin", "Sasanian capital المدائن")
+choose([5803], "тәгәлә", "täğälä", "Divine epithet with printed ә")
+choose([5803], "гәмдән", "ğämdän", "Prayer formula عمداً")
+choose([5803], "хатаән", "xataʼän", "Hamza in the prayer formula")
+choose([5803], "гәлә", "ğälä", "Initial ʿayn in the split word علانية")
+choose([5803], "нияһ", "niyäh", "Consonantal glide in the second part of علانية")
+choose([2334], "е", "e", "Vowel represented by е and э")
+choose([3228, 3333, 5991], "е", "ye", "G29 · Letter in a spelling lesson")
 choose([3228], "ё", "yo", "G29 · Letter name")
 choose([3228], "ю", "yu", "G29 · Letter name")
 choose([3228], "я", "ya", "G29 · Letter name")
-choose([3333], "е", "yı", "G29 · Contrast with йэ")
 choose([3333], "ю", "yu", "G29 · Contrast with йү")
 
 # Preserve the release's lexical exceptions when the generative rule disagrees.
@@ -572,10 +650,10 @@ for slots, word, latin, reason in [
         "Election official Andrey Nefyodov, compare sent_015838",
     ),
     (
-        [2582, 3642, 4079, 4745],
+        [1291, 2582, 3642, 4079, 4745],
         "поселение",
-        "Poseleniye",
-        "Municipal entity, not посёлок",
+        "Poselenie",
+        "Municipal term in a Tatar possessive construction",
     ),
     ([317], "сачеп", "saçep", "Quoted Tatar verb, no evidence of ё"),
 ]:
@@ -589,10 +667,11 @@ G19P = [
     ([405, 1665], "фомичев", "Fomiçov"),
     ([3108], "грачев", "Graçov"),
     ([678], "сухарев", "Suxaryov"),
-    ([5402], "токарев", "Tokaryov"),
 ]
 for slots, word, latin in G19P:
     choose(slots, word, latin, "G19P · Approved omitted ё")
+choose([5402], "токарев", "Tokarev", "J02 · Preserve written е")
+choose([3489], "ведерников", "Vedernikov", "J02 · Preserve written е")
 
 
 def yo_inventory(pairs):
@@ -654,7 +733,7 @@ def yo_inventory(pairs):
     lines = [
         "# G19 · е and ё across the complement",
         "",
-        "Each row groups a printed form and its current draft spelling. Printed ё and the approved names and manevr family are included for reference. Possible restorations are detected from the draft and previously attested readings. G19P uses the approved ё reading for all ten occurrences.",
+        "Each row groups a printed form and its current draft spelling. Printed ё and the approved names and manevr family are included for reference. Possible restorations are detected from the draft and previously attested readings. Nine G19P readings restore ё. J02 keeps е in Токарев and Ведерников.",
         "",
     ]
     for kind in ("Check е versus ё", "Possible restored ё", "Printed ё"):
@@ -677,21 +756,17 @@ def yo_inventory(pairs):
 # Classify by meaning, including capitalized common nouns at sentence start.
 KURGAN_PLACES = {
     226,
-    524,
     824,
     829,
     971,
-    994,
     1048,
     1053,
     1553,
     1910,
     2274,
     2310,
-    2463,
     4088,
     4294,
-    4451,
     4949,
     5251,
     5774,
@@ -702,13 +777,10 @@ KURGAN_MOUNDS = {
     107,
     117,
     122,
-    194,
     476,
-    490,
     502,
     509,
     616,
-    653,
     838,
     872,
     962,
@@ -720,22 +792,18 @@ KURGAN_MOUNDS = {
     1470,
     1537,
     1602,
-    1618,
     1737,
     1742,
     1785,
     1885,
-    2137,
     2261,
     2423,
     2446,
     2479,
     2942,
-    2971,
     3357,
     3752,
     3815,
-    3971,
     4043,
     4379,
     4413,
@@ -748,8 +816,19 @@ KURGAN_MOUNDS = {
     5977,
 }
 KURGAN_CONTEXT = {
+    194: ("курганны", "kurgannı", "Silage mound"),
     369: ("курганы", "qurğanı", "Kazan fortress"),
+    490: ("курганнары", "kurgannarı", "Silage mounds"),
+    524: ("курганда", "Qurğanda", "Kättä Qurğan in Uzbekistan"),
+    653: ("курганы", "kurganı", "Silage mound"),
     906: ("курганны", "Kurgannı", "Horse name"),
+    994: ("курганнан", "Qurğannan", "Kättä Qurğan in Uzbekistan"),
+    1618: ("курганнары", "kurgannarı", "Silage mounds"),
+    2137: ("курганны", "Kurgannı", "Silage mound"),
+    2463: ("курганда", "Qurğanda", "Kättä Qurğan in Uzbekistan"),
+    2971: ("курганнар", "kurgannar", "Silage mounds"),
+    3971: ("курганны", "kurgannı", "Silage mound"),
+    4451: ("курганда", "Qurğanda", "Kättä Qurğan in Uzbekistan"),
     5574: ("курган", "Qurğan", "Mound in verse"),
 }
 for slot, (word, latin, meaning) in KURGAN_CONTEXT.items():
@@ -795,13 +874,13 @@ def handoff(pairs, attention, changes, stats):
     yo_ids, stats["yo_occurrences"] = yo_inventory(pairs)
     stats["yo_rows"] = len(yo_ids)
     approved_yo = {f"complement_{i:06}" for slots, _, _ in G19P for i in slots}
-    check(len(approved_yo) == 10 and approved_yo <= set(yo_ids), "G19P scope drift")
+    check(len(approved_yo) == 9 and approved_yo <= set(yo_ids), "G19P scope drift")
     completed.add("G19P")
     stats["yo_pending"] = 0
     write_jsonl(OUT / "yo-pending.jsonl", [])
     (OUT / "yo-pending.md").write_text(
         "# G19P · No pending pronunciations\n\n"
-        "The maintainer selected the ё reading for all ten occurrences.\n"
+        "Nine G19P readings restore ё. J02 keeps е in Токарев and Ведерников.\n"
     )
     repaired = {edit[0] for edit in REVIEWED.values()}
     stats["reviewed_source_groups"] = sorted(repaired)
@@ -911,9 +990,10 @@ def propose(i, t, h):
         return _apply_source_case(s, stem + norm[6:]), "G16 · " + meaning
     if w.startswith("маневр"):
         check(norm.startswith(("manevr", "manyovr")), "Unexpected G15 stem")
-        return _apply_source_case(
-            s, norm.replace("manevr", "manyovr", 1)
-        ), "G15 · Approved manyovr stem"
+        # Only the title «Хикмәтуллинның маневрда күргәннәре» restores ё.
+        if w == "маневрда" and i in {302, 2008, 2764, 5959}:
+            return _apply_source_case(s, "manyovrda"), "G15 · Story title"
+        return _apply_source_case(s, norm.replace("manyovr", "manevr", 1)), "G15 · Ordinary маневр"
     if s in {"Алена", "Аленаны"}:
         check(m.startswith(("Alena", "Alyona")), "Unexpected G14 stem")
         return m.replace("Alena", "Alyona", 1), "G14 · Approved Alyona stem"

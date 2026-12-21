@@ -1,10 +1,14 @@
 # Review of the 45,000-pair local release
 
-The combined export preserves the 38,841 rows of the pre-integration release, including the six earlier G26 spelling updates. The 6,159 new rows use IDs `sent_040001` through `sent_046159`. IDs identify samples and have gaps among earlier records. The [release record](release.json) includes file hashes, counts and checks.
+The combined export retains the IDs and order of all 38,841 earlier rows. The 6,159 new rows use IDs `sent_040001` through `sent_046159`. IDs identify samples and have gaps among earlier records. The [release record](release.json) includes file hashes, counts and checks.
 
-## Final review
+## Verified rescan
 
-Every added pair passed token alignment, source/target reconstruction and production conversion checks. Contextual review focused on disagreements, uncertain readings, repetition and source quality. The 88,623 word positions include 882 occurrence-specific readings stored in SQLite. Of those, 175 resolve contextual homonyms and 129 supply readings for previously unreviewed words. The remaining 578 differ from automatic or dictionary defaults. Origin labels serve the conversion workflow and are not independently validated etymologies.
+After reviewing the added pairs in context, we applied 191 Latin and nine Cyrillic replacements across 180 rows. The ledger in `rescan/release-edits.tsv` covers 22 earlier rows and 158 added rows. The report in `rescan/export-verification.json` records the original and updated hashes and the exact comparison. The 6,159 added rows now have 985 contextual readings. The overlap table is unchanged.
+
+## Original integration review
+
+Every added pair passed token alignment, source/target reconstruction and production conversion checks. Contextual review focused on disagreements, uncertain readings, repetition and source quality. At integration, the 88,623 word positions included 882 occurrence-specific readings stored in SQLite. Of those, 175 resolved contextual homonyms and 129 supplied readings for previously unreviewed words. The remaining 578 differed from automatic or dictionary defaults. Origin labels serve the conversion workflow and are not independently validated etymologies.
 
 The [change ledger](final-review.tsv) compares the reviewed drafts with the integrated pairs. It records 11 reserve substitutions, 16 source repairs and 22 further target-only edits. One substitution removes a Ж/Җ variant of an existing sentence. Ten replace damaged passages, including a repeated budget clause and four consecutive copies of a noun. The replacements keep the same length and difficulty categories. Ordinary repetitions in dialogue and prose remain. The ledger contains identifiers and reasons only. Source material from before privacy review stays local.
 
